@@ -1,0 +1,11 @@
+{
+ "schema": 1,
+ "brands": [
+  {
+   "id": "hyundai",
+   "name": "Hyundai",
+   "file": "data/hyundai/index.json",
+   "models": 11
+  }
+ ]
+}

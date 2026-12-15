@@ -1,0 +1,113 @@
+/* GearStories India site script */
+{
+  /* 5-year scheduled service costs (₹). Source: Spinny 5-year running cost guides, updated Nov–Dec 2026.
+     Each year is [low, high]; equal values mean the source gives one figure. */
+  var svc={
+    swift:{n:"Maruti Suzuki Swift (petrol)",k:"10,000 km or yearly",y:[[2500,3000],[3000,3500],[4000,4500],[5000,5000],[5000,6000]],note:"Year 4 includes a fuel filter change. Spinny's own stated total is lower than its yearly rows; this shows the yearly rows added up."},
+    dzire:{n:"Maruti Suzuki Dzire (petrol)",k:"10,000 km",y:[[1900,2200],[1900,2200],[3500,3900],[6600,7200],[3500,3900]],note:"First two services are free labour. CNG costs a little more, about ₹19,000–21,700 over 5 years."},
+    brezza:{n:"Maruti Suzuki Brezza (petrol)",k:"yearly",y:[[3500,4000],[4000,4500],[5000,6000],[6000,7000],[7000,8000]],note:"Year 4 includes brake pads and coolant."},
+    gv:{n:"Maruti Suzuki Grand Vitara (petrol)",k:"yearly",y:[[2624,2624],[5806,5806],[5279,5279],[6666,6666],[5279,5279]],note:"Spinny lists these figures before GST."},
+    i20:{n:"Hyundai i20",k:"yearly",y:[[2200,2200],[3000,3000],[7800,7800],[7200,7200],[6500,6500]],note:"Year 3 includes a ₹4,000 battery and year 4 ₹3,000 brake pads. The Turbo DCT costs about ₹3,000 more overall."},
+    venue:{n:"Hyundai Venue (petrol)",k:"10,000 km",y:[[2500,3000],[3500,4000],[4000,4500],[3500,4000],[3500,4500]],note:"Diesel costs about ₹5,000–7,000 more over 5 years."},
+    creta:{n:"Hyundai Creta (petrol)",k:"10,000 km or yearly",y:[[1832,1832],[2213,2213],[4805,4805],[4735,4735],[4354,4354]],note:"First two services are free labour. Diesel costs about 15 to 20% more."},
+    punch:{n:"Tata Punch",k:"15,000 km",y:[[4200,4500],[4200,4500],[5500,6000],[4200,4500],[4700,5000]],note:"Tata's service interval is 15,000 km, so 5 services cover 75,000 km."},
+    nexon:{n:"Tata Nexon",k:"15,000 km",y:[[6342,6342],[6342,6342],[7870,7870],[6342,6342],[6342,6342]],note:"Includes wheel alignment at each visit. 5 services cover 75,000 km."},
+    xuv3xo:{n:"Mahindra XUV 3XO",k:"yearly",y:[[3960,3960],[4310,4310],[6710,6710],[9170,9170],[7430,7430]],note:"Figures include routine service plus extra items Spinny lists each year."},
+    xuv700p:{n:"Mahindra XUV700 (petrol manual)",k:"yearly",y:[[4439,4439],[1310,1310],[7219,7219],[7420,7420],[7219,7219]],note:"The automatic is almost the same, about ₹27,515."},
+    xuv700d:{n:"Mahindra XUV700 (diesel manual)",k:"yearly",y:[[4439,4439],[885,885],[10511,10511],[7933,7933],[7347,7347]],note:"The automatic is almost the same, about ₹31,024."},
+    scorpion:{n:"Mahindra Scorpio N (petrol manual)",k:"10,000 km a year",y:[[5423,5423],[1491,1491],[6869,6869],[6341,6341],[10730,10730]],note:""},
+    seltos:{n:"Kia Seltos",k:"10,000 km or yearly",y:[[1800,2300],[4200,4700],[4000,4500],[4800,6000],[3800,4300]],note:"First service is free labour. Spinny dates these estimates to June 2025."},
+    amaze:{n:"Honda Amaze (petrol)",k:"10,000 km",y:[[2000,2500],[3000,3500],[5000,6000],[4000,5000],[5000,6000]],note:""},
+    hector:{n:"MG Hector",k:"yearly",y:[[5629,5629],[5629,5629],[5785,5785],[8029,8029],[9995,9995]],note:"First three services are free labour."},
+    hyryder:{n:"Toyota Urban Cruiser Hyryder",k:"yearly",y:[[2679,2679],[5700,5700],[5700,5700],[6756,6756],[5700,5700]],note:"First routine service is free. Costs vary between mild-hybrid, strong-hybrid and CNG versions."},
+    hycross:{n:"Toyota Innova Hycross (hybrid)",k:"yearly, up to 50,000 km",y:[[2833,2833],[4836,4836],[6467,6467],[11911,11911],[6467,6467]],note:"Excludes tyres."},
+    fortuner:{n:"Toyota Fortuner",k:"Toyota's recommended interval",y:[[2940,2940],[6803,6803],[8533,8533],[8623,8623],[4823,4823]],note:"Spinny lists these before GST and add-ons, so the bill will be higher."},
+    kushaq:{n:"Skoda Kushaq",k:"15,000 km or yearly",y:[[3802,3802],[7177,7177],[6303,6303],[6733,6733],[6303,6303]],note:"Spinny's text states ₹33,215, but its yearly figures add up to this total."},
+    slavia:{n:"Skoda Slavia",k:"15,000 km or yearly",y:[[3324,3324],[6524,6524],[5775,5775],[11766,11766],[5775,5775]],note:"First routine service is free. Listed before GST."},
+    virtus:{n:"Volkswagen Virtus",k:"yearly",y:[[3325,3325],[6675,6675],[5502,5502],[8797,8797],[5502,5502]],note:"Spinny's stated total is ₹28,901; its yearly figures add up to this."},
+    taigun:{n:"Volkswagen Taigun",k:"15,000 km or yearly",y:[[4723,4723],[8073,8073],[6450,6450],[9426,9426],[6450,6450]],note:"Year 1 labour is free, so that figure is parts only."}
+  };
+  var $=function(id){return document.getElementById(id);};
+  var esc=function(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});};
+  var store={get:function(k){try{return localStorage.getItem('gs_'+k);}catch(e){return null;}},set:function(k,v){try{localStorage.setItem('gs_'+k,v);}catch(e){}}};
+  var inr=function(n){return '₹'+Math.round(n).toLocaleString('en-IN');};
+  var rng2=function(a,b){return a===b?inr(a):inr(a)+'–'+inr(b);};
+  $('yr').textContent=new Date().getFullYear();
+
+  /* Service cost estimator */
+  var keys=Object.keys(svc);
+  $('statSvc').textContent=keys.length;
+  var sSel=$('sModel');
+  var savedCar=store.get('car'); if(savedCar&&svc[savedCar])sSel.value=savedCar;
+  function est(){
+    var c=svc[sSel.value]; if(!c)return;
+    store.set('car',sSel.value);
+    var lo=0,hi=0,max=0;
+    c.y.forEach(function(r){lo+=r[0];hi+=r[1];if(r[1]>max)max=r[1];});
+    $('sTotal').textContent=rng2(lo,hi);
+    $('sBars').innerHTML=c.y.map(function(r,i){
+      var w=Math.max(4,Math.round(r[1]/max*100));
+      return '<div class="bar"><span>Year '+(i+1)+'</span><div class="track"><div class="fill" style="width:'+w+'%"></div></div><span class="amt">'+rng2(r[0],r[1])+'</span></div>';
+    }).join('');
+    $('sNote').textContent=c.n+'. Service interval: '+c.k+'.'+(c.note?' '+c.note:'');
+  }
+  sSel.addEventListener('change',est);
+  est();
+
+  /* News */
+  var news=[],tag='All';
+  function drawNews(){
+    var list=tag==='All'?news:news.filter(function(i){return i.tag===tag;});
+    $('newsGrid').innerHTML=list.map(function(i){
+      var u=/^https:\/\//.test(i.url)?i.url:'#';
+      return '<article class="news"><span class="tag">'+esc(i.tag)+'</span><h3><a href="'+esc(u)+'" target="_blank" rel="noopener">'+esc(i.title)+'</a></h3>'+(i.summary?'<p>'+esc(i.summary)+'</p>':'')+'<span class="meta">'+esc(i.publisher)+' · '+esc(i.date)+'</span></article>';
+    }).join('')||'<p class="note">No stories in this topic today.</p>';
+  }
+  function drawFilters(){
+    var tags=['All'];
+    news.forEach(function(i){if(i.tag&&tags.indexOf(i.tag)<0)tags.push(i.tag);});
+    $('newsFilters').innerHTML=tags.map(function(t){return '<button type="button" aria-pressed="'+(t===tag)+'" data-t="'+esc(t)+'">'+esc(t)+'</button>';}).join('');
+  }
+  $('newsFilters').addEventListener('click',function(e){
+    var b=e.target.closest('button'); if(!b)return;
+    tag=b.getAttribute('data-t'); drawFilters(); drawNews();
+  });
+  fetch('news.json',{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(j){
+    news=(j&&j.items)||[];
+    $('statNews').textContent=news.length;
+    if(j.updated)$('newsDate').textContent='Updated '+j.updated;
+    drawFilters(); drawNews();
+  }).catch(function(){$('newsGrid').innerHTML='<p class="note">Today\'s news couldn\'t load. Please refresh the page.</p>';});
+
+  /* Variant finder */
+  var B={OR:"On-road, New Delhi",EX:"Ex-showroom, New Delhi",NS:"CarDekho list price (basis not stated)"};
+  var cars=[];
+  var rng=$('vBudget'),fields=['vBody','vFuel','vTrans'];
+  var sb=store.get('budget'); if(sb&&!isNaN(+sb))rng.value=sb;
+  fields.forEach(function(id){var v=store.get(id); if(v){var el=$(id); if([].some.call(el.options,function(o){return o.value===v;}))el.value=v;}});
+  function showBudget(){$('vBudgetTxt').textContent='₹'+(+rng.value).toFixed(1)+' lakh';}
+  function pick(){
+    showBudget();
+    var bud=+rng.value,body=$('vBody').value,fuel=$('vFuel').value,tr=$('vTrans').value;
+    store.set('budget',rng.value); fields.forEach(function(id){store.set(id,$(id).value);});
+    if(!cars.length)return;
+    var list=cars.filter(function(c){return c.p<=bud&&(body==='any'||c.b===body)&&(fuel==='any'||c.f===fuel)&&(tr==='any'||c.t===tr);});
+    list.sort(function(a,b){return b.p-a.p;});
+    var seen={},out=[];
+    list.forEach(function(c){if(!seen[c.m]){seen[c.m]=1;out.push(c);}});
+    var el=$('vOut');
+    if(!out.length){el.innerHTML='<p class="note">Nothing matches yet. Try a higher budget or set a filter to Any.</p>';return;}
+    el.innerHTML=out.slice(0,8).map(function(c,i){
+      return '<div class="vcard'+(i===0?' top1':'')+'"><div>'+(i===0?'<span class="best">Most car for your budget</span>':'')+'<h4>'+esc(c.m)+'</h4><div class="v">'+esc(c.v)+' · '+esc(c.f)+' · '+esc(c.t)+'</div><p>'+esc(c.w)+'</p></div><div class="price">₹'+(+c.p).toFixed(2)+' L</div></div>';
+    }).join('');
+  }
+  rng.addEventListener('input',pick);
+  fields.forEach(function(id){$(id).addEventListener('change',pick);});
+  showBudget();
+  fetch('prices.json',{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(j){
+    cars=((j&&j.cars)||[]).map(function(c){return {m:c.model,v:c.variant,p:+c.price_lakh,b:c.body,f:c.fuel,t:c.transmission,w:B[c.basis]||c.basis};});
+    $('statVar').textContent=cars.length;
+    if(j.updated)$('pUpd').textContent='Prices checked '+j.updated;
+    pick();
+  }).catch(function(){$('vOut').innerHTML='<p class="note">Prices couldn\'t load. Please refresh the page.</p>';});
+}
