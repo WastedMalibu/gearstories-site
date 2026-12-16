@@ -246,3 +246,32 @@ footer .legal{border-top:1px solid var(--line);margin-top:36px;padding-top:20px;
   .rv{opacity:1;transform:none}
   .hero-bg picture{transform:none!important}
 }
+
+/* Section blends: each band melts into the next over a soft S-curve instead of a hard edge.
+   A section's bottom half-blend and the next section's top half-blend meet at the same 50/50 tone. */
+:root{--blend-h:150px;--pad-y:160px}
+@media(max-width:720px){:root{--blend-h:96px;--pad-y:104px}}
+body>section,body>footer{--top:var(--bg);--bot:var(--bg)}
+#news{--bot:#0F2A22}
+#service{--top:#FFFFFF;--bot:#F4EFE4}
+#variant{--top:#0F2A22;--bot:#FFFFFF}
+#showroom{--top:#F4EFE4;--bot:#0F2A22}
+#reels{--top:#FFFFFF;--bot:#F4EFE4}
+#about{--top:#0F2A22;--bot:#0F2A22}
+footer.s-dark{--top:#F4EFE4}
+#news,#service,#variant,#showroom,#reels,#about,footer.s-dark{
+  background:linear-gradient(to bottom,
+    color-mix(in oklab,var(--top) 50%,var(--bg)) 0,
+    color-mix(in oklab,var(--top) 31.6%,var(--bg)) calc(var(--blend-h)*.25),
+    color-mix(in oklab,var(--top) 15.6%,var(--bg)) calc(var(--blend-h)*.5),
+    color-mix(in oklab,var(--top) 4.3%,var(--bg)) calc(var(--blend-h)*.75),
+    var(--bg) var(--blend-h),
+    var(--bg) calc(100% - var(--blend-h)),
+    color-mix(in oklab,var(--bot) 4.3%,var(--bg)) calc(100% - var(--blend-h)*.75),
+    color-mix(in oklab,var(--bot) 15.6%,var(--bg)) calc(100% - var(--blend-h)*.5),
+    color-mix(in oklab,var(--bot) 31.6%,var(--bg)) calc(100% - var(--blend-h)*.25),
+    color-mix(in oklab,var(--bot) 50%,var(--bg)) 100%)}
+#news{padding-top:112px}
+@media(max-width:720px){#news{padding-top:64px}}
+.reels{padding:var(--pad-y) 0}
+footer.s-dark{padding-top:calc(var(--blend-h) + 24px)}
