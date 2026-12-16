@@ -34,6 +34,11 @@
   var rng2=function(a,b){return a===b?inr(a):inr(a)+'–'+inr(b);};
   $('yr').textContent=new Date().getFullYear();
   var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  /* Hero photo: drifts down a little and blends into the page as you scroll (off when reduced motion is on) */
+  (function(){var h=document.querySelector('.hero'),bg=h&&h.querySelector('.hero-bg'),t=0; if(!bg||reduce)return;
+    function f(){t=0; var H=h.offsetHeight||1, y=Math.min(Math.max(window.pageYOffset||0,0),H), q=Math.max(0,(y/H-0.25)/0.75);
+      bg.style.transform='translate3d(0,'+(y*0.35).toFixed(1)+'px,0)'; bg.style.opacity=(1-0.7*q*q*(3-2*q)).toFixed(3);}
+    window.addEventListener('scroll',function(){if(!t)t=requestAnimationFrame(f);},{passive:true}); window.addEventListener('resize',f); f();})();
   var hasIO='IntersectionObserver' in window;
 
   /* Small toast and share helper (share links for the estimator and the variant finder) */
@@ -52,7 +57,7 @@
 
   /* Service cost estimator */
   var keys=Object.keys(svc);
-  $('statSvc').textContent=keys.map(function(k){return svc[k].n.replace(/\s*\(.*\)$/,'')}).filter(function(v,i,a){return a.indexOf(v)===i}).length;
+  if($('statSvc'))$('statSvc').textContent=keys.map(function(k){return svc[k].n.replace(/\s*\(.*\)$/,'')}).filter(function(v,i,a){return a.indexOf(v)===i}).length;
   var sSel=$('sModel');
   var savedCar=store.get('car'); if(savedCar&&svc[savedCar])sSel.value=savedCar;
   var shown={lo:0,hi:0}, seen=reduce||!hasIO, raf=0;
@@ -119,7 +124,7 @@
   });
   fetch('news.json',{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(j){
     news=(j&&j.items)||[];
-    $('statNews').textContent=news.length;
+    if($('statNews'))$('statNews').textContent=news.length;
     if(j.updated)$('newsDate').textContent='Updated '+j.updated;
     drawFilters(); drawNews();
   }).catch(function(){$('newsGrid').innerHTML='<p class="note">Today\'s news couldn\'t load. Please refresh the page.</p>';});
@@ -189,7 +194,7 @@
   fetch('prices.json',{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(j){
     if(j&&j.basis_codes)for(var k in j.basis_codes)B[k]=j.basis_codes[k];
     cars=((j&&j.cars)||[]).map(function(c){return {m:c.model,v:c.variant,p:+c.price_lakh,b:c.body,f:c.fuel,t:c.transmission,w:B[c.basis]||c.basis,k:c.basis};});
-    $('statVar').textContent=cars.length;
+    if($('statVar'))$('statVar').textContent=cars.length;
     if(j.updated)$('pUpd').textContent='Prices checked '+j.updated;
     pick();
   }).catch(function(){$('vOut').innerHTML='<p class="note">Prices couldn\'t load. Please refresh the page.</p>';});
