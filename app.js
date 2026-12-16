@@ -172,7 +172,16 @@
       pick(); go('variant');
     }
   }
-  function go(id){setTimeout(function(){var el=$(id); if(el)el.scrollIntoView({behavior:reduce?'auto':'smooth'});},60);}
+  /* A shared link scrolls to its section, then keeps it in place while news, prices and fonts load above it (stops once the visitor scrolls or after 4s) */
+  var goId=null,goT=0;
+  function goNow(smooth){var el=$(goId); if(el)el.scrollIntoView({behavior:smooth&&!reduce?'smooth':'auto'});}
+  function goStop(){goId=null;}
+  function go(id){
+    goId=id; clearTimeout(goT); goT=setTimeout(goStop,4000);
+    setTimeout(function(){if(goId)goNow(true);},60);
+    if(!go.ro&&window.ResizeObserver){go.ro=new ResizeObserver(function(){if(goId)goNow(false);}); go.ro.observe(document.body);}
+    ['wheel','touchstart','keydown'].forEach(function(ev){window.addEventListener(ev,goStop,{passive:true,once:true});});
+  }
   window.addEventListener('hashchange',openShared);
   openShared();
   fields.forEach(function(id){$(id).addEventListener('change',pick);});
