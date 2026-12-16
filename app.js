@@ -188,6 +188,8 @@
   }
   window.addEventListener('hashchange',openShared);
   openShared();
+  /* A plain section link (#news, #variant...) opened from outside: keep it in place while content loads above it */
+  if(/^#(news|service|variant|showroom|about)$/.test(location.hash))go(location.hash.slice(1));
   fields.forEach(function(id){$(id).addEventListener('change',pick);});
   showBudget();
   fetch('prices.json',{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(j){
