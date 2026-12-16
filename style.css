@@ -206,6 +206,12 @@ input[type=range]{width:100%;min-height:44px;margin:0;accent-color:var(--acc);ba
 .about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px}
 @media(max-width:900px){.about{grid-template-columns:minmax(0,1fr);gap:32px}}
 .about p{font-size:18px;color:var(--muted);margin:18px 0 0;max-width:36em}
+.founder{display:flex;gap:18px;align-items:flex-start;margin-top:32px;padding:26px;border-radius:24px;background:#fff;border:1px solid var(--line);box-shadow:var(--shadow);max-width:38em}
+.founder-mark{flex:none;display:grid;place-items:center;width:56px;height:56px;border-radius:50%;background:#0F2A22;color:#D8B665;font:600 19px/1 var(--head);letter-spacing:.02em}
+.founder-label{display:block;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--label)}
+.founder h3{font-size:24px;letter-spacing:-.02em;margin-top:6px}
+.about .founder p{font-size:16px;margin-top:10px}
+@media(max-width:600px){.founder{flex-direction:column;gap:14px;padding:22px}.founder-mark{width:48px;height:48px;font-size:17px}}
 .pillars{display:grid;gap:16px}
 .pillar{display:flex;gap:16px;align-items:flex-start;padding:24px;border-radius:24px;background:#fff;border:1px solid var(--line);box-shadow:var(--shadow)}
 .pillar svg{width:30px;height:30px;flex:none;color:#0F2A22}
