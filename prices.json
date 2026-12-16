@@ -1,578 +1,577 @@
 {
- "updated": "15 Dec 2026",
- "source": "CarDekho variant lists",
+ "updated": "16 Dec 2026",
+ "source": "CarDekho Jaipur price pages (ex-showroom); XUV 3XO from Mahindra's own website",
  "basis_codes": {
-  "OR": "On-road, New Delhi",
-  "EX": "Ex-showroom, New Delhi",
-  "NS": "Basis not stated"
+  "JX": "Ex-showroom, Jaipur",
+  "MX": "Ex-showroom, Mahindra website (no city named)"
  },
  "cars": [
   {
    "model": "Maruti Suzuki Swift",
    "variant": "VXi Opt",
-   "price_lakh": 7.86,
+   "price_lakh": 6.94,
    "body": "Hatchback",
    "fuel": "Petrol",
    "transmission": "Manual",
-   "basis": "OR"
+   "basis": "JX"
   },
   {
    "model": "Maruti Suzuki Swift",
    "variant": "VXi Opt AMT",
-   "price_lakh": 8.35,
+   "price_lakh": 7.39,
    "body": "Hatchback",
    "fuel": "Petrol",
    "transmission": "Automatic",
-   "basis": "OR"
+   "basis": "JX"
   },
   {
    "model": "Maruti Suzuki Swift",
    "variant": "VXi CNG",
-   "price_lakh": 8.56,
+   "price_lakh": 7.57,
    "body": "Hatchback",
    "fuel": "CNG",
    "transmission": "Manual",
-   "basis": "OR"
+   "basis": "JX"
   },
   {
    "model": "Hyundai i20",
    "variant": "Sportz Opt",
-   "price_lakh": 8.73,
+   "price_lakh": 8.4,
    "body": "Hatchback",
    "fuel": "Petrol",
    "transmission": "Manual",
-   "basis": "NS"
+   "basis": "JX"
   },
   {
    "model": "Hyundai i20",
    "variant": "Sportz Opt IVT",
-   "price_lakh": 9.78,
+   "price_lakh": 9.32,
    "body": "Hatchback",
    "fuel": "Petrol",
    "transmission": "Automatic",
-   "basis": "NS"
+   "basis": "JX"
   },
   {
    "model": "Maruti Suzuki Dzire",
    "variant": "VXI",
-   "price_lakh": 7.84,
+   "price_lakh": 7.3,
    "body": "Sedan",
    "fuel": "Petrol",
    "transmission": "Manual",
-   "basis": "EX"
+   "basis": "JX"
   },
   {
    "model": "Maruti Suzuki Dzire",
    "variant": "VXI AMT",
-   "price_lakh": 8.34,
+   "price_lakh": 7.75,
    "body": "Sedan",
    "fuel": "Petrol",
    "transmission": "Automatic",
-   "basis": "EX"
+   "basis": "JX"
   },
   {
    "model": "Maruti Suzuki Dzire",
    "variant": "VXI CNG",
-   "price_lakh": 8.79,
+   "price_lakh": 8.21,
    "body": "Sedan",
    "fuel": "CNG",
    "transmission": "Manual",
-   "basis": "EX"
+   "basis": "JX"
   },
   {
    "model": "Honda Amaze",
    "variant": "VX",
-   "price_lakh": 9.2,
+   "price_lakh": 8.65,
    "body": "Sedan",
    "fuel": "Petrol",
    "transmission": "Manual",
-   "basis": "EX"
+   "basis": "JX"
   },
   {
    "model": "Honda Amaze",
    "variant": "VX CVT",
-   "price_lakh": 10,
+   "price_lakh": 9.4,
    "body": "Sedan",
    "fuel": "Petrol",
    "transmission": "Automatic",
-   "basis": "EX"
+   "basis": "JX"
   },
   {
    "model": "Tata Punch",
    "variant": "Adventure",
-   "price_lakh": 8.83,
+   "price_lakh": 7.82,
    "body": "Compact SUV",
    "fuel": "Petrol",
    "transmission": "Manual",
-   "basis": "OR"
+   "basis": "JX"
   },
   {
    "model": "Tata Punch",
    "variant": "Adventure AMT",
-   "price_lakh": 9.47,
+   "price_lakh": 8.4,
    "body": "Compact SUV",
    "fuel": "Petrol",
    "transmission": "Automatic",
-   "basis": "OR"
+   "basis": "JX"
   },
   {
    "model": "Tata Punch",
    "variant": "Adventure CNG",
-   "price_lakh": 9.98,
+   "price_lakh": 8.86,
    "body": "Compact SUV",
    "fuel": "CNG",
    "transmission": "Manual",
-   "basis": "OR"
+   "basis": "JX"
   },
   {
    "model": "Hyundai Venue",
    "variant": "HX 5",
-   "price_lakh": 10.78,
+   "price_lakh": 9.58,
    "body": "Compact SUV",
    "fuel": "Petrol",
    "transmission": "Manual",
-   "basis": "OR"
+   "basis": "JX"
   },
   {
    "model": "Hyundai Venue",
    "variant": "HX 5 Turbo DCT",
-   "price_lakh": 12.69,
+   "price_lakh": 10.97,
    "body": "Compact SUV",
    "fuel": "Petrol",
    "transmission": "Automatic",
-   "basis": "OR"
+   "basis": "JX"
   },
   {
    "model": "Hyundai Venue",
    "variant": "HX 5 Diesel",
-   "price_lakh": 13.27,
+   "price_lakh": 11.08,
    "body": "Compact SUV",
    "fuel": "Diesel",
    "transmission": "Manual",
-   "basis": "OR"
+   "basis": "JX"
   },
   {
    "model": "Tata Nexon",
    "variant": "Creative",
-   "price_lakh": 11.9,
+   "price_lakh": 10.22,
    "body": "Compact SUV",
    "fuel": "Petrol",
    "transmission": "Manual",
-   "basis": "OR"
+   "basis": "JX"
   },
   {
    "model": "Tata Nexon",
    "variant": "Creative AMT",
-   "price_lakh": 12.7,
+   "price_lakh": 10.92,
    "body": "Compact SUV",
    "fuel": "Petrol",
    "transmission": "Automatic",
-   "basis": "OR"
+   "basis": "JX"
   },
   {
    "model": "Tata Nexon",
-   "variant": "Creative CNG",
-   "price_lakh": 13.1,
+   "variant": "Creative Plus S CNG",
+   "price_lakh": 11.57,
    "body": "Compact SUV",
    "fuel": "CNG",
    "transmission": "Manual",
-   "basis": "OR"
+   "basis": "JX"
   },
   {
    "model": "Tata Nexon",
    "variant": "Creative Diesel",
-   "price_lakh": 13.67,
+   "price_lakh": 11.42,
    "body": "Compact SUV",
    "fuel": "Diesel",
    "transmission": "Manual",
-   "basis": "OR"
+   "basis": "JX"
   },
   {
    "model": "Mahindra XUV 3XO",
    "variant": "AX5",
-   "price_lakh": 11.24,
+   "price_lakh": 10.0,
    "body": "Compact SUV",
    "fuel": "Petrol",
    "transmission": "Manual",
-   "basis": "OR"
+   "basis": "MX"
   },
   {
    "model": "Mahindra XUV 3XO",
    "variant": "AX5 AT",
-   "price_lakh": 13.8,
+   "price_lakh": 11.88,
    "body": "Compact SUV",
    "fuel": "Petrol",
    "transmission": "Automatic",
-   "basis": "OR"
+   "basis": "MX"
   },
   {
    "model": "Mahindra XUV 3XO",
    "variant": "AX5 Diesel",
-   "price_lakh": 13.64,
+   "price_lakh": 11.39,
    "body": "Compact SUV",
    "fuel": "Diesel",
    "transmission": "Manual",
-   "basis": "OR"
+   "basis": "MX"
   },
   {
    "model": "Maruti Suzuki Brezza",
    "variant": "Vxi",
-   "price_lakh": 9.7,
+   "price_lakh": 9.31,
    "body": "Compact SUV",
    "fuel": "Petrol",
    "transmission": "Manual",
-   "basis": "NS"
+   "basis": "JX"
   },
   {
    "model": "Maruti Suzuki Brezza",
    "variant": "Vxi AT",
-   "price_lakh": 11.1,
+   "price_lakh": 10.61,
    "body": "Compact SUV",
    "fuel": "Petrol",
    "transmission": "Automatic",
-   "basis": "NS"
+   "basis": "JX"
   },
   {
    "model": "Maruti Suzuki Brezza",
    "variant": "Vxi CNG",
-   "price_lakh": 10.64,
+   "price_lakh": 10.19,
    "body": "Compact SUV",
    "fuel": "CNG",
    "transmission": "Manual",
-   "basis": "NS"
+   "basis": "JX"
   },
   {
    "model": "Kia Sonet",
    "variant": "HTK Plus",
-   "price_lakh": 10.12,
+   "price_lakh": 9.28,
    "body": "Compact SUV",
    "fuel": "Petrol",
    "transmission": "Manual",
-   "basis": "EX"
+   "basis": "JX"
   },
   {
    "model": "Kia Sonet",
    "variant": "HTK Plus Diesel",
-   "price_lakh": 11.62,
+   "price_lakh": 10.65,
    "body": "Compact SUV",
    "fuel": "Diesel",
    "transmission": "Manual",
-   "basis": "EX"
+   "basis": "JX"
   },
   {
    "model": "Kia Sonet",
    "variant": "HTX Turbo DCT",
-   "price_lakh": 12.51,
+   "price_lakh": 11.84,
    "body": "Compact SUV",
    "fuel": "Petrol",
    "transmission": "Automatic",
-   "basis": "EX"
+   "basis": "JX"
   },
   {
    "model": "Hyundai Creta",
    "variant": "S (O)",
-   "price_lakh": 16.53,
+   "price_lakh": 14.26,
    "body": "Mid-size SUV",
    "fuel": "Petrol",
    "transmission": "Manual",
-   "basis": "OR"
+   "basis": "JX"
   },
   {
    "model": "Hyundai Creta",
    "variant": "S (O) iVT",
-   "price_lakh": 18.19,
+   "price_lakh": 15.71,
    "body": "Mid-size SUV",
    "fuel": "Petrol",
    "transmission": "Automatic",
-   "basis": "OR"
+   "basis": "JX"
   },
   {
    "model": "Hyundai Creta",
    "variant": "S (O) Diesel",
-   "price_lakh": 19.08,
+   "price_lakh": 16.0,
    "body": "Mid-size SUV",
    "fuel": "Diesel",
    "transmission": "Manual",
-   "basis": "OR"
+   "basis": "JX"
   },
   {
    "model": "Kia Seltos",
    "variant": "HTK (O)",
-   "price_lakh": 16.83,
+   "price_lakh": 14.52,
    "body": "Mid-size SUV",
    "fuel": "Petrol",
    "transmission": "Manual",
-   "basis": "OR"
+   "basis": "JX"
   },
   {
    "model": "Kia Seltos",
    "variant": "HTK (O) iVT",
-   "price_lakh": 18.32,
+   "price_lakh": 15.82,
    "body": "Mid-size SUV",
    "fuel": "Petrol",
    "transmission": "Automatic",
-   "basis": "OR"
+   "basis": "JX"
   },
   {
    "model": "Kia Seltos",
    "variant": "HTK (O) Diesel",
-   "price_lakh": 19.25,
+   "price_lakh": 16.14,
    "body": "Mid-size SUV",
    "fuel": "Diesel",
    "transmission": "Manual",
-   "basis": "OR"
+   "basis": "JX"
   },
   {
    "model": "Maruti Suzuki Grand Vitara",
    "variant": "Delta",
-   "price_lakh": 12.2,
+   "price_lakh": 12.15,
    "body": "Mid-size SUV",
    "fuel": "Petrol",
    "transmission": "Manual",
-   "basis": "EX"
+   "basis": "JX"
   },
   {
    "model": "Maruti Suzuki Grand Vitara",
    "variant": "Delta AT",
-   "price_lakh": 13.6,
+   "price_lakh": 13.5,
    "body": "Mid-size SUV",
    "fuel": "Petrol",
    "transmission": "Automatic",
-   "basis": "EX"
+   "basis": "JX"
   },
   {
    "model": "Maruti Suzuki Grand Vitara",
    "variant": "Delta CNG",
-   "price_lakh": 13.15,
+   "price_lakh": 13.05,
    "body": "Mid-size SUV",
    "fuel": "CNG",
    "transmission": "Manual",
-   "basis": "EX"
+   "basis": "JX"
   },
   {
    "model": "Maruti Suzuki Grand Vitara",
    "variant": "Zeta Plus Hybrid CVT",
-   "price_lakh": 18.43,
+   "price_lakh": 17.97,
    "body": "Mid-size SUV",
    "fuel": "Petrol",
    "transmission": "Automatic",
-   "basis": "EX"
+   "basis": "JX"
   },
   {
    "model": "MG Hector",
    "variant": "Smart Pro",
-   "price_lakh": 18.46,
+   "price_lakh": 15.95,
    "body": "Mid-size SUV",
    "fuel": "Petrol",
    "transmission": "Manual",
-   "basis": "OR"
+   "basis": "JX"
   },
   {
    "model": "MG Hector",
    "variant": "Smart Pro CVT",
-   "price_lakh": 19.84,
+   "price_lakh": 17.15,
    "body": "Mid-size SUV",
    "fuel": "Petrol",
    "transmission": "Automatic",
-   "basis": "OR"
+   "basis": "JX"
   },
   {
-   "model": "Mahindra XUV700",
-   "variant": "AX5 7-seater",
-   "price_lakh": 18.69,
+   "model": "Mahindra XUV 7XO",
+   "variant": "AX5",
+   "price_lakh": 17.88,
    "body": "Large SUV",
    "fuel": "Petrol",
    "transmission": "Manual",
-   "basis": "EX"
+   "basis": "JX"
   },
   {
-   "model": "Mahindra XUV700",
-   "variant": "AX5 7-seater Diesel",
-   "price_lakh": 19.29,
+   "model": "Mahindra XUV 7XO",
+   "variant": "AX5 Diesel",
+   "price_lakh": 18.38,
    "body": "Large SUV",
    "fuel": "Diesel",
    "transmission": "Manual",
-   "basis": "EX"
+   "basis": "JX"
   },
   {
-   "model": "Mahindra XUV700",
-   "variant": "AX5 7-seater Diesel AT",
-   "price_lakh": 21.09,
+   "model": "Mahindra XUV 7XO",
+   "variant": "AX5 Diesel AT",
+   "price_lakh": 19.89,
    "body": "Large SUV",
    "fuel": "Diesel",
    "transmission": "Automatic",
-   "basis": "EX"
+   "basis": "JX"
   },
   {
    "model": "Mahindra Scorpio N",
    "variant": "Z4 Diesel",
-   "price_lakh": 19.42,
+   "price_lakh": 16.12,
    "body": "Large SUV",
    "fuel": "Diesel",
    "transmission": "Manual",
-   "basis": "OR"
+   "basis": "JX"
   },
   {
    "model": "Mahindra Scorpio N",
    "variant": "Z4 Petrol AT",
-   "price_lakh": 20.05,
+   "price_lakh": 17.16,
    "body": "Large SUV",
    "fuel": "Petrol",
    "transmission": "Automatic",
-   "basis": "OR"
+   "basis": "JX"
   },
   {
    "model": "Mahindra Scorpio N",
    "variant": "Z6 Diesel AT",
-   "price_lakh": 22.62,
+   "price_lakh": 18.82,
    "body": "Large SUV",
    "fuel": "Diesel",
    "transmission": "Automatic",
-   "basis": "OR"
+   "basis": "JX"
   },
   {
    "model": "Toyota Urban Cruiser Hyryder",
    "variant": "G Opt",
-   "price_lakh": 17.23,
+   "price_lakh": 14.87,
    "body": "Mid-size SUV",
    "fuel": "Petrol",
    "transmission": "Manual",
-   "basis": "OR"
+   "basis": "JX"
   },
   {
    "model": "Toyota Urban Cruiser Hyryder",
    "variant": "G Opt AT",
-   "price_lakh": 18.73,
+   "price_lakh": 16.18,
    "body": "Mid-size SUV",
    "fuel": "Petrol",
    "transmission": "Automatic",
-   "basis": "OR"
+   "basis": "JX"
   },
   {
    "model": "Toyota Urban Cruiser Hyryder",
    "variant": "G CNG",
-   "price_lakh": 18.2,
+   "price_lakh": 15.72,
    "body": "Mid-size SUV",
    "fuel": "CNG",
    "transmission": "Manual",
-   "basis": "OR"
+   "basis": "JX"
   },
   {
    "model": "Toyota Urban Cruiser Hyryder",
    "variant": "G Opt Hybrid",
-   "price_lakh": 22.24,
+   "price_lakh": 19.24,
    "body": "Mid-size SUV",
    "fuel": "Petrol",
    "transmission": "Automatic",
-   "basis": "OR"
+   "basis": "JX"
   },
   {
    "model": "Toyota Innova Hycross",
    "variant": "GX Petrol 7-seater",
-   "price_lakh": 22.84,
+   "price_lakh": 19.59,
    "body": "Large SUV",
    "fuel": "Petrol",
    "transmission": "Automatic",
-   "basis": "OR"
+   "basis": "JX"
   },
   {
    "model": "Toyota Innova Hycross",
    "variant": "G Hybrid 7-seater",
-   "price_lakh": 23.3,
+   "price_lakh": 19.99,
    "body": "Large SUV",
    "fuel": "Petrol",
    "transmission": "Automatic",
-   "basis": "OR"
+   "basis": "JX"
   },
   {
    "model": "Toyota Fortuner",
    "variant": "4X2 Diesel",
-   "price_lakh": 42.65,
+   "price_lakh": 35.75,
    "body": "Large SUV",
    "fuel": "Diesel",
    "transmission": "Manual",
-   "basis": "OR"
+   "basis": "JX"
   },
   {
    "model": "Toyota Fortuner",
    "variant": "4X2 Diesel AT",
-   "price_lakh": 45.3,
+   "price_lakh": 37.99,
    "body": "Large SUV",
    "fuel": "Diesel",
    "transmission": "Automatic",
-   "basis": "OR"
+   "basis": "JX"
   },
   {
    "model": "Skoda Kushaq",
-   "variant": "1.0L Onyx",
-   "price_lakh": 13.69,
+   "variant": "1.0L Classic Plus",
+   "price_lakh": 10.69,
    "body": "Mid-size SUV",
    "fuel": "Petrol",
    "transmission": "Manual",
-   "basis": "EX"
+   "basis": "JX"
   },
   {
    "model": "Skoda Kushaq",
-   "variant": "1.0L Onyx AT",
-   "price_lakh": 13.59,
+   "variant": "1.0L Classic Plus AT",
+   "price_lakh": 13.04,
    "body": "Mid-size SUV",
    "fuel": "Petrol",
    "transmission": "Automatic",
-   "basis": "EX"
+   "basis": "JX"
   },
   {
    "model": "Skoda Slavia",
    "variant": "Classic Plus",
-   "price_lakh": 12.71,
+   "price_lakh": 10.99,
    "body": "Sedan",
    "fuel": "Petrol",
    "transmission": "Manual",
-   "basis": "OR"
+   "basis": "JX"
   },
   {
    "model": "Skoda Slavia",
    "variant": "Classic Plus AT",
-   "price_lakh": 14.43,
+   "price_lakh": 12.49,
    "body": "Sedan",
    "fuel": "Petrol",
    "transmission": "Automatic",
-   "basis": "OR"
+   "basis": "JX"
   },
   {
    "model": "Volkswagen Virtus",
    "variant": "Highline",
-   "price_lakh": 15.6,
+   "price_lakh": 13.51,
    "body": "Sedan",
    "fuel": "Petrol",
    "transmission": "Manual",
-   "basis": "OR"
+   "basis": "JX"
   },
   {
    "model": "Volkswagen Virtus",
    "variant": "Highline AT",
-   "price_lakh": 16.97,
+   "price_lakh": 14.71,
    "body": "Sedan",
    "fuel": "Petrol",
    "transmission": "Automatic",
-   "basis": "OR"
+   "basis": "JX"
   },
   {
    "model": "Volkswagen Taigun",
-   "variant": "1.0 Highline",
-   "price_lakh": 13,
+   "variant": "Highline",
+   "price_lakh": 13.0,
    "body": "Mid-size SUV",
    "fuel": "Petrol",
    "transmission": "Manual",
-   "basis": "EX"
+   "basis": "JX"
   },
   {
    "model": "Volkswagen Taigun",
-   "variant": "1.0 Highline AT",
-   "price_lakh": 14,
+   "variant": "Highline AT",
+   "price_lakh": 14.1,
    "body": "Mid-size SUV",
    "fuel": "Petrol",
    "transmission": "Automatic",
-   "basis": "EX"
+   "basis": "JX"
   }
  ]
 }

@@ -80,7 +80,7 @@
   }).catch(function(){$('newsGrid').innerHTML='<p class="note">Today\'s news couldn\'t load. Please refresh the page.</p>';});
 
   /* Variant finder */
-  var B={OR:"On-road, New Delhi",EX:"Ex-showroom, New Delhi",NS:"CarDekho list price (basis not stated)"};
+  var B={JX:"Ex-showroom, Jaipur",MX:"Ex-showroom, Mahindra website (no city named)",OR:"On-road, New Delhi",EX:"Ex-showroom, New Delhi",NS:"CarDekho list price (basis not stated)"};
   var cars=[];
   var rng=$('vBudget'),fields=['vBody','vFuel','vTrans'];
   var sb=store.get('budget'); if(sb&&!isNaN(+sb))rng.value=sb;
@@ -105,6 +105,7 @@
   fields.forEach(function(id){$(id).addEventListener('change',pick);});
   showBudget();
   fetch('prices.json',{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(j){
+    if(j&&j.basis_codes)for(var k in j.basis_codes)B[k]=j.basis_codes[k];
     cars=((j&&j.cars)||[]).map(function(c){return {m:c.model,v:c.variant,p:+c.price_lakh,b:c.body,f:c.fuel,t:c.transmission,w:B[c.basis]||c.basis};});
     $('statVar').textContent=cars.length;
     if(j.updated)$('pUpd').textContent='Prices checked '+j.updated;
