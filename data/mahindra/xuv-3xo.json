@@ -2171,15 +2171,214 @@
     "MX Edge is in the feature ladder on page 27 but not in the engine and gearbox table on page 28, so its powertrain is not stated."
    ],
    "price": {
-    "cities": [
-     "Jaipur"
-    ],
-    "status": "pending",
-    "checked": null,
-    "source": null,
+    "cities": [],
+    "noCity": true,
+    "status": "checked",
+    "checked": "16 Dec 2026",
+    "source": "Mahindra's own website (auto.mahindra.com booking page), which names no city",
     "brochure": null,
-    "byTrim": {},
-    "jaipur": null
+    "byTrim": {
+     "MX1": {
+      "price": 779000
+     },
+     "RevX M": {
+      "price": 859400
+     },
+     "RevX M(O)": {
+      "price": 909000
+     },
+     "MX2": {
+      "price": 936000
+     },
+     "REVX Edge": {
+      "price": 939000
+     },
+     "REVX Edge (O)": {
+      "price": 989000
+     },
+     "AX5": {
+      "price": 999900
+     },
+     "RevX A": {
+      "price": 1127500
+     },
+     "AX5L": {
+      "price": 1202500
+     },
+     "AX7": {
+      "price": 1219500
+     },
+     "AX7L": {
+      "price": 1332500
+     }
+    },
+    "jaipur": {
+     "rows": [
+      {
+       "variant": "MX1 PETROL MT",
+       "price": 779000,
+       "trim": "MX1",
+       "dualTone": false
+      },
+      {
+       "variant": "REVX M PETROL MT",
+       "price": 859400,
+       "trim": "RevX M",
+       "dualTone": false
+      },
+      {
+       "variant": "REVX M (O) PETROL MT",
+       "price": 909000,
+       "trim": "RevX M(O)",
+       "dualTone": false
+      },
+      {
+       "variant": "MX2 DIESEL MT",
+       "price": 936000,
+       "trim": "MX2",
+       "dualTone": false
+      },
+      {
+       "variant": "REVX EDGE PETROL MT",
+       "price": 939000,
+       "trim": "REVX Edge",
+       "dualTone": false
+      },
+      {
+       "variant": "REVX EDGE (O) PETROL MT",
+       "price": 989000,
+       "trim": "REVX Edge (O)",
+       "dualTone": false
+      },
+      {
+       "variant": "REVX M (O) PETROL AT",
+       "price": 999000,
+       "trim": "RevX M(O)",
+       "dualTone": false
+      },
+      {
+       "variant": "AX5 PETROL MT",
+       "price": 999900,
+       "trim": "AX5",
+       "dualTone": false
+      },
+      {
+       "variant": "REVX EDGE DIESEL MT",
+       "price": 1059000,
+       "trim": "REVX Edge",
+       "dualTone": false
+      },
+      {
+       "variant": "REVX EDGE PETROL AT",
+       "price": 1059000,
+       "trim": "REVX Edge",
+       "dualTone": false
+      },
+      {
+       "variant": "REVX EDGE (O) DIESEL MT",
+       "price": 1109000,
+       "trim": "REVX Edge (O)",
+       "dualTone": false
+      },
+      {
+       "variant": "REVX EDGE (O) PETROL AT",
+       "price": 1109000,
+       "trim": "REVX Edge (O)",
+       "dualTone": false
+      },
+      {
+       "variant": "REVX A PETROL MT",
+       "price": 1127500,
+       "trim": "RevX A",
+       "dualTone": false
+      },
+      {
+       "variant": "AX5 DIESEL MT",
+       "price": 1139500,
+       "trim": "AX5",
+       "dualTone": false
+      },
+      {
+       "variant": "AX5 PETROL AT",
+       "price": 1188000,
+       "trim": "AX5",
+       "dualTone": false
+      },
+      {
+       "variant": "REVX EDGE (O) DIESEL AMT",
+       "price": 1191000,
+       "trim": "REVX Edge (O)",
+       "dualTone": false
+      },
+      {
+       "variant": "AX5 L TGDI PETROL MT",
+       "price": 1202500,
+       "trim": "AX5L",
+       "dualTone": false
+      },
+      {
+       "variant": "AX5 DIESEL AMT",
+       "price": 1219500,
+       "trim": "AX5",
+       "dualTone": false
+      },
+      {
+       "variant": "AX7 TGDI PETROL MT",
+       "price": 1219500,
+       "trim": "AX7",
+       "dualTone": false
+      },
+      {
+       "variant": "REVX A PETROL AT",
+       "price": 1239500,
+       "trim": "RevX A",
+       "dualTone": false
+      },
+      {
+       "variant": "AX7 DIESEL MT",
+       "price": 1303500,
+       "trim": "AX7",
+       "dualTone": false
+      },
+      {
+       "variant": "AX5 L TGDI PETROL AT",
+       "price": 1327500,
+       "trim": "AX5L",
+       "dualTone": false
+      },
+      {
+       "variant": "AX7 L TGDI PETROL MT",
+       "price": 1332500,
+       "trim": "AX7L",
+       "dualTone": false
+      },
+      {
+       "variant": "AX7 TGDI PETROL AT",
+       "price": 1334000,
+       "trim": "AX7",
+       "dualTone": false
+      },
+      {
+       "variant": "AX7 DIESEL AMT",
+       "price": 1379500,
+       "trim": "AX7",
+       "dualTone": false
+      },
+      {
+       "variant": "AX7 L DIESEL MT",
+       "price": 1407500,
+       "trim": "AX7L",
+       "dualTone": false
+      },
+      {
+       "variant": "AX7 L TGDI PETROL AT",
+       "price": 1503500,
+       "trim": "AX7L",
+       "dualTone": false
+      }
+     ],
+     "from": 779000
+    }
    }
   },
   {
@@ -3236,15 +3435,55 @@
    },
    "flags": [],
    "price": {
-    "cities": [
-     "Jaipur"
-    ],
-    "status": "pending",
-    "checked": null,
-    "source": null,
+    "cities": [],
+    "noCity": true,
+    "status": "checked",
+    "checked": "16 Dec 2026",
+    "source": "Mahindra's own website (auto.mahindra.com booking page), which names no city",
     "brochure": null,
-    "byTrim": {},
-    "jaipur": null
+    "byTrim": {
+     "MX Edge": {
+      "price": 999000
+     },
+     "REVX Edge (O)": {
+      "price": 1079000
+     },
+     "AX5": {
+      "price": 1119000
+     },
+     "RevX A": {
+      "price": 1227000
+     }
+    },
+    "jaipur": {
+     "rows": [
+      {
+       "variant": "MX EDGE CNG MT",
+       "price": 999000,
+       "trim": "MX Edge",
+       "dualTone": false
+      },
+      {
+       "variant": "REVX EDGE (O) CNG MT",
+       "price": 1079000,
+       "trim": "REVX Edge (O)",
+       "dualTone": false
+      },
+      {
+       "variant": "AX5 CNG MT",
+       "price": 1119000,
+       "trim": "AX5",
+       "dualTone": false
+      },
+      {
+       "variant": "REVX A CNG MT",
+       "price": 1227000,
+       "trim": "RevX A",
+       "dualTone": false
+      }
+     ],
+     "from": 999000
+    }
    }
   }
  ]

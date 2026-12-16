@@ -983,15 +983,64 @@
     "Dual tone swatches show a black roof as a guide; the brochure names the colour as dual tone without naming the roof colour."
    ],
    "price": {
-    "cities": [
-     "Jaipur"
-    ],
-    "status": "pending",
-    "checked": null,
-    "source": null,
+    "cities": [],
+    "noCity": true,
+    "status": "checked",
+    "checked": "16 Dec 2026",
+    "source": "Mahindra's own website (auto.mahindra.com booking page), which names no city",
     "brochure": null,
-    "byTrim": {},
-    "jaipur": null
+    "byTrim": {
+     "N4": {
+      "price": 906000
+     },
+     "N8": {
+      "price": 969000
+     },
+     "N10": {
+      "price": 999898
+     },
+     "N11": {
+      "price": 1039000
+     },
+     "N10 (O)": {
+      "price": 1085000
+     }
+    },
+    "jaipur": {
+     "rows": [
+      {
+       "variant": "N4 DIESEL MT",
+       "price": 906000,
+       "trim": "N4",
+       "dualTone": false
+      },
+      {
+       "variant": "N8 DIESEL MT",
+       "price": 969000,
+       "trim": "N8",
+       "dualTone": false
+      },
+      {
+       "variant": "N10 (R) DIESEL MT",
+       "price": 999898,
+       "trim": "N10",
+       "dualTone": false
+      },
+      {
+       "variant": "N11 DIESEL MT",
+       "price": 1039000,
+       "trim": "N11",
+       "dualTone": false
+      },
+      {
+       "variant": "N10 OPT DIESEL MT",
+       "price": 1085000,
+       "trim": "N10 (O)",
+       "dualTone": false
+      }
+     ],
+     "from": 906000
+    }
    }
   },
   {
@@ -1781,15 +1830,37 @@
    },
    "flags": [],
    "price": {
-    "cities": [
-     "Jaipur"
-    ],
-    "status": "pending",
-    "checked": null,
-    "source": null,
+    "cities": [],
+    "noCity": true,
+    "status": "checked",
+    "checked": "16 Dec 2026",
+    "source": "Mahindra's own website (auto.mahindra.com booking page), which names no city",
     "brochure": null,
-    "byTrim": {},
-    "jaipur": null
+    "byTrim": {
+     "P4": {
+      "price": 1146000
+     },
+     "P10": {
+      "price": 1256000
+     }
+    },
+    "jaipur": {
+     "rows": [
+      {
+       "variant": "P4 DIESEL MT",
+       "price": 1146000,
+       "trim": "P4",
+       "dualTone": false
+      },
+      {
+       "variant": "P10 DIESEL MT",
+       "price": 1256000,
+       "trim": "P10",
+       "dualTone": false
+      }
+     ],
+     "from": 1146000
+    }
    }
   }
  ]

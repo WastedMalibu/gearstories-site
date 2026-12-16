@@ -24,7 +24,7 @@ for b in brands:
             if not f['colours']['groups']: errs.append(f"{tag}: no colours")
             if f['price']['status'] == 'checked' and not f['price'].get('checked'): errs.append(f"{tag}: checked price without a source")
             pr = f['price']
-            if pr.get('cities') != ['Jaipur']: errs.append(f"{tag}: prices are Jaipur only for now")
+            if pr.get('cities') != ([] if pr.get('noCity') else ['Jaipur']): errs.append(f"{tag}: prices are Jaipur only, or marked as naming no city")
             pj = pr.get('jaipur')
             if pj:
                 for r in pj['rows']:

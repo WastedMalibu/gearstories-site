@@ -854,15 +854,38 @@
     "This is a 6-page leaflet, so it has fewer details than the full brochures."
    ],
    "price": {
-    "cities": [
-     "Jaipur"
-    ],
-    "status": "pending",
-    "checked": null,
-    "source": null,
+    "cities": [],
+    "noCity": true,
+    "status": "checked",
+    "checked": "16 Dec 2026",
+    "source": "Mahindra's own website (auto.mahindra.com XUV 3XO EV page), which names no city",
     "brochure": null,
-    "byTrim": {},
-    "jaipur": null
+    "byTrim": {
+     "AX5": {
+      "price": 1388999
+     },
+     "AX7L": {
+      "price": 1495999
+     }
+    },
+    "jaipur": {
+     "rows": [
+      {
+       "variant": "AX5 FH",
+       "price": 1388999,
+       "trim": "AX5",
+       "dualTone": false
+      },
+      {
+       "variant": "AX7L FH",
+       "price": 1495999,
+       "trim": "AX7L",
+       "dualTone": false
+      }
+     ],
+     "from": 1388999,
+     "note": "Prices shown are without a home charger, as Mahindra lists them."
+    }
    }
   }
  ]

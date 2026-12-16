@@ -49,7 +49,7 @@
     $('#srGrid').innerHTML=ms.map(function(m){
       var fam=m.families.filter(function(f){return f.kind!=='base'}).map(function(f){return f.name}).join(' · ');
       var pu=m.psMin?'PS':(m.kwMin?'kW':'PS'), lo=m.psMin||m.kwMin, hi=m.psMin?m.psMax:m.kwMax; var ps=lo?(lo===hi?lo:lo+'–'+hi):'—';
-      return '<button type="button" class="sr-card" data-m="'+esc(m.id)+'"><span class="body">'+esc(m.body)+' · '+esc(m.fuels.join(', '))+'</span><h3>'+esc(m.name)+'</h3><span class="fams">'+(fam?'Also: '+esc(fam):'&nbsp;')+'</span>'+(m.fromJaipur?'<span class="from">From <b>'+lakh(m.fromJaipur)+'</b> · ex-showroom Jaipur</span>':'')+
+      return '<button type="button" class="sr-card" data-m="'+esc(m.id)+'"><span class="body">'+esc(m.body)+' · '+esc(m.fuels.join(', '))+'</span><h3>'+esc(m.name)+'</h3><span class="fams">'+(fam?'Also: '+esc(fam):'&nbsp;')+'</span>'+(m.fromJaipur?'<span class="from">From <b>'+lakh(m.fromJaipur)+'</b> · ex-showroom '+(m.priceNoCity?'(no city named)':'Jaipur')+'</span>':'')+
         '<span class="stats"><span><b>'+esc(m.trims)+'</b><span>trims</span></span><span><b>'+esc(String(ps).replace('.0',''))+'</b><span>'+pu+'</span></span><span><b>'+esc(m.length||'—')+'</b><span>mm long</span></span></span><span class="go" aria-hidden="true">→</span></button>';
     }).join('');
     var cards=$$('#srGrid .sr-card');
@@ -126,16 +126,16 @@
     // warranty
     html+='<section class="sr-sec wrap" id="sr-wa"><h3>Warranty</h3><p class="lead">From the brochure\'s disclaimer and ownership pages.'+cite(f.warranty.page,src)+'</p><div class="sr-cards2">'+
       f.warranty.items.map(function(w){return '<div class="sr-box"><b>'+esc(w.label)+'</b><p>'+esc(w.text)+'</p></div>'}).join('')+'</div></section>';
-    // price (Jaipur only, tentative)
-    var pr=f.price, pj=pr.jaipur;
+    // price (Jaipur, or the maker's own no-city price where it has no Jaipur page)
+    var pr=f.price, pj=pr.jaipur, nc=!!pr.noCity, inJ=nc?'':' in Jaipur', colJ=nc?'Ex-showroom (no city named)':'Ex-showroom, Jaipur';
     html+='<section class="sr-sec wrap" id="sr-pr"><h3>Price</h3>';
     if(pj&&pj.rows.length){
       var mine=pj.rows.filter(function(r){return r.trim===trim}), low=mine.length?Math.min.apply(null,mine.map(function(r){return r.price})):null;
-      html+='<p class="lead">Tentative ex-showroom prices in Jaipur, checked on '+esc(pr.checked)+' on '+esc(pr.source)+'. Prices change often, so confirm with your dealer before you book.</p>'+
-        '<div class="sr-cards2"><div class="sr-box"><b>'+esc(trim)+'</b><p>'+(low!==null?'<span class="big">'+inr(low)+'</span><br><span style="color:var(--muted);font-size:13px">Starting price in Jaipur, across '+mine.length+' version'+(mine.length>1?'s':'')+' listed below</span>':esc(b.name)+'\'s Jaipur list has no version under this trim name.')+'</p></div>'+
-        (pj.rows.length<2?'':'<div class="sr-box"><b>'+esc(f.name)+' range</b><p><span class="big">'+inr(pj.from)+'</span><br><span style="color:var(--muted);font-size:13px">Lowest of '+pj.rows.length+' versions listed for Jaipur</span></p></div>')+'</div>'+
+      html+='<p class="lead">'+(nc?'Tentative ex-showroom prices from '+esc(pr.source)+', checked on '+esc(pr.checked)+'. The price in your city may differ, so confirm with your dealer before you book.':'Tentative ex-showroom prices in Jaipur, checked on '+esc(pr.checked)+' on '+esc(pr.source)+'. Prices change often, so confirm with your dealer before you book.')+'</p>'+
+        '<div class="sr-cards2"><div class="sr-box"><b>'+esc(trim)+'</b><p>'+(low!==null?'<span class="big">'+inr(low)+'</span><br><span style="color:var(--muted);font-size:13px">Starting price'+inJ+', across '+mine.length+' version'+(mine.length>1?'s':'')+' listed below</span>':esc(b.name)+'\'s '+(nc?'':'Jaipur ')+'price list has no version under this trim name.')+'</p></div>'+
+        (pj.rows.length<2?'':'<div class="sr-box"><b>'+esc(f.name)+' range</b><p><span class="big">'+inr(pj.from)+'</span><br><span style="color:var(--muted);font-size:13px">Lowest of '+pj.rows.length+' versions listed'+(nc?'':' for Jaipur')+'</span></p></div>')+'</div>'+
         (mine.length<pj.rows.length?'<div class="sr-tools" style="margin-top:22px"><button class="sr-pill" type="button" id="srPrAll" aria-pressed="false">Show all '+pj.rows.length+' versions</button></div>':'<div style="height:22px"></div>')+
-        '<div class="sr-scroll"><table class="sr-tbl sr-price" id="srPrT"><thead><tr><th>Version (as '+esc(b.name)+' lists it)</th><th>Trim</th><th>Ex-showroom, Jaipur</th></tr></thead><tbody>'+
+        '<div class="sr-scroll"><table class="sr-tbl sr-price" id="srPrT"><thead><tr><th>Version (as '+esc(b.name)+' lists it)</th><th>Trim</th><th>'+colJ+'</th></tr></thead><tbody>'+
         pj.rows.map(function(r){var on=r.trim===trim; return '<tr class="'+(on?'cur':'')+'"'+(on?'':' hidden')+'><th>'+esc(r.variant)+(r.dualTone?' <span class="sr-tag">Dual tone</span>':'')+'</th><td>'+(r.trim?esc(r.trim):'<span style="color:var(--muted)">Not in the brochure</span>')+'</td><td class="pr">'+inr(r.price)+'</td></tr>'}).join('')+
         '</tbody></table></div>'+(pj.note?'<p class="sr-note">'+esc(pj.note)+'</p>':'')+
         (pr.brochure?'<p class="sr-note">The fleet leaflet prints ₹'+pr.brochure.value.toLocaleString('en-IN')+' ex-showroom without naming a city; the Jaipur figure above is '+esc(b.name)+'\'s current one.</p>':'');
@@ -185,7 +185,7 @@
     .then(function(items){
       var spec=function(it,label){for(var g=0;g<it.f.specs.length;g++)for(var r=0;r<it.f.specs[g].rows.length;r++){var row=it.f.specs[g].rows[r];if(row.label===label){var u=row.values.filter(function(v,i,a){return a.indexOf(v)===i});return u.join(' / ')+(row.unit&&u[0]&&!/Not stated/.test(u[0])?' '+row.unit:'')}}return '—'};
       var plan=function(it){return it.f.plan.filter(function(p){var c=p.cells[it.ti];return c&&c!=='-'}).map(function(p){var c=p.cells[it.ti];return p.label+(c!=='Yes'&&c!=='S'?' ('+c+')':'')}).join('; ')||it.f.specCols.join('; ')};
-      var price=function(it){var pj=it.f.price&&it.f.price.jaipur;if(!pj)return '—';var r=pj.rows.filter(function(x){return x.trim===it.c.t});return r.length?'From '+inr(Math.min.apply(null,r.map(function(x){return x.price})))+' (Jaipur, tentative)':'—'};
+      var price=function(it){var pj=it.f.price&&it.f.price.jaipur;if(!pj)return '—';var r=pj.rows.filter(function(x){return x.trim===it.c.t});return r.length?'From '+inr(Math.min.apply(null,r.map(function(x){return x.price})))+' ('+(it.f.price.noCity?'no city named':'Jaipur')+', tentative)':'—'};
       var keys=[['Price',price],['Powertrains',plan],['Max power',function(it){return spec(it,'Max power')}],['Max torque',function(it){return spec(it,'Max torque')}],['Transmission',function(it){return spec(it,'Type')}],
         ['Length',function(it){return spec(it,'Overall length')}],['Width',function(it){return spec(it,'Overall width')}],['Height',function(it){return spec(it,'Overall height')}],['Wheelbase',function(it){return spec(it,'Wheelbase')}],
         ['Fuel tank',function(it){return spec(it,'Fuel tank capacity')}],['Battery',function(it){return spec(it,'Battery')}],['Range',function(it){return spec(it,'Range (MIDC P1+P2, ARAI)')}],['Rear brakes',function(it){return spec(it,'Rear brakes')}],

@@ -1727,15 +1727,199 @@
     "This brochure is printed as pictures with no text layer, so every figure was read from the page images."
    ],
    "price": {
-    "cities": [
-     "Jaipur"
-    ],
-    "status": "pending",
-    "checked": null,
-    "source": null,
+    "cities": [],
+    "noCity": true,
+    "status": "checked",
+    "checked": "16 Dec 2026",
+    "source": "Mahindra's own website (auto.mahindra.com booking page), which names no city",
     "brochure": null,
-    "byTrim": {},
-    "jaipur": null
+    "byTrim": {
+     "AX": {
+      "price": 1399000
+     },
+     "AX3": {
+      "price": 1637000
+     },
+     "AX5": {
+      "price": 1788000
+     },
+     "AX7": {
+      "price": 1925999
+     },
+     "AX7 TECH": {
+      "price": 2179000
+     },
+     "AX7 LUXURY": {
+      "price": 2340499
+     }
+    },
+    "jaipur": {
+     "rows": [
+      {
+       "variant": "AX PETROL MT",
+       "price": 1399000,
+       "trim": "AX",
+       "dualTone": false
+      },
+      {
+       "variant": "AX DIESEL MT",
+       "price": 1536499,
+       "trim": "AX",
+       "dualTone": false
+      },
+      {
+       "variant": "AX3 PETROL MT",
+       "price": 1637000,
+       "trim": "AX3",
+       "dualTone": false
+      },
+      {
+       "variant": "AX3 DIESEL MT",
+       "price": 1687499,
+       "trim": "AX3",
+       "dualTone": false
+      },
+      {
+       "variant": "AX3 PETROL AT",
+       "price": 1788000,
+       "trim": "AX3",
+       "dualTone": false
+      },
+      {
+       "variant": "AX5 PETROL MT",
+       "price": 1788000,
+       "trim": "AX5",
+       "dualTone": false
+      },
+      {
+       "variant": "AX3 DIESEL AT",
+       "price": 1837999,
+       "trim": "AX3",
+       "dualTone": false
+      },
+      {
+       "variant": "AX5 DIESEL MT",
+       "price": 1837999,
+       "trim": "AX5",
+       "dualTone": false
+      },
+      {
+       "variant": "AX7 PETROL MT",
+       "price": 1925999,
+       "trim": "AX7",
+       "dualTone": false
+      },
+      {
+       "variant": "AX5 PETROL AT",
+       "price": 1938499,
+       "trim": "AX5",
+       "dualTone": false
+      },
+      {
+       "variant": "AX7 DIESEL MT",
+       "price": 1980000,
+       "trim": "AX7",
+       "dualTone": false
+      },
+      {
+       "variant": "AX5 DIESEL AT",
+       "price": 1988999,
+       "trim": "AX5",
+       "dualTone": false
+      },
+      {
+       "variant": "AX7 PETROL AT",
+       "price": 2068499,
+       "trim": "AX7",
+       "dualTone": false
+      },
+      {
+       "variant": "AX7 DIESEL AT",
+       "price": 2115500,
+       "trim": "AX7",
+       "dualTone": false
+      },
+      {
+       "variant": "AX7T DIESEL MT",
+       "price": 2179000,
+       "trim": "AX7 TECH",
+       "dualTone": false
+      },
+      {
+       "variant": "AX7T DIESEL 6S MT",
+       "price": 2198999,
+       "trim": "AX7 TECH",
+       "dualTone": false
+      },
+      {
+       "variant": "AX7T PETROL AT",
+       "price": 2275999,
+       "trim": "AX7 TECH",
+       "dualTone": false
+      },
+      {
+       "variant": "AX7T PETROL 6S AT",
+       "price": 2295999,
+       "trim": "AX7 TECH",
+       "dualTone": false
+      },
+      {
+       "variant": "AX7T DIESEL AT",
+       "price": 2324999,
+       "trim": "AX7 TECH",
+       "dualTone": false
+      },
+      {
+       "variant": "AX7L DIESEL MT",
+       "price": 2340499,
+       "trim": "AX7 LUXURY",
+       "dualTone": false
+      },
+      {
+       "variant": "AX7T DIESEL 6S AT",
+       "price": 2344999,
+       "trim": "AX7 TECH",
+       "dualTone": false
+      },
+      {
+       "variant": "AX7T DIESEL AWD AT",
+       "price": 2399000,
+       "trim": "AX7 TECH",
+       "dualTone": false
+      },
+      {
+       "variant": "AX7L PETROL AT",
+       "price": 2428999,
+       "trim": "AX7 LUXURY",
+       "dualTone": false
+      },
+      {
+       "variant": "AX7L PETROL 6S AT",
+       "price": 2463999,
+       "trim": "AX7 LUXURY",
+       "dualTone": false
+      },
+      {
+       "variant": "AX7L DIESEL AT",
+       "price": 2495999,
+       "trim": "AX7 LUXURY",
+       "dualTone": false
+      },
+      {
+       "variant": "AX7L DIESEL 6S AT",
+       "price": 2516000,
+       "trim": "AX7 LUXURY",
+       "dualTone": false
+      },
+      {
+       "variant": "AX7L DIESEL AWD AT",
+       "price": 2594000,
+       "trim": "AX7 LUXURY",
+       "dualTone": false
+      }
+     ],
+     "from": 1399000
+    }
    }
   }
  ]

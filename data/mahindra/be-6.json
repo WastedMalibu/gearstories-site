@@ -2263,15 +2263,101 @@
     "Satin is shown with the matte swatch style."
    ],
    "price": {
-    "cities": [
-     "Jaipur"
-    ],
-    "status": "pending",
-    "checked": null,
-    "source": null,
+    "cities": [],
+    "noCity": true,
+    "status": "checked",
+    "checked": "16 Dec 2026",
+    "source": "Mahindra's own website (mahindraelectricsuv.com), which names no city",
     "brochure": null,
-    "byTrim": {},
-    "jaipur": null
+    "byTrim": {
+     "ONE": {
+      "price": 1945000
+     },
+     "TWO": {
+      "price": 2095000
+     },
+     "THREE": {
+      "price": 2195000
+     },
+     "THREE+": {
+      "price": 2395000
+     },
+     "FE": {
+      "price": 2445000
+     },
+     "FE FOUR": {
+      "price": 2695000
+     },
+     "FOUR / LAUNCH EDITION": {
+      "price": 2695000
+     }
+    },
+    "jaipur": {
+     "rows": [
+      {
+       "variant": "One 59 kWh",
+       "price": 1945000,
+       "trim": "ONE",
+       "dualTone": false
+      },
+      {
+       "variant": "Two 59 kWh",
+       "price": 2095000,
+       "trim": "TWO",
+       "dualTone": false
+      },
+      {
+       "variant": "Three 59 kWh",
+       "price": 2195000,
+       "trim": "THREE",
+       "dualTone": false
+      },
+      {
+       "variant": "Three 70 kWh",
+       "price": 2295000,
+       "trim": "THREE",
+       "dualTone": false
+      },
+      {
+       "variant": "Three+ 70 kWh",
+       "price": 2395000,
+       "trim": "THREE+",
+       "dualTone": false
+      },
+      {
+       "variant": "FE 79 kWh",
+       "price": 2445000,
+       "trim": "FE",
+       "dualTone": false
+      },
+      {
+       "variant": "Three+ 79 kWh",
+       "price": 2495000,
+       "trim": "THREE+",
+       "dualTone": false
+      },
+      {
+       "variant": "FE Four 79 kWh",
+       "price": 2695000,
+       "trim": "FE FOUR",
+       "dualTone": false
+      },
+      {
+       "variant": "Four 79 kWh",
+       "price": 2695000,
+       "trim": "FOUR / LAUNCH EDITION",
+       "dualTone": false
+      },
+      {
+       "variant": "Launch Edition 79 kWh",
+       "price": 2695000,
+       "trim": "FOUR / LAUNCH EDITION",
+       "dualTone": false
+      }
+     ],
+     "from": 1945000,
+     "note": "Prices shown are without the optional 11.2 kW home charger; Mahindra lists that charger at ₹75,000 extra."
+    }
    }
   }
  ]

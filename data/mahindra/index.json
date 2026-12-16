@@ -28,7 +28,8 @@
    ],
    "length": "3995",
    "brochurePrice": null,
-   "fromJaipur": null
+   "fromJaipur": 856999,
+   "priceNoCity": true
   },
   {
    "id": "bolero-neo",
@@ -59,7 +60,8 @@
    ],
    "length": "3995",
    "brochurePrice": null,
-   "fromJaipur": null
+   "fromJaipur": 906000,
+   "priceNoCity": true
   },
   {
    "id": "xuv-3xo",
@@ -92,7 +94,8 @@
    ],
    "length": "3990",
    "brochurePrice": null,
-   "fromJaipur": null
+   "fromJaipur": 779000,
+   "priceNoCity": true
   },
   {
    "id": "xuv-3xo-ev",
@@ -117,7 +120,8 @@
    ],
    "length": "3990",
    "brochurePrice": null,
-   "fromJaipur": null
+   "fromJaipur": 1388999,
+   "priceNoCity": true
   },
   {
    "id": "xuv-7xo",
@@ -143,7 +147,8 @@
    ],
    "length": "4695",
    "brochurePrice": null,
-   "fromJaipur": null
+   "fromJaipur": 1399000,
+   "priceNoCity": true
   },
   {
    "id": "be-6",
@@ -168,7 +173,8 @@
    ],
    "length": "4371",
    "brochurePrice": null,
-   "fromJaipur": null
+   "fromJaipur": 1945000,
+   "priceNoCity": true
   },
   {
    "id": "scorpio",
@@ -200,7 +206,8 @@
    ],
    "length": "4662",
    "brochurePrice": null,
-   "fromJaipur": null
+   "fromJaipur": 1343200,
+   "priceNoCity": true
   },
   {
    "id": "thar",
@@ -232,7 +239,8 @@
    ],
    "length": "3995",
    "brochurePrice": null,
-   "fromJaipur": null
+   "fromJaipur": 1032000,
+   "priceNoCity": true
   },
   {
    "id": "xev-9e",
@@ -257,7 +265,8 @@
    ],
    "length": "4789",
    "brochurePrice": null,
-   "fromJaipur": null
+   "fromJaipur": 2275000,
+   "priceNoCity": true
   },
   {
    "id": "xev-9s",
@@ -282,7 +291,8 @@
    ],
    "length": "4737",
    "brochurePrice": null,
-   "fromJaipur": null
+   "fromJaipur": 2065000,
+   "priceNoCity": true
   }
  ]
 }

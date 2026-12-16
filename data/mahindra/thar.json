@@ -1406,15 +1406,118 @@
     "Rear brakes, damping, wheels and spare differ by trim; they are in the features table."
    ],
    "price": {
-    "cities": [
-     "Jaipur"
-    ],
-    "status": "pending",
-    "checked": null,
-    "source": null,
+    "cities": [],
+    "noCity": true,
+    "status": "checked",
+    "checked": "16 Dec 2026",
+    "source": "Mahindra's own website (auto.mahindra.com booking page), which names no city",
     "brochure": null,
-    "byTrim": {},
-    "jaipur": null
+    "byTrim": {
+     "AXT": {
+      "price": 1032000
+     },
+     "LXT": {
+      "price": 1299000
+     },
+     "ZXT": {
+      "price": 1399000
+     }
+    },
+    "jaipur": {
+     "rows": [
+      {
+       "variant": "AXT DIESEL 2WD MT",
+       "price": 1032000,
+       "trim": "AXT",
+       "dualTone": false
+      },
+      {
+       "variant": "LXT DIESEL 2WD MT",
+       "price": 1299000,
+       "trim": "LXT",
+       "dualTone": false
+      },
+      {
+       "variant": "ZXT DIESEL 2WD MT",
+       "price": 1399000,
+       "trim": "ZXT",
+       "dualTone": false
+      },
+      {
+       "variant": "LXT PETROL 2WD AT",
+       "price": 1476500,
+       "trim": "LXT",
+       "dualTone": false
+      },
+      {
+       "variant": "LXT PETROL 4WD MT",
+       "price": 1559500,
+       "trim": "LXT",
+       "dualTone": false
+      },
+      {
+       "variant": "ZXT PETROL 2WD AT",
+       "price": 1609000,
+       "trim": "ZXT",
+       "dualTone": false
+      },
+      {
+       "variant": "LXT DIESEL 4WD MT",
+       "price": 1642500,
+       "trim": "LXT",
+       "dualTone": false
+      },
+      {
+       "variant": "LXT DIESEL 2WD AT",
+       "price": 1649000,
+       "trim": "LXT",
+       "dualTone": false
+      },
+      {
+       "variant": "ZXT PETROL 4WD MT",
+       "price": 1660000,
+       "trim": "ZXT",
+       "dualTone": false
+      },
+      {
+       "variant": "LXT PETROL 4WD AT",
+       "price": 1722500,
+       "trim": "LXT",
+       "dualTone": false
+      },
+      {
+       "variant": "ZXT DIESEL 2WD AT",
+       "price": 1749000,
+       "trim": "ZXT",
+       "dualTone": false
+      },
+      {
+       "variant": "ZXT DIESEL 4WD MT",
+       "price": 1749000,
+       "trim": "ZXT",
+       "dualTone": false
+      },
+      {
+       "variant": "ZXT PETROL 4WD AT",
+       "price": 1775000,
+       "trim": "ZXT",
+       "dualTone": false
+      },
+      {
+       "variant": "LXT DIESEL 4WD AT",
+       "price": 1799500,
+       "trim": "LXT",
+       "dualTone": false
+      },
+      {
+       "variant": "ZXT DIESEL 4WD AT",
+       "price": 1899000,
+       "trim": "ZXT",
+       "dualTone": false
+      }
+     ],
+     "from": 1032000
+    }
    }
   },
   {
@@ -4006,15 +4109,209 @@
    },
    "flags": [],
    "price": {
-    "cities": [
-     "Jaipur"
-    ],
-    "status": "pending",
-    "checked": null,
-    "source": null,
+    "cities": [],
+    "noCity": true,
+    "status": "checked",
+    "checked": "16 Dec 2026",
+    "source": "Mahindra's own website (auto.mahindra.com booking page), which names no city",
     "brochure": null,
-    "byTrim": {},
-    "jaipur": null
+    "byTrim": {
+     "MX1": {
+      "price": 1252000
+     },
+     "MX3": {
+      "price": 1539000
+     },
+     "MX5": {
+      "price": 1664000
+     },
+     "AX3L": {
+      "price": 1740000
+     },
+     "STAR EDN": {
+      "price": 1797000
+     },
+     "AX5L": {
+      "price": 1941000
+     },
+     "AX7L": {
+      "price": 1957000
+     }
+    },
+    "jaipur": {
+     "rows": [
+      {
+       "variant": "MX1 P MT 2WD",
+       "price": 1252000,
+       "trim": "MX1",
+       "dualTone": false
+      },
+      {
+       "variant": "MX1 D MT 2WD",
+       "price": 1423000,
+       "trim": "MX1",
+       "dualTone": false
+      },
+      {
+       "variant": "MX3 P AT 2WD",
+       "price": 1539000,
+       "trim": "MX3",
+       "dualTone": false
+      },
+      {
+       "variant": "MX3 D MT 2WD",
+       "price": 1639000,
+       "trim": "MX3",
+       "dualTone": false
+      },
+      {
+       "variant": "MX5 P MT 2WD",
+       "price": 1664000,
+       "trim": "MX5",
+       "dualTone": false
+      },
+      {
+       "variant": "MX5 D MT 2WD",
+       "price": 1707000,
+       "trim": "MX5",
+       "dualTone": false
+      },
+      {
+       "variant": "AX3L D MT 2WD",
+       "price": 1740000,
+       "trim": "AX3L",
+       "dualTone": false
+      },
+      {
+       "variant": "MX3 D AT 2WD",
+       "price": 1794000,
+       "trim": "MX3",
+       "dualTone": false
+      },
+      {
+       "variant": "STAR EDN DIESEL 2WD MT",
+       "price": 1797000,
+       "trim": "STAR EDN",
+       "dualTone": false
+      },
+      {
+       "variant": "MX5 P AT 2WD",
+       "price": 1815000,
+       "trim": "MX5",
+       "dualTone": false
+      },
+      {
+       "variant": "MX5 D AT 2WD",
+       "price": 1865000,
+       "trim": "MX5",
+       "dualTone": false
+      },
+      {
+       "variant": "STAR EDN PETROL 2WD AT",
+       "price": 1898000,
+       "trim": "STAR EDN",
+       "dualTone": false
+      },
+      {
+       "variant": "AX5L D AT 2WD",
+       "price": 1941000,
+       "trim": "AX5L",
+       "dualTone": false
+      },
+      {
+       "variant": "STAR EDN DIESEL 2WD AT",
+       "price": 1948000,
+       "trim": "STAR EDN",
+       "dualTone": false
+      },
+      {
+       "variant": "MX5 D MT 4WD",
+       "price": 1956000,
+       "trim": "MX5",
+       "dualTone": false
+      },
+      {
+       "variant": "MX5 D MT 4WD MOCHA INTRS",
+       "price": 1956000,
+       "trim": "MX5",
+       "dualTone": false
+      },
+      {
+       "variant": "AX7L D MT 2WD",
+       "price": 1957000,
+       "trim": "AX7L",
+       "dualTone": false
+      },
+      {
+       "variant": "AX7L D MT 2WD MOCHA INTRS",
+       "price": 1957000,
+       "trim": "AX7L",
+       "dualTone": false
+      },
+      {
+       "variant": "AX7L P AT 2WD",
+       "price": 1999500,
+       "trim": "AX7L",
+       "dualTone": false
+      },
+      {
+       "variant": "AX7L P AT 2WD MOCHA INTRS",
+       "price": 1999500,
+       "trim": "AX7L",
+       "dualTone": false
+      },
+      {
+       "variant": "AX7L D AT 2WD",
+       "price": 2083000,
+       "trim": "AX7L",
+       "dualTone": false
+      },
+      {
+       "variant": "AX7L D AT 2WD MOCHA INTRS",
+       "price": 2083000,
+       "trim": "AX7L",
+       "dualTone": false
+      },
+      {
+       "variant": "AX5L D AT 4WD",
+       "price": 2167000,
+       "trim": "AX5L",
+       "dualTone": false
+      },
+      {
+       "variant": "AX5L D AT 4WD MOCHA INTRS",
+       "price": 2167000,
+       "trim": "AX5L",
+       "dualTone": false
+      },
+      {
+       "variant": "AX7L D MT 4WD",
+       "price": 2212000,
+       "trim": "AX7L",
+       "dualTone": false
+      },
+      {
+       "variant": "AX7L D MT 4WD MOCHA INTRS",
+       "price": 2212000,
+       "trim": "AX7L",
+       "dualTone": false
+      },
+      {
+       "variant": "AX7L D AT 4WD",
+       "price": 2352500,
+       "trim": "AX7L",
+       "dualTone": false
+      },
+      {
+       "variant": "AX7L D AT 4WD MOCHA INTRS",
+       "price": 2352500,
+       "trim": "AX7L",
+       "dualTone": false
+      }
+     ],
+     "from": 1252000,
+     "note": "Mahindra lists the Mocha interior versions separately at the same price."
+    }
    }
   }
  ]

@@ -1535,15 +1535,226 @@
     "Z8L 6-seater (page 23) comes as petrol MT or AT and diesel 2WD MT or AT; 4WD is only with 7 seats."
    ],
    "price": {
-    "cities": [
-     "Jaipur"
-    ],
-    "status": "pending",
-    "checked": null,
-    "source": null,
+    "cities": [],
+    "noCity": true,
+    "status": "checked",
+    "checked": "16 Dec 2026",
+    "source": "Mahindra's own website (auto.mahindra.com booking page), which names no city",
     "brochure": null,
-    "byTrim": {},
-    "jaipur": null
+    "byTrim": {
+     "Z2": {
+      "price": 1369000
+     },
+     "Z4": {
+      "price": 1556692
+     },
+     "Z6": {
+      "price": 1717214
+     },
+     "Z8S": {
+      "price": 1778833
+     },
+     "Z8": {
+      "price": 1986062
+     },
+     "Z8T": {
+      "price": 2037848
+     },
+     "Z8L": {
+      "price": 2131387
+     }
+    },
+    "jaipur": {
+     "rows": [
+      {
+       "variant": "Z2 PETROL (E) MT",
+       "price": 1369000,
+       "trim": "Z2",
+       "dualTone": false
+      },
+      {
+       "variant": "Z2 DIESEL (E) MT",
+       "price": 1418999,
+       "trim": "Z2",
+       "dualTone": false
+      },
+      {
+       "variant": "Z4 PETROL (E) MT",
+       "price": 1556692,
+       "trim": "Z4",
+       "dualTone": false
+      },
+      {
+       "variant": "Z4 DIESEL (E) MT",
+       "price": 1611784,
+       "trim": "Z4",
+       "dualTone": false
+      },
+      {
+       "variant": "Z4 PETROL AT",
+       "price": 1715693,
+       "trim": "Z4",
+       "dualTone": false
+      },
+      {
+       "variant": "Z6 DIESEL 2WD MT",
+       "price": 1717214,
+       "trim": "Z6",
+       "dualTone": false
+      },
+      {
+       "variant": "Z4 DIESEL AT",
+       "price": 1768437,
+       "trim": "Z4",
+       "dualTone": false
+      },
+      {
+       "variant": "Z8S PETROL 2WD MT",
+       "price": 1778833,
+       "trim": "Z8S",
+       "dualTone": false
+      },
+      {
+       "variant": "Z4 DIESEL 4WD (E) MT",
+       "price": 1802499,
+       "trim": "Z4",
+       "dualTone": false
+      },
+      {
+       "variant": "Z6 DIESEL 2WD AT",
+       "price": 1882348,
+       "trim": "Z6",
+       "dualTone": false
+      },
+      {
+       "variant": "Z8S DIESEL 2WD MT",
+       "price": 1889161,
+       "trim": "Z8S",
+       "dualTone": false
+      },
+      {
+       "variant": "Z8S PETROL 2WD AT",
+       "price": 1926433,
+       "trim": "Z8S",
+       "dualTone": false
+      },
+      {
+       "variant": "Z8 DIESEL 2WD MT",
+       "price": 1986062,
+       "trim": "Z8",
+       "dualTone": false
+      },
+      {
+       "variant": "Z8S DIESEL 2WD AT",
+       "price": 1998996,
+       "trim": "Z8S",
+       "dualTone": false
+      },
+      {
+       "variant": "Z8T PETROL 2WD MT",
+       "price": 2037848,
+       "trim": "Z8T",
+       "dualTone": false
+      },
+      {
+       "variant": "Z8T DIESEL 2WD MT",
+       "price": 2065000,
+       "trim": "Z8T",
+       "dualTone": false
+      },
+      {
+       "variant": "Z8L PETROL 2WD MT",
+       "price": 2131387,
+       "trim": "Z8L",
+       "dualTone": false
+      },
+      {
+       "variant": "Z8 DIESEL 2WD AT",
+       "price": 2140837,
+       "trim": "Z8",
+       "dualTone": false
+      },
+      {
+       "variant": "Z8L PETROL 2WD 6S MT",
+       "price": 2168699,
+       "trim": "Z8L",
+       "dualTone": false
+      },
+      {
+       "variant": "Z8T PETROL 2WD AT",
+       "price": 2184818,
+       "trim": "Z8T",
+       "dualTone": false
+      },
+      {
+       "variant": "Z8L DIESEL 2WD MT",
+       "price": 2199000,
+       "trim": "Z8L",
+       "dualTone": false
+      },
+      {
+       "variant": "Z8T DIESEL 2WD AT",
+       "price": 2235146,
+       "trim": "Z8T",
+       "dualTone": false
+      },
+      {
+       "variant": "Z8L DIESEL 2WD 6S MT",
+       "price": 2246794,
+       "trim": "Z8L",
+       "dualTone": false
+      },
+      {
+       "variant": "Z8T DIESEL 4WD MT",
+       "price": 2286249,
+       "trim": "Z8T",
+       "dualTone": false
+      },
+      {
+       "variant": "Z8L PETROL 2WD AT",
+       "price": 2287186,
+       "trim": "Z8L",
+       "dualTone": false
+      },
+      {
+       "variant": "Z8L PETROL 2WD 6S AT",
+       "price": 2305399,
+       "trim": "Z8L",
+       "dualTone": false
+      },
+      {
+       "variant": "Z8L DIESEL 2WD AT",
+       "price": 2358999,
+       "trim": "Z8L",
+       "dualTone": false
+      },
+      {
+       "variant": "Z8L DIESEL 2WD 6S AT",
+       "price": 2399499,
+       "trim": "Z8L",
+       "dualTone": false
+      },
+      {
+       "variant": "Z8L DIESEL 4WD MT",
+       "price": 2425145,
+       "trim": "Z8L",
+       "dualTone": false
+      },
+      {
+       "variant": "Z8T DIESEL 4WD AT",
+       "price": 2439249,
+       "trim": "Z8T",
+       "dualTone": false
+      },
+      {
+       "variant": "Z8L DIESEL 4WD AT",
+       "price": 2549000,
+       "trim": "Z8L",
+       "dualTone": false
+      }
+     ],
+     "from": 1369000
+    }
    }
   },
   {
@@ -2338,15 +2549,49 @@
    },
    "flags": [],
    "price": {
-    "cities": [
-     "Jaipur"
-    ],
-    "status": "pending",
-    "checked": null,
-    "source": null,
+    "cities": [],
+    "noCity": true,
+    "status": "checked",
+    "checked": "16 Dec 2026",
+    "source": "Mahindra's own website (auto.mahindra.com booking page), which names no city",
     "brochure": null,
-    "byTrim": {},
-    "jaipur": null
+    "byTrim": {
+     "Classic S": {
+      "price": 1343200
+     },
+     "Classic S11": {
+      "price": 1748400
+     }
+    },
+    "jaipur": {
+     "rows": [
+      {
+       "variant": "CLASSIC S DIESEL 7S MT",
+       "price": 1343200,
+       "trim": "Classic S",
+       "dualTone": false
+      },
+      {
+       "variant": "CLASSIC S DIESEL 9S MT",
+       "price": 1390900,
+       "trim": "Classic S",
+       "dualTone": false
+      },
+      {
+       "variant": "CLASSIC S11 DIESEL 7CC MT",
+       "price": 1748400,
+       "trim": "Classic S11",
+       "dualTone": false
+      },
+      {
+       "variant": "CLASSIC S11 DIESEL 7S MT",
+       "price": 1748400,
+       "trim": "Classic S11",
+       "dualTone": false
+      }
+     ],
+     "from": 1343200
+    }
    }
   }
  ]

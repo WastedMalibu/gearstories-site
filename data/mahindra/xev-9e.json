@@ -1872,15 +1872,80 @@
     "Satin is shown with the matte swatch style."
    ],
    "price": {
-    "cities": [
-     "Jaipur"
-    ],
-    "status": "pending",
-    "checked": null,
-    "source": null,
+    "cities": [],
+    "noCity": true,
+    "status": "checked",
+    "checked": "16 Dec 2026",
+    "source": "Mahindra's own website (mahindraelectricsuv.com), which names no city",
     "brochure": null,
-    "byTrim": {},
-    "jaipur": null
+    "byTrim": {
+     "ONE": {
+      "price": 2275000
+     },
+     "TWO": {
+      "price": 2550000
+     },
+     "THREE": {
+      "price": 2745000
+     },
+     "FOUR": {
+      "price": 2935000
+     }
+    },
+    "jaipur": {
+     "rows": [
+      {
+       "variant": "One 70 kWh",
+       "price": 2275000,
+       "trim": "ONE",
+       "dualTone": false
+      },
+      {
+       "variant": "One 79 kWh",
+       "price": 2385000,
+       "trim": "ONE",
+       "dualTone": false
+      },
+      {
+       "variant": "Two 70 kWh",
+       "price": 2550000,
+       "trim": "TWO",
+       "dualTone": false
+      },
+      {
+       "variant": "Two 79 kWh",
+       "price": 2660000,
+       "trim": "TWO",
+       "dualTone": false
+      },
+      {
+       "variant": "Three 70 kWh",
+       "price": 2745000,
+       "trim": "THREE",
+       "dualTone": false
+      },
+      {
+       "variant": "Three 79 kWh",
+       "price": 2855000,
+       "trim": "THREE",
+       "dualTone": false
+      },
+      {
+       "variant": "Four 70 kWh",
+       "price": 2935000,
+       "trim": "FOUR",
+       "dualTone": false
+      },
+      {
+       "variant": "Four 79 kWh",
+       "price": 3045000,
+       "trim": "FOUR",
+       "dualTone": false
+      }
+     ],
+     "from": 2275000,
+     "note": "Prices shown are without the optional 11.2 kW home charger; Mahindra lists that charger at ₹75,000 extra."
+    }
    }
   }
  ]

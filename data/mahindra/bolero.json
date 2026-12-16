@@ -687,15 +687,55 @@
     "The brochure does not state the gearbox."
    ],
    "price": {
-    "cities": [
-     "Jaipur"
-    ],
-    "status": "pending",
-    "checked": null,
-    "source": null,
+    "cities": [],
+    "noCity": true,
+    "status": "checked",
+    "checked": "16 Dec 2026",
+    "source": "Mahindra's own website (auto.mahindra.com booking page), which names no city",
     "brochure": null,
-    "byTrim": {},
-    "jaipur": null
+    "byTrim": {
+     "B4": {
+      "price": 856999
+     },
+     "B6": {
+      "price": 937000
+     },
+     "B6(O)": {
+      "price": 969000
+     },
+     "B8": {
+      "price": 999000
+     }
+    },
+    "jaipur": {
+     "rows": [
+      {
+       "variant": "B4 DIESEL MT",
+       "price": 856999,
+       "trim": "B4",
+       "dualTone": false
+      },
+      {
+       "variant": "B6 DIESEL MT",
+       "price": 937000,
+       "trim": "B6",
+       "dualTone": false
+      },
+      {
+       "variant": "B6 OPT DIESEL MT",
+       "price": 969000,
+       "trim": "B6(O)",
+       "dualTone": false
+      },
+      {
+       "variant": "B8 DIESEL MT",
+       "price": 999000,
+       "trim": "B8",
+       "dualTone": false
+      }
+     ],
+     "from": 856999
+    }
    }
   }
  ]

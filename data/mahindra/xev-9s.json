@@ -2002,15 +2002,92 @@
     "Range by pack: Pack One Above 521 km (59 kWh) or 679 km (79 kWh); Pack Two Above 600 km (70 kWh) or 679 km (79 kWh); Pack Three and Pack Three Above 679 km."
    ],
    "price": {
-    "cities": [
-     "Jaipur"
-    ],
-    "status": "pending",
-    "checked": null,
-    "source": null,
+    "cities": [],
+    "noCity": true,
+    "status": "checked",
+    "checked": "16 Dec 2026",
+    "source": "Mahindra's own website (mahindraelectricsuv.com), which names no city",
     "brochure": null,
-    "byTrim": {},
-    "jaipur": null
+    "byTrim": {
+     "Pack ONE Above": {
+      "price": 2065000
+     },
+     "Pack TWO Above": {
+      "price": 2505000
+     },
+     "Pack THREE": {
+      "price": 2805000
+     },
+     "Pack THREE Above": {
+      "price": 2995000
+     }
+    },
+    "jaipur": {
+     "rows": [
+      {
+       "variant": "One Above 59 kWh, 7 seats",
+       "price": 2065000,
+       "trim": "Pack ONE Above",
+       "dualTone": false
+      },
+      {
+       "variant": "One Above 79 kWh, 7 seats",
+       "price": 2265000,
+       "trim": "Pack ONE Above",
+       "dualTone": false
+      },
+      {
+       "variant": "Two Above 70 kWh, 7 seats",
+       "price": 2505000,
+       "trim": "Pack TWO Above",
+       "dualTone": false
+      },
+      {
+       "variant": "Two Above 70 kWh, 6 seats",
+       "price": 2525000,
+       "trim": "Pack TWO Above",
+       "dualTone": false
+      },
+      {
+       "variant": "Two Above 79 kWh, 7 seats",
+       "price": 2595000,
+       "trim": "Pack TWO Above",
+       "dualTone": false
+      },
+      {
+       "variant": "Two Above 79 kWh, 6 seats",
+       "price": 2615000,
+       "trim": "Pack TWO Above",
+       "dualTone": false
+      },
+      {
+       "variant": "Three 79 kWh, 6 seats",
+       "price": 2805000,
+       "trim": "Pack THREE",
+       "dualTone": false
+      },
+      {
+       "variant": "Three 79 kWh, 7 seats",
+       "price": 2805000,
+       "trim": "Pack THREE",
+       "dualTone": false
+      },
+      {
+       "variant": "Three Above 79 kWh, 7 seats",
+       "price": 2995000,
+       "trim": "Pack THREE Above",
+       "dualTone": false
+      },
+      {
+       "variant": "Three Above 79 kWh, 6 seats",
+       "price": 3015000,
+       "trim": "Pack THREE Above",
+       "dualTone": false
+      }
+     ],
+     "from": 2065000,
+     "note": "Prices shown are without the optional 11.2 kW home charger; Mahindra lists that charger at ₹75,000 extra. Mahindra's FAQ lists these with the charger; we took ₹75,000 off each and checked two of them on the model page."
+    }
    }
   }
  ]
