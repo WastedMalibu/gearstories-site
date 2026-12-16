@@ -86,7 +86,7 @@
     cur={b:b,m:m,f:f,ti:ti};
     var src=f.source.label;
     var kpi=function(label){for(var g=0;g<f.specs.length;g++)for(var r=0;r<f.specs[g].rows.length;r++){var row=f.specs[g].rows[r]; if(row.label===label) return row}};
-    var pw=kpi('Max power'), tq=kpi('Max torque'), len=kpi('Overall length'), wb=kpi('Wheelbase'), rng=kpi('Range (MIDC P1+P2, ARAI)')||kpi('Range (MIDC P1+P2)');
+    var pw=kpi('Max power'), tq=kpi('Max torque'), len=kpi('Overall length'), wb=kpi('Wheelbase'), rng=kpi('Range (MIDC P1+P2, ARAI)')||kpi('Range (MIDC P1+P2)')||kpi('Range (ARAI)');
     var unitOf=function(re){return pw?pw.values.map(function(v){var x=v.match(re);return x?x.map(function(y){return y.replace(/[^\d.]/g,'')}).join('/'):''}).filter(Boolean):[]};
     var ps=unitOf(/[\d.]+ ?PS\b/g), pwu='PS'; if(!ps.length){ps=unitOf(/[\d.]+ ?kW/g); pwu='kW';}
     var uniq=function(a){return a.filter(function(v,i){return a.indexOf(v)===i})};
@@ -124,8 +124,8 @@
         g.items.map(function(c){var nm=c.name.replace(/\s*\(new\)/i,'');return '<div class="sw"><span class="dot'+(c.matte?' m':'')+'" style="background:'+esc(c.hex)+'">'+(c.roof?'<span class="roof" style="background:'+esc(c.roof)+'"></span>':'')+'</span><span>'+esc(nm)+(c.new?' <small style="color:var(--y)">New</small>':'')+(c.matte?'<br><small>Matte</small>':'')+'</span></div>'}).join('')+'</div></div>'}).join('')+
       (f.knight?'<div class="sr-flag">'+esc(f.knight.text)+cite(f.knight.page,src)+'</div>':'')+'</section>';
     // warranty
-    html+='<section class="sr-sec wrap" id="sr-wa"><h3>Warranty</h3><p class="lead">From the brochure\'s disclaimer and ownership pages.'+cite(f.warranty.page,src)+'</p><div class="sr-cards2">'+
-      f.warranty.items.map(function(w){return '<div class="sr-box"><b>'+esc(w.label)+'</b><p>'+esc(w.text)+'</p></div>'}).join('')+'</div></section>';
+    html+='<section class="sr-sec wrap" id="sr-wa"><h3>Warranty</h3><p class="lead">From the brochure\'s disclaimer and ownership pages'+(f.warranty.items.some(function(w){return w.src})?', with the maker\'s own warranty page where the brochure is silent (source under each item)':'')+'.'+cite(f.warranty.page,src)+'</p><div class="sr-cards2">'+
+      f.warranty.items.map(function(w){return '<div class="sr-box"><b>'+esc(w.label)+'</b><p>'+esc(w.text)+'</p>'+(w.src?'<p style="color:var(--muted);font-size:12px;margin-top:8px">'+esc(w.src)+'</p>':'')+'</div>'}).join('')+'</div></section>';
     // price (Jaipur, or the maker's own no-city price where it has no Jaipur page)
     var pr=f.price, pj=pr.jaipur, nc=!!pr.noCity, inJ=nc?'':' in Jaipur', colJ=nc?'Ex-showroom (no city named)':'Ex-showroom, Jaipur';
     html+='<section class="sr-sec wrap" id="sr-pr"><h3>Price</h3>';
@@ -188,7 +188,7 @@
       var price=function(it){var pj=it.f.price&&it.f.price.jaipur;if(!pj)return '—';var r=pj.rows.filter(function(x){return x.trim===it.c.t});return r.length?'From '+inr(Math.min.apply(null,r.map(function(x){return x.price})))+' ('+(it.f.price.noCity?'no city named':'Jaipur')+', tentative)':'—'};
       var keys=[['Price',price],['Powertrains',plan],['Max power',function(it){return spec(it,'Max power')}],['Max torque',function(it){return spec(it,'Max torque')}],['Transmission',function(it){return spec(it,'Type')}],
         ['Length',function(it){return spec(it,'Overall length')}],['Width',function(it){return spec(it,'Overall width')}],['Height',function(it){return spec(it,'Overall height')}],['Wheelbase',function(it){return spec(it,'Wheelbase')}],
-        ['Fuel tank',function(it){return spec(it,'Fuel tank capacity')}],['Battery',function(it){return spec(it,'Battery')}],['Range',function(it){return spec(it,'Range (MIDC P1+P2, ARAI)')}],['Rear brakes',function(it){return spec(it,'Rear brakes')}],
+        ['Fuel tank',function(it){return spec(it,'Fuel tank capacity')}],['Battery',function(it){return spec(it,'Battery')}],['Range',function(it){var v=spec(it,'Range (MIDC P1+P2, ARAI)');return v==='—'?spec(it,'Range (ARAI)'):v}],['Rear brakes',function(it){return spec(it,'Rear brakes')}],
         ['Colours',function(it){var n=0;it.f.colours.groups.forEach(function(g){n+=g.items.length});return n+' listed'}],
         ['Warranty',function(it){return it.f.warranty.items.map(function(w){return w.label+': '+w.text}).join(' · ')}]];
       var norm=function(s){return s.toLowerCase().replace(/[\^#*~@&]+/g,'').replace(/\s+/g,' ').trim()};

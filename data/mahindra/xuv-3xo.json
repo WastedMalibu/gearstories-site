@@ -34,7 +34,7 @@
      "cells": [
       "MT",
       "-",
-      "",
+      "-",
       "MT",
       "MT/AT",
       "MT/AT",
@@ -51,7 +51,7 @@
      "cells": [
       "-",
       "-",
-      "",
+      "-",
       "-",
       "-",
       "-",
@@ -68,7 +68,7 @@
      "cells": [
       "-",
       "MT",
-      "",
+      "-",
       "-",
       "-",
       "MT",
@@ -2155,7 +2155,8 @@
     "items": [
      {
       "label": "Standard",
-      "text": "3-year standard warranty"
+      "text": "3 years / unlimited km",
+      "src": "Source: Mahindra's care and maintenance page (auto.mahindra.com), checked 16 Dec 2026. The brochure says 3-year standard warranty."
      },
      {
       "label": "Roadside assistance",
@@ -2168,7 +2169,7 @@
     ]
    },
    "flags": [
-    "MX Edge is in the feature ladder on page 27 but not in the engine and gearbox table on page 28, so its powertrain is not stated."
+    "MX Edge is sold only as the CNG manual (1.2 l TCMPFi, 82 kW, 200 Nm), per Mahindra's MX Edge CNG page (checked 16 Dec 2026). Its powertrain and price are under the XUV 3XO CNG version."
    ],
    "price": {
     "cities": [],
@@ -3421,7 +3422,8 @@
     "items": [
      {
       "label": "Standard",
-      "text": "3-year standard warranty"
+      "text": "3 years / unlimited km",
+      "src": "Source: Mahindra's care and maintenance page (auto.mahindra.com), checked 16 Dec 2026. The brochure says 3-year standard warranty."
      },
      {
       "label": "Roadside assistance",

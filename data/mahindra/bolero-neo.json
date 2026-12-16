@@ -90,9 +90,9 @@
        "label": "Transmission",
        "unit": "",
        "values": [
-        "Not stated"
+        "Manual"
        ],
-       "note": null,
+       "note": "Number of gears not stated. Source: Mahindra's Bolero Neo N11 page (auto.mahindra.com), checked 16 Dec 2026; the brochure does not state the gearbox.",
        "page": 11
       }
      ]
@@ -979,7 +979,7 @@
     ]
    },
    "flags": [
-    "The brochure does not state the gearbox.",
+    "The brochure does not state the gearbox. Mahindra's Bolero Neo N11 page (auto.mahindra.com) lists a manual gearbox without the number of gears (checked 16 Dec 2026).",
     "Dual tone swatches show a black roof as a guide; the brochure names the colour as dual tone without naming the roof colour."
    ],
    "price": {
