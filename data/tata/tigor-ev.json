@@ -9,7 +9,7 @@
   {
    "id": "tigor-ev",
    "name": "Tigor.ev",
-   "kind": "ev",
+   "kind": "base",
    "source": {
     "file": "tigor-ev-brochure.pdf",
     "label": "Tigor.ev brochure"

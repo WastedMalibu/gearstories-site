@@ -300,7 +300,7 @@
     {
      "id": "tigor-ev",
      "name": "Tigor.ev",
-     "kind": "ev",
+     "kind": "base",
      "trims": 4
     }
    ],
