@@ -80,47 +80,28 @@
      "name": "XUV 3XO ZNG (CNG)",
      "kind": "variant",
      "trims": 4
+    },
+    {
+     "id": "xuv-3xo-ev",
+     "name": "XUV 3XO EV",
+     "kind": "ev",
+     "trims": 2
     }
    ],
-   "trims": 16,
+   "trims": 18,
    "psMin": null,
    "psMax": null,
    "kwMin": 82.0,
-   "kwMax": 96.0,
+   "kwMax": 110.0,
    "fuels": [
     "CNG",
     "Diesel",
+    "Electric",
     "Petrol"
    ],
    "length": "3990",
    "brochurePrice": null,
    "fromJaipur": 779000,
-   "priceNoCity": true
-  },
-  {
-   "id": "xuv-3xo-ev",
-   "name": "XUV 3XO EV",
-   "body": "Electric",
-   "file": "data/mahindra/xuv-3xo-ev.json",
-   "families": [
-    {
-     "id": "xuv-3xo-ev",
-     "name": "XUV 3XO EV",
-     "kind": "base",
-     "trims": 2
-    }
-   ],
-   "trims": 2,
-   "psMin": 150.0,
-   "psMax": 150.0,
-   "kwMin": 110.0,
-   "kwMax": 110.0,
-   "fuels": [
-    "Electric"
-   ],
-   "length": "3990",
-   "brochurePrice": null,
-   "fromJaipur": 1388999,
    "priceNoCity": true
   },
   {
@@ -293,6 +274,13 @@
    "brochurePrice": null,
    "fromJaipur": 2065000,
    "priceNoCity": true
+  }
+ ],
+ "moved": [
+  {
+   "from": "xuv-3xo-ev",
+   "to": "xuv-3xo",
+   "family": "xuv-3xo-ev"
   }
  ]
 }

@@ -31,7 +31,7 @@
       return loadBrand(brands[0].id);
     }).then(route).catch(function(){ $('#srGrid').innerHTML='<p class="sr-note">The showroom could not load just now. Please refresh the page.</p>'});
     $('#srBodies').addEventListener('click',function(e){var t=e.target.closest('[data-body]'); if(!t)return; body=t.getAttribute('data-body'); $$('#srBodies [data-body]').forEach(function(x){x.setAttribute('aria-pressed',x===t)}); grid()});
-    $('#srGrid').addEventListener('click',function(e){var t=e.target.closest('[data-m]'); if(t) location.hash='#car/'+curBrand.id+'/'+t.getAttribute('data-m')});
+    $('#srGrid').addEventListener('click',function(e){var t=e.target.closest('[data-m]'); if(!t)return; var mid=t.getAttribute('data-m'), mm=brandIdx.models.filter(function(x){return x.id===mid})[0], ev=(body==='Electric'&&mm&&mm.body!=='Electric')?mm.families.filter(function(f){return f.kind==='ev'})[0]:null; location.hash='#car/'+curBrand.id+'/'+mid+(ev?'/'+ev.id:'')});
     window.addEventListener('hashchange',route);
     $('#srCmpBtn').addEventListener('click',function(){location.hash='#compare'});
     document.addEventListener('keydown',function(e){if(e.key==='Escape'&&$('#srSheet').classList.contains('open'))close()});
@@ -42,12 +42,12 @@
   function loadBrand(id){
     var b=brands.filter(function(x){return x.id===id})[0]; curBrand=b;
     $$('#srBrands [data-b]').forEach(function(x){x.setAttribute('aria-pressed',x.getAttribute('data-b')===id)});
-    return get(b.file).then(function(ix){brandIdx=ix; var bodies=['All'].concat(ix.models.map(function(m){return m.body}).filter(function(v,i,a){return a.indexOf(v)===i}));
+    return get(b.file).then(function(ix){brandIdx=ix; var bodies=['All'].concat(ix.models.map(function(m){return m.body}).filter(function(v,i,a){return a.indexOf(v)===i})); if(bodies.indexOf('Electric')<0&&ix.models.some(isEV))bodies.push('Electric');
       $('#srBodies').innerHTML=bodies.map(function(x){return '<button class="sr-pill" type="button" data-body="'+esc(x)+'" aria-pressed="'+(x===body)+'">'+esc(x)+'</button>'}).join('');
       $('#srAsOf').textContent=ix.models.length+' models · from '+ix.name+' brochures'; grid();});
   }
   function grid(){
-    var ms=brandIdx.models.filter(function(m){return body==='All'||m.body===body});
+    var ms=brandIdx.models.filter(function(m){return body==='All'||m.body===body||(body==='Electric'&&isEV(m))});
     $('#srGrid').innerHTML=ms.map(function(m){
       var fam=m.families.filter(function(f){return f.kind!=='base'}).map(function(f){return f.name}).join(' · ');
       var pu=m.psMin?'PS':(m.kwMin?'kW':'PS'), lo=m.psMin||m.kwMin, hi=m.psMin?m.psMax:m.kwMax; var ps=lo?(lo===hi?lo:lo+'–'+hi):'—';
@@ -57,6 +57,10 @@
     var cards=$$('#srGrid .sr-card');
     if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -40px'}); cards.forEach(function(c,i){c.style.transitionDelay=(i%4)*50+'ms';io.observe(c)})} else cards.forEach(function(c){c.classList.add('in')});
   }
+
+  // EVs listed as a version of their petrol car
+  function isEV(m){return m.fuels&&m.fuels.indexOf('Electric')>=0}
+  function moved(ix,mid){return (ix.moved||[]).filter(function(x){return x.from===mid})[0]}
 
   // ---------- routing ----------
   function route(){
@@ -79,7 +83,9 @@
   // ---------- model sheet ----------
   function openModel(bid,mid,fid,trim){
     var b=brands.filter(function(x){return x.id===bid})[0]; if(!b) return;
-    get(b.file).then(function(ix){var meta=ix.models.filter(function(x){return x.id===mid})[0]; if(!meta) return; return get(meta.file).then(function(m){render(b,ix,m,fid,trim)})})
+    get(b.file).then(function(ix){var meta=ix.models.filter(function(x){return x.id===mid})[0];
+      if(!meta){var mv=moved(ix,mid); if(mv){history.replaceState('',document.title,location.pathname+location.search+'#car/'+bid+'/'+mv.to+'/'+mv.family+(trim?'/'+encodeURIComponent(trim):'')); return openModel(bid,mv.to,mv.family,trim)} return}
+      return get(meta.file).then(function(m){render(b,ix,m,fid,trim)})})
       .catch(function(){sheet('Showroom','<div class="wrap sr-hero"><p>This car could not load. Please try again.</p></div>')});
   }
   function render(b,ix,m,fid,trim){
@@ -100,7 +106,7 @@
     var famPills=m.families.length>1?'<div class="sr-fams">'+m.families.map(function(x){return '<a class="sr-pill" aria-pressed="'+(x===f)+'" href="#car/'+b.id+'/'+m.id+'/'+x.id+'">'+esc(x.name)+(x.kind==='fleet'?' · fleet/taxi':'')+'</a>'}).join('')+'</div>':'';
     var inCmp=cmp.some(function(c){return c.m===m.id&&c.f===f.id&&c.t===trim});
     var html='<div class="wrap">'+
-      '<div class="sr-hero"><div class="k">'+esc(b.name)+' · '+esc(m.body)+(f.kind==='nline'?' · N Line':f.kind==='fleet'?' · Fleet / taxi':'')+'</div><h2>'+esc(f.name)+'</h2><div class="sub">'+esc(f.trims.length)+' trim'+(f.trims.length>1?'s':'')+' · '+esc(f.specCols.join(' · '))+'</div>'+famPills+
+      '<div class="sr-hero"><div class="k">'+esc(b.name)+' · '+esc(m.body)+(f.kind==='nline'?' · N Line':f.kind==='fleet'?' · Fleet / taxi':f.kind==='ev'?' · Electric':'')+'</div><h2>'+esc(f.name)+'</h2><div class="sub">'+esc(f.trims.length)+' trim'+(f.trims.length>1?'s':'')+' · '+esc(f.specCols.join(' · '))+'</div>'+famPills+
       '<div class="sr-kpis">'+kp.map(function(k){return '<div class="sr-kpi"><b>'+esc(k[0]).split(' / ').map(function(v,i,a){return '<span class="nw">'+v+(i<a.length-1?' /':'')+'</span>'}).join(' ')+'</b><span>'+esc(k[1])+'</span></div>'}).join('')+'</div>'+
       '<p class="sr-note">Every figure below is taken from the '+esc(src)+' unless a note beside it names another source. The small page tag next to each section shows where to find it.</p></div>'+
       '<nav class="sr-nav" aria-label="Sections">'+[['ov','Trims'],['sp','Specifications'],['fe','Features'],['co','Colours'],['wa','Warranty'],['pr','Price'],['nt','Notes']].map(function(x,i){return '<a href="#" data-to="sr-'+x[0]+'"'+(i?'':' class="on"')+'>'+x[1]+'</a>'}).join('')+'</nav></div>';
@@ -183,7 +189,7 @@
   function cmpBtn(){var b=$('#srCmpBtn'); if(!b)return; b.textContent='Compare ('+cmp.length+')'; b.classList.toggle('show',cmp.length>0)}
   function openCompare(){
     if(!cmp.length){sheet('Compare','<div class="wrap sr-hero"><h2>Compare</h2><div class="sr-empty">Open any car, pick a trim and choose “Add to compare”. You can compare up to four trims from different cars.</div></div>');return}
-    Promise.all(cmp.map(function(c){var b=brands.filter(function(x){return x.id===c.b})[0]; return get(b.file).then(function(ix){var meta=ix.models.filter(function(x){return x.id===c.m})[0]; return get(meta.file)}).then(function(m){var f=m.families.filter(function(x){return x.id===c.f})[0]; return {c:c,m:m,f:f,ti:f.trims.indexOf(c.t)}})}))
+    Promise.all(cmp.map(function(c){var b=brands.filter(function(x){return x.id===c.b})[0]; return get(b.file).then(function(ix){var mv=moved(ix,c.m); if(mv){c.m=mv.to; c.f=mv.family; save()} var meta=ix.models.filter(function(x){return x.id===c.m})[0]; return get(meta.file)}).then(function(m){var f=m.families.filter(function(x){return x.id===c.f})[0]; return {c:c,m:m,f:f,ti:f.trims.indexOf(c.t)}})}))
     .then(function(items){
       var spec=function(it,label){for(var g=0;g<it.f.specs.length;g++)for(var r=0;r<it.f.specs[g].rows.length;r++){var row=it.f.specs[g].rows[r];if(row.label===label){var u=row.values.filter(function(v,i,a){return a.indexOf(v)===i});return u.join(' / ')+(row.unit&&u[0]&&!/Not stated/.test(u[0])?' '+row.unit:'')}}return '—'};
       var plan=function(it){return it.f.plan.filter(function(p){var c=p.cells[it.ti];return c&&c!=='-'}).map(function(p){var c=p.cells[it.ti];return p.label+(c!=='Yes'&&c!=='S'?' ('+c+')':'')}).join('; ')||it.f.specCols.join('; ')};
