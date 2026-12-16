@@ -16,15 +16,22 @@
      "name": "Tiago",
      "kind": "base",
      "trims": 6
+    },
+    {
+     "id": "tiago-ev",
+     "name": "Tiago.ev",
+     "kind": "ev",
+     "trims": 4
     }
    ],
-   "trims": 6,
+   "trims": 10,
    "psMin": 75.5,
    "psMax": 86.0,
    "kwMin": null,
    "kwMax": null,
    "fuels": [
     "CNG",
+    "Electric",
     "Petrol"
    ],
    "length": "3813",

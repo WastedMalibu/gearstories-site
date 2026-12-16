@@ -1335,9 +1335,7 @@
      }
     ]
    },
-   "flags": [
-    "Tiago.ev is not covered yet: its brochure has not been shared."
-   ],
+   "flags": [],
    "price": {
     "cities": [
      "Jaipur"
@@ -1492,6 +1490,1232 @@
      ],
      "from": 479990,
      "note": "CarDekho lists Creative AMT for less than Creative MT; we show its figures as given."
+    }
+   }
+  },
+  {
+   "id": "tiago-ev",
+   "name": "Tiago.ev",
+   "kind": "ev",
+   "source": {
+    "file": "tiago-brouchure-evf-final-compressed (2 parts)",
+    "label": "Next Gen Tiago.ev brochure"
+   },
+   "trims": [
+    "Smart 19",
+    "Pure+ 19",
+    "Pure+ 24",
+    "Creative+ 24"
+   ],
+   "plan": [
+    {
+     "label": "19.2 kWh battery, fully automatic",
+     "cells": [
+      "Yes",
+      "Yes",
+      "-",
+      "-"
+     ]
+    },
+    {
+     "label": "24 kWh battery, fully automatic",
+     "cells": [
+      "-",
+      "-",
+      "Yes",
+      "Yes"
+     ]
+    }
+   ],
+   "specCols": [
+    "Tiago.ev 19.2 kWh",
+    "Tiago.ev 24 kWh"
+   ],
+   "specPage": 33,
+   "specs": [
+    {
+     "group": "Motor & battery",
+     "rows": [
+      {
+       "label": "Motor type",
+       "unit": "",
+       "values": [
+        "Permanent magnet synchronous motor",
+        "Permanent magnet synchronous motor"
+       ],
+       "note": null,
+       "page": 33
+      },
+      {
+       "label": "Max power",
+       "unit": "",
+       "values": [
+        "45 kW",
+        "55 kW"
+       ],
+       "note": null,
+       "page": 33
+      },
+      {
+       "label": "Max torque",
+       "unit": "",
+       "values": [
+        "110 Nm",
+        "114 Nm"
+       ],
+       "note": null,
+       "page": 33
+      },
+      {
+       "label": "Battery",
+       "unit": "kWh",
+       "values": [
+        "19.2",
+        "24"
+       ],
+       "note": null,
+       "page": 33
+      },
+      {
+       "label": "Thermal management",
+       "unit": "",
+       "values": [
+        "Liquid cooled",
+        "Liquid cooled"
+       ],
+       "note": null,
+       "page": 33
+      },
+      {
+       "label": "Ingress protection (motor and battery)",
+       "unit": "",
+       "values": [
+        "IP67",
+        "IP67"
+       ],
+       "note": null,
+       "page": 33
+      },
+      {
+       "label": "0-60 km/h",
+       "unit": "s",
+       "values": [
+        "6.2",
+        "5.7"
+       ],
+       "note": null,
+       "page": 33
+      },
+      {
+       "label": "Drive modes",
+       "unit": "",
+       "values": [
+        "City & Sport",
+        "City & Sport"
+       ],
+       "note": null,
+       "page": 33
+      },
+      {
+       "label": "Regenerative braking",
+       "unit": "",
+       "values": [
+        "Multi-mode, 4 levels (0 no regen to 3 max regen)",
+        "Multi-mode, 4 levels (0 no regen to 3 max regen)"
+       ],
+       "note": null,
+       "page": 33
+      },
+      {
+       "label": "Transmission",
+       "unit": "",
+       "values": [
+        "Fully automatic drive",
+        "Fully automatic drive"
+       ],
+       "note": null,
+       "page": 33
+      }
+     ]
+    },
+    {
+     "group": "Range",
+     "rows": [
+      {
+       "label": "Range (MIDC Part 1 + Part 2)",
+       "unit": "km",
+       "values": [
+        "226",
+        "285"
+       ],
+       "note": "Certified, standard test conditions.",
+       "page": 33
+      },
+      {
+       "label": "Range (Tata.ev C75 real world estimate)",
+       "unit": "km",
+       "values": [
+        "160-170",
+        "205-215"
+       ],
+       "note": "Tata internal testing.",
+       "page": 33
+      }
+     ]
+    },
+    {
+     "group": "Charging",
+     "rows": [
+      {
+       "label": "Connector",
+       "unit": "",
+       "values": [
+        "CCS2",
+        "CCS2"
+       ],
+       "note": null,
+       "page": 33
+      },
+      {
+       "label": "Portable charging cable",
+       "unit": "",
+       "values": [
+        "Yes",
+        "Yes"
+       ],
+       "note": null,
+       "page": 33
+      },
+      {
+       "label": "Charger included",
+       "unit": "",
+       "values": [
+        "3.3 kW AC wall box",
+        "3.3 kW AC wall box"
+       ],
+       "note": null,
+       "page": 33
+      },
+      {
+       "label": "15A plug point, 10-100%",
+       "unit": "",
+       "values": [
+        "~6.9 h",
+        "~8.7 h"
+       ],
+       "note": null,
+       "page": 33
+      },
+      {
+       "label": "AC home wall box, 10-100%",
+       "unit": "",
+       "values": [
+        "~6.9 h",
+        "~8.7 h"
+       ],
+       "note": null,
+       "page": 33
+      },
+      {
+       "label": "7.2 kW AC fast charger, 10-100%",
+       "unit": "",
+       "values": [
+        "~2.6 h",
+        "~3.5 h"
+       ],
+       "note": null,
+       "page": 33
+      },
+      {
+       "label": "30 kW DC fast charger, 10-80%",
+       "unit": "",
+       "values": [
+        "35 min",
+        "35 min"
+       ],
+       "note": null,
+       "page": 33
+      },
+      {
+       "label": "DC fast charger, 20-80%",
+       "unit": "",
+       "values": [
+        "30 min",
+        "30 min"
+       ],
+       "note": null,
+       "page": 33
+      }
+     ]
+    },
+    {
+     "group": "Dimensions",
+     "rows": [
+      {
+       "label": "Overall length",
+       "unit": "",
+       "values": [
+        "3825",
+        "3825"
+       ],
+       "note": null,
+       "page": 33
+      },
+      {
+       "label": "Overall width",
+       "unit": "",
+       "values": [
+        "1684",
+        "1684"
+       ],
+       "note": null,
+       "page": 33
+      },
+      {
+       "label": "Overall height",
+       "unit": "",
+       "values": [
+        "1562",
+        "1562"
+       ],
+       "note": null,
+       "page": 33
+      },
+      {
+       "label": "Wheelbase",
+       "unit": "",
+       "values": [
+        "2400",
+        "2400"
+       ],
+       "note": null,
+       "page": 33
+      },
+      {
+       "label": "Boot space",
+       "unit": "L",
+       "values": [
+        "240",
+        "240"
+       ],
+       "note": null,
+       "page": 33
+      },
+      {
+       "label": "Turning radius",
+       "unit": "m",
+       "values": [
+        "5.1",
+        "5.1"
+       ],
+       "note": null,
+       "page": 33
+      }
+     ]
+    },
+    {
+     "group": "Brakes, suspension & tyres",
+     "rows": [
+      {
+       "label": "Brakes",
+       "unit": "",
+       "values": [
+        "Front disc, rear drum",
+        "Front disc, rear drum"
+       ],
+       "note": null,
+       "page": 33
+      },
+      {
+       "label": "Front suspension",
+       "unit": "",
+       "values": [
+        "Independent lower wishbone, McPherson (dual path) strut",
+        "Independent lower wishbone, McPherson (dual path) strut"
+       ],
+       "note": null,
+       "page": 33
+      },
+      {
+       "label": "Rear suspension",
+       "unit": "",
+       "values": [
+        "Rear twist beam with coil spring mounted on hydraulic shock absorbers",
+        "Rear twist beam with coil spring mounted on hydraulic shock absorbers"
+       ],
+       "note": null,
+       "page": 33
+      },
+      {
+       "label": "Tyres",
+       "unit": "",
+       "values": [
+        "175/65 R14",
+        "175/65 R14"
+       ],
+       "note": null,
+       "page": 33
+      }
+     ]
+    }
+   ],
+   "features": [
+    {
+     "section": "Standard on Smart 19",
+     "page": 32,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Fabricia Luxe Dashboard",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 32
+      },
+      {
+       "cat": null,
+       "label": "Sportluxe Steering Wheel",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 32
+      },
+      {
+       "cat": null,
+       "label": "Premium Melange Fabric Seats",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 32
+      },
+      {
+       "cat": null,
+       "label": "Chrome Line Door Handles",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 32
+      },
+      {
+       "cat": null,
+       "label": "R14 Steel Wheels",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 32
+      },
+      {
+       "cat": null,
+       "label": "6 Airbags as standard",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 32
+      },
+      {
+       "cat": null,
+       "label": "ABS with EBD",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 32
+      },
+      {
+       "cat": null,
+       "label": "Rear Parking Sensor",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 32
+      },
+      {
+       "cat": null,
+       "label": "i-TPMS",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 32
+      },
+      {
+       "cat": null,
+       "label": "ISOFIX",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 32
+      },
+      {
+       "cat": null,
+       "label": "i-High Beam Alert",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 32
+      },
+      {
+       "cat": null,
+       "label": "Central Locking with Key",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 32
+      },
+      {
+       "cat": null,
+       "label": "Digital Island Cluster",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 32
+      },
+      {
+       "cat": null,
+       "label": "Multi Drive Modes – City & Sport",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 32
+      },
+      {
+       "cat": null,
+       "label": "Multi Mode Regen with Regen Selector",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 32
+      },
+      {
+       "cat": null,
+       "label": "Automatic with Drive Selection Knob",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 32
+      },
+      {
+       "cat": null,
+       "label": "iRA.ev Connectivity with 40+ Connected Car Features",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 32
+      },
+      {
+       "cat": null,
+       "label": "Ergo Under-Thigh Support Seats",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 32
+      },
+      {
+       "cat": null,
+       "label": "Fully Automatic Temperature Control",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 32
+      },
+      {
+       "cat": null,
+       "label": "12V Power Socket in Central Console (Front)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 32
+      }
+     ]
+    },
+    {
+     "section": "Added on Pure+ 19 / Pure+ 24",
+     "page": 32,
+     "rows": [
+      {
+       "cat": null,
+       "label": "HD Rear View Camera",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 32
+      },
+      {
+       "cat": null,
+       "label": "Day/Night IRVM",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 32
+      },
+      {
+       "cat": null,
+       "label": "Rear Defogger",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 32
+      },
+      {
+       "cat": null,
+       "label": "Follow-me-home & Approach Headlamps",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 32
+      },
+      {
+       "cat": null,
+       "label": "20.32 cm Touchscreen Infotainment System",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 32
+      },
+      {
+       "cat": null,
+       "label": "Wireless Android Auto & Apple CarPlay",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 32
+      },
+      {
+       "cat": null,
+       "label": "4 Speakers Surround System",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 32
+      },
+      {
+       "cat": null,
+       "label": "Steering Mounted Controls",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 32
+      },
+      {
+       "cat": null,
+       "label": "Electrically Adjustable ORVMs with Turn Indicators",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 32
+      },
+      {
+       "cat": null,
+       "label": "USB Charger Front C+C (65W)",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 32
+      },
+      {
+       "cat": null,
+       "label": "All 4 iToggle Power Windows",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 32
+      },
+      {
+       "cat": null,
+       "label": "R14 Wheel Covers",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 32
+      },
+      {
+       "cat": null,
+       "label": "Shark Fin Antenna with GPS",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 32
+      }
+     ]
+    },
+    {
+     "section": "Added on Creative+ 24",
+     "page": 32,
+     "rows": [
+      {
+       "cat": null,
+       "label": "R14 Hyperstyle Wheels",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 32
+      },
+      {
+       "cat": null,
+       "label": "LED DRLs",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 32
+      },
+      {
+       "cat": null,
+       "label": "Lux Beam LED Headlamps",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 32
+      },
+      {
+       "cat": null,
+       "label": "All-door Soft-touch Fabric Armrest",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 32
+      },
+      {
+       "cat": null,
+       "label": "360° SVS HD Camera with Multiple 2D/3D Views",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 32
+      },
+      {
+       "cat": null,
+       "label": "Blind View Monitor",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 32
+      },
+      {
+       "cat": null,
+       "label": "Electronic Stability Program (ESP) with Traction Control",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 32
+      },
+      {
+       "cat": null,
+       "label": "Hill Hold Control",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 32
+      },
+      {
+       "cat": null,
+       "label": "Rear Wiper and Washer",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 32
+      },
+      {
+       "cat": null,
+       "label": "Auto Defogger (Front)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 32
+      },
+      {
+       "cat": null,
+       "label": "Automatic Headlamps",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 32
+      },
+      {
+       "cat": null,
+       "label": "Rain Sensing Wipers",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 32
+      },
+      {
+       "cat": null,
+       "label": "Ultra View 26.03 cm HD Touchscreen Infotainment",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 32
+      },
+      {
+       "cat": null,
+       "label": "Cruise Control",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 32
+      },
+      {
+       "cat": null,
+       "label": "Passive Entry Passive Start",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 32
+      },
+      {
+       "cat": null,
+       "label": "Autofold ORVM",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 32
+      },
+      {
+       "cat": null,
+       "label": "Electric Tailgate Release",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 32
+      },
+      {
+       "cat": null,
+       "label": "Cooled Glovebox",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 32
+      },
+      {
+       "cat": null,
+       "label": "Air Filter (Pollen Filter)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 32
+      },
+      {
+       "cat": null,
+       "label": "Rear Parcel Tray",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 32
+      },
+      {
+       "cat": null,
+       "label": "6-way Adjustable Driver Seat",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 32
+      },
+      {
+       "cat": null,
+       "label": "Front Armrest with Storage",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 32
+      },
+      {
+       "cat": null,
+       "label": "Rear AC Vents",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 32
+      },
+      {
+       "cat": null,
+       "label": "One-shot Power Window (Driver Side)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 32
+      }
+     ]
+    }
+   ],
+   "footnotes": [
+    "Each trim gets everything in the trim it builds on, as the brochure lists it: Pure+ 19 and Pure+ 24 build on Smart 19, and Creative+ 24 builds on Pure+ 24 (page 32).",
+    "Where a later trim lists an upgrade of an item (screen, wheels, ORVMs), both rows show as fitted; the upgrade replaces the earlier item.",
+    "iRA.ev is free for one year from activation; after that it is a paid subscription (page 34).",
+    "The brochure says 100 km of range can be added in about 18 minutes of fast charging, under its own test conditions (page 29)."
+   ],
+   "colours": {
+    "page": 31,
+    "note": "the brochure spells it \"prestine white\". The dual tone roof is black (page 4).",
+    "groups": [
+     {
+      "name": "Smart 19 (single tone)",
+      "page": 31,
+      "items": [
+       {
+        "name": "Pangong Pulse",
+        "hex": "#9cc7dc",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Pure Grey",
+        "hex": "#a9abad",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Daytona Grey",
+        "hex": "#5f6166",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Pristine White",
+        "hex": "#f4f4f2",
+        "matte": false,
+        "roof": null,
+        "new": false
+       }
+      ],
+      "interior": null
+     },
+     {
+      "name": "Pure+ 19, Pure+ 24 (single tone)",
+      "page": 31,
+      "items": [
+       {
+        "name": "Sobo Surge",
+        "hex": "#b8aa98",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Pangong Pulse",
+        "hex": "#9cc7dc",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Pure Grey",
+        "hex": "#a9abad",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Daytona Grey",
+        "hex": "#5f6166",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Pristine White",
+        "hex": "#f4f4f2",
+        "matte": false,
+        "roof": null,
+        "new": false
+       }
+      ],
+      "interior": null
+     },
+     {
+      "name": "Creative+ 24 (dual tone)",
+      "page": 31,
+      "items": [
+       {
+        "name": "Dehradun Dew",
+        "hex": "#c5d4a8",
+        "matte": false,
+        "roof": "#1b1b1d",
+        "new": false
+       },
+       {
+        "name": "Sobo Surge",
+        "hex": "#b8aa98",
+        "matte": false,
+        "roof": "#1b1b1d",
+        "new": false
+       },
+       {
+        "name": "Pangong Pulse",
+        "hex": "#9cc7dc",
+        "matte": false,
+        "roof": "#1b1b1d",
+        "new": false
+       },
+       {
+        "name": "Pure Grey",
+        "hex": "#a9abad",
+        "matte": false,
+        "roof": "#1b1b1d",
+        "new": false
+       },
+       {
+        "name": "Daytona Grey",
+        "hex": "#5f6166",
+        "matte": false,
+        "roof": "#1b1b1d",
+        "new": false
+       },
+       {
+        "name": "Pristine White",
+        "hex": "#f4f4f2",
+        "matte": false,
+        "roof": "#1b1b1d",
+        "new": false
+       }
+      ],
+      "interior": null
+     }
+    ]
+   },
+   "warranty": {
+    "page": 33,
+    "items": [
+     {
+      "label": "Battery pack",
+      "text": "19.2 kWh: 8 years or 1,60,000 km, whichever is earlier. 24 kWh: lifetime (15 years from first registration) and unlimited km for the first private owner; 8 years or 1,60,000 km after a change of owner (page 34)"
+     },
+     {
+      "label": "Motor",
+      "text": "8 years or 1,60,000 km, whichever is earlier"
+     },
+     {
+      "label": "Vehicle",
+      "text": "3 years or 1,25,000 km, whichever is earlier"
+     }
+    ]
+   },
+   "flags": [
+    "The brochure lists a 3.3 kW AC wall box as the charger included with the car (page 33)."
+   ],
+   "price": {
+    "cities": [
+     "Jaipur"
+    ],
+    "noCity": false,
+    "status": "checked",
+    "checked": "16 Dec 2026",
+    "source": "CarDekho Jaipur price page (www.cardekho.com/tata-tiago-ev/car-price-in-jaipur.htm)",
+    "brochure": null,
+    "byTrim": {
+     "Smart 19": {
+      "Jaipur": 699000
+     },
+     "Pure+ 19": {
+      "Jaipur": 874000
+     },
+     "Pure+ 24": {
+      "Jaipur": 974000
+     },
+     "Creative+ 24": {
+      "Jaipur": 1019000
+     }
+    },
+    "jaipur": {
+     "rows": [
+      {
+       "variant": "Smart 19 Medium Range",
+       "price": 699000,
+       "trim": "Smart 19",
+       "dualTone": false
+      },
+      {
+       "variant": "Pure Plus 19 Medium Range",
+       "price": 874000,
+       "trim": "Pure+ 19",
+       "dualTone": false
+      },
+      {
+       "variant": "Pure Plus 24 Long Range",
+       "price": 974000,
+       "trim": "Pure+ 24",
+       "dualTone": false
+      },
+      {
+       "variant": "Creative Plus 24 Long Range",
+       "price": 1019000,
+       "trim": "Creative+ 24",
+       "dualTone": false
+      }
+     ],
+     "from": 699000,
+     "note": null
     }
    }
   }
