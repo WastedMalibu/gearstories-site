@@ -1,6 +1,6 @@
 /* GearStories India site script */
 {
-  /* 5-year scheduled service costs (₹). Source: Spinny 5-year running cost guides, updated Nov–Dec 2026.
+  /* 5-year scheduled service costs (₹). Source: Spinny 5-year running cost guides, updated Nov–Dec 2026 (XUV 7XO: V3Cars, as Spinny gives no yearly split).
      Each year is [low, high]; equal values mean the source gives one figure. */
   var svc={
     swift:{n:"Maruti Suzuki Swift (petrol)",k:"10,000 km or yearly",y:[[2500,3000],[3000,3500],[4000,4500],[5000,5000],[5000,6000]],note:"Year 4 includes a fuel filter change. Spinny's own stated total is lower than its yearly rows; this shows the yearly rows added up."},
@@ -13,8 +13,8 @@
     punch:{n:"Tata Punch",k:"15,000 km",y:[[4200,4500],[4200,4500],[5500,6000],[4200,4500],[4700,5000]],note:"Tata's service interval is 15,000 km, so 5 services cover 75,000 km."},
     nexon:{n:"Tata Nexon",k:"15,000 km",y:[[6342,6342],[6342,6342],[7870,7870],[6342,6342],[6342,6342]],note:"Includes wheel alignment at each visit. 5 services cover 75,000 km."},
     xuv3xo:{n:"Mahindra XUV 3XO",k:"yearly",y:[[3960,3960],[4310,4310],[6710,6710],[9170,9170],[7430,7430]],note:"Figures include routine service plus extra items Spinny lists each year."},
-    xuv700p:{n:"Mahindra XUV700 (petrol manual)",k:"yearly",y:[[4439,4439],[1310,1310],[7219,7219],[7420,7420],[7219,7219]],note:"The automatic is almost the same, about ₹27,515."},
-    xuv700d:{n:"Mahindra XUV700 (diesel manual)",k:"yearly",y:[[4439,4439],[885,885],[10511,10511],[7933,7933],[7347,7347]],note:"The automatic is almost the same, about ₹31,024."},
+    xuv7xop:{n:"Mahindra XUV 7XO (petrol manual)",k:"10,000 km or yearly",y:[[10198,10198],[4394,4394],[8914,8914],[7962,7962],[8914,8914]],note:"Year by year from V3Cars' XUV 7XO maintenance page (checked 16 Dec 2026), because Spinny gives only a 5-year total for this car (₹40,000 to ₹45,000 for petrol). Year 1 includes the first check at 2,000 km. The automatic is almost the same, about ₹40,290."},
+    xuv7xod:{n:"Mahindra XUV 7XO (diesel manual)",k:"10,000 km or yearly",y:[[10454,10454],[4086,4086],[9042,9042],[8545,8545],[9042,9042]],note:"Year by year from V3Cars' XUV 7XO maintenance page (checked 16 Dec 2026). Spinny gives only a 5-year total for this car and says diesel can cost up to ₹60,000. Year 1 includes the first check at 2,000 km. The automatic costs more, about ₹49,162."},
     scorpion:{n:"Mahindra Scorpio N (petrol manual)",k:"10,000 km a year",y:[[5423,5423],[1491,1491],[6869,6869],[6341,6341],[10730,10730]],note:""},
     seltos:{n:"Kia Seltos",k:"10,000 km or yearly",y:[[1800,2300],[4200,4700],[4000,4500],[4800,6000],[3800,4300]],note:"First service is free labour. Spinny dates these estimates to June 2025."},
     amaze:{n:"Honda Amaze (petrol)",k:"10,000 km",y:[[2000,2500],[3000,3500],[5000,6000],[4000,5000],[5000,6000]],note:""},
