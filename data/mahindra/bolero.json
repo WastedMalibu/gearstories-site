@@ -1,0 +1,702 @@
+{
+ "schema": 1,
+ "brand": "mahindra",
+ "id": "bolero",
+ "name": "Bolero",
+ "body": "SUV",
+ "asOf": "2026-12-16",
+ "families": [
+  {
+   "id": "bolero",
+   "name": "Bolero",
+   "kind": "base",
+   "source": {
+    "file": "bolero.pdf",
+    "label": "Bolero brochure"
+   },
+   "trims": [
+    "B4",
+    "B6",
+    "B6(O)",
+    "B8"
+   ],
+   "plan": [
+    {
+     "label": "mHawk75 1.5 l diesel",
+     "cells": [
+      "S",
+      "S",
+      "S",
+      "S"
+     ]
+    }
+   ],
+   "specCols": [
+    "mHawk75 1.5 l diesel"
+   ],
+   "specPage": 11,
+   "specs": [
+    {
+     "group": "Engine",
+     "rows": [
+      {
+       "label": "Engine",
+       "unit": "",
+       "values": [
+        "mHawk75, BSVI"
+       ],
+       "note": null,
+       "page": 11
+      },
+      {
+       "label": "Displacement",
+       "unit": "cc",
+       "values": [
+        "1493"
+       ],
+       "note": null,
+       "page": 11
+      },
+      {
+       "label": "Max power",
+       "unit": "",
+       "values": [
+        "55.9 kW @ 3600 rpm"
+       ],
+       "note": null,
+       "page": 11
+      },
+      {
+       "label": "Max torque",
+       "unit": "",
+       "values": [
+        "210 Nm @ 1600-2200 rpm"
+       ],
+       "note": null,
+       "page": 11
+      },
+      {
+       "label": "Fuel type",
+       "unit": "",
+       "values": [
+        "Diesel"
+       ],
+       "note": null,
+       "page": 11
+      },
+      {
+       "label": "Transmission",
+       "unit": "",
+       "values": [
+        "Not stated"
+       ],
+       "note": null,
+       "page": 11
+      }
+     ]
+    },
+    {
+     "group": "Dimensions",
+     "rows": [
+      {
+       "label": "Overall length",
+       "unit": "mm",
+       "values": [
+        "3995"
+       ],
+       "note": null,
+       "page": 11
+      },
+      {
+       "label": "Overall width",
+       "unit": "mm",
+       "values": [
+        "1745"
+       ],
+       "note": null,
+       "page": 11
+      },
+      {
+       "label": "Overall height",
+       "unit": "mm",
+       "values": [
+        "1880"
+       ],
+       "note": null,
+       "page": 11
+      },
+      {
+       "label": "Wheelbase",
+       "unit": "mm",
+       "values": [
+        "2680"
+       ],
+       "note": null,
+       "page": 11
+      },
+      {
+       "label": "Seating",
+       "unit": "",
+       "values": [
+        "7 (5+2)"
+       ],
+       "note": null,
+       "page": 11
+      },
+      {
+       "label": "Fuel tank capacity",
+       "unit": "litres",
+       "values": [
+        "60"
+       ],
+       "note": null,
+       "page": 11
+      }
+     ]
+    },
+    {
+     "group": "Suspension & brakes",
+     "rows": [
+      {
+       "label": "Front suspension",
+       "unit": "",
+       "values": [
+        "IFS Coil Spring"
+       ],
+       "note": null,
+       "page": 11
+      },
+      {
+       "label": "Rear suspension",
+       "unit": "",
+       "values": [
+        "Rigid Leaf Spring"
+       ],
+       "note": null,
+       "page": 11
+      },
+      {
+       "label": "Front brakes",
+       "unit": "",
+       "values": [
+        "Disc"
+       ],
+       "note": null,
+       "page": 11
+      },
+      {
+       "label": "Rear brakes",
+       "unit": "",
+       "values": [
+        "Drum"
+       ],
+       "note": null,
+       "page": 11
+      }
+     ]
+    },
+    {
+     "group": "Wheels & tyres",
+     "rows": [
+      {
+       "label": "Tyres",
+       "unit": "",
+       "values": [
+        "215/75 R15"
+       ],
+       "note": null,
+       "page": 11
+      }
+     ]
+    }
+   ],
+   "features": [
+    {
+     "section": "Design",
+     "page": 11,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Front Grille",
+       "cells": [
+        "Black",
+        "Chrome Bezel",
+        "Chrome Bezel",
+        "Chrome Bezel"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Fog Lamps",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "R15 Wheels",
+       "cells": [
+        "Steel",
+        "Steel",
+        "Steel",
+        "Diamond cut Alloy"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Wheel Caps",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "-"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Spare Wheel Cover",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Centre Bezel with cubic finish",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Side Cladding",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      }
+     ]
+    },
+    {
+     "section": "Comfort",
+     "page": 12,
+     "rows": [
+      {
+       "cat": null,
+       "label": "AC",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Heater",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Demister",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Comfortable 7 Seats",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Seat Upholstery",
+       "cells": [
+        "Vinyl",
+        "Fabric",
+        "Fabric",
+        "Leatherette"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "RideFlo Tech",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Power Steering",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Power Windows",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Central Locking",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Steering Mounted Audio Controls",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "12 V Charging Point",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "USB C-type charging port",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Front Map Pockets & Utility Spaces",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Bottle Holder on Door Trims",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "1st Row Seatback with Mobile Holder Pouch",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Key with Remote",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Remote Fuel Lid Opener",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Rear Wash & Wiper",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Flip Key",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      }
+     ]
+    },
+    {
+     "section": "Technology",
+     "page": 12,
+     "rows": [
+      {
+       "cat": null,
+       "label": "17.8 cm Touchscreen Infotainment System",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Digital Cluster",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Static Bending Headlamps",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Micro Hybrid Technology (Engine Start Stop)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Driver Information System (Distance Travelled, Distance to Empty, AFE, Gear Indicator, Door Ajar Indicator, Digital Clock with Day & Date)",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 12
+      }
+     ]
+    },
+    {
+     "section": "Safety",
+     "page": 12,
+     "rows": [
+      {
+       "cat": null,
+       "label": "ABS",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Engine Immobiliser",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Driver & Co-Driver Airbags",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Reverse Parking Sensor",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Seat Belt Reminder (Front facing seats)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      }
+     ]
+    }
+   ],
+   "footnotes": [],
+   "colours": {
+    "page": 10,
+    "note": null,
+    "groups": [
+     {
+      "name": "Bolero",
+      "page": 10,
+      "items": [
+       {
+        "name": "Stealth Black",
+        "hex": "#141414",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Diamond White",
+        "hex": "#f2f2ee",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "DSAT Silver",
+        "hex": "#b9bcbf",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Rocky Beige",
+        "hex": "#b9a587",
+        "matte": false,
+        "roof": null,
+        "new": false
+       }
+      ],
+      "interior": null
+     }
+    ]
+   },
+   "warranty": {
+    "page": 11,
+    "items": [
+     {
+      "label": "Standard",
+      "text": "3 years or 1 lakh km, whichever is earlier"
+     }
+    ]
+   },
+   "flags": [
+    "The brochure does not state the gearbox."
+   ],
+   "price": {
+    "cities": [
+     "Jaipur"
+    ],
+    "status": "pending",
+    "checked": null,
+    "source": null,
+    "brochure": null,
+    "byTrim": {},
+    "jaipur": null
+   }
+  }
+ ]
+}

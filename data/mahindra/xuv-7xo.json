@@ -1,0 +1,1742 @@
+{
+ "schema": 1,
+ "brand": "mahindra",
+ "id": "xuv-7xo",
+ "name": "XUV 7XO",
+ "body": "SUV",
+ "asOf": "2026-12-16",
+ "families": [
+  {
+   "id": "xuv-7xo",
+   "name": "XUV 7XO",
+   "kind": "base",
+   "source": {
+    "file": "xuv-7xo.pdf",
+    "label": "XUV 7XO brochure"
+   },
+   "trims": [
+    "AX",
+    "AX3",
+    "AX5",
+    "AX7",
+    "AX7 TECH",
+    "AX7 LUXURY"
+   ],
+   "plan": [
+    {
+     "label": "2.0 l TGDi petrol",
+     "cells": [
+      "MT",
+      "MT/AT",
+      "MT/AT",
+      "MT/AT",
+      "AT",
+      "AT"
+     ]
+    },
+    {
+     "label": "2.2 l CRDe diesel",
+     "cells": [
+      "MT",
+      "MT/AT",
+      "MT/AT",
+      "MT/AT",
+      "MT/AT/AWD AT",
+      "MT/AT/AWD AT"
+     ]
+    },
+    {
+     "label": "Seats",
+     "cells": [
+      "7",
+      "7",
+      "7",
+      "7",
+      "6 or 7",
+      "6 or 7"
+     ]
+    }
+   ],
+   "specCols": [
+    "2.0 l TGDi petrol",
+    "2.2 l CRDe diesel"
+   ],
+   "specPage": 30,
+   "specs": [
+    {
+     "group": "Engine",
+     "rows": [
+      {
+       "label": "Engine",
+       "unit": "",
+       "values": [
+        "Turbo Petrol with Direct Injection (TGDi)",
+        "Turbo Diesel with CRDe"
+       ],
+       "note": null,
+       "page": 30
+      },
+      {
+       "label": "Capacity",
+       "unit": "",
+       "values": [
+        "2.0 L",
+        "2.2 L"
+       ],
+       "note": null,
+       "page": 30
+      },
+      {
+       "label": "Fuel type",
+       "unit": "",
+       "values": [
+        "Petrol",
+        "Diesel"
+       ],
+       "note": null,
+       "page": 30
+      },
+      {
+       "label": "Max power",
+       "unit": "",
+       "values": [
+        "149.2kW @5000 r/min",
+        "136kW @3500 r/min"
+       ],
+       "note": null,
+       "page": 30
+      },
+      {
+       "label": "Max torque",
+       "unit": "",
+       "values": [
+        "380 Nm @ 1750-3000 r/min",
+        "420 Nm @ 1600-2800 r/min (MT); 450 Nm @ 1750-2800 r/min (AT)"
+       ],
+       "note": null,
+       "page": 30
+      },
+      {
+       "label": "Transmission",
+       "unit": "",
+       "values": [
+        "6 MT/6 AT",
+        "6 MT/6 AT"
+       ],
+       "note": null,
+       "page": 30
+      }
+     ]
+    },
+    {
+     "group": "Dimensions",
+     "rows": [
+      {
+       "label": "Overall length",
+       "unit": "mm",
+       "values": [
+        "4695",
+        "4695"
+       ],
+       "note": null,
+       "page": 30
+      },
+      {
+       "label": "Overall width",
+       "unit": "mm",
+       "values": [
+        "1890",
+        "1890"
+       ],
+       "note": null,
+       "page": 30
+      },
+      {
+       "label": "Overall height",
+       "unit": "mm",
+       "values": [
+        "1755",
+        "1755"
+       ],
+       "note": "With roof rail",
+       "page": 30
+      },
+      {
+       "label": "Wheelbase",
+       "unit": "mm",
+       "values": [
+        "2750",
+        "2750"
+       ],
+       "note": null,
+       "page": 30
+      },
+      {
+       "label": "Fuel tank capacity",
+       "unit": "litres",
+       "values": [
+        "60",
+        "60"
+       ],
+       "note": null,
+       "page": 30
+      }
+     ]
+    },
+    {
+     "group": "Suspension & brakes",
+     "rows": [
+      {
+       "label": "Front suspension",
+       "unit": "",
+       "values": [
+        "McPherson Strut Independent Suspension with FSD and Stabilizer bar",
+        "McPherson Strut Independent Suspension with FSD and Stabilizer bar"
+       ],
+       "note": null,
+       "page": 30
+      },
+      {
+       "label": "Rear suspension",
+       "unit": "",
+       "values": [
+        "Multi-link Independent Suspension with FSD and Stabilizer bar",
+        "Multi-link Independent Suspension with FSD and Stabilizer bar"
+       ],
+       "note": null,
+       "page": 30
+      },
+      {
+       "label": "Brakes",
+       "unit": "",
+       "values": [
+        "Front Ventilated Disc/Rear Solid Disc/Electronic Parking Brakes (Option)/ESP",
+        "Front Ventilated Disc/Rear Solid Disc/Electronic Parking Brakes (Option)/ESP"
+       ],
+       "note": null,
+       "page": 30
+      }
+     ]
+    },
+    {
+     "group": "Wheels & tyres",
+     "rows": [
+      {
+       "label": "Wheels and tyres",
+       "unit": "",
+       "values": [
+        "235/65 R17 Steel Wheel with Full Sized Wheel Cover; 235/65 R17 Versa Wheel; 235/60 R18 Diamond Cut Alloy; 235/55 R19 Diamond Cut Alloy",
+        "235/65 R17 Steel Wheel with Full Sized Wheel Cover; 235/65 R17 Versa Wheel; 235/60 R18 Diamond Cut Alloy; 235/55 R19 Diamond Cut Alloy"
+       ],
+       "note": null,
+       "page": 30
+      },
+      {
+       "label": "Spare",
+       "unit": "",
+       "values": [
+        "155/90 R18 Temporary Steel Wheel",
+        "155/90 R18 Temporary Steel Wheel"
+       ],
+       "note": null,
+       "page": 30
+      }
+     ]
+    }
+   ],
+   "features": [
+    {
+     "section": "Standard on AX",
+     "page": 28,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Bi-LED Projector Headlamp with DRL",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Clear Lens LED Taillamp",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Piano Black Cladding",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "R17 Steel Wheel with Full Sized Wheel Cover",
+       "cells": [
+        "S",
+        "S",
+        "-",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Coast to Coast Triple 31.24cm HD Screens",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "6 Speaker Audio System",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Intelligent ADRENOX",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Smart Watch Connectivity",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Alexa Built-in with ChatGPT",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Wireless Android Auto & Apple CarPlay",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Front Type-C 65W & 15W Type-A USB",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Rear Type-C 15W USB",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "3rd Row 12V Charging Port",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Cruise Control",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Electronic Stability Control (ESC) with 17 Features (ABS + EBD + TCS + Hill Hold Control (HHC), Hill Descent Control (HDC)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "6 Airbags – Driver, Co-Driver, Side & Curtain Airbag till 3rd Row",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Drive Modes - Zip, Zap, Zoom & Custom Mode (Diesel Only)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Electrically Adjustable ORVMs",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Follow Me Headlamps",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Shark Fin Antenna",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Smart Door Handles",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Front Arm Rest with Storage",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Day & Night IRVM",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Micro Hybrid Technology",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "ISOFIX",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Rear AC Vents (in 2 & 3rd Row)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Roof Rails & Rear Spoiler",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Electric Power Steering",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Push Button Start",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Tyre Position Display",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Co-Driver Sunvisor with Mirror",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Rear Center Armrest with Cup Holder",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "6-Way Manual Driver Seat Adjustment",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Height Adjustable Driver & Co-Driver Seat Belts",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "All 4 Power Windows",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "One Touch Down Driver Door Power Window",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Steering Mounted Controls",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "DAVINCI Suspension System",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 28
+      }
+     ]
+    },
+    {
+     "section": "Added on AX3",
+     "page": 28,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Rear View Camera with Dynamic Guidelines",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Electrically Foldable ORVM with Auto Fold",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Rear Wiper & Wash",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Rear Demister",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 28
+      }
+     ]
+    },
+    {
+     "section": "Added on AX5",
+     "page": 28,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Skyroof™",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Front Parking Sensors*",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Telescopic Steering",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "R17 Versa Wheel",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Map Reading Lamps",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Driver & Co-Driver Sun Visor with Slide On Rod",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Approach Unlock & Walk Away Lock",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 28
+      }
+     ]
+    },
+    {
+     "section": "Added on AX7",
+     "page": 28,
+     "rows": [
+      {
+       "cat": null,
+       "label": "R18 Diamond Cut Alloy",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "-"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Advanced Intelligence ADRENOX+",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Leatherette Seat",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Leatherette Steering & Gear Lever",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Leatherette Front Armrest with Slide",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "6-Way Driver Power Seat with Memory & Welcome Retract",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Co-Driver Ergo Lever",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "BYOD with Type-C 65W USB on Back of Front Seats",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "2 Spoke Steering Wheel",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "540° Surround View",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Blind View Monitor",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Digital Video Recording",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Intelli Control",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Dual Zone Automatic Climate Control with Max Defrost Mode",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Air Purifier with Carbon Filter, VR LED & AQI Display",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Quiet Mode",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Automatic Headlamp",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Rain Sensing Wiper",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "ORVM Auto Tilt on Reverse",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Memory Function for ORVM",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Key Fob with Smart close & Remote Cooling (AT Only)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Intelligent Tyre Pressure Monitoring System",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Boot Lamp",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "One Touch Up & Down – Driver Door Power Window",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 28
+      }
+     ]
+    },
+    {
+     "section": "Added on AX7 TECH",
+     "page": 28,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Level 2 ADAS with Sense+",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "ADAS Dynamic Visualisation",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Adaptive Cruise Control (AT Only)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "16-Speaker Harman Kardon Audio System",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Dolby Atmos",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Studio & 3D-Immersive Sound",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "VenueScapes Live",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "9-Band Equalizer",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Vehicle Noise Compensation+",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "GrooveMe",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Ventilated Front Seats",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Leatherette Instrument Panel",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Ice Cube Fog Lamps & Cornering Lamps",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Driver Drowsiness Detection",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Headlamp Booster",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Front & Rear LED Sequential Turn Indicators",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Frameless Auto Dimming IRVM",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Knee Airbag",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Passive Keyless Entry",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Electronic Parking Brake",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Electric Smart Door Handles",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Front Wireless Charger with Active Cooling",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 28
+      }
+     ]
+    },
+    {
+     "section": "Added on AX7 LUXURY",
+     "page": 28,
+     "rows": [
+      {
+       "cat": null,
+       "label": "R19 Diamond Cut Alloy",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Front & Rear Leatherette Door Trim",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Multi-Zone Ambient Lights",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Dolby Vision & Atmos",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "6-Way Co-Driver Power Seat",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "4-Way Power Boss Mode",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Ventilated Rear Seats",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Retractable Rear Seat Sunblind",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Rear Wireless charger with Active Cooling",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Front & Rear Plush Seat Pads",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 28
+      }
+     ]
+    }
+   ],
+   "footnotes": [
+    "*Front Parking Sensors: only available on AX5 (brochure footnote, page 28).",
+    "Page 30 notes: AWD only on AX7 Tech and AX7 Luxury, with Electronic Parking Brake; Smart Pilot Assist and Adaptive Cruise Control only on AX7 Tech and AX7 Luxury automatics; Drive Modes only on diesels; MicroHybrid on all variants; AX7 and above offer optional dual-tone colours; the spare tyre is not an alloy; leather gear lever is standard on all automatics; the 7-seater has 3rd-row AC vents and a 60:40 one-touch tumble 2nd row with armrest and cupholders."
+   ],
+   "colours": {
+    "page": 29,
+    "note": "AX7 and above offer optional dual tone colours (page 30); the brochure does not list the dual tone combinations",
+    "groups": [
+     {
+      "name": "XUV 7XO",
+      "page": 29,
+      "items": [
+       {
+        "name": "Desert Myst",
+        "hex": "#b7aa98",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Everest White",
+        "hex": "#f4f4f2",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Nebula Blue",
+        "hex": "#1f2d4f",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Stealth Black",
+        "hex": "#141414",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Ruby Velvet",
+        "hex": "#5a1a24",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Galaxy Grey",
+        "hex": "#6c7075",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Midnight Black",
+        "hex": "#0d1020",
+        "matte": false,
+        "roof": null,
+        "new": false
+       }
+      ],
+      "interior": null
+     }
+    ]
+   },
+   "warranty": {
+    "page": 30,
+    "items": [
+     {
+      "label": "Standard",
+      "text": "3 years, unlimited km (warranty badge)"
+     }
+    ]
+   },
+   "flags": [
+    "Seats and drive by version (page 30): AX7 Tech 6-seater comes as petrol AT, diesel MT or diesel AT; AX7 Luxury 6-seater comes as petrol AT or diesel AT; AWD AT is only on the 7-seat AX7 Tech and AX7 Luxury diesels.",
+    "This brochure is printed as pictures with no text layer, so every figure was read from the page images."
+   ],
+   "price": {
+    "cities": [
+     "Jaipur"
+    ],
+    "status": "pending",
+    "checked": null,
+    "source": null,
+    "brochure": null,
+    "byTrim": {},
+    "jaipur": null
+   }
+  }
+ ]
+}

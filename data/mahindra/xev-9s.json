@@ -1,0 +1,2017 @@
+{
+ "schema": 1,
+ "brand": "mahindra",
+ "id": "xev-9s",
+ "name": "XEV 9S",
+ "body": "Electric",
+ "asOf": "2026-12-16",
+ "families": [
+  {
+   "id": "xev-9s",
+   "name": "XEV 9S",
+   "kind": "base",
+   "source": {
+    "file": "xev-9s.pdf",
+    "label": "XEV 9S brochure"
+   },
+   "trims": [
+    "Pack ONE Above",
+    "Pack TWO Above",
+    "Pack THREE",
+    "Pack THREE Above"
+   ],
+   "plan": [
+    {
+     "label": "59 kWh",
+     "cells": [
+      "S",
+      "-",
+      "-",
+      "-"
+     ]
+    },
+    {
+     "label": "70 kWh",
+     "cells": [
+      "-",
+      "S",
+      "-",
+      "-"
+     ]
+    },
+    {
+     "label": "79 kWh",
+     "cells": [
+      "S",
+      "S",
+      "S",
+      "S"
+     ]
+    },
+    {
+     "label": "Seats",
+     "cells": [
+      "7",
+      "6 or 7",
+      "6 or 7",
+      "6 or 7"
+     ]
+    }
+   ],
+   "specCols": [
+    "59 kWh",
+    "70 kWh",
+    "79 kWh"
+   ],
+   "specPage": 21,
+   "specs": [
+    {
+     "group": "Battery & motor",
+     "rows": [
+      {
+       "label": "Battery",
+       "unit": "kWh",
+       "values": [
+        "59",
+        "70",
+        "79"
+       ],
+       "note": null,
+       "page": 21
+      },
+      {
+       "label": "Max power",
+       "unit": "",
+       "values": [
+        "170 kW",
+        "180 kW",
+        "210 kW"
+       ],
+       "note": null,
+       "page": 21
+      },
+      {
+       "label": "Max torque",
+       "unit": "",
+       "values": [
+        "380 Nm",
+        "380 Nm",
+        "380 Nm"
+       ],
+       "note": null,
+       "page": 21
+      },
+      {
+       "label": "Fuel type",
+       "unit": "",
+       "values": [
+        "Electric",
+        "Electric",
+        "Electric"
+       ],
+       "note": null,
+       "page": 21
+      },
+      {
+       "label": "Drive",
+       "unit": "",
+       "values": [
+        "RWD",
+        "RWD",
+        "RWD"
+       ],
+       "note": null,
+       "page": 21
+      },
+      {
+       "label": "Regen levels",
+       "unit": "",
+       "values": [
+        "L0, L1, L2, L3 & Auto",
+        "L0, L1, L2, L3 & Auto",
+        "L0, L1, L2, L3 & Auto"
+       ],
+       "note": "L0 is no regeneration and L3 is max regeneration",
+       "page": 21
+      },
+      {
+       "label": "Single pedal drive",
+       "unit": "",
+       "values": [
+        "Yes",
+        "Yes",
+        "Yes"
+       ],
+       "note": null,
+       "page": 21
+      },
+      {
+       "label": "Drive modes",
+       "unit": "",
+       "values": [
+        "Default, Range, Everyday, Race, Snow",
+        "Default, Range, Everyday, Race, Snow",
+        "Default, Range, Everyday, Race, Snow"
+       ],
+       "note": null,
+       "page": 21
+      }
+     ]
+    },
+    {
+     "group": "Range",
+     "rows": [
+      {
+       "label": "Range (MIDC P1+P2)",
+       "unit": "km",
+       "values": [
+        "521",
+        "600",
+        "679"
+       ],
+       "note": null,
+       "page": 21
+      }
+     ]
+    },
+    {
+     "group": "Dimensions",
+     "rows": [
+      {
+       "label": "Overall length",
+       "unit": "mm",
+       "values": [
+        "4737",
+        "4737",
+        "4737"
+       ],
+       "note": null,
+       "page": 21
+      },
+      {
+       "label": "Overall width",
+       "unit": "mm",
+       "values": [
+        "1900",
+        "1900",
+        "1900"
+       ],
+       "note": null,
+       "page": 21
+      },
+      {
+       "label": "Overall height",
+       "unit": "mm",
+       "values": [
+        "1747",
+        "1747",
+        "1747"
+       ],
+       "note": null,
+       "page": 21
+      },
+      {
+       "label": "Wheelbase",
+       "unit": "mm",
+       "values": [
+        "2762",
+        "2762",
+        "2762"
+       ],
+       "note": null,
+       "page": 21
+      },
+      {
+       "label": "Ground clearance",
+       "unit": "mm",
+       "values": [
+        "205 (222 at battery)",
+        "205 (222 at battery)",
+        "205 (222 at battery)"
+       ],
+       "note": "Unladen",
+       "page": 21
+      },
+      {
+       "label": "Turning circle diameter",
+       "unit": "m",
+       "values": [
+        "10",
+        "10",
+        "10"
+       ],
+       "note": null,
+       "page": 21
+      },
+      {
+       "label": "Boot space",
+       "unit": "litres",
+       "values": [
+        "527",
+        "527",
+        "527"
+       ],
+       "note": "3rd row folded",
+       "page": 21
+      },
+      {
+       "label": "Frunk",
+       "unit": "litres",
+       "values": [
+        "150",
+        "150",
+        "150"
+       ],
+       "note": null,
+       "page": 21
+      },
+      {
+       "label": "Seating",
+       "unit": "",
+       "values": [
+        "7 seater; 6-seater with captain seats in the second row on Pack Two Above, Pack Three and Pack Three Above",
+        "7 seater; 6-seater with captain seats in the second row on Pack Two Above, Pack Three and Pack Three Above",
+        "7 seater; 6-seater with captain seats in the second row on Pack Two Above, Pack Three and Pack Three Above"
+       ],
+       "note": null,
+       "page": 21
+      }
+     ]
+    },
+    {
+     "group": "Suspension & brakes",
+     "rows": [
+      {
+       "label": "Steering",
+       "unit": "",
+       "values": [
+        "EPS with variable gear ratio",
+        "EPS with variable gear ratio",
+        "EPS with variable gear ratio"
+       ],
+       "note": null,
+       "page": 21
+      },
+      {
+       "label": "Front suspension",
+       "unit": "",
+       "values": [
+        "McPherson Strut i-link Independent Suspension & Stabilizer bar",
+        "McPherson Strut i-link Independent Suspension & Stabilizer bar",
+        "McPherson Strut i-link Independent Suspension & Stabilizer bar"
+       ],
+       "note": null,
+       "page": 21
+      },
+      {
+       "label": "Rear suspension",
+       "unit": "",
+       "values": [
+        "Multi-link (5-link) Independent Suspension & Stabilizer bar",
+        "Multi-link (5-link) Independent Suspension & Stabilizer bar",
+        "Multi-link (5-link) Independent Suspension & Stabilizer bar"
+       ],
+       "note": null,
+       "page": 21
+      },
+      {
+       "label": "Damper",
+       "unit": "",
+       "values": [
+        "Passive suspension with FDD & MTV-CL tech (Pack One Above, Pack Two Above); Intelligent Adaptive Suspension & MTV-CL tech (Pack Three, Pack Three Above)",
+        "Passive suspension with FDD & MTV-CL tech (Pack One Above, Pack Two Above); Intelligent Adaptive Suspension & MTV-CL tech (Pack Three, Pack Three Above)",
+        "Passive suspension with FDD & MTV-CL tech (Pack One Above, Pack Two Above); Intelligent Adaptive Suspension & MTV-CL tech (Pack Three, Pack Three Above)"
+       ],
+       "note": null,
+       "page": 21
+      },
+      {
+       "label": "Brakes",
+       "unit": "",
+       "values": [
+        "Disc (Front & Rear)",
+        "Disc (Front & Rear)",
+        "Disc (Front & Rear)"
+       ],
+       "note": null,
+       "page": 21
+      }
+     ]
+    },
+    {
+     "group": "Wheels & tyres",
+     "rows": [
+      {
+       "label": "Tyres",
+       "unit": "",
+       "values": [
+        "235/60 R18",
+        "235/60 R18",
+        "235/60 R18"
+       ],
+       "note": null,
+       "page": 21
+      },
+      {
+       "label": "Spare",
+       "unit": "",
+       "values": [
+        "T 135/80 R18",
+        "T 135/80 R18",
+        "T 135/80 R18"
+       ],
+       "note": null,
+       "page": 21
+      }
+     ]
+    },
+    {
+     "group": "Charging",
+     "rows": [
+      {
+       "label": "Connector",
+       "unit": "",
+       "values": [
+        "CCS2",
+        "CCS2",
+        "CCS2"
+       ],
+       "note": null,
+       "page": 21
+      },
+      {
+       "label": "AC charger",
+       "unit": "",
+       "values": [
+        "Portable 13A (upto 3.2kW), household 3 Pin 16A | Wall 7.2kW & 11.2kW options",
+        "Portable 13A (upto 3.2kW), household 3 Pin 16A | Wall 7.2kW & 11.2kW options",
+        "Portable 13A (upto 3.2kW), household 3 Pin 16A | Wall 7.2kW & 11.2kW options"
+       ],
+       "note": null,
+       "page": 21
+      },
+      {
+       "label": "AC charging (0-100%)",
+       "unit": "",
+       "values": [
+        "6 / 8.7 h",
+        "7 / 10.2 h",
+        "8 / 11.7 h"
+       ],
+       "note": "With 11.2 kW / 7.2 kW charger",
+       "page": 21
+      },
+      {
+       "label": "DC charging (20-80%)",
+       "unit": "",
+       "values": [
+        "20 min (with 140 kW / 400A charger input)",
+        "20 min (with 160 kW / 400A charger input)",
+        "20 min (with 180 kW / 400A charger input)"
+       ],
+       "note": null,
+       "page": 21
+      }
+     ]
+    }
+   ],
+   "features": [
+    {
+     "section": "Design",
+     "page": 22,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Bi LED Projector headlamps",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 22
+      },
+      {
+       "cat": null,
+       "label": "LED DRLs",
+       "cells": [
+        "Lit as Position Lamp",
+        "Lit as Position Lamp",
+        "S",
+        "S"
+       ],
+       "page": 22
+      },
+      {
+       "cat": null,
+       "label": "Illuminated logo (Front & Rear)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 22
+      },
+      {
+       "cat": null,
+       "label": "Centre Signature (position) lamp",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 22
+      },
+      {
+       "cat": null,
+       "label": "LED Tail lamp",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 22
+      },
+      {
+       "cat": null,
+       "label": "Sequential turn indicators",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 22
+      },
+      {
+       "cat": null,
+       "label": "Start up / Good bye animations",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 22
+      },
+      {
+       "cat": null,
+       "label": "Night Trail (Carpet Lamp)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 22
+      },
+      {
+       "cat": null,
+       "label": "Coast-to-Coast Triple Super Screens (31.24 cm x 3)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 22
+      },
+      {
+       "cat": null,
+       "label": "Infinity roof - Openable Panoramic Sunroof",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 22
+      },
+      {
+       "cat": null,
+       "label": "LightMeUp (Ambient Lights)",
+       "cells": [
+        "-",
+        "-",
+        "Dashboard, door trims & sunroof",
+        "Dashboard, door trims & sunroof"
+       ],
+       "page": 22
+      },
+      {
+       "cat": null,
+       "label": "CapTouch Switches",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 22
+      },
+      {
+       "cat": null,
+       "label": "Wrapped Dashboard & Door trims",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 22
+      },
+      {
+       "cat": null,
+       "label": "Soft touch door top roll",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 22
+      },
+      {
+       "cat": null,
+       "label": "Seat upholstery",
+       "cells": [
+        "Premium Fabric",
+        "Leatherette",
+        "Leatherette",
+        "Leatherette"
+       ],
+       "page": 22
+      },
+      {
+       "cat": null,
+       "label": "Steering wheel & E-shifter",
+       "cells": [
+        "Leatherette (E-Shifter)",
+        "Leatherette",
+        "Leatherette",
+        "Leatherette"
+       ],
+       "page": 22
+      },
+      {
+       "cat": null,
+       "label": "Rear Spoiler",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 22
+      },
+      {
+       "cat": null,
+       "label": "Electrically deployed front door handles",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 22
+      },
+      {
+       "cat": null,
+       "label": "ORVM turn indicators",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 22
+      },
+      {
+       "cat": null,
+       "label": "Frunk with drain hole",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 22
+      },
+      {
+       "cat": null,
+       "label": "Frunk Intermediate Lid",
+       "cells": [
+        "N*",
+        "N*",
+        "N*",
+        "S"
+       ],
+       "page": 22
+      },
+      {
+       "cat": null,
+       "label": "Premium Finish Exterior Cladding",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 22
+      },
+      {
+       "cat": null,
+       "label": "Wheels & Tyres",
+       "cells": [
+        "235/60 R18 (Stylised wheel)",
+        "235/60 R18 (Alloy wheel)",
+        "235/60 R18 (Alloy wheel)",
+        "235/60 R18 (Alloy wheel)"
+       ],
+       "page": 22
+      }
+     ]
+    },
+    {
+     "section": "Performance",
+     "page": 22,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Cruise Control",
+       "cells": [
+        "Standard Cruise Control",
+        "Adaptive Cruise Control",
+        "Adaptive Cruise Control",
+        "Adaptive Cruise Control"
+       ],
+       "page": 22
+      },
+      {
+       "cat": null,
+       "label": "Multi Drive Modes",
+       "cells": [
+        "Default, Range, Everyday, Race, Snow",
+        "Default, Range, Everyday, Race, Snow",
+        "Default, Range, Everyday, Race, Snow",
+        "Default, Range, Everyday, Race, Snow"
+       ],
+       "page": 22
+      },
+      {
+       "cat": null,
+       "label": "Boost Mode",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 22
+      },
+      {
+       "cat": null,
+       "label": "Adj Regen levels - L0, L1, L2, L3 & Auto",
+       "cells": [
+        "S#",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 22
+      },
+      {
+       "cat": null,
+       "label": "Single Pedal Drive",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 22
+      },
+      {
+       "cat": null,
+       "label": "Performance Dashboard",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 22
+      }
+     ]
+    },
+    {
+     "section": "Infotainment & technology",
+     "page": 22,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Audio System",
+       "cells": [
+        "Std Audio with 6 speakers & sound staging",
+        "Harman Kardon 16 speaker immersive audio",
+        "Harman Kardon 16 speaker immersive audio",
+        "Harman Kardon 16 speaker immersive audio"
+       ],
+       "page": 22
+      },
+      {
+       "cat": null,
+       "label": "Dolby Atmos",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 22
+      },
+      {
+       "cat": null,
+       "label": "VenueScapes Live",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 22
+      },
+      {
+       "cat": null,
+       "label": "Sonic Suite (Signature Sounds)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 22
+      },
+      {
+       "cat": null,
+       "label": "Vision X (Augmented Reality HUD)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 22
+      },
+      {
+       "cat": null,
+       "label": "Full Auto Parking (from vehicle, with key fob and mobile app)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 22
+      },
+      {
+       "cat": null,
+       "label": "EyeDentity (Driver & Occupant Monitoring)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 22
+      },
+      {
+       "cat": null,
+       "label": "Wireless charger (15W with cooling)",
+       "cells": [
+        "-",
+        "Front",
+        "Front + Rear",
+        "Front + Rear"
+       ],
+       "page": 22
+      },
+      {
+       "cat": null,
+       "label": "Wireless Android Auto & CarPlay",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 22
+      },
+      {
+       "cat": null,
+       "label": "Built in Amazon Alexa & Chat GPT",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 22
+      },
+      {
+       "cat": null,
+       "label": "Superfast 5G in-vehicle connectivity*",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 22
+      },
+      {
+       "cat": null,
+       "label": "Fun&Work (Entertainment + work suite) 60+ In built OTT, Social Media, News, Shopping Apps",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 22
+      },
+      {
+       "cat": null,
+       "label": "Video Calling with In-Car Camera",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 22
+      },
+      {
+       "cat": null,
+       "label": "Connected car Suite (Me4U App)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 22
+      },
+      {
+       "cat": null,
+       "label": "In-Car Experience' using your own Device (BYOD) - via Me4U app",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 22
+      },
+      {
+       "cat": null,
+       "label": "BYOD – Device Mounting Provision on Seats",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 22
+      },
+      {
+       "cat": null,
+       "label": "OTA Updates (Infotainment & Maps)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 22
+      },
+      {
+       "cat": null,
+       "label": "OTA Updates (Vehicle Features)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 22
+      },
+      {
+       "cat": null,
+       "label": "OTA Updates (ePowertrain)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 22
+      },
+      {
+       "cat": null,
+       "label": "Charging limiter",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 22
+      },
+      {
+       "cat": null,
+       "label": "Scheduled charging & Scheduled Cabin Conditioning",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 22
+      },
+      {
+       "cat": null,
+       "label": "Ecosense & Driving Analytics",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 22
+      },
+      {
+       "cat": null,
+       "label": "App store",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 22
+      }
+     ]
+    },
+    {
+     "section": "Comfort & convenience",
+     "page": 22,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Driver seat adj.",
+       "cells": [
+        "6 way manual",
+        "6 way powerd + adj lumbar (Manual)",
+        "6 way powerd + adj lumbar (Manual)",
+        "6 way powerd + adj lumbar (Manual)"
+       ],
+       "page": 22
+      },
+      {
+       "cat": null,
+       "label": "Co-Driver seat adj.",
+       "cells": [
+        "4 way manual",
+        "4 way manual",
+        "6 way powerd",
+        "6 way powerd"
+       ],
+       "page": 22
+      },
+      {
+       "cat": null,
+       "label": "Co Driver - Power boss mode",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 22
+      },
+      {
+       "cat": null,
+       "label": "Co Driver - Lounge Desk",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 22
+      },
+      {
+       "cat": null,
+       "label": "2nd row 60:40 Seat",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 22
+      },
+      {
+       "cat": null,
+       "label": "2nd row seat sliders",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 22
+      },
+      {
+       "cat": null,
+       "label": "Ventilated Front Seats",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 22
+      },
+      {
+       "cat": null,
+       "label": "Ventilated 2nd row Seats",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 22
+      },
+      {
+       "cat": null,
+       "label": "Co Driver Ergo Lever",
+       "cells": [
+        "-",
+        "S",
+        "-",
+        "-"
+       ],
+       "page": 22
+      },
+      {
+       "cat": null,
+       "label": "Driver seat with memory and welcome retract",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 22
+      },
+      {
+       "cat": null,
+       "label": "Front Row Arm Rest with Storage",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 22
+      },
+      {
+       "cat": null,
+       "label": "2nd Row Arm Rest with Cup Holder",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 22
+      }
+     ]
+    },
+    {
+     "section": "Comfort & convenience",
+     "page": 23,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Soft Door Arm Rests",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "2nd Row Adj Headrest",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "2nd Row recline",
+       "cells": [
+        "Multi step",
+        "Multi step",
+        "Multi step",
+        "Multi step"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Auto AC",
+       "cells": [
+        "Single Zone (FATC)",
+        "Dual zone (DATC)",
+        "Dual zone (DATC)",
+        "Dual zone (DATC)"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "2nd row AC vents",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "3rd row seats w/ Multi-step recline",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Keep, Pet & Camp Modes (Climate Control)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Live Your Mood (Relax modes)",
+       "cells": [
+        "Club, Calm & Cosy",
+        "Club, Calm & Cosy",
+        "Club, Calm & Cosy",
+        "Club, Calm & Cosy"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Console Storage Cooling",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Auto Dimming IRVM",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Electric Adjust ORVM",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Power Fold ORVM",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "ORVM Auto Dip on Reverse",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Push Button Start",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Passive Keyless Entry (PKE)",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "NFC Key Card Compatibility",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Phone as Key (NFC)",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Welcome Unlock & Walk away Lock",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "User Personalization",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "EPB (Electric Park Brake)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Cornering Lamps",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Auto booster Lamps",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Auto Headlamps",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Auto Wipers",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Type C USB data cum charge port (Front)",
+       "cells": [
+        "15W x 1",
+        "15W x 1",
+        "15W x 1",
+        "15W x 1"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Type C USB Fast charging (Front)",
+       "cells": [
+        "65W x 1",
+        "65W x 1",
+        "65W x 1",
+        "65W x 1"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Type C USB Fast charging (Rear)",
+       "cells": [
+        "65W x 2",
+        "65W x 2",
+        "65W x 2",
+        "65W x 2"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "12V conventional power socket in boot",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Tilt & Telescopic Steering",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Rear window Sun Shade",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "One touch up/dn driver window",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Tyre Pressure Monitoring System (TPMS)",
+       "cells": [
+        "with Individual Tyre Pressure Monitoring",
+        "with Individual Tyre Pressure Monitoring",
+        "with Individual Tyre Pressure Monitoring",
+        "with Individual Tyre Pressure Monitoring"
+       ],
+       "page": 23
+      }
+     ]
+    },
+    {
+     "section": "Safety & security",
+     "page": 23,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Airbags",
+       "cells": [
+        "6 Airbags (Front, Side & Curtain)",
+        "6 Airbags (Front, Side & Curtain)",
+        "7 Airbags (Front, Side, Curtain & Knee)",
+        "7 Airbags (Front, Side, Curtain & Knee)"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "ISOFIX rear seats",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "ESP",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "ADAS",
+       "cells": [
+        "-",
+        "1 Radar + 1 Vision Camera",
+        "5 Radars + 1 Vision Camera",
+        "5 Radars + 1 Vision Camera"
+       ],
+       "page": 23
+      }
+     ]
+    },
+    {
+     "section": "Safety & security",
+     "page": 23,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Forward Collision Warning System (FCW)",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Automatic Emergency Braking System (AEB)",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Lane Departure Warning System (LDW)",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Lane Keep Assist System (LKA)",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Lane Sway Alert (LSA)",
+       "cells": [
+        "DDD*",
+        "-",
+        "-",
+        "NA"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Lane Centering Function (LCF)",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Traffic Sign Recognition (TSR)",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Front Vehicle Start Alert (FVSA)",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Adaptive Cruise Control (ACC)",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Smart Pilot Assist (SPA)",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "High Beam Assist (HBA)",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Forward Cross Traffic Alert (FCTA)",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Rear Cross Traffic Alert (RCTA)",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Door Open Alert (DOA)",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Autonomous Emergency steering (AES)",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Evasive steering Assist (ESA)",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Emergency Lane Keep Assist",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Blind Spot Detection (BSD)",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Highway Assist (including Driver Initiated Auto Lane Change)",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Rear Collision Warning (RCW)",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Rear Park Sensors",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Front Park Sensors",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Reverse Camera",
+       "cells": [
+        "S",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "360 degree camera",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Blind View monitor",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Secure 360 with Recording**",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Secure 360 with Live View**",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Front Fog Lamps",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Rear Defogger",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Rear Wiper + Washer",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Windshield Auto Defogging",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Air Purifier with PM 2.5 filter & AQI indicator",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "VR-led smart air purifier",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 23
+      }
+     ]
+    }
+   ],
+   "footnotes": [
+    "#Auto not applicable.",
+    "N* - Available as an accessory.",
+    "*The Connected car subscription is available to the customer at no additional cost for a period of one year from the date of delivery. This includes 20GB/month in-car data.",
+    "*Driver Drowsiness detection is ESP based.",
+    "**Continuous DVR ( Digital Video Recorder ) is available only in XEV 9S Pack Three Above. Refer to the Owner's Manual for details.",
+    "NFC key card available as an accessory"
+   ],
+   "colours": {
+    "page": 20,
+    "note": null,
+    "groups": [
+     {
+      "name": "XEV 9S",
+      "page": 20,
+      "items": [
+       {
+        "name": "Stealth Black",
+        "hex": "#141414",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Ruby Velvet",
+        "hex": "#5a1a24",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Everest White",
+        "hex": "#f4f4f2",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Desert Myst",
+        "hex": "#b7aa98",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Nebula Blue",
+        "hex": "#1f2d4f",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Midnight Black",
+        "hex": "#0d1020",
+        "matte": false,
+        "roof": null,
+        "new": false
+       }
+      ],
+      "interior": null
+     }
+    ]
+   },
+   "warranty": {
+    "page": 21,
+    "items": [
+     {
+      "label": "HV battery pack",
+      "text": "Life-time warranty for the first registered owner, private registration only. On ownership change: 10 years from first registration or 2,00,000 km, whichever is earlier."
+     },
+     {
+      "label": "Vehicle",
+      "text": "Not stated in brochure"
+     }
+    ]
+   },
+   "flags": [
+    "Range by pack: Pack One Above 521 km (59 kWh) or 679 km (79 kWh); Pack Two Above 600 km (70 kWh) or 679 km (79 kWh); Pack Three and Pack Three Above 679 km."
+   ],
+   "price": {
+    "cities": [
+     "Jaipur"
+    ],
+    "status": "pending",
+    "checked": null,
+    "source": null,
+    "brochure": null,
+    "byTrim": {},
+    "jaipur": null
+   }
+  }
+ ]
+}

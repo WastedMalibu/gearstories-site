@@ -1,0 +1,869 @@
+{
+ "schema": 1,
+ "brand": "mahindra",
+ "id": "xuv-3xo-ev",
+ "name": "XUV 3XO EV",
+ "body": "Electric",
+ "asOf": "2026-12-16",
+ "families": [
+  {
+   "id": "xuv-3xo-ev",
+   "name": "XUV 3XO EV",
+   "kind": "base",
+   "source": {
+    "file": "xuv-3xo-ev.pdf",
+    "label": "XUV 3XO EV leaflet"
+   },
+   "trims": [
+    "AX5",
+    "AX7L"
+   ],
+   "plan": [
+    {
+     "label": "39.4 kWh battery, front-wheel drive",
+     "cells": [
+      "S",
+      "S"
+     ]
+    }
+   ],
+   "specCols": [
+    "39.4 kWh"
+   ],
+   "specPage": 5,
+   "specs": [
+    {
+     "group": "Battery & motor",
+     "rows": [
+      {
+       "label": "Battery",
+       "unit": "kWh",
+       "values": [
+        "39.4"
+       ],
+       "note": null,
+       "page": 5
+      },
+      {
+       "label": "Max power",
+       "unit": "",
+       "values": [
+        "110 kW | 150 PS"
+       ],
+       "note": null,
+       "page": 5
+      },
+      {
+       "label": "Max torque",
+       "unit": "",
+       "values": [
+        "310 Nm"
+       ],
+       "note": null,
+       "page": 5
+      },
+      {
+       "label": "Fuel type",
+       "unit": "",
+       "values": [
+        "Electric"
+       ],
+       "note": null,
+       "page": 5
+      },
+      {
+       "label": "Drive",
+       "unit": "",
+       "values": [
+        "FWD"
+       ],
+       "note": null,
+       "page": 5
+      },
+      {
+       "label": "Single pedal drive",
+       "unit": "",
+       "values": [
+        "Yes"
+       ],
+       "note": null,
+       "page": 5
+      },
+      {
+       "label": "Drive modes",
+       "unit": "",
+       "values": [
+        "Fun, Fast, Fearless"
+       ],
+       "note": null,
+       "page": 5
+      }
+     ]
+    },
+    {
+     "group": "Range",
+     "rows": [
+      {
+       "label": "Range (MIDC P1+P2)",
+       "unit": "km",
+       "values": [
+        "351"
+       ],
+       "note": null,
+       "page": 5
+      },
+      {
+       "label": "Range (MIDC P1)",
+       "unit": "km",
+       "values": [
+        "456"
+       ],
+       "note": null,
+       "page": 5
+      }
+     ]
+    },
+    {
+     "group": "Dimensions",
+     "rows": [
+      {
+       "label": "Overall length",
+       "unit": "mm",
+       "values": [
+        "3990"
+       ],
+       "note": null,
+       "page": 5
+      },
+      {
+       "label": "Overall width",
+       "unit": "mm",
+       "values": [
+        "1821"
+       ],
+       "note": null,
+       "page": 5
+      },
+      {
+       "label": "Overall height",
+       "unit": "mm",
+       "values": [
+        "1653"
+       ],
+       "note": null,
+       "page": 5
+      },
+      {
+       "label": "Wheelbase",
+       "unit": "mm",
+       "values": [
+        "2600"
+       ],
+       "note": null,
+       "page": 5
+      },
+      {
+       "label": "Ground clearance",
+       "unit": "mm",
+       "values": [
+        "Min 190"
+       ],
+       "note": "As per IS:9435",
+       "page": 5
+      },
+      {
+       "label": "Turning circle diameter",
+       "unit": "m",
+       "values": [
+        "10.6"
+       ],
+       "note": null,
+       "page": 5
+      },
+      {
+       "label": "Boot space",
+       "unit": "litres",
+       "values": [
+        "364"
+       ],
+       "note": "VDA ISO V211",
+       "page": 5
+      },
+      {
+       "label": "Seating",
+       "unit": "",
+       "values": [
+        "5"
+       ],
+       "note": null,
+       "page": 5
+      }
+     ]
+    },
+    {
+     "group": "Suspension & brakes",
+     "rows": [
+      {
+       "label": "Steering",
+       "unit": "",
+       "values": [
+        "EPS"
+       ],
+       "note": null,
+       "page": 5
+      },
+      {
+       "label": "Front suspension",
+       "unit": "",
+       "values": [
+        "Macpherson strut"
+       ],
+       "note": null,
+       "page": 5
+      },
+      {
+       "label": "Rear suspension",
+       "unit": "",
+       "values": [
+        "Torsion-beam (2WD)"
+       ],
+       "note": null,
+       "page": 5
+      },
+      {
+       "label": "Damping",
+       "unit": "",
+       "values": [
+        "FDD & MTV-CL"
+       ],
+       "note": null,
+       "page": 5
+      },
+      {
+       "label": "Brakes",
+       "unit": "",
+       "values": [
+        "Disc front and rear"
+       ],
+       "note": null,
+       "page": 5
+      }
+     ]
+    },
+    {
+     "group": "Wheels & tyres",
+     "rows": [
+      {
+       "label": "Wheels",
+       "unit": "",
+       "values": [
+        "R16 Alloys (AX5) / R17 Alloys (AX7L)"
+       ],
+       "note": null,
+       "page": 5
+      },
+      {
+       "label": "Spare",
+       "unit": "",
+       "values": [
+        "135/90 R16"
+       ],
+       "note": null,
+       "page": 5
+      }
+     ]
+    },
+    {
+     "group": "Charging",
+     "rows": [
+      {
+       "label": "Connector",
+       "unit": "",
+       "values": [
+        "CCS Type II"
+       ],
+       "note": null,
+       "page": 5
+      },
+      {
+       "label": "AC portable charger",
+       "unit": "",
+       "values": [
+        "13A (up to 3.0 kW), compatible with household 3-pin 16A socket"
+       ],
+       "note": null,
+       "page": 5
+      },
+      {
+       "label": "AC charging (0-100%)",
+       "unit": "",
+       "values": [
+        "6.5 h with 7.2 kW charger"
+       ],
+       "note": null,
+       "page": 5
+      },
+      {
+       "label": "DC charging (0-80%)",
+       "unit": "",
+       "values": [
+        "50 min with 50 kW charger"
+       ],
+       "note": null,
+       "page": 5
+      }
+     ]
+    }
+   ],
+   "features": [
+    {
+     "section": "Standard on AX5",
+     "page": 5,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Single Pane sunroof",
+       "cells": [
+        "S",
+        "-"
+       ],
+       "page": 5
+      },
+      {
+       "cat": null,
+       "label": "Twin HD 26.03 cm (10.25\") Infotainment and 26.03 cm (10.25\") Cluster display",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 5
+      },
+      {
+       "cat": null,
+       "label": "Adrenox with built-in Alexa*",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 5
+      },
+      {
+       "cat": null,
+       "label": "Online Navigation",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 5
+      },
+      {
+       "cat": null,
+       "label": "Wireless Android Auto and Apple CarPlay",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 5
+      },
+      {
+       "cat": null,
+       "label": "R16 Diamond cut alloys",
+       "cells": [
+        "S",
+        "-"
+       ],
+       "page": 5
+      },
+      {
+       "cat": null,
+       "label": "Dual Zone Climate Control",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 5
+      },
+      {
+       "cat": null,
+       "label": "Rear view camera",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 5
+      },
+      {
+       "cat": null,
+       "label": "Passive Keyless Entry",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 5
+      },
+      {
+       "cat": null,
+       "label": "Push Button Start",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 5
+      },
+      {
+       "cat": null,
+       "label": "Electronic Parking Brake (EPB) with AutoHold",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 5
+      },
+      {
+       "cat": null,
+       "label": "Electronic Stability Program (ESP)",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 5
+      },
+      {
+       "cat": null,
+       "label": "6 Airbags",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 5
+      },
+      {
+       "cat": null,
+       "label": "Cruise Control",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 5
+      },
+      {
+       "cat": null,
+       "label": "Leatherette Steering",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 5
+      },
+      {
+       "cat": null,
+       "label": "Tyre Pressure Monitoring System",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 5
+      },
+      {
+       "cat": null,
+       "label": "LED Projector Headlamp",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 5
+      },
+      {
+       "cat": null,
+       "label": "LED DRL with Front Turn Indicator",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 5
+      },
+      {
+       "cat": null,
+       "label": "Infinity LED Tail Lamp",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 5
+      },
+      {
+       "cat": null,
+       "label": "Auto Headlamps",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 5
+      },
+      {
+       "cat": null,
+       "label": "Auto rain sensing wiper",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 5
+      },
+      {
+       "cat": null,
+       "label": "Electrically Foldable ORVM",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 5
+      },
+      {
+       "cat": null,
+       "label": "Height Adjustable Driver Seat",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 5
+      },
+      {
+       "cat": null,
+       "label": "Rear Armrest with Cup Holder",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 5
+      },
+      {
+       "cat": null,
+       "label": "Rear Wiper & Wash",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 5
+      },
+      {
+       "cat": null,
+       "label": "Roof Rails & Rear Spoiler",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 5
+      },
+      {
+       "cat": null,
+       "label": "Rear Defogger",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 5
+      },
+      {
+       "cat": null,
+       "label": "6 Speakers + Steering audio control",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 5
+      },
+      {
+       "cat": null,
+       "label": "Adjustable Headrest for 2nd Row Middle Passenger",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 5
+      },
+      {
+       "cat": null,
+       "label": "Power Window : - 1 Touch Up/Down (Driver)",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 5
+      },
+      {
+       "cat": null,
+       "label": "60:40 Split Rear Seat",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 5
+      },
+      {
+       "cat": null,
+       "label": "Rear AC Vents",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 5
+      },
+      {
+       "cat": null,
+       "label": "Wireless Charger",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 5
+      },
+      {
+       "cat": null,
+       "label": "Front & Rear USB Charging",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 5
+      },
+      {
+       "cat": null,
+       "label": "Front central armrest with storage",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 5
+      },
+      {
+       "cat": null,
+       "label": "Charging: 3.3 kW/16A socket Wall Mounted Unit",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 5
+      }
+     ]
+    },
+    {
+     "section": "Added on AX7L",
+     "page": 5,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Level 2 ADAS",
+       "cells": [
+        "-",
+        "S"
+       ],
+       "page": 5
+      },
+      {
+       "cat": null,
+       "label": "360-degree Surround View System with Blind View Monitor",
+       "cells": [
+        "-",
+        "S"
+       ],
+       "page": 5
+      },
+      {
+       "cat": null,
+       "label": "Skyroof (Panoramic Sunroof)",
+       "cells": [
+        "-",
+        "S"
+       ],
+       "page": 5
+      },
+      {
+       "cat": null,
+       "label": "7 Speaker Harman Kardon Premium Audio with Amplifier & Sub-woofer",
+       "cells": [
+        "-",
+        "S"
+       ],
+       "page": 5
+      },
+      {
+       "cat": null,
+       "label": "Dolby Atmos",
+       "cells": [
+        "-",
+        "S"
+       ],
+       "page": 5
+      },
+      {
+       "cat": null,
+       "label": "Soft Touch Leatherette on Dashboard & Door Trims",
+       "cells": [
+        "-",
+        "S"
+       ],
+       "page": 5
+      },
+      {
+       "cat": null,
+       "label": "Leatherette Seats",
+       "cells": [
+        "-",
+        "S"
+       ],
+       "page": 5
+      },
+      {
+       "cat": null,
+       "label": "R17 Diamond Cut Alloys",
+       "cells": [
+        "-",
+        "S"
+       ],
+       "page": 5
+      },
+      {
+       "cat": null,
+       "label": "Auto Dimming IRVM",
+       "cells": [
+        "-",
+        "S"
+       ],
+       "page": 5
+      },
+      {
+       "cat": null,
+       "label": "LED Front Fog Lamps",
+       "cells": [
+        "-",
+        "S"
+       ],
+       "page": 5
+      },
+      {
+       "cat": null,
+       "label": "Front Parking Assist System",
+       "cells": [
+        "-",
+        "S"
+       ],
+       "page": 5
+      },
+      {
+       "cat": null,
+       "label": "Cooled Glove Box with Illumination",
+       "cells": [
+        "-",
+        "S"
+       ],
+       "page": 5
+      },
+      {
+       "cat": null,
+       "label": "Illuminated sunvisor with vanity mirrors (Co-driver seats)",
+       "cells": [
+        "-",
+        "S"
+       ],
+       "page": 5
+      },
+      {
+       "cat": null,
+       "label": "65 W USB-C Fast Charging",
+       "cells": [
+        "-",
+        "S"
+       ],
+       "page": 5
+      }
+     ]
+    }
+   ],
+   "footnotes": [
+    "AX7L has \"all features of AX5\" plus its own list. Where AX7L lists an upgrade of the same item (wheels, sunroof), only the newer item is shown."
+   ],
+   "colours": {
+    "page": 4,
+    "note": null,
+    "groups": [
+     {
+      "name": "XUV 3XO EV",
+      "page": 4,
+      "items": [
+       {
+        "name": "Everest White",
+        "hex": "#f4f4f2",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Nebula Blue",
+        "hex": "#1f2d4f",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Stealth Black",
+        "hex": "#141414",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Deep Forest",
+        "hex": "#3a4a35",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Tango Red",
+        "hex": "#c0172b",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Galaxy Grey",
+        "hex": "#6c7075",
+        "matte": false,
+        "roof": null,
+        "new": false
+       }
+      ],
+      "interior": null
+     }
+    ]
+   },
+   "warranty": {
+    "page": 5,
+    "items": [
+     {
+      "label": "Battery pack and motor",
+      "text": "8 years or 1,60,000 km, whichever is earlier"
+     },
+     {
+      "label": "Vehicle",
+      "text": "3 years or unlimited km"
+     }
+    ]
+   },
+   "flags": [
+    "This is a 6-page leaflet, so it has fewer details than the full brochures."
+   ],
+   "price": {
+    "cities": [
+     "Jaipur"
+    ],
+    "status": "pending",
+    "checked": null,
+    "source": null,
+    "brochure": null,
+    "byTrim": {},
+    "jaipur": null
+   }
+  }
+ ]
+}

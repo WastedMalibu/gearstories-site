@@ -1,0 +1,288 @@
+{
+ "schema": 1,
+ "brand": "mahindra",
+ "name": "Mahindra",
+ "asOf": "2026-12-16",
+ "source": "Mahindra brochures supplied to GearStories India",
+ "models": [
+  {
+   "id": "bolero",
+   "name": "Bolero",
+   "body": "SUV",
+   "file": "data/mahindra/bolero.json",
+   "families": [
+    {
+     "id": "bolero",
+     "name": "Bolero",
+     "kind": "base",
+     "trims": 4
+    }
+   ],
+   "trims": 4,
+   "psMin": null,
+   "psMax": null,
+   "kwMin": 55.9,
+   "kwMax": 55.9,
+   "fuels": [
+    "Diesel"
+   ],
+   "length": "3995",
+   "brochurePrice": null,
+   "fromJaipur": null
+  },
+  {
+   "id": "bolero-neo",
+   "name": "Bolero Neo",
+   "body": "SUV",
+   "file": "data/mahindra/bolero-neo.json",
+   "families": [
+    {
+     "id": "bolero-neo",
+     "name": "Bolero Neo",
+     "kind": "base",
+     "trims": 5
+    },
+    {
+     "id": "bolero-neo-plus",
+     "name": "Bolero Neo+",
+     "kind": "variant",
+     "trims": 2
+    }
+   ],
+   "trims": 7,
+   "psMin": null,
+   "psMax": null,
+   "kwMin": 73.5,
+   "kwMax": 88.26,
+   "fuels": [
+    "Diesel"
+   ],
+   "length": "3995",
+   "brochurePrice": null,
+   "fromJaipur": null
+  },
+  {
+   "id": "xuv-3xo",
+   "name": "XUV 3XO",
+   "body": "SUV",
+   "file": "data/mahindra/xuv-3xo.json",
+   "families": [
+    {
+     "id": "xuv-3xo",
+     "name": "XUV 3XO",
+     "kind": "base",
+     "trims": 12
+    },
+    {
+     "id": "xuv-3xo-zng",
+     "name": "XUV 3XO ZNG (CNG)",
+     "kind": "variant",
+     "trims": 4
+    }
+   ],
+   "trims": 16,
+   "psMin": null,
+   "psMax": null,
+   "kwMin": 82.0,
+   "kwMax": 96.0,
+   "fuels": [
+    "CNG",
+    "Diesel",
+    "Petrol"
+   ],
+   "length": "3990",
+   "brochurePrice": null,
+   "fromJaipur": null
+  },
+  {
+   "id": "xuv-3xo-ev",
+   "name": "XUV 3XO EV",
+   "body": "Electric",
+   "file": "data/mahindra/xuv-3xo-ev.json",
+   "families": [
+    {
+     "id": "xuv-3xo-ev",
+     "name": "XUV 3XO EV",
+     "kind": "base",
+     "trims": 2
+    }
+   ],
+   "trims": 2,
+   "psMin": 150.0,
+   "psMax": 150.0,
+   "kwMin": 110.0,
+   "kwMax": 110.0,
+   "fuels": [
+    "Electric"
+   ],
+   "length": "3990",
+   "brochurePrice": null,
+   "fromJaipur": null
+  },
+  {
+   "id": "xuv-7xo",
+   "name": "XUV 7XO",
+   "body": "SUV",
+   "file": "data/mahindra/xuv-7xo.json",
+   "families": [
+    {
+     "id": "xuv-7xo",
+     "name": "XUV 7XO",
+     "kind": "base",
+     "trims": 6
+    }
+   ],
+   "trims": 6,
+   "psMin": null,
+   "psMax": null,
+   "kwMin": 136.0,
+   "kwMax": 149.2,
+   "fuels": [
+    "Diesel",
+    "Petrol"
+   ],
+   "length": "4695",
+   "brochurePrice": null,
+   "fromJaipur": null
+  },
+  {
+   "id": "be-6",
+   "name": "BE 6",
+   "body": "Electric",
+   "file": "data/mahindra/be-6.json",
+   "families": [
+    {
+     "id": "be-6",
+     "name": "BE 6",
+     "kind": "base",
+     "trims": 7
+    }
+   ],
+   "trims": 7,
+   "psMin": null,
+   "psMax": null,
+   "kwMin": 170.0,
+   "kwMax": 210.0,
+   "fuels": [
+    "Electric"
+   ],
+   "length": "4371",
+   "brochurePrice": null,
+   "fromJaipur": null
+  },
+  {
+   "id": "scorpio",
+   "name": "Scorpio",
+   "body": "SUV",
+   "file": "data/mahindra/scorpio.json",
+   "families": [
+    {
+     "id": "scorpio-n",
+     "name": "Scorpio N",
+     "kind": "base",
+     "trims": 7
+    },
+    {
+     "id": "scorpio-classic",
+     "name": "Scorpio Classic",
+     "kind": "variant",
+     "trims": 2
+    }
+   ],
+   "trims": 9,
+   "psMin": null,
+   "psMax": null,
+   "kwMin": 97.0,
+   "kwMax": 149.14,
+   "fuels": [
+    "Diesel",
+    "Petrol"
+   ],
+   "length": "4662",
+   "brochurePrice": null,
+   "fromJaipur": null
+  },
+  {
+   "id": "thar",
+   "name": "Thar",
+   "body": "SUV",
+   "file": "data/mahindra/thar.json",
+   "families": [
+    {
+     "id": "thar-og",
+     "name": "Thar OG",
+     "kind": "base",
+     "trims": 3
+    },
+    {
+     "id": "thar-roxx",
+     "name": "Thar Roxx",
+     "kind": "variant",
+     "trims": 7
+    }
+   ],
+   "trims": 10,
+   "psMin": null,
+   "psMax": null,
+   "kwMin": 87.2,
+   "kwMax": 130.0,
+   "fuels": [
+    "Diesel",
+    "Petrol"
+   ],
+   "length": "3995",
+   "brochurePrice": null,
+   "fromJaipur": null
+  },
+  {
+   "id": "xev-9e",
+   "name": "XEV 9e",
+   "body": "Electric",
+   "file": "data/mahindra/xev-9e.json",
+   "families": [
+    {
+     "id": "xev-9e",
+     "name": "XEV 9e",
+     "kind": "base",
+     "trims": 4
+    }
+   ],
+   "trims": 4,
+   "psMin": null,
+   "psMax": null,
+   "kwMin": 180.0,
+   "kwMax": 210.0,
+   "fuels": [
+    "Electric"
+   ],
+   "length": "4789",
+   "brochurePrice": null,
+   "fromJaipur": null
+  },
+  {
+   "id": "xev-9s",
+   "name": "XEV 9S",
+   "body": "Electric",
+   "file": "data/mahindra/xev-9s.json",
+   "families": [
+    {
+     "id": "xev-9s",
+     "name": "XEV 9S",
+     "kind": "base",
+     "trims": 4
+    }
+   ],
+   "trims": 4,
+   "psMin": null,
+   "psMax": null,
+   "kwMin": 170.0,
+   "kwMax": 210.0,
+   "fuels": [
+    "Electric"
+   ],
+   "length": "4737",
+   "brochurePrice": null,
+   "fromJaipur": null
+  }
+ ]
+}

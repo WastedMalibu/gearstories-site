@@ -1,0 +1,2278 @@
+{
+ "schema": 1,
+ "brand": "mahindra",
+ "id": "be-6",
+ "name": "BE 6",
+ "body": "Electric",
+ "asOf": "2026-12-16",
+ "families": [
+  {
+   "id": "be-6",
+   "name": "BE 6",
+   "kind": "base",
+   "source": {
+    "file": "be-6.pdf",
+    "label": "BE 6 Sporteq brochure"
+   },
+   "trims": [
+    "ONE",
+    "TWO",
+    "THREE",
+    "FE",
+    "THREE+",
+    "FOUR / LAUNCH EDITION",
+    "FE FOUR"
+   ],
+   "plan": [
+    {
+     "label": "59 kWh",
+     "cells": [
+      "S",
+      "S",
+      "S",
+      "-",
+      "-",
+      "-",
+      "-"
+     ]
+    },
+    {
+     "label": "70 kWh",
+     "cells": [
+      "-",
+      "-",
+      "S",
+      "-",
+      "S",
+      "-",
+      "-"
+     ]
+    },
+    {
+     "label": "79 kWh",
+     "cells": [
+      "-",
+      "-",
+      "-",
+      "S",
+      "S",
+      "S",
+      "S"
+     ]
+    }
+   ],
+   "specCols": [
+    "59 kWh",
+    "70 kWh",
+    "79 kWh"
+   ],
+   "specPage": 7,
+   "specs": [
+    {
+     "group": "Battery & motor",
+     "rows": [
+      {
+       "label": "Battery",
+       "unit": "kWh",
+       "values": [
+        "59",
+        "70",
+        "79"
+       ],
+       "note": null,
+       "page": 7
+      },
+      {
+       "label": "Max power",
+       "unit": "",
+       "values": [
+        "170 kW",
+        "180 kW",
+        "210 kW"
+       ],
+       "note": null,
+       "page": 7
+      },
+      {
+       "label": "Max torque",
+       "unit": "",
+       "values": [
+        "360 Nm",
+        "360 Nm",
+        "360 Nm"
+       ],
+       "note": null,
+       "page": 7
+      },
+      {
+       "label": "Fuel type",
+       "unit": "",
+       "values": [
+        "Electric",
+        "Electric",
+        "Electric"
+       ],
+       "note": null,
+       "page": 7
+      },
+      {
+       "label": "Drive",
+       "unit": "",
+       "values": [
+        "RWD",
+        "RWD",
+        "RWD"
+       ],
+       "note": null,
+       "page": 7
+      },
+      {
+       "label": "Single pedal drive",
+       "unit": "",
+       "values": [
+        "Yes",
+        "Yes",
+        "Yes"
+       ],
+       "note": null,
+       "page": 7
+      },
+      {
+       "label": "Drive modes",
+       "unit": "",
+       "values": [
+        "Default, Range, Everyday, Race, Custom and Snow",
+        "Default, Range, Everyday, Race, Custom and Snow",
+        "Default, Range, Everyday, Race, Custom and Snow"
+       ],
+       "note": null,
+       "page": 7
+      }
+     ]
+    },
+    {
+     "group": "Range",
+     "rows": [
+      {
+       "label": "Range (MIDC P1+P2)",
+       "unit": "km",
+       "values": [
+        "573",
+        "652",
+        "708"
+       ],
+       "note": null,
+       "page": 7
+      }
+     ]
+    },
+    {
+     "group": "Dimensions",
+     "rows": [
+      {
+       "label": "Overall length",
+       "unit": "mm",
+       "values": [
+        "4371",
+        "4371",
+        "4371"
+       ],
+       "note": null,
+       "page": 7
+      },
+      {
+       "label": "Overall width",
+       "unit": "mm",
+       "values": [
+        "1907",
+        "1907",
+        "1907"
+       ],
+       "note": null,
+       "page": 7
+      },
+      {
+       "label": "Overall height",
+       "unit": "mm",
+       "values": [
+        "1627",
+        "1627",
+        "1627"
+       ],
+       "note": null,
+       "page": 7
+      },
+      {
+       "label": "Wheelbase",
+       "unit": "mm",
+       "values": [
+        "2775",
+        "2775",
+        "2775"
+       ],
+       "note": null,
+       "page": 7
+      },
+      {
+       "label": "Ground clearance",
+       "unit": "mm",
+       "values": [
+        "207 (222 at battery)",
+        "207 (222 at battery)",
+        "207 (222 at battery)"
+       ],
+       "note": "Unladen",
+       "page": 7
+      },
+      {
+       "label": "Turning circle diameter",
+       "unit": "m",
+       "values": [
+        "10",
+        "10",
+        "10"
+       ],
+       "note": null,
+       "page": 7
+      },
+      {
+       "label": "Boot space",
+       "unit": "litres",
+       "values": [
+        "455",
+        "455",
+        "455"
+       ],
+       "note": "VDA ISO V211",
+       "page": 7
+      },
+      {
+       "label": "Frunk",
+       "unit": "litres",
+       "values": [
+        "45",
+        "45",
+        "45"
+       ],
+       "note": null,
+       "page": 7
+      }
+     ]
+    },
+    {
+     "group": "Suspension & brakes",
+     "rows": [
+      {
+       "label": "Steering",
+       "unit": "",
+       "values": [
+        "Electric power steering with variable gear ratio",
+        "Electric power steering with variable gear ratio",
+        "Electric power steering with variable gear ratio"
+       ],
+       "note": null,
+       "page": 7
+      },
+      {
+       "label": "Front suspension",
+       "unit": "",
+       "values": [
+        "McPherson strut i-link independent suspension & stabilizer bar",
+        "McPherson strut i-link independent suspension & stabilizer bar",
+        "McPherson strut i-link independent suspension & stabilizer bar"
+       ],
+       "note": null,
+       "page": 7
+      },
+      {
+       "label": "Rear suspension",
+       "unit": "",
+       "values": [
+        "Multi-link (5-link) independent suspension & stabilizer bar",
+        "Multi-link (5-link) independent suspension & stabilizer bar",
+        "Multi-link (5-link) independent suspension & stabilizer bar"
+       ],
+       "note": null,
+       "page": 7
+      }
+     ]
+    },
+    {
+     "group": "Charging",
+     "rows": [
+      {
+       "label": "AC charger",
+       "unit": "",
+       "values": [
+        "Portable Charger: 13A (up to 3.2 kW), compatible with 3-Pin 16A socket | Wall Charger: 11.2 kW / 7.2 kW Charger",
+        "Portable Charger: 13A (up to 3.2 kW), compatible with 3-Pin 16A socket | Wall Charger: 11.2 kW / 7.2 kW Charger",
+        "Portable Charger: 13A (up to 3.2 kW), compatible with 3-Pin 16A socket | Wall Charger: 11.2 kW / 7.2 kW Charger"
+       ],
+       "note": null,
+       "page": 7
+      },
+      {
+       "label": "AC charging (0-100%)",
+       "unit": "",
+       "values": [
+        "6 / 8.7 h",
+        "7 / 10.2 h",
+        "8 / 11.7 h"
+       ],
+       "note": "With 11.2 kW / 7.2 kW charger",
+       "page": 7
+      },
+      {
+       "label": "DC charging (20-80%)",
+       "unit": "",
+       "values": [
+        "20 min (with 140 kW / 400A charger input)",
+        "20 min (with 160 kW / 400A charger input)",
+        "20 min (with 180 kW / 400A charger input)"
+       ],
+       "note": null,
+       "page": 7
+      }
+     ]
+    }
+   ],
+   "features": [
+    {
+     "section": "Pack at a glance",
+     "page": 7,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Screens",
+       "cells": [
+        "Dual Super HD Screens (31.24 cm x 2)",
+        "Coast-to-Coast Triple HD Screens (31.24 cm x 3)",
+        "Coast-to-Coast Triple HD Screens (31.24 cm x 3)",
+        "Dual Super HD Screens (31.24 cm x 2)",
+        "Coast-to-Coast Triple HD Screens (31.24 cm x 3)",
+        "Coast-to-Coast Triple HD Screens (31.24 cm x 3)",
+        "Dual Super HD Screens (31.24 cm x 2)"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Instrument Panel (IP)",
+       "cells": [
+        "Halo",
+        "Straight",
+        "Straight",
+        "Halo",
+        "Straight",
+        "Straight",
+        "Halo"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Battery (kWh)",
+       "cells": [
+        "59",
+        "59",
+        "59, 70",
+        "79",
+        "70, 79",
+        "79",
+        "79"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Adjustable regen levels",
+       "cells": [
+        "L0, L1, L2, L3",
+        "L0, L1, L2, L3",
+        "L0, L1, L2, L3",
+        "L0, L1, L2, L3",
+        "L0, L1, L2, L3 & Auto",
+        "L0, L1, L2, L3 & Auto",
+        "L0, L1, L2, L3 & Auto"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Suspension damper type",
+       "cells": [
+        "Passive suspension with FDD & MTV-CL tech",
+        "Passive suspension with FDD & MTV-CL tech",
+        "Passive suspension with FDD & MTV-CL tech",
+        "Intelligent adaptive suspension & MTV-CL tech",
+        "Passive suspension with FDD & MTV-CL tech",
+        "Intelligent adaptive suspension & MTV-CL tech",
+        "Intelligent adaptive suspension & MTV-CL tech"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Wheels",
+       "cells": [
+        "R18 Steel with Aero Covers",
+        "R19 Versa Steel with Aero Covers",
+        "R19 Alloys",
+        "R20 Alloys",
+        "R19 Alloys",
+        "R19 Alloys",
+        "R20 Alloys"
+       ],
+       "page": 7
+      }
+     ]
+    },
+    {
+     "section": "Interior theme",
+     "page": 8,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Interior theme",
+       "cells": [
+        "Sage Green & Grey",
+        "Racing Tan & Black",
+        "Racing Tan & Black",
+        "Black & Firestorm Orange",
+        "Racing Tan & Black",
+        "Racing Tan & Black (Launch Edition: Racing Tan)",
+        "Black & Firestorm Orange"
+       ],
+       "page": 8
+      }
+     ]
+    },
+    {
+     "section": "Performance",
+     "page": 7,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Multiple Driving Modes incl. Custom Drive Mode",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "TEQ_Drive: Drift Mode",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "TEQ_Drive: Revive and Revive SOS",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "20 to 80% super fast charging in just 20 min",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Multi Level Regen",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Single Pedal Drive",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Electric Power Steering with Variable Gear Ratio",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "iLink Front Suspension & 5-Link Rear Suspension",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "FDD & MTV-CL suspension tech",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "-",
+        "S",
+        "-",
+        "-"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Low Rolling Resistance Tyres",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Cruise Control",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "SonicSuite with Virtual Engine Sounds",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Intelligent Adaptive Suspension",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "SonicSuite with unique Virtual Engine Sounds",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Auto Regen",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      }
+     ]
+    },
+    {
+     "section": "Technology",
+     "page": 7,
+     "rows": [
+      {
+       "cat": null,
+       "label": "TEQ_Play: Milestones",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "TEQ_Drive: Tribe Drive",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "6-Speaker Audio System",
+       "cells": [
+        "S",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "5G Connectivity with connected car suite",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Wireless Android AutoTM & Apple CarPlayTM",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Fun&Work (60+ apps)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Built-in Amazon Alexa",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Qualcomm 8155 Snapdragon Chipset",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "-",
+        "-"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "BYOD in-car experience",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "OTA Software updates - With scheduling",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Me4U App - Connected car suite",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Compass in cluster",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "16-Speaker Harman Kardon Audio with Dolby Atmos",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "TEQ_Secure: NFC Compatibility (Digital Key and Card)",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "TEQ_xting: Personalised Tailgate Messaging and Animations",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "TEQ_Play: GrooveMe Party",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "TEQ_Talk with Google Gemini",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "TEQ_Play: Private Audio",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "TEQ_Play: In-car Gaming Suite",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "TEQ_Play: Dolby Vision",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "TEQ_Play: Karaoke",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "StraightAhead Display (VisionX AR HUD)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "HandsFree Park (Auto Park Assist) - via Me4U App, Key fob & from inside car",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Qualcomm 8295 Snapdragon Chipset",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "VR-LED smart air filtration system with AQI display",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Driver Occupant Monitoring System (DOMS)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 7
+      }
+     ]
+    },
+    {
+     "section": "Design",
+     "page": 7,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Steering Wheel with Physical Switches",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Illuminated Exterior Brand Logo",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Illuminated Steering wheel Logo",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Bi-LED Headlamps with DRLs",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "LED Tail Lamps",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Premium Finish Exterior Cladding",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Leatherette wrapped IP & Door trims",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Leatherette steering wheel & e-shifter",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Infinity Roof - Fixed Glass Panoramic Sunroof",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "-",
+        "-"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "LED DRLs with animation (1 segment - horizontal)",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Start-up/goodbye animation",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Sequential turn indicators (Front & Rear)",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Night Trail - Carpet Lamps",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "LightMeUp (Ambient Lighting on straight IP & door trims)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "LED DRLs (Signature C-shaped with animation)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "LED Tail Lamp (signature C-shaped)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Centre tail lamp with Pixel animation",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Infinity Roof - Fixed Glass Panoramic Sunroof with LED pattern",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 7
+      }
+     ]
+    },
+    {
+     "section": "Safety",
+     "page": 7,
+     "rows": [
+      {
+       "cat": null,
+       "label": "6 Airbags",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Rear view camera with parking sensors",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "iTPMS with indicator",
+       "cells": [
+        "S",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Tyre inflator",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "All Wheel Disc Brakes",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "ESP",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Brake-by-wire Tech",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Intelligent Electronic Brake Booster",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Driver Drowsiness Detection (ESP based)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Electronic Parking Brake",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "TEQ_Secure: 3rd Screen Parental Lock",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "540-degree camera",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Drive Video Recording (Manual)",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "TPMS (individual tyre monitoring)",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Front Parking Sensors",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "L2 ADAS (1 Radar & 1 Vision Camera)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "-",
+        "-"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Front Fog Lamps",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Cornering Lamps",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Auto Booster Lamps",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "L2+ ADAS (5 Radar & 1 Vision Camera)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "TEQ_Secure: Secure360 Pro – Live view with audio relay and Intrusion Alert",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Continuous DVR",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Knee airbag",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 7
+      }
+     ]
+    },
+    {
+     "section": "Comfort & Convenience",
+     "page": 7,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Height Adjustable Driver Seat",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Push Button Start (Physical)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "-"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Tilt & Telescopic Steering",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Full Auto Temp Control with rear AC vents (FATC)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Auto Headlamps & Rain sensing Wipers",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "PawPal, Keep & CampMe Modes",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Charge Scheduler",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Cabin pre-cooling",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Valet Mode",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "ORVM Electrically Adjustable with turn indicators",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "3 Type C USBs (1st Row - 15W & 65W; 2nd Row - 65W)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Rear Demister",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Cooled Console Storage",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "60:40 Split in 2nd Row Seats with 2-Step Recline",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "2nd row armrest",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "TEQ_Me (User profile with Auto detection)",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Dual Zone Automatic Temperature Control (DATC)",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Power Fold ORVM",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Auto Dimming IRVM",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Auto Defogger For Windshield",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Front Wireless Phone Charger",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "BYOD – Mounting Provision on Seats",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Additional Type C USB 65W in 2nd Row",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "6-Way Powered Driver Memory Seat",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "1st Row Ventilated Seats",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "ORVM – Reverse Auto Dip",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Passive Keyless Entry (PKE)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Electrically Deployed Flush Door Handles",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Power operated Tailgate with gesture control",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Additional Front Wireless Phone Charger",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Parcel Shelf",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Approach Unlock & Walk-away Lock",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "One touch driver window (up/down)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Acoustic Laminated door glass",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Capsense Push Button Start",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Capsense Virtual Engine Sound Switch (VESS)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 7
+      }
+     ]
+    }
+   ],
+   "footnotes": [
+    "The brochure lists each pack as additions over another pack: TWO over ONE, THREE and FE over TWO, THREE+ over THREE, and FOUR, Launch Edition and FE FOUR over THREE+. Where a pack lists an upgrade of the same item, only the newer item is shown.",
+    "FE packs are the Formula E editions.",
+    "^ Available as an accessory"
+   ],
+   "colours": {
+    "page": 8,
+    "note": "interior themes by pack are in the features table",
+    "groups": [
+     {
+      "name": "BE 6 Sporteq",
+      "page": 8,
+      "items": [
+       {
+        "name": "Ruby Velvet",
+        "hex": "#5a1a24",
+        "matte": false,
+        "roof": null,
+        "new": true
+       },
+       {
+        "name": "Firestorm Orange",
+        "hex": "#d4541c",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Stealth Black",
+        "hex": "#141414",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Tango Red",
+        "hex": "#c0172b",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Deep Forest",
+        "hex": "#3a4a35",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Desert Myst",
+        "hex": "#b7aa98",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Everest White",
+        "hex": "#f4f4f2",
+        "matte": false,
+        "roof": null,
+        "new": false
+       }
+      ],
+      "interior": null
+     },
+     {
+      "name": "Formula E Freedom Edition (Satin finish)",
+      "page": 8,
+      "items": [
+       {
+        "name": "Rosso Impulso",
+        "hex": "#b3121f",
+        "matte": true,
+        "roof": null,
+        "new": true
+       },
+       {
+        "name": "Everest White",
+        "hex": "#f4f4f2",
+        "matte": true,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Firestorm Orange",
+        "hex": "#d4541c",
+        "matte": true,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Stealth Black",
+        "hex": "#141414",
+        "matte": true,
+        "roof": null,
+        "new": false
+       }
+      ],
+      "interior": null
+     },
+     {
+      "name": "Launch Edition",
+      "page": 8,
+      "items": [
+       {
+        "name": "Graphite Storm",
+        "hex": "#4b5056",
+        "matte": false,
+        "roof": null,
+        "new": true
+       }
+      ],
+      "interior": null
+     }
+    ]
+   },
+   "warranty": {
+    "page": 6,
+    "items": [
+     {
+      "label": "Battery",
+      "text": "Lifetime battery warranty for the first registered owner, private registration only. On ownership change: 10 years or 2,00,000 km, whichever is earlier."
+     },
+     {
+      "label": "Vehicle",
+      "text": "Not stated in brochure"
+     }
+    ]
+   },
+   "flags": [
+    "Satin is shown with the matte swatch style."
+   ],
+   "price": {
+    "cities": [
+     "Jaipur"
+    ],
+    "status": "pending",
+    "checked": null,
+    "source": null,
+    "brochure": null,
+    "byTrim": {},
+    "jaipur": null
+   }
+  }
+ ]
+}

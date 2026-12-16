@@ -1,0 +1,4021 @@
+{
+ "schema": 1,
+ "brand": "mahindra",
+ "id": "thar",
+ "name": "Thar",
+ "body": "SUV",
+ "asOf": "2026-12-16",
+ "families": [
+  {
+   "id": "thar-og",
+   "name": "Thar OG",
+   "kind": "base",
+   "source": {
+    "file": "thar-og.pdf",
+    "label": "Thar brochure"
+   },
+   "trims": [
+    "AXT",
+    "LXT",
+    "ZXT"
+   ],
+   "plan": [
+    {
+     "label": "1.5 l D117 CRDe diesel, RWD",
+     "cells": [
+      "MT",
+      "MT",
+      "MT"
+     ]
+    },
+    {
+     "label": "2.2 l mHawk diesel, RWD",
+     "cells": [
+      "-",
+      "AT",
+      "AT"
+     ]
+    },
+    {
+     "label": "2.2 l mHawk diesel, 4WD",
+     "cells": [
+      "-",
+      "MT/AT",
+      "MT/AT"
+     ]
+    },
+    {
+     "label": "2.0 l mStallion petrol, RWD",
+     "cells": [
+      "-",
+      "AT",
+      "AT"
+     ]
+    },
+    {
+     "label": "2.0 l mStallion petrol, 4WD",
+     "cells": [
+      "-",
+      "MT/AT",
+      "MT/AT"
+     ]
+    }
+   ],
+   "specCols": [
+    "1.5 l D117 CRDe diesel, RWD",
+    "2.2 l mHawk diesel, RWD",
+    "2.2 l mHawk diesel, 4WD",
+    "2.0 l mStallion petrol, RWD",
+    "2.0 l mStallion petrol, 4WD"
+   ],
+   "specPage": 18,
+   "specs": [
+    {
+     "group": "Engine",
+     "rows": [
+      {
+       "label": "Engine",
+       "unit": "",
+       "values": [
+        "D117 CRDe Diesel Common Rail Direct Injection Technology",
+        "mHawk",
+        "mHawk",
+        "Turbo Petrol Direct Injection (TGDI), mStallion",
+        "Turbo Petrol Direct Injection (TGDI), mStallion"
+       ],
+       "note": null,
+       "page": 18
+      },
+      {
+       "label": "Displacement",
+       "unit": "cm³",
+       "values": [
+        "1497",
+        "2184",
+        "2184",
+        "1997",
+        "1997"
+       ],
+       "note": null,
+       "page": 18
+      },
+      {
+       "label": "Fuel type",
+       "unit": "",
+       "values": [
+        "Diesel",
+        "Diesel",
+        "Diesel",
+        "Petrol",
+        "Petrol"
+       ],
+       "note": null,
+       "page": 18
+      },
+      {
+       "label": "Max power",
+       "unit": "",
+       "values": [
+        "87.2 kW @ 3500 r/min",
+        "111.9 kW @ 3750 r/min",
+        "111.9 kW @ 3750 r/min",
+        "119kW @ 5000 r/min",
+        "119kW @ 5000 r/min"
+       ],
+       "note": null,
+       "page": 18
+      },
+      {
+       "label": "Max torque",
+       "unit": "",
+       "values": [
+        "300 Nm @ 1750-2500 r/min",
+        "330 Nm @ 1500-3000 r/min",
+        "330 Nm @ 1500-3000 r/min",
+        "330 Nm @ 1500-3000 r/min",
+        "330 Nm @ 1500-3000 r/min"
+       ],
+       "note": null,
+       "page": 18
+      }
+     ]
+    },
+    {
+     "group": "Transmission & steering",
+     "rows": [
+      {
+       "label": "Transmission",
+       "unit": "",
+       "values": [
+        "6-Speed Manual",
+        "6-Speed Torque Converter Automatic",
+        "6-Speed Manual / 6-Speed Torque Converter Automatic",
+        "6-Speed Torque Converter Automatic",
+        "6-Speed Manual / 6-Speed Torque Converter Automatic"
+       ],
+       "note": null,
+       "page": 18
+      },
+      {
+       "label": "Drive",
+       "unit": "",
+       "values": [
+        "Rear Wheel Drive (RWD)",
+        "Rear Wheel Drive (RWD)",
+        "Manual Shift Part-Time 4WD with High & Low Reduction Gear",
+        "Rear Wheel Drive (RWD)",
+        "Manual Shift Part-Time 4WD with High & Low Reduction Gear"
+       ],
+       "note": null,
+       "page": 18
+      },
+      {
+       "label": "Front axle",
+       "unit": "",
+       "values": [
+        "NA",
+        "NA",
+        "Semi-Floating with 4.3:1 Final Drive",
+        "NA",
+        "Semi-Floating with 4.3:1 Final Drive"
+       ],
+       "note": null,
+       "page": 18
+      },
+      {
+       "label": "Rear axle",
+       "unit": "",
+       "values": [
+        "Banjo beam with 4.88:1 Final Drive",
+        "Banjo beam with 4.3:1 Final Drive",
+        "Banjo beam with 4.3:1 Final Drive",
+        "Banjo beam with 4.3:1 Final Drive",
+        "Banjo beam with 4.3:1 Final Drive"
+       ],
+       "note": null,
+       "page": 18
+      },
+      {
+       "label": "Electronic Locking Differential",
+       "unit": "",
+       "values": [
+        "NA",
+        "NA",
+        "✓",
+        "NA",
+        "✓"
+       ],
+       "note": null,
+       "page": 18
+      },
+      {
+       "label": "Steering",
+       "unit": "",
+       "values": [
+        "Electric Power Steering",
+        "Electric Power Steering",
+        "Electric Power Steering",
+        "Electric Power Steering",
+        "Electric Power Steering"
+       ],
+       "note": null,
+       "page": 18
+      }
+     ]
+    },
+    {
+     "group": "Dimensions",
+     "rows": [
+      {
+       "label": "Overall length",
+       "unit": "mm",
+       "values": [
+        "3995",
+        "3995",
+        "3995",
+        "3995",
+        "3995"
+       ],
+       "note": null,
+       "page": 18
+      },
+      {
+       "label": "Overall width",
+       "unit": "mm",
+       "values": [
+        "1870",
+        "1870",
+        "1870",
+        "1870",
+        "1870"
+       ],
+       "note": null,
+       "page": 18
+      },
+      {
+       "label": "Overall height",
+       "unit": "mm",
+       "values": [
+        "1855",
+        "1855",
+        "1855",
+        "1855",
+        "1855"
+       ],
+       "note": null,
+       "page": 18
+      },
+      {
+       "label": "Wheelbase",
+       "unit": "mm",
+       "values": [
+        "2450",
+        "2450",
+        "2450",
+        "2450",
+        "2450"
+       ],
+       "note": null,
+       "page": 18
+      },
+      {
+       "label": "Front track",
+       "unit": "mm",
+       "values": [
+        "1580",
+        "1580",
+        "1580",
+        "1580",
+        "1580"
+       ],
+       "note": null,
+       "page": 18
+      },
+      {
+       "label": "Rear track",
+       "unit": "mm",
+       "values": [
+        "1580",
+        "1580",
+        "1580",
+        "1580",
+        "1580"
+       ],
+       "note": null,
+       "page": 18
+      },
+      {
+       "label": "Ground clearance",
+       "unit": "mm",
+       "values": [
+        "232",
+        "232",
+        "232",
+        "232",
+        "232"
+       ],
+       "note": null,
+       "page": 18
+      },
+      {
+       "label": "Approach angle",
+       "unit": "",
+       "values": [
+        "40 degree",
+        "40 degree",
+        "40 degree",
+        "40 degree",
+        "40 degree"
+       ],
+       "note": null,
+       "page": 18
+      },
+      {
+       "label": "Departure angle",
+       "unit": "",
+       "values": [
+        "36 degree",
+        "36 degree",
+        "36 degree",
+        "36 degree",
+        "36 degree"
+       ],
+       "note": null,
+       "page": 18
+      },
+      {
+       "label": "Rampover angle",
+       "unit": "",
+       "values": [
+        "26.4 degree",
+        "26.4 degree",
+        "26.4 degree",
+        "26.4 degree",
+        "26.4 degree"
+       ],
+       "note": null,
+       "page": 18
+      },
+      {
+       "label": "Water wading depth",
+       "unit": "mm",
+       "values": [
+        "650",
+        "650",
+        "650",
+        "650",
+        "650"
+       ],
+       "note": null,
+       "page": 18
+      },
+      {
+       "label": "Seating",
+       "unit": "",
+       "values": [
+        "4-Seater (Front: 2 Forward-Facing, Rear: 2 Front-Facing)",
+        "4-Seater (Front: 2 Forward-Facing, Rear: 2 Front-Facing)",
+        "4-Seater (Front: 2 Forward-Facing, Rear: 2 Front-Facing)",
+        "4-Seater (Front: 2 Forward-Facing, Rear: 2 Front-Facing)",
+        "4-Seater (Front: 2 Forward-Facing, Rear: 2 Front-Facing)"
+       ],
+       "note": null,
+       "page": 18
+      },
+      {
+       "label": "Fuel tank capacity",
+       "unit": "litres",
+       "values": [
+        "55",
+        "55",
+        "55",
+        "50",
+        "50"
+       ],
+       "note": null,
+       "page": 18
+      }
+     ]
+    },
+    {
+     "group": "Suspension & brakes",
+     "rows": [
+      {
+       "label": "Front suspension",
+       "unit": "",
+       "values": [
+        "Independent Double Wishbone Front Suspension with Coil Over Damper & Stabiliser Bar",
+        "Independent Double Wishbone Front Suspension with Coil Over Damper & Stabiliser Bar",
+        "Independent Double Wishbone Front Suspension with Coil Over Damper & Stabiliser Bar",
+        "Independent Double Wishbone Front Suspension with Coil Over Damper & Stabiliser Bar",
+        "Independent Double Wishbone Front Suspension with Coil Over Damper & Stabiliser Bar"
+       ],
+       "note": null,
+       "page": 18
+      },
+      {
+       "label": "Rear suspension",
+       "unit": "",
+       "values": [
+        "Pentalink suspension with Watt’s link",
+        "Pentalink suspension with Watt’s link",
+        "Pentalink suspension with Watt’s link",
+        "Pentalink suspension with Watt’s link",
+        "Pentalink suspension with Watt’s link"
+       ],
+       "note": null,
+       "page": 18
+      },
+      {
+       "label": "Brake specification",
+       "unit": "",
+       "values": [
+        "Vacuum Assisted Dual Hydraulic Circuit with Tandem Master Cylinder",
+        "Vacuum Assisted Dual Hydraulic Circuit with Tandem Master Cylinder",
+        "Vacuum Assisted Dual Hydraulic Circuit with Tandem Master Cylinder",
+        "Vacuum Assisted Dual Hydraulic Circuit with Tandem Master Cylinder",
+        "Vacuum Assisted Dual Hydraulic Circuit with Tandem Master Cylinder"
+       ],
+       "note": null,
+       "page": 18
+      },
+      {
+       "label": "Front brakes",
+       "unit": "",
+       "values": [
+        "317 mm Disc",
+        "317 mm Disc",
+        "317 mm Disc",
+        "317 mm Disc",
+        "317 mm Disc"
+       ],
+       "note": null,
+       "page": 18
+      }
+     ]
+    }
+   ],
+   "features": [
+    {
+     "section": "Suspension, brakes & wheels",
+     "page": 18,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Damping Technology",
+       "cells": [
+        "DAVINCI damping technology",
+        "DAVINCI damping technology",
+        "DAVINCI damping technology with FDD"
+       ],
+       "page": 18
+      },
+      {
+       "cat": null,
+       "label": "Rear Brakes",
+       "cells": [
+        "282 mm Drum",
+        "282 mm Drum",
+        "330 mm Disc"
+       ],
+       "page": 18
+      },
+      {
+       "cat": null,
+       "label": "Wheels & Tyres",
+       "cells": [
+        "255/65 R18 HT",
+        "2WD: 255/65 R18 HT, 4WD: 255/65 R18 All Terrain",
+        "255/60 R19 All Terrain"
+       ],
+       "page": 18
+      },
+      {
+       "cat": null,
+       "label": "Spare Wheel",
+       "cells": [
+        "255/65 R18 Steel",
+        "255/65 R18 Steel with Spare wheel cover",
+        "255/60 R19 Alloy"
+       ],
+       "page": 18
+      }
+     ]
+    },
+    {
+     "section": "Design",
+     "page": 19,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Roof Top",
+       "cells": [
+        "Hard Top",
+        "Hard Top",
+        "Hard Top"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Dual Tone Bumpers",
+       "cells": [
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Wheels",
+       "cells": [
+        "R18 Steel Wheels",
+        "R18 Alloy Wheels (Stardust grey satin with Diamond cut)",
+        "R19 Alloy Wheels (Stardust grey satin with Diamond cut)"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Halogen MFR Headlamps",
+       "cells": [
+        "S",
+        "S",
+        "-"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "LED Headlamps + DRL",
+       "cells": [
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "LED Tail Lamps",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "LED Front Foglamp",
+       "cells": [
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Cornering Lamp",
+       "cells": [
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Bonnet Latches",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Wheel Arch Cladding",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Side Foot Step",
+       "cells": [
+        "Tubular Steel",
+        "Moulded",
+        "Moulded"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Fender-mounted Radio Antenna",
+       "cells": [
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Tailgate-mounted Spare Wheel",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      }
+     ]
+    },
+    {
+     "section": "Comfort & Convenience",
+     "page": 19,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Seat Upholstery",
+       "cells": [
+        "Vinyl seats",
+        "Embossed Fabric seats",
+        "Embossed leatherette with design perforations"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Leatherette wrapped Steering wheel",
+       "cells": [
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Tilt Adjustable Steering Wheel",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Cruise Control",
+       "cells": [
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Steering Mounted Audio & Phone Controls",
+       "cells": [
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Tip & Slide Mechanism in Co-Driver Seat",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Reclining Mechanism, Adjustable Headrests, 50:50 Split in Rear Seat",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Height Adjustable Driver Seat",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Centre Roof Lamp",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "12V Accessory Socket",
+       "cells": [
+        "S (on IP)",
+        "S (on Rear Quarter trim)",
+        "S (on Rear Quarter trim)"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Front USB Port-2 No (C type 15W+A type Data port)",
+       "cells": [
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Rear USB Port C type 15 W",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Rear AC vents",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Rear Wiper + Washer",
+       "cells": [
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Lockable Glovebox",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Central Locking",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Remote Keyless Entry",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Rear Demister",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Dashboard Grab Handle for Front Passenger",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Bottle Holder in Front Doors",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Tool Kit Organiser",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Push button Start",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Manual Day-Night IRVM",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "A Pillar Entry Assist Handle",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Internally Opening Fuel Lid",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Dead Pedal",
+       "cells": [
+        "-",
+        "Only for AT",
+        "Only for AT"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "2nd Row Armrest with cupholder (LH and RH)",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      }
+     ]
+    },
+    {
+     "section": "Technology",
+     "page": 19,
+     "rows": [
+      {
+       "cat": null,
+       "label": "HVAC",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "HD Touchscreen Infotainment (26.03 cm)",
+       "cells": [
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Android Auto™",
+       "cells": [
+        "-",
+        "S (Wired + Wireless)",
+        "S (Wired + Wireless)"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Apple CarPlay™",
+       "cells": [
+        "-",
+        "S (Wired)",
+        "S (Wired)"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "4 Speakers + 2 Tweeters",
+       "cells": [
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "MID Display in Instrument Cluster",
+       "cells": [
+        "Monochrome",
+        "Coloured",
+        "Coloured"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Adventure Statistics Gen II",
+       "cells": [
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Wireless Charger",
+       "cells": [
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Tyretronics (Tyre Pressure Monitoring System)",
+       "cells": [
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Tyre Direction Monitoring System",
+       "cells": [
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Follow-Me-Home & Lead-Me-To-Thar Lamps",
+       "cells": [
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "One-Touch Lane Change Indicator",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Front Parking Sensors",
+       "cells": [
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Rear Parking Sensors",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "ORVM Adjustment",
+       "cells": [
+        "Manual",
+        "Electric",
+        "Electric"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Power Windows in Front Doors",
+       "cells": [
+        "S",
+        "S (One Touch up/Down for Driver)",
+        "S (One Touch up/Down for Driver)"
+       ],
+       "page": 19
+      }
+     ]
+    },
+    {
+     "section": "Off-Road Essentials",
+     "page": 19,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Terrain Modes",
+       "cells": [
+        "-",
+        "Only in 4WD",
+        "Only in 4WD"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Terrain Assist",
+       "cells": [
+        "-",
+        "Only in RWD of 2.2L mHawk & 2L mStallion",
+        "Only in RWD of 2.2L mHawk & 2L mStallion"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Electronic Locking Differential",
+       "cells": [
+        "-",
+        "Only in 4WD",
+        "Only in 4WD"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Brake Locking Differential",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Front Axle Driveline Disconnect",
+       "cells": [
+        "-",
+        "Only in 4WD",
+        "Only in 4WD"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Washable Floor with Drain Plugs",
+       "cells": [
+        "-",
+        "Only in 4WD",
+        "Only in 4WD"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Welded Tow Hooks in Front & Rear",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Tow Hitch Protection",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Drive modes (Zip and Zoom)",
+       "cells": [
+        "-",
+        "Only in RWD of 2.2L mHawk & 2L mStallion",
+        "Only in RWD of 2.2L mHawk & 2L mStallion"
+       ],
+       "page": 19
+      }
+     ]
+    },
+    {
+     "section": "Safety",
+     "page": 19,
+     "rows": [
+      {
+       "cat": null,
+       "label": "ESP with Roll-over Mitigation",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Hill Hold & Hill Descent Control",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "ABS with EBD & Brake Assist",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Rear View Camera",
+       "cells": [
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Dual Airbags",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "HPTS side Airbag 4 nos.",
+       "cells": [
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Seat Belt Reminder",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "ISOFIX Child Seat Mounts on Rear Seats",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Roll Cage",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "3-Point Seat Belts for Rear Passengers",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "PODS (Passenger occupant detection)",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Speed Sensing Front Door Locks",
+       "cells": [
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Panic Braking Signal",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Vehicle Over-speed Warning",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      }
+     ]
+    }
+   ],
+   "footnotes": [],
+   "colours": {
+    "page": 17,
+    "note": null,
+    "groups": [
+     {
+      "name": "Thar",
+      "page": 17,
+      "items": [
+       {
+        "name": "Everest White",
+        "hex": "#f4f4f2",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Artemis Silver",
+        "hex": "#b5b8bb",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Battleship Grey",
+        "hex": "#5d6266",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Jeans Blue",
+        "hex": "#3b5a7a",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Tango Red",
+        "hex": "#c0172b",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Deep Forest",
+        "hex": "#3a4a35",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Galaxy Grey",
+        "hex": "#6c7075",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Stealth Black",
+        "hex": "#141414",
+        "matte": false,
+        "roof": null,
+        "new": false
+       }
+      ],
+      "interior": null
+     }
+    ]
+   },
+   "warranty": {
+    "page": 18,
+    "items": [
+     {
+      "label": "Standard",
+      "text": "Not stated in brochure"
+     }
+    ]
+   },
+   "flags": [
+    "Rear brakes, damping, wheels and spare differ by trim; they are in the features table."
+   ],
+   "price": {
+    "cities": [
+     "Jaipur"
+    ],
+    "status": "pending",
+    "checked": null,
+    "source": null,
+    "brochure": null,
+    "byTrim": {},
+    "jaipur": null
+   }
+  },
+  {
+   "id": "thar-roxx",
+   "name": "Thar Roxx",
+   "kind": "variant",
+   "source": {
+    "file": "thar-roxx.pdf",
+    "label": "Thar Roxx brochure"
+   },
+   "trims": [
+    "MX1",
+    "MX3",
+    "AX3L",
+    "MX5",
+    "AX5L",
+    "STAR EDN",
+    "AX7L"
+   ],
+   "plan": [
+    {
+     "label": "2.0 l mStallion petrol, RWD",
+     "cells": [
+      "MT",
+      "AT",
+      "-",
+      "MT/AT",
+      "-",
+      "AT",
+      "AT"
+     ]
+    },
+    {
+     "label": "2.2 l mHawk diesel, RWD",
+     "cells": [
+      "MT",
+      "MT/AT",
+      "MT",
+      "MT/AT",
+      "AT",
+      "MT/AT",
+      "MT/AT"
+     ]
+    },
+    {
+     "label": "2.2 l mHawk diesel, 4x4",
+     "cells": [
+      "-",
+      "-",
+      "-",
+      "MT",
+      "AT",
+      "-",
+      "MT/AT"
+     ]
+    }
+   ],
+   "specCols": [
+    "2.0 l mStallion petrol MT",
+    "2.0 l mStallion petrol AT",
+    "2.2 l mHawk diesel MT",
+    "2.2 l mHawk diesel AT (MX3, MX5)",
+    "2.2 l mHawk diesel AT (AX5L, AX7L, STAR EDN)"
+   ],
+   "specPage": 25,
+   "specs": [
+    {
+     "group": "Engine",
+     "rows": [
+      {
+       "label": "Engine",
+       "unit": "",
+       "values": [
+        "TGDI mStallion 2.0 L, eWGT turbo, intercooled",
+        "TGDI mStallion 2.0 L, eWGT turbo, intercooled",
+        "mHawk 2.2 L, eVGT, intercooled",
+        "mHawk 2.2 L, eVGT, intercooled",
+        "mHawk 2.2 L, eVGT, intercooled"
+       ],
+       "note": null,
+       "page": 25
+      },
+      {
+       "label": "Fuel type",
+       "unit": "",
+       "values": [
+        "Petrol",
+        "Petrol",
+        "Diesel",
+        "Diesel",
+        "Diesel"
+       ],
+       "note": null,
+       "page": 25
+      },
+      {
+       "label": "Max power",
+       "unit": "",
+       "values": [
+        "119 kW @ 5000 r/min",
+        "130 kW @ 5000 r/min",
+        "111.9 kW @ 3750 r/min",
+        "111.9 kW @ 3750 r/min",
+        "128.6 kW @ 3500 r/min"
+       ],
+       "note": null,
+       "page": 25
+      },
+      {
+       "label": "Max torque",
+       "unit": "",
+       "values": [
+        "330 Nm @ 1500-3000 r/min",
+        "380 Nm @ 1750-3000 r/min",
+        "330 Nm @ 1500-3000 r/min",
+        "330 Nm @ 1500-3000 r/min",
+        "400 Nm @ 1750-2750 r/min"
+       ],
+       "note": null,
+       "page": 25
+      },
+      {
+       "label": "Transmission",
+       "unit": "",
+       "values": [
+        "6-Speed Manual Transmission",
+        "6-Speed Torque Converter",
+        "6-Speed Manual Transmission",
+        "6-Speed Torque Converter",
+        "6-Speed Torque Converter"
+       ],
+       "note": null,
+       "page": 25
+      },
+      {
+       "label": "Offered on",
+       "unit": "",
+       "values": [
+        "MX1, MX5",
+        "MX3, MX5, STAR EDN, AX7L",
+        "MX1 RWD, MX3 RWD, MX5 RWD & 4x4, AX3L RWD, STAR EDN RWD, AX7L RWD & 4x4",
+        "MX3 RWD, MX5 RWD",
+        "AX5L RWD & 4x4, AX7L RWD & 4x4, STAR EDN RWD"
+       ],
+       "note": null,
+       "page": 25
+      }
+     ]
+    },
+    {
+     "group": "Dimensions",
+     "rows": [
+      {
+       "label": "Overall length",
+       "unit": "mm",
+       "values": [
+        "4428",
+        "4428",
+        "4428",
+        "4428",
+        "4428"
+       ],
+       "note": null,
+       "page": 25
+      },
+      {
+       "label": "Overall width",
+       "unit": "mm",
+       "values": [
+        "1870",
+        "1870",
+        "1870",
+        "1870",
+        "1870"
+       ],
+       "note": null,
+       "page": 25
+      },
+      {
+       "label": "Overall height",
+       "unit": "mm",
+       "values": [
+        "1923",
+        "1923",
+        "1923",
+        "1923",
+        "1923"
+       ],
+       "note": null,
+       "page": 25
+      },
+      {
+       "label": "Wheelbase",
+       "unit": "mm",
+       "values": [
+        "2850",
+        "2850",
+        "2850",
+        "2850",
+        "2850"
+       ],
+       "note": null,
+       "page": 25
+      },
+      {
+       "label": "Track (front & rear)",
+       "unit": "mm",
+       "values": [
+        "1580",
+        "1580",
+        "1580",
+        "1580",
+        "1580"
+       ],
+       "note": null,
+       "page": 25
+      },
+      {
+       "label": "Approach angle",
+       "unit": "",
+       "values": [
+        "41.7°",
+        "41.7°",
+        "41.7°",
+        "41.7°",
+        "41.7°"
+       ],
+       "note": null,
+       "page": 25
+      },
+      {
+       "label": "Departure angle",
+       "unit": "",
+       "values": [
+        "36.1°",
+        "36.1°",
+        "36.1°",
+        "36.1°",
+        "36.1°"
+       ],
+       "note": null,
+       "page": 25
+      },
+      {
+       "label": "Ramp over angle",
+       "unit": "",
+       "values": [
+        "23.9°",
+        "23.9°",
+        "23.9°",
+        "23.9°",
+        "23.9°"
+       ],
+       "note": null,
+       "page": 25
+      },
+      {
+       "label": "Water wading",
+       "unit": "mm",
+       "values": [
+        "650",
+        "650",
+        "650",
+        "650",
+        "650"
+       ],
+       "note": null,
+       "page": 25
+      },
+      {
+       "label": "Seating",
+       "unit": "",
+       "values": [
+        "5",
+        "5",
+        "5",
+        "5",
+        "5"
+       ],
+       "note": null,
+       "page": 25
+      },
+      {
+       "label": "Fuel tank capacity",
+       "unit": "litres",
+       "values": [
+        "57",
+        "57",
+        "57",
+        "57",
+        "57"
+       ],
+       "note": null,
+       "page": 25
+      }
+     ]
+    },
+    {
+     "group": "Suspension, brakes & 4x4",
+     "rows": [
+      {
+       "label": "Front suspension",
+       "unit": "",
+       "values": [
+        "Independent Front Suspension - Double Wishbone with Coil Spring with FDD (Frequency dependent damping) & MTV-CL (Multi tuning valve- Concentric land) dampers",
+        "Independent Front Suspension - Double Wishbone with Coil Spring with FDD (Frequency dependent damping) & MTV-CL (Multi tuning valve- Concentric land) dampers",
+        "Independent Front Suspension - Double Wishbone with Coil Spring with FDD (Frequency dependent damping) & MTV-CL (Multi tuning valve- Concentric land) dampers",
+        "Independent Front Suspension - Double Wishbone with Coil Spring with FDD (Frequency dependent damping) & MTV-CL (Multi tuning valve- Concentric land) dampers",
+        "Independent Front Suspension - Double Wishbone with Coil Spring with FDD (Frequency dependent damping) & MTV-CL (Multi tuning valve- Concentric land) dampers"
+       ],
+       "note": null,
+       "page": 25
+      },
+      {
+       "label": "Rear suspension",
+       "unit": "",
+       "values": [
+        "Rigid Axle Coil Spring with WATT's Linkage with FDD (Frequency dependent damping), HRS (Hydraulic Rebound Stopper) & MTV-CL (Multi tuning valve- Concentric land) dampers",
+        "Rigid Axle Coil Spring with WATT's Linkage with FDD (Frequency dependent damping), HRS (Hydraulic Rebound Stopper) & MTV-CL (Multi tuning valve- Concentric land) dampers",
+        "Rigid Axle Coil Spring with WATT's Linkage with FDD (Frequency dependent damping), HRS (Hydraulic Rebound Stopper) & MTV-CL (Multi tuning valve- Concentric land) dampers",
+        "Rigid Axle Coil Spring with WATT's Linkage with FDD (Frequency dependent damping), HRS (Hydraulic Rebound Stopper) & MTV-CL (Multi tuning valve- Concentric land) dampers",
+        "Rigid Axle Coil Spring with WATT's Linkage with FDD (Frequency dependent damping), HRS (Hydraulic Rebound Stopper) & MTV-CL (Multi tuning valve- Concentric land) dampers"
+       ],
+       "note": null,
+       "page": 25
+      },
+      {
+       "label": "4x4 system",
+       "unit": "",
+       "values": [
+        "Manual Shift Part-Time 4x4 with High & Low Reduction Gear with ELD (Electric Locking Differential) | 2H mode with Front Axle disconnect",
+        "Manual Shift Part-Time 4x4 with High & Low Reduction Gear with ELD (Electric Locking Differential) | 2H mode with Front Axle disconnect",
+        "Manual Shift Part-Time 4x4 with High & Low Reduction Gear with ELD (Electric Locking Differential) | 2H mode with Front Axle disconnect",
+        "Manual Shift Part-Time 4x4 with High & Low Reduction Gear with ELD (Electric Locking Differential) | 2H mode with Front Axle disconnect",
+        "Manual Shift Part-Time 4x4 with High & Low Reduction Gear with ELD (Electric Locking Differential) | 2H mode with Front Axle disconnect"
+       ],
+       "note": null,
+       "page": 25
+      },
+      {
+       "label": "Brakes",
+       "unit": "",
+       "values": [
+        "Ventilated Disc Front & Rear Disc / Rear Drum",
+        "Ventilated Disc Front & Rear Disc / Rear Drum",
+        "Ventilated Disc Front & Rear Disc / Rear Drum",
+        "Ventilated Disc Front & Rear Disc / Rear Drum",
+        "Ventilated Disc Front & Rear Disc / Rear Drum"
+       ],
+       "note": null,
+       "page": 25
+      },
+      {
+       "label": "Steering",
+       "unit": "",
+       "values": [
+        "Electric power steering with Tilt functionality",
+        "Electric power steering with Tilt functionality",
+        "Electric power steering with Tilt functionality",
+        "Electric power steering with Tilt functionality",
+        "Electric power steering with Tilt functionality"
+       ],
+       "note": null,
+       "page": 25
+      }
+     ]
+    },
+    {
+     "group": "Wheels & tyres",
+     "rows": [
+      {
+       "label": "Wheels",
+       "unit": "",
+       "values": [
+        "255/65 R18 Diamond Cut Alloy (MX5, AX5L); 255/60 R19 Piano Black Finish Alloy Wheel (STAR EDN); 255/60 R19 Diamond Cut Alloy (AX7L); 255/65 R18 Steel Wheel (MX1, MX3, AX3L)",
+        "255/65 R18 Diamond Cut Alloy (MX5, AX5L); 255/60 R19 Piano Black Finish Alloy Wheel (STAR EDN); 255/60 R19 Diamond Cut Alloy (AX7L); 255/65 R18 Steel Wheel (MX1, MX3, AX3L)",
+        "255/65 R18 Diamond Cut Alloy (MX5, AX5L); 255/60 R19 Piano Black Finish Alloy Wheel (STAR EDN); 255/60 R19 Diamond Cut Alloy (AX7L); 255/65 R18 Steel Wheel (MX1, MX3, AX3L)",
+        "255/65 R18 Diamond Cut Alloy (MX5, AX5L); 255/60 R19 Piano Black Finish Alloy Wheel (STAR EDN); 255/60 R19 Diamond Cut Alloy (AX7L); 255/65 R18 Steel Wheel (MX1, MX3, AX3L)",
+        "255/65 R18 Diamond Cut Alloy (MX5, AX5L); 255/60 R19 Piano Black Finish Alloy Wheel (STAR EDN); 255/60 R19 Diamond Cut Alloy (AX7L); 255/65 R18 Steel Wheel (MX1, MX3, AX3L)"
+       ],
+       "note": null,
+       "page": 25
+      },
+      {
+       "label": "Spare",
+       "unit": "",
+       "values": [
+        "255/65 R18 (MX1, MX3, MX5, AX3L, AX5L); 255/60 R19 (AX7L, STAR EDN)",
+        "255/65 R18 (MX1, MX3, MX5, AX3L, AX5L); 255/60 R19 (AX7L, STAR EDN)",
+        "255/65 R18 (MX1, MX3, MX5, AX3L, AX5L); 255/60 R19 (AX7L, STAR EDN)",
+        "255/65 R18 (MX1, MX3, MX5, AX3L, AX5L); 255/60 R19 (AX7L, STAR EDN)",
+        "255/65 R18 (MX1, MX3, MX5, AX3L, AX5L); 255/60 R19 (AX7L, STAR EDN)"
+       ],
+       "note": null,
+       "page": 25
+      }
+     ]
+    }
+   ],
+   "features": [
+    {
+     "section": "Safety",
+     "page": 26,
+     "rows": [
+      {
+       "cat": "Airbag",
+       "label": "Driver and Passenger",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": "Airbag",
+       "label": "Side and Curtain",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Tyre Pressure Monitoring System",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Parking Sensors",
+       "cells": [
+        "Rear",
+        "Rear",
+        "Rear",
+        "Rear + Front",
+        "Rear + Front",
+        "Rear + Front",
+        "Rear + Front"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Rear Camera",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "3 Point Seat Belt for all Seats",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Seat Belt Reminder for all Seats with ODS",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Seat Belt Pretensioners - Front",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Height Adjustable Seat Belts Front",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": "Inside Rear View Mirror",
+       "label": "Day Night",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "-",
+        "-"
+       ],
+       "page": 26
+      },
+      {
+       "cat": "Inside Rear View Mirror",
+       "label": "Auto Dimming",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Impact Sensing Auto Door Unlock",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Immobilizer",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "E-call & SOS",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "ISOFIX / i-SIZE Compatibility",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Rear Disc Brake",
+       "cells": [
+        "-",
+        "G- AT only",
+        "S",
+        "G- AT & D-4x4 only",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": "Electronic stability and safety aids",
+       "label": "Electronic stability Control (ESC)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": "Electronic stability and safety aids",
+       "label": "Electronic Brake force Distribution (EBD)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": "Electronic stability and safety aids",
+       "label": "Antilock Braking System & Corner Braking Control",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": "Electronic stability and safety aids",
+       "label": "Engine Drag Torque Control",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": "Electronic stability and safety aids",
+       "label": "Vehicles Dynamics Control (VDC)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": "Electronic stability and safety aids",
+       "label": "Hill Hold Control (HHC)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": "Electronic stability and safety aids",
+       "label": "Hill Decent Control (HDC)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": "Electronic stability and safety aids",
+       "label": "Hydraulic Brake Assist (HBA)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": "Electronic stability and safety aids",
+       "label": "Traction Control System (TCS)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": "Electronic stability and safety aids",
+       "label": "Roll Over Mitigation (ROM)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": "Electronic stability and safety aids",
+       "label": "Emergency Stop Signal",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": "Electronic stability and safety aids",
+       "label": "Brake Locking Differential (BLD)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": "Electronic stability and safety aids",
+       "label": "Brake Disc Wiping",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      }
+     ]
+    },
+    {
+     "section": "Sci-Fi",
+     "page": 26,
+     "rows": [
+      {
+       "cat": "Adrenox connected car",
+       "label": "Alexa built-in",
+       "cells": [
+        "-",
+        "-",
+        "3 year Subscription",
+        "-",
+        "3 year Subscription",
+        "1 year Subscription",
+        "3 year Subscription"
+       ],
+       "page": 26
+      },
+      {
+       "cat": "Adrenox connected car",
+       "label": "Vehicle status alerts",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": "Adrenox connected car",
+       "label": "Geo and location services",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": "Adrenox connected car",
+       "label": "Connected apps",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": "Adrenox connected car",
+       "label": "83 connected features",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": "Remote commands",
+       "label": "Climate control (only for AT)",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": "Remote commands",
+       "label": "Skyroof control",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": "Remote commands",
+       "label": "Engine start-stop (only for AT)",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": "Remote commands",
+       "label": "Urea level and DPF Regen alert (For Diesel only)",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Passive Keyless Entry",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Smart wearable support",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Gen II Adventure Statistics",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Compass, Roll & Pitch, Altimeter",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Harman Kardon (TM) Quantum Logic premium audio & Dolby Atmos",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S*",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "DTS sound staging",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "-",
+        "S",
+        "-",
+        "-"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Speakers",
+       "cells": [
+        "4",
+        "4",
+        "4",
+        "4",
+        "4",
+        "6",
+        "6"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Tweeters",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "2",
+        "2",
+        "2",
+        "2"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Sub-woofer",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Touchscreen Infotainment (26.03 cm)",
+       "cells": [
+        "S",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "HD Touchscreen Infotainment (26.03 cm)",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Analogue Dials with MID cluster",
+       "cells": [
+        "S",
+        "S",
+        "-",
+        "S",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "26.03 cm HD digital cluster",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Inbuilt Navigation by MapMyIndia",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Android Auto™",
+       "cells": [
+        "-",
+        "S (Wired + Wireless)",
+        "S (Wired + Wireless)",
+        "S (Wired + Wireless)",
+        "S (Wired + Wireless)",
+        "S (Wired + Wireless)",
+        "S (Wired + Wireless)"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Apple CarPlay™",
+       "cells": [
+        "-",
+        "S (Wired)",
+        "S (Wired + Wireless)",
+        "S (Wired)",
+        "S (Wired + Wireless)",
+        "S (Wired + Wireless)",
+        "S (Wired + Wireless)"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Wireless Charging",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Steering Mounted Controls",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Front view camera",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Blind view monitor",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Obstacle view",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Surround view camera",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Electric Park Brake with Auto Hold",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "-",
+        "S",
+        "-",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": "Level 2 ADAS features",
+       "label": "Autonomous Emergency Braking - Vehicles*",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "-",
+        "S",
+        "-",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": "Level 2 ADAS features",
+       "label": "Autonomous Emergency Braking - Pedestrian",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "-",
+        "S",
+        "-",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": "Level 2 ADAS features",
+       "label": "Autonomous Emergency Braking - Cyclist",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "-",
+        "S",
+        "-",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": "Level 2 ADAS features",
+       "label": "Forward Collision Warning (FCW)",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "-",
+        "S",
+        "-",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": "Level 2 ADAS features",
+       "label": "Adaptive Cruise Control (ACC) with Stop & Go",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "-",
+        "AT variants"
+       ],
+       "page": 26
+      },
+      {
+       "cat": "Level 2 ADAS features",
+       "label": "Lane Departure Warning (LDW)",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "-",
+        "S",
+        "-",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": "Level 2 ADAS features",
+       "label": "Lane Keep Assist (LKA)",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "-",
+        "S",
+        "-",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": "Level 2 ADAS features",
+       "label": "Smart Pilot Assist (SPA)*",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "-",
+        "AT variants"
+       ],
+       "page": 26
+      },
+      {
+       "cat": "Level 2 ADAS features",
+       "label": "High Beam Assist (HBA)",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "-",
+        "S",
+        "-",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": "Level 2 ADAS features",
+       "label": "Traffic Sign Recognition (TSR)",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "-",
+        "S",
+        "-",
+        "S"
+       ],
+       "page": 26
+      }
+     ]
+    },
+    {
+     "section": "Comfort",
+     "page": 27,
+     "rows": [
+      {
+       "cat": null,
+       "label": "6-Way Powered Driver Seat",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Front Ventilated Seats",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Driver Seat Height Adjust",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Sliding Armrest",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "60:40 Split Rear Seats with Multipoint recline",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Rear Seat Armrest with Cup-holder",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "HVAC",
+       "cells": [
+        "S",
+        "S",
+        "-",
+        "S",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Fully Automatic Temperature Control",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Active carbon filter",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Rear AC Vents",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Watts Link Rear Suspension",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "HRS (Hydraulic Rebound Stop) + FDD (Frequency Dependent Damping) + MTV-CL (Multi tuning valve- Concentric land)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      }
+     ]
+    },
+    {
+     "section": "Convenience",
+     "page": 27,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Power Windows Front and Rear",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Driver Power Window One Touch Up/Down (Antipinch)",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Electric Adjust ORVM",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S (With Power Fold)",
+        "S (With Power Fold)"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Auto Headlamp",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Auto Wiper",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Follow me Home Headlamp",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Lead me to Thar Roxx Headlamp",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Steering Mounted Controls",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Rear Wiper + Washer",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Rear Defogger",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Roof Lamp",
+       "cells": [
+        "Rear",
+        "Rear",
+        "Rear",
+        "Front + Rear",
+        "Front + Rear",
+        "Front + Rear",
+        "Front + Rear"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "12 V Power outlet",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Front USB Port - 2 No (C type 15W + A type Data port)",
+       "cells": [
+        "-",
+        "S",
+        "-",
+        "S",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Front USB Port - 2 No. (C type 65W + A type Data port)",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Rear USB Port C type 15 W",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Cooled Glove Box",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Speed sensing auto door locks",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Remote Central Locking",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      }
+     ]
+    },
+    {
+     "section": "Sophistication",
+     "page": 27,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Premium Embossed Fabric Upholstery",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "-",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Leatherette Upholstery",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Leatherette Wrap on Door Trims + IP",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Leather Wrapped steering",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S (Premium)",
+        "S (Premium)"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Acoustic Windshield",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Foot well lighting",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Push Button Start",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Engine Start Stop",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Tyre Direction Monitoring System",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Cruise Control",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      }
+     ]
+    },
+    {
+     "section": "Presence - Exterior & Interiors",
+     "page": 27,
+     "rows": [
+      {
+       "cat": null,
+       "label": "R19 Wheels With 255/60 Tyres",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "Piano Black Finish",
+        "Diamond Cut Alloy"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "R18 Wheels With 255/65 Tyres",
+       "cells": [
+        "Steel",
+        "Steel",
+        "Steel",
+        "Diamond Cut Alloy",
+        "Diamond Cut Alloy",
+        "-",
+        "-"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Sunroof Single Pane",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "-",
+        "-"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Sunroof Panoramic (Skyroof)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "LED Projectors Headlamps",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "LED Daytime Running Lamps",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "LED Front Fog Lamps",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "LED Turn indicator on Fender",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "LED Tail Lamps",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "LED Centre High Mount Stop Lamp",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Antenna on LH Fender",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "All Metallic Body Shell",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Spare Wheel",
+       "cells": [
+        "R18 Steel",
+        "R18 Steel",
+        "R18 Steel",
+        "R18 Steel",
+        "R18 Steel",
+        "R19 Alloy",
+        "R19 Alloy"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Spare Wheel Cover",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "-",
+        "-"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Skid Plates",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Split Tailgate",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Side Foot Step",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Dual Tone Interiors",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Lockable Glovebox",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "-",
+        "-"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Dashboard Grab Handle for Passenger",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "A & B Pillar Entry Assist Handle",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Luggage net hooks in boot space",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Sunglass Holder",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "-",
+        "-"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Sunvisor with ticket holder (Driver side)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Anchorage points for front mats",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      }
+     ]
+    },
+    {
+     "section": "Performance and Capability",
+     "page": 27,
+     "rows": [
+      {
+       "cat": null,
+       "label": "M_GLYDE Platform",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Gen II Adventure Statistics",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Drive Modes (Zip & Zoom)",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S (RWD)",
+        "S (RWD)",
+        "S (RWD)",
+        "S (RWD)"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "4XPLOR - Selectable Terrain Modes (Snow, Sand, Mud )",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S (Diesel 4x4)",
+        "S (Diesel 4x4)",
+        "-",
+        "S (Diesel 4x4)"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "XPLOR - Selectable Terrain Modes Snow ,Sand, Mud",
+       "cells": [
+        "-",
+        "S (RWD)",
+        "S (RWD)",
+        "S (RWD)",
+        "S (RWD)",
+        "S (RWD)",
+        "S (RWD)"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Washable mat with drain plug",
+       "cells": [
+        "S",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Brake Locking Differential",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "CrawlSmart",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S (Diesel 4x4 AT)",
+        "-",
+        "S (Diesel 4x4 AT)"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "IntelliTurn",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S (Diesel 4x4 AT)",
+        "-",
+        "S (Diesel 4x4 AT)"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Electric Driveline disconnect on front axle",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S (Diesel 4X4)",
+        "S (Diesel 4X4)",
+        "-",
+        "S (Diesel 4X4)"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Electric Locking Differential",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S (Diesel 4X4)",
+        "S (Diesel 4X4)",
+        "-",
+        "S (Diesel 4X4)"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Engine Start/Stop",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      }
+     ]
+    }
+   ],
+   "footnotes": [
+    "*STAR EDN does not have Dolby atoms."
+   ],
+   "colours": {
+    "page": 25,
+    "note": "every colour has a black roof except Stealth Black on MX1, MX3, AX3L and MX5, which have a body coloured roof",
+    "groups": [
+     {
+      "name": "Thar Roxx",
+      "page": 25,
+      "items": [
+       {
+        "name": "Deep Forest",
+        "hex": "#3a4a35",
+        "matte": false,
+        "roof": "#141414",
+        "new": false
+       },
+       {
+        "name": "Stealth Black",
+        "hex": "#141414",
+        "matte": false,
+        "roof": "#141414",
+        "new": false
+       },
+       {
+        "name": "Nebula Blue",
+        "hex": "#1f2d4f",
+        "matte": false,
+        "roof": "#141414",
+        "new": false
+       },
+       {
+        "name": "Tango Red",
+        "hex": "#c0172b",
+        "matte": false,
+        "roof": "#141414",
+        "new": false
+       },
+       {
+        "name": "Battleship Grey",
+        "hex": "#5d6266",
+        "matte": false,
+        "roof": "#141414",
+        "new": false
+       },
+       {
+        "name": "Everest White",
+        "hex": "#f4f4f2",
+        "matte": false,
+        "roof": "#141414",
+        "new": false
+       },
+       {
+        "name": "Burnt Sienna",
+        "hex": "#8a4a2c",
+        "matte": false,
+        "roof": "#141414",
+        "new": false
+       }
+      ],
+      "interior": null
+     }
+    ]
+   },
+   "warranty": {
+    "page": 25,
+    "items": [
+     {
+      "label": "Standard",
+      "text": "Not stated in brochure"
+     }
+    ]
+   },
+   "flags": [],
+   "price": {
+    "cities": [
+     "Jaipur"
+    ],
+    "status": "pending",
+    "checked": null,
+    "source": null,
+    "brochure": null,
+    "byTrim": {},
+    "jaipur": null
+   }
+  }
+ ]
+}

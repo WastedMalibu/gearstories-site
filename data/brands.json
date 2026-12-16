@@ -5,7 +5,15 @@
    "id": "hyundai",
    "name": "Hyundai",
    "file": "data/hyundai/index.json",
-   "models": 11
+   "models": 11,
+   "maker": "Hyundai Motor India"
+  },
+  {
+   "id": "mahindra",
+   "name": "Mahindra",
+   "maker": "Mahindra & Mahindra",
+   "file": "data/mahindra/index.json",
+   "models": 10
   }
  ]
 }

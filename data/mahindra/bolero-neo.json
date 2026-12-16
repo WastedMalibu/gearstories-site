@@ -1,0 +1,1796 @@
+{
+ "schema": 1,
+ "brand": "mahindra",
+ "id": "bolero-neo",
+ "name": "Bolero Neo",
+ "body": "SUV",
+ "asOf": "2026-12-16",
+ "families": [
+  {
+   "id": "bolero-neo",
+   "name": "Bolero Neo",
+   "kind": "base",
+   "source": {
+    "file": "bolero-neo.pdf",
+    "label": "Bolero Neo brochure"
+   },
+   "trims": [
+    "N4",
+    "N8",
+    "N10",
+    "N10 (O)",
+    "N11"
+   ],
+   "plan": [
+    {
+     "label": "mHAWK100 1.5 l diesel",
+     "cells": [
+      "S",
+      "S",
+      "S",
+      "S",
+      "S"
+     ]
+    }
+   ],
+   "specCols": [
+    "mHAWK100 1.5 l diesel"
+   ],
+   "specPage": 11,
+   "specs": [
+    {
+     "group": "Engine",
+     "rows": [
+      {
+       "label": "Engine",
+       "unit": "",
+       "values": [
+        "mHAWK100"
+       ],
+       "note": null,
+       "page": 11
+      },
+      {
+       "label": "Displacement",
+       "unit": "cc",
+       "values": [
+        "1493"
+       ],
+       "note": null,
+       "page": 11
+      },
+      {
+       "label": "Max power",
+       "unit": "",
+       "values": [
+        "73.5 kW @ 3750 rpm"
+       ],
+       "note": null,
+       "page": 11
+      },
+      {
+       "label": "Max torque",
+       "unit": "",
+       "values": [
+        "260 Nm @ 1750-2250 rpm"
+       ],
+       "note": null,
+       "page": 11
+      },
+      {
+       "label": "Fuel type",
+       "unit": "",
+       "values": [
+        "Diesel"
+       ],
+       "note": null,
+       "page": 11
+      },
+      {
+       "label": "Transmission",
+       "unit": "",
+       "values": [
+        "Not stated"
+       ],
+       "note": null,
+       "page": 11
+      }
+     ]
+    },
+    {
+     "group": "Dimensions",
+     "rows": [
+      {
+       "label": "Overall length",
+       "unit": "mm",
+       "values": [
+        "3995"
+       ],
+       "note": null,
+       "page": 11
+      },
+      {
+       "label": "Overall width",
+       "unit": "mm",
+       "values": [
+        "1795"
+       ],
+       "note": null,
+       "page": 11
+      },
+      {
+       "label": "Overall height",
+       "unit": "mm",
+       "values": [
+        "1817"
+       ],
+       "note": null,
+       "page": 11
+      },
+      {
+       "label": "Wheelbase",
+       "unit": "mm",
+       "values": [
+        "2680"
+       ],
+       "note": null,
+       "page": 11
+      },
+      {
+       "label": "Seating",
+       "unit": "",
+       "values": [
+        "7 (5+2)"
+       ],
+       "note": null,
+       "page": 11
+      },
+      {
+       "label": "Fuel tank capacity",
+       "unit": "litres",
+       "values": [
+        "50"
+       ],
+       "note": null,
+       "page": 11
+      }
+     ]
+    },
+    {
+     "group": "Suspension & brakes",
+     "rows": [
+      {
+       "label": "Front suspension",
+       "unit": "",
+       "values": [
+        "Double Wishbone with Coil Spring, MTV-CL with FDD (Frequency Dependent Damping)"
+       ],
+       "note": null,
+       "page": 11
+      },
+      {
+       "label": "Rear suspension",
+       "unit": "",
+       "values": [
+        "Multi-Link with Coil spring, MTV-CL"
+       ],
+       "note": null,
+       "page": 11
+      },
+      {
+       "label": "Front brakes",
+       "unit": "",
+       "values": [
+        "Disc"
+       ],
+       "note": null,
+       "page": 11
+      },
+      {
+       "label": "Rear brakes",
+       "unit": "",
+       "values": [
+        "Drum"
+       ],
+       "note": null,
+       "page": 11
+      }
+     ]
+    },
+    {
+     "group": "Wheels & tyres",
+     "rows": [
+      {
+       "label": "Tyres",
+       "unit": "",
+       "values": [
+        "215/75 R15 | 215/70 R16 (N11)"
+       ],
+       "note": null,
+       "page": 11
+      }
+     ]
+    }
+   ],
+   "features": [
+    {
+     "section": "Design",
+     "page": 11,
+     "rows": [
+      {
+       "cat": null,
+       "label": "X-Shaped body coloured bumpers",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Signature grill with chrome inserts",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Sporty static bending headlamps",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Stylish DRL in headlamps",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Stylish front fog lamps",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Signature Bolero side cladding",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Wheel arch cladding",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Dual tone ORVMs",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Wheels",
+       "cells": [
+        "R15 Steel",
+        "R15 Versa",
+        "R15 Silver Alloy",
+        "R15 Silver Alloy",
+        "R16 Dark Metallic Grey Alloy"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Spoiler",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "X type spare wheel cover",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Muscular side footstep",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      }
+     ]
+    },
+    {
+     "section": "Comfort & Convenience",
+     "page": 12,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Height adjustable driver seat",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Front armrests for driver & co-driver",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Armrest in 2nd row",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Anti glare IRVM",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Roof lamp - front row",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Roof lamp - middle row",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Steering wheel garnish",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Seat Upholstery",
+       "cells": [
+        "Vinyl (Mocha Brown)",
+        "Fabric (Mocha Brown)",
+        "Fabric (Mocha Brown)",
+        "Leatherette (Mocha Brown)",
+        "Leatherette (Lunar Grey)"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "RideFlo Tech",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Foldable 3rd Row Seat",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Foldable 2nd Row Seat",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Power Steering",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Tiltable steering",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Power windows front & rear",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Delayed Power window (all four windows)",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "USB C-type charging port",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "12 V charging point",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Central locking",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Remote key entry",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      }
+     ]
+    },
+    {
+     "section": "Technology",
+     "page": 12,
+     "rows": [
+      {
+       "cat": null,
+       "label": "22.8 cm Touchscreen Infotainment System",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Music player (Bluetooth, USB)",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "4 speakers",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "2 tweeters",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Steering mounted audio controls",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Cruise Control",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Twin-Pod LCD Instrument Cluster",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Eco mode",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Engine start-stop (micro hybrid)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Powerful AC with ECO mode",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Electrically adjustable ORVMs",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Multi-Terrain Technology",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "-"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Magic lamp",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Follow me home headlamps",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Rear glass wiper & defogger",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      }
+     ]
+    },
+    {
+     "section": "Safety",
+     "page": 12,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Rear-view camera",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Reverse parking assist",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Driver & Co-Driver Airbags",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Engine Immobilizer",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Seat belt audio reminder (Driver, Co-Driver & 2nd Row Seats)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Speed alert audio warning",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Flip key",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "ABS + EBD",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Corner braking control",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "ISOFIX mounts for child seats (2nd row)",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      }
+     ]
+    }
+   ],
+   "footnotes": [
+    "The brochure spells cruise control as \"Crusie Control\".",
+    "Interior dashboard designed by Italian design house Pininfarina."
+   ],
+   "colours": {
+    "page": 10,
+    "note": null,
+    "groups": [
+     {
+      "name": "Bolero Neo",
+      "page": 10,
+      "items": [
+       {
+        "name": "Jeans Blue",
+        "hex": "#3b5a7a",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Jeans Blue (Dual Tone)",
+        "hex": "#3b5a7a",
+        "matte": false,
+        "roof": "#141414",
+        "new": false
+       },
+       {
+        "name": "Diamond White",
+        "hex": "#f2f2ee",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Everest White",
+        "hex": "#f4f4f2",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Everest White (Dual Tone)",
+        "hex": "#f4f4f2",
+        "matte": false,
+        "roof": "#141414",
+        "new": false
+       },
+       {
+        "name": "Stealth Black",
+        "hex": "#141414",
+        "matte": false,
+        "roof": null,
+        "new": false
+       }
+      ],
+      "interior": null
+     }
+    ]
+   },
+   "warranty": {
+    "page": 12,
+    "items": [
+     {
+      "label": "Standard",
+      "text": "3 years or 1 lakh km (warranty badge)"
+     }
+    ]
+   },
+   "flags": [
+    "The brochure does not state the gearbox.",
+    "Dual tone swatches show a black roof as a guide; the brochure names the colour as dual tone without naming the roof colour."
+   ],
+   "price": {
+    "cities": [
+     "Jaipur"
+    ],
+    "status": "pending",
+    "checked": null,
+    "source": null,
+    "brochure": null,
+    "byTrim": {},
+    "jaipur": null
+   }
+  },
+  {
+   "id": "bolero-neo-plus",
+   "name": "Bolero Neo+",
+   "kind": "variant",
+   "source": {
+    "file": "bolero-neo-plus.pdf",
+    "label": "Bolero Neo+ brochure"
+   },
+   "trims": [
+    "P4",
+    "P10"
+   ],
+   "plan": [
+    {
+     "label": "2.2 l mHawk diesel, 6-speed manual",
+     "cells": [
+      "MT",
+      "MT"
+     ]
+    }
+   ],
+   "specCols": [
+    "2.2 l mHawk diesel"
+   ],
+   "specPage": 2,
+   "specs": [
+    {
+     "group": "Engine",
+     "rows": [
+      {
+       "label": "Engine",
+       "unit": "",
+       "values": [
+        "2.2 litre mHawk Diesel Engine"
+       ],
+       "note": null,
+       "page": 2
+      },
+      {
+       "label": "Displacement",
+       "unit": "cm³",
+       "values": [
+        "2184"
+       ],
+       "note": null,
+       "page": 2
+      },
+      {
+       "label": "Max power",
+       "unit": "",
+       "values": [
+        "88.26 kW @ 4000 r/min"
+       ],
+       "note": null,
+       "page": 2
+      },
+      {
+       "label": "Max torque",
+       "unit": "",
+       "values": [
+        "280 Nm @ 1800-2800 r/min"
+       ],
+       "note": null,
+       "page": 2
+      },
+      {
+       "label": "Fuel type",
+       "unit": "",
+       "values": [
+        "Diesel"
+       ],
+       "note": null,
+       "page": 2
+      },
+      {
+       "label": "Transmission",
+       "unit": "",
+       "values": [
+        "6 Speed Manual"
+       ],
+       "note": null,
+       "page": 2
+      }
+     ]
+    },
+    {
+     "group": "Dimensions",
+     "rows": [
+      {
+       "label": "Overall length",
+       "unit": "mm",
+       "values": [
+        "4400"
+       ],
+       "note": null,
+       "page": 2
+      },
+      {
+       "label": "Overall width",
+       "unit": "mm",
+       "values": [
+        "1795"
+       ],
+       "note": null,
+       "page": 2
+      },
+      {
+       "label": "Overall height",
+       "unit": "mm",
+       "values": [
+        "1812"
+       ],
+       "note": null,
+       "page": 2
+      },
+      {
+       "label": "Wheelbase",
+       "unit": "mm",
+       "values": [
+        "2680"
+       ],
+       "note": null,
+       "page": 2
+      },
+      {
+       "label": "Seating",
+       "unit": "",
+       "values": [
+        "9 (2+3+4)"
+       ],
+       "note": null,
+       "page": 2
+      },
+      {
+       "label": "Fuel tank capacity",
+       "unit": "litres",
+       "values": [
+        "60"
+       ],
+       "note": null,
+       "page": 2
+      }
+     ]
+    },
+    {
+     "group": "Suspension & brakes",
+     "rows": [
+      {
+       "label": "Front suspension",
+       "unit": "",
+       "values": [
+        "Double Wish-Bone with Coil Spring and Stabilizer Bar"
+       ],
+       "note": null,
+       "page": 2
+      },
+      {
+       "label": "Rear suspension",
+       "unit": "",
+       "values": [
+        "Multi-Link with Coil Spring and Stabilizer Bar"
+       ],
+       "note": null,
+       "page": 2
+      },
+      {
+       "label": "Front brakes",
+       "unit": "",
+       "values": [
+        "Disc"
+       ],
+       "note": null,
+       "page": 2
+      },
+      {
+       "label": "Rear brakes",
+       "unit": "",
+       "values": [
+        "Drum"
+       ],
+       "note": null,
+       "page": 2
+      }
+     ]
+    },
+    {
+     "group": "Wheels & tyres",
+     "rows": [
+      {
+       "label": "Tyres",
+       "unit": "",
+       "values": [
+        "Tubless Radials 215/70 R16"
+       ],
+       "note": null,
+       "page": 2
+      }
+     ]
+    }
+   ],
+   "features": [
+    {
+     "section": "Exteriors",
+     "page": 2,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Signature X-shaped Bumpers",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "Signature Grille With Chrome Inserts",
+       "cells": [
+        "-",
+        "S"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "Alloy Wheels",
+       "cells": [
+        "-",
+        "S"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "Signature Wheel Hub Caps",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "Muscular Side Footstep",
+       "cells": [
+        "-",
+        "S"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "Rear Footstep",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "X Type Spare Wheel Cover",
+       "cells": [
+        "Body Colored",
+        "Deep Silver"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "Boltable Tow Hooks - Front & Rear",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "Signature Bolero Side Cladding",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 2
+      }
+     ]
+    },
+    {
+     "section": "Interiors",
+     "page": 2,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Anti Glare IRVM",
+       "cells": [
+        "-",
+        "S"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "Roof Lamp - Front & Middle Row",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "Stylish Center Facia",
+       "cells": [
+        "MIC Black",
+        "Piano Black"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "Silver Accent On AC Vent",
+       "cells": [
+        "-",
+        "S"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "Touchscreen Infotainment With USB, Bluetooth & Aux Connectivity",
+       "cells": [
+        "-",
+        "22.8 cm"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "4 Speakers & 2 Tweeters",
+       "cells": [
+        "-",
+        "S"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "Steering Wheel Garnish",
+       "cells": [
+        "-",
+        "S"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "Twin Pod Instrument Cluster With Chrome Ring",
+       "cells": [
+        "-",
+        "S"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "Sliding & Reclining, Driver & Co-driver Seats",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "Height Adjustable Driver Seat",
+       "cells": [
+        "-",
+        "S"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "Armrests For Driver & Co-driver Seats",
+       "cells": [
+        "-",
+        "S"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "Premium Upholstery",
+       "cells": [
+        "Vinyl",
+        "Fabric"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "Foldable 2nd Row",
+       "cells": [
+        "-",
+        "S"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "Armrest In 2nd Row",
+       "cells": [
+        "-",
+        "S"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "Child Seat Anchorage (ISOFIX With Top Tether)",
+       "cells": [
+        "-",
+        "S"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "Mobile Pocket (On Seat Back Of 2nd Row Seats)",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "Lap Belt For Middle Occupant",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "3rd Row Fold Up Side Facing Seats",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "3rd Row Butterfly Quarter Glass",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 2
+      }
+     ]
+    },
+    {
+     "section": "Comfort & Technology",
+     "page": 3,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Electrical Headlamp Leveling",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 3
+      },
+      {
+       "cat": null,
+       "label": "Lead Me Home Headlamps",
+       "cells": [
+        "-",
+        "S"
+       ],
+       "page": 3
+      },
+      {
+       "cat": null,
+       "label": "Follow Me Home Headlamps",
+       "cells": [
+        "-",
+        "S"
+       ],
+       "page": 3
+      },
+      {
+       "cat": null,
+       "label": "Delayed Power Window (All Four Windows)",
+       "cells": [
+        "-",
+        "S"
+       ],
+       "page": 3
+      },
+      {
+       "cat": null,
+       "label": "Head Lamp Reminder (Park Lamp)",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 3
+      },
+      {
+       "cat": null,
+       "label": "Illuminated Ignition Ring Display",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 3
+      },
+      {
+       "cat": null,
+       "label": "Hydraulic Power Steering",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 3
+      },
+      {
+       "cat": null,
+       "label": "Tiltable Steering Column",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 3
+      },
+      {
+       "cat": null,
+       "label": "Power Windows Front & Rear",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 3
+      },
+      {
+       "cat": null,
+       "label": "Central Locking",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 3
+      },
+      {
+       "cat": null,
+       "label": "Start-stop (Micro Hybrid)",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 3
+      },
+      {
+       "cat": null,
+       "label": "Air-conditioning With Eco Mode",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 3
+      },
+      {
+       "cat": null,
+       "label": "Internaly Adjustable ORVMs -Electric",
+       "cells": [
+        "-",
+        "S"
+       ],
+       "page": 3
+      },
+      {
+       "cat": null,
+       "label": "Remote Key Entry",
+       "cells": [
+        "-",
+        "S"
+       ],
+       "page": 3
+      },
+      {
+       "cat": null,
+       "label": "12V Charging Points",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 3
+      },
+      {
+       "cat": null,
+       "label": "Steering Mounted Audio Controls",
+       "cells": [
+        "-",
+        "S"
+       ],
+       "page": 3
+      },
+      {
+       "cat": null,
+       "label": "Reverse Parking Assist",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 3
+      }
+     ]
+    },
+    {
+     "section": "Safety",
+     "page": 3,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Immobilizer",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 3
+      },
+      {
+       "cat": null,
+       "label": "Child Locks",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 3
+      },
+      {
+       "cat": null,
+       "label": "Warning Displays - Door Ajar",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 3
+      },
+      {
+       "cat": null,
+       "label": "Audible Warning - Seat Belt Reminder - Driver, Co-Driver, 2nd row",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 3
+      },
+      {
+       "cat": null,
+       "label": "Speed Alert Audio Warning",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 3
+      },
+      {
+       "cat": null,
+       "label": "Rear Glass Defogger",
+       "cells": [
+        "-",
+        "S"
+       ],
+       "page": 3
+      },
+      {
+       "cat": null,
+       "label": "Rear Glass Wash & Wipe",
+       "cells": [
+        "-",
+        "S"
+       ],
+       "page": 3
+      },
+      {
+       "cat": null,
+       "label": "Front Fog Lamps",
+       "cells": [
+        "-",
+        "S"
+       ],
+       "page": 3
+      },
+      {
+       "cat": null,
+       "label": "Airbags - Driver & Co-driver",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 3
+      },
+      {
+       "cat": null,
+       "label": "Auto Door Locking - During Drive",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 3
+      },
+      {
+       "cat": null,
+       "label": "Flip Key",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 3
+      },
+      {
+       "cat": null,
+       "label": "ABS + EBD",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 3
+      }
+     ]
+    }
+   ],
+   "footnotes": [
+    "The brochure marks features Y or N; N is shown as not offered."
+   ],
+   "colours": {
+    "page": 3,
+    "note": null,
+    "groups": [
+     {
+      "name": "Bolero Neo+",
+      "page": 3,
+      "items": [
+       {
+        "name": "Napoli Black",
+        "hex": "#121212",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "DSAT Silver",
+        "hex": "#b9bcbf",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Diamond White",
+        "hex": "#f2f2ee",
+        "matte": false,
+        "roof": null,
+        "new": false
+       }
+      ],
+      "interior": null
+     }
+    ]
+   },
+   "warranty": {
+    "page": 3,
+    "items": [
+     {
+      "label": "Standard",
+      "text": "3 years or 1 lakh km (warranty badge)"
+     }
+    ]
+   },
+   "flags": [],
+   "price": {
+    "cities": [
+     "Jaipur"
+    ],
+    "status": "pending",
+    "checked": null,
+    "source": null,
+    "brochure": null,
+    "byTrim": {},
+    "jaipur": null
+   }
+  }
+ ]
+}

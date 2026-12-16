@@ -1,0 +1,3251 @@
+{
+ "schema": 1,
+ "brand": "mahindra",
+ "id": "xuv-3xo",
+ "name": "XUV 3XO",
+ "body": "SUV",
+ "asOf": "2026-12-16",
+ "families": [
+  {
+   "id": "xuv-3xo",
+   "name": "XUV 3XO",
+   "kind": "base",
+   "source": {
+    "file": "xuv-3xo.pdf",
+    "label": "XUV 3XO brochure"
+   },
+   "trims": [
+    "MX1",
+    "MX2",
+    "MX Edge",
+    "RevX M",
+    "RevX M(O)",
+    "REVX Edge",
+    "REVX Edge (O)",
+    "AX5",
+    "RevX A",
+    "AX5L",
+    "AX7",
+    "AX7L"
+   ],
+   "plan": [
+    {
+     "label": "1.2 l TCMPFi petrol",
+     "cells": [
+      "MT",
+      "-",
+      "",
+      "MT",
+      "MT/AT",
+      "MT/AT",
+      "MT/AT",
+      "MT/AT",
+      "-",
+      "-",
+      "-",
+      "-"
+     ]
+    },
+    {
+     "label": "1.2 l TGDi petrol",
+     "cells": [
+      "-",
+      "-",
+      "",
+      "-",
+      "-",
+      "-",
+      "-",
+      "-",
+      "MT/AT",
+      "MT/AT",
+      "MT/AT",
+      "MT/AT"
+     ]
+    },
+    {
+     "label": "1.5 l CRDe diesel",
+     "cells": [
+      "-",
+      "MT",
+      "",
+      "-",
+      "-",
+      "MT",
+      "MT/AMT",
+      "MT/AMT",
+      "-",
+      "-",
+      "MT/AMT",
+      "MT"
+     ]
+    }
+   ],
+   "specCols": [
+    "1.2 l TCMPFi petrol",
+    "1.2 l TGDi petrol",
+    "1.5 l CRDe diesel"
+   ],
+   "specPage": 28,
+   "specs": [
+    {
+     "group": "Engine",
+     "rows": [
+      {
+       "label": "Engine",
+       "unit": "",
+       "values": [
+        "mStallion TCMPFi 1.2 L",
+        "mStallion TGDi 1.2 L",
+        "CRDe 1.5 L"
+       ],
+       "note": null,
+       "page": 28
+      },
+      {
+       "label": "Fuel type",
+       "unit": "",
+       "values": [
+        "Petrol",
+        "Petrol",
+        "Diesel"
+       ],
+       "note": null,
+       "page": 28
+      },
+      {
+       "label": "Max power",
+       "unit": "",
+       "values": [
+        "82 kW @ 5000 r/min",
+        "96 kW @ 5000 r/min",
+        "85.8 kW @ 3750 r/min"
+       ],
+       "note": null,
+       "page": 28
+      },
+      {
+       "label": "Max torque",
+       "unit": "",
+       "values": [
+        "200 Nm @ 1500-3500 r/min",
+        "230 Nm @ 1500-3750 r/min",
+        "300 Nm @ 1500-2500 r/min"
+       ],
+       "note": null,
+       "page": 28
+      },
+      {
+       "label": "Transmission",
+       "unit": "",
+       "values": [
+        "6 MT / 6 AT",
+        "6 MT / 6 AT",
+        "6 MT / 6 AutoSHIFT+"
+       ],
+       "note": null,
+       "page": 28
+      }
+     ]
+    },
+    {
+     "group": "Dimensions",
+     "rows": [
+      {
+       "label": "Overall length",
+       "unit": "mm",
+       "values": [
+        "3990",
+        "3990",
+        "3990"
+       ],
+       "note": null,
+       "page": 28
+      },
+      {
+       "label": "Overall width",
+       "unit": "mm",
+       "values": [
+        "1821",
+        "1821",
+        "1821"
+       ],
+       "note": null,
+       "page": 28
+      },
+      {
+       "label": "Overall height",
+       "unit": "mm",
+       "values": [
+        "1647",
+        "1647",
+        "1647"
+       ],
+       "note": "With ski racks",
+       "page": 28
+      },
+      {
+       "label": "Wheelbase",
+       "unit": "mm",
+       "values": [
+        "2600",
+        "2600",
+        "2600"
+       ],
+       "note": null,
+       "page": 28
+      },
+      {
+       "label": "Fuel tank capacity",
+       "unit": "litres",
+       "values": [
+        "42",
+        "42",
+        "42"
+       ],
+       "note": null,
+       "page": 28
+      },
+      {
+       "label": "Boot space",
+       "unit": "litres",
+       "values": [
+        "364",
+        "364",
+        "364"
+       ],
+       "note": "As per ISO V215",
+       "page": 28
+      }
+     ]
+    },
+    {
+     "group": "Suspension & brakes",
+     "rows": [
+      {
+       "label": "Front suspension",
+       "unit": "",
+       "values": [
+        "McPherson Strut with Anti-roll Bar",
+        "McPherson Strut with Anti-roll Bar",
+        "McPherson Strut with Anti-roll Bar"
+       ],
+       "note": null,
+       "page": 28
+      },
+      {
+       "label": "Rear suspension",
+       "unit": "",
+       "values": [
+        "Twist Beam Suspension with Coil Spring",
+        "Twist Beam Suspension with Coil Spring",
+        "Twist Beam Suspension with Coil Spring"
+       ],
+       "note": null,
+       "page": 28
+      },
+      {
+       "label": "Front brakes",
+       "unit": "",
+       "values": [
+        "Disc",
+        "Disc",
+        "Disc"
+       ],
+       "note": null,
+       "page": 28
+      },
+      {
+       "label": "Rear brakes",
+       "unit": "",
+       "values": [
+        "Disc",
+        "Disc",
+        "Disc"
+       ],
+       "note": null,
+       "page": 28
+      },
+      {
+       "label": "Turning radius",
+       "unit": "m",
+       "values": [
+        "5.3",
+        "5.3",
+        "5.3"
+       ],
+       "note": null,
+       "page": 28
+      }
+     ]
+    },
+    {
+     "group": "Wheels & tyres",
+     "rows": [
+      {
+       "label": "Tyres",
+       "unit": "",
+       "values": [
+        "205/65 R16 Steel | 205/65 R16 Alloy | 215/55 R17 Alloy",
+        "205/65 R16 Steel | 205/65 R16 Alloy | 215/55 R17 Alloy",
+        "205/65 R16 Steel | 205/65 R16 Alloy | 215/55 R17 Alloy"
+       ],
+       "note": null,
+       "page": 28
+      },
+      {
+       "label": "Spare",
+       "unit": "",
+       "values": [
+        "135/90 R16",
+        "135/90 R16",
+        "135/90 R16"
+       ],
+       "note": null,
+       "page": 28
+      }
+     ]
+    }
+   ],
+   "features": [
+    {
+     "section": "Standard on MX1",
+     "page": 27,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Bi-Halogen Projector Headlamps",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "LED Signature lamp with front turn Indicator",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "LED Indicator on ORVM",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "LED Tail Lamp",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "6 Airbags",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Electronic Stability Control (ESC)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "ISOFIX",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "R16 Steel Wheels",
+       "cells": [
+        "S",
+        "S",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Electrically Adjustable ORVM",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Engine Start/Stop",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Smart Steering Modes",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Power Window - Front & Rear",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Power Window : 1- Touch Down (Driver)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Front Armrest with Storage",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "60:40 Split Rear Seat",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Rear AC Vents",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Front & Rear USB - C",
+       "cells": [
+        "S",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "12V Socket",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Adjustable Headrest for 2nd Row",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Electronic Trumpet Horn",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Reverse Parking Sensors",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Seat Belt Reminder for all Passengers",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Front Height Adjustable Seat Belt",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "3 - Points Seat Belt for all Passengers",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Econ Mode",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      }
+     ]
+    },
+    {
+     "section": "Added on MX2",
+     "page": 27,
+     "rows": [
+      {
+       "cat": null,
+       "label": "26.03 cm Infotainment",
+       "cells": [
+        "-",
+        "S",
+        "-",
+        "S",
+        "S",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "4 Speakers",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Steering Audio Control",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Remote Keyless Entry",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Follow Me Home Headlamp",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Front USB - A & Rear USB - C",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      }
+     ]
+    },
+    {
+     "section": "Added on MX Edge",
+     "page": 27,
+     "rows": [
+      {
+       "cat": null,
+       "label": "26.03 cm HD Infotainment",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "-",
+        "-",
+        "S",
+        "S",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Wireless Android Auto™ & Wired Apple CarPlay™",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "-",
+        "-",
+        "S",
+        "S",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Rear View Camera",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Cruise Control",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "-",
+        "-",
+        "S",
+        "S",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "R16 Steel Wheel with Wheel Covers",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Front USB 15 W Type C",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "-",
+        "-",
+        "S",
+        "S",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 27
+      }
+     ]
+    },
+    {
+     "section": "Added on RevX M",
+     "page": 27,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Black Leatherette Seats",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "-",
+        "S",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Height Adjustable Driver Seat",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Body Colored/Gunmetal Grey Grille#",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "-",
+        "S",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Dual Tone Roof",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "-",
+        "S",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "R16 Steel Wheel with Black Wheel Covers",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Rear Arm-rest with cup-holder",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Adjustable Headrest for 2nd Row Middle Passenger",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      }
+     ]
+    },
+    {
+     "section": "Added on RevX M(O)",
+     "page": 27,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Single Pane Sunroof",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "-",
+        "-",
+        "S",
+        "-",
+        "S",
+        "-",
+        "-"
+       ],
+       "page": 27
+      }
+     ]
+    },
+    {
+     "section": "Added on REVX Edge (O)",
+     "page": 27,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Skyroof™",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "-",
+        "S",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Roofrails",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Electrically Foldable ORVM",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Auto Headlamps + Auto Wiper",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Passive Keyless Entry",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Push Button Start",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      }
+     ]
+    },
+    {
+     "section": "Added on AX5",
+     "page": 27,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Twin HD 26.03 cm Infotainment & 26.03 cm Digital Cluster Screen",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "6 Speakers",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "R16 Diamond Cut Alloy",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "-",
+        "S",
+        "-",
+        "-"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "LED projector headlamps & LED DRLs",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Infinity LED tail lamp",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Adrenox Connect with Built-in Alexa",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Online Navigation",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Wireless Android Auto & Apple CarPlay",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Dual Zone Climate Control",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "65 W USB-C Fast Charging",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Leather Steering & Gear Knob",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Tyre Pressure Monitoring System",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Rear Armrest with Cup Holder",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Rear Wiper & Wash",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Roof Rails & Rear Spoiler",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Rear Defogger",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Power Window : -1 Touch Up (Driver)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      }
+     ]
+    },
+    {
+     "section": "Added on RevX A",
+     "page": 27,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Dolby Atmos",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "R16 Painted Black Alloys",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 27
+      }
+     ]
+    },
+    {
+     "section": "Added on AX5L",
+     "page": 27,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Level 2 ADAS",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "-",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "360-degree Surround View System with Blind View Monitor",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "-",
+        "-"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Auto Dimming IRVM",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Electronic Parking Brake with Auto Hold",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "-",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Cooled Glove box",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "-",
+        "-"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Wireless Charger",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      }
+     ]
+    },
+    {
+     "section": "Added on AX7",
+     "page": 27,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Harman Kardon Premium Audio with Amplifier & Sub-woofer",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Soft Touch Leatherette on Dashboard & Door Trims",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Leatherette Seats",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "R17 Diamond Cut Alloys",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "LED Front Fog Lamps",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Front Parking Assist System",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Cooled Glove Box with Illumination",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 27
+      }
+     ]
+    },
+    {
+     "section": "Added on AX7L",
+     "page": 27,
+     "rows": [
+      {
+       "cat": null,
+       "label": "360-Degree Surround View System with Blind View Monitor",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 27
+      }
+     ]
+    }
+   ],
+   "footnotes": [
+    "# Gunmetal Grey grille, only in Stealth Black (page 27).",
+    "The brochure lists each trim as additions to another trim. Where a later trim lists an upgrade of the same item (wheels, screen, speakers, lamps, sunroof, USB), only the newer item is shown.",
+    "MX Edge is in the feature ladder on page 27 but not in the engine and gearbox table on page 28, so its engine options are not stated."
+   ],
+   "colours": {
+    "page": 12,
+    "note": "dual tone roofs are Stealth Black (*) or Galvano Grey (#) as the brochure marks them",
+    "groups": [
+     {
+      "name": "Single tone",
+      "page": 12,
+      "items": [
+       {
+        "name": "Citrine Yellow",
+        "hex": "#d8b52a",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Deep Forest",
+        "hex": "#3a4a35",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Dune Beige",
+        "hex": "#c9b593",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Everest White",
+        "hex": "#f4f4f2",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Galaxy Grey",
+        "hex": "#6c7075",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Nebula Blue",
+        "hex": "#1f2d4f",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Stealth Black",
+        "hex": "#141414",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Tango Red",
+        "hex": "#c0172b",
+        "matte": false,
+        "roof": null,
+        "new": false
+       }
+      ],
+      "interior": null
+     },
+     {
+      "name": "Dual tone",
+      "page": 12,
+      "items": [
+       {
+        "name": "Citrine Yellow",
+        "hex": "#d8b52a",
+        "matte": false,
+        "roof": "#141414",
+        "new": false
+       },
+       {
+        "name": "Deep Forest",
+        "hex": "#3a4a35",
+        "matte": false,
+        "roof": "#6b6e70",
+        "new": false
+       },
+       {
+        "name": "Dune Beige",
+        "hex": "#c9b593",
+        "matte": false,
+        "roof": "#141414",
+        "new": false
+       },
+       {
+        "name": "Everest White",
+        "hex": "#f4f4f2",
+        "matte": false,
+        "roof": "#141414",
+        "new": false
+       },
+       {
+        "name": "Galaxy Grey",
+        "hex": "#6c7075",
+        "matte": false,
+        "roof": "#141414",
+        "new": false
+       },
+       {
+        "name": "Nebula Blue",
+        "hex": "#1f2d4f",
+        "matte": false,
+        "roof": "#6b6e70",
+        "new": false
+       },
+       {
+        "name": "Stealth Black",
+        "hex": "#141414",
+        "matte": false,
+        "roof": "#6b6e70",
+        "new": false
+       },
+       {
+        "name": "Tango Red",
+        "hex": "#c0172b",
+        "matte": false,
+        "roof": "#141414",
+        "new": false
+       }
+      ],
+      "interior": null
+     },
+     {
+      "name": "REVX",
+      "page": 25,
+      "items": [
+       {
+        "name": "Everest White",
+        "hex": "#f4f4f2",
+        "matte": false,
+        "roof": "#141414",
+        "new": false
+       },
+       {
+        "name": "Nebula Blue",
+        "hex": "#1f2d4f",
+        "matte": false,
+        "roof": "#141414",
+        "new": false
+       },
+       {
+        "name": "Galaxy Grey",
+        "hex": "#6c7075",
+        "matte": false,
+        "roof": "#141414",
+        "new": false
+       },
+       {
+        "name": "Stealth Black",
+        "hex": "#141414",
+        "matte": false,
+        "roof": "#141414",
+        "new": false
+       },
+       {
+        "name": "Tango Red",
+        "hex": "#c0172b",
+        "matte": false,
+        "roof": "#141414",
+        "new": false
+       }
+      ],
+      "interior": null
+     }
+    ]
+   },
+   "warranty": {
+    "page": 26,
+    "items": [
+     {
+      "label": "Standard",
+      "text": "3-year standard warranty"
+     },
+     {
+      "label": "Roadside assistance",
+      "text": "3 years free roadside assistance"
+     },
+     {
+      "label": "Extended",
+      "text": "Add-on extended warranty available (term not stated)"
+     }
+    ]
+   },
+   "flags": [
+    "MX Edge is in the feature ladder on page 27 but not in the engine and gearbox table on page 28, so its powertrain is not stated."
+   ],
+   "price": {
+    "cities": [
+     "Jaipur"
+    ],
+    "status": "pending",
+    "checked": null,
+    "source": null,
+    "brochure": null,
+    "byTrim": {},
+    "jaipur": null
+   }
+  },
+  {
+   "id": "xuv-3xo-zng",
+   "name": "XUV 3XO ZNG (CNG)",
+   "kind": "variant",
+   "source": {
+    "file": "xuv-3xo.pdf",
+    "label": "XUV 3XO brochure (ZNG pages)"
+   },
+   "trims": [
+    "MX Edge",
+    "REVX Edge (O)",
+    "AX5",
+    "RevX A"
+   ],
+   "plan": [
+    {
+     "label": "1.2 l TCMPFi bi-fuel, 6-speed manual",
+     "cells": [
+      "MT",
+      "MT",
+      "MT",
+      "MT"
+     ]
+    }
+   ],
+   "specCols": [
+    "1.2 l TCMPFi petrol + CNG"
+   ],
+   "specPage": 20,
+   "specs": [
+    {
+     "group": "Engine",
+     "rows": [
+      {
+       "label": "Engine",
+       "unit": "",
+       "values": [
+        "mStallion TCMPFi 1.2L"
+       ],
+       "note": null,
+       "page": 20
+      },
+      {
+       "label": "Fuel type",
+       "unit": "",
+       "values": [
+        "Petrol + CNG"
+       ],
+       "note": null,
+       "page": 20
+      },
+      {
+       "label": "Max power",
+       "unit": "",
+       "values": [
+        "82 kW @ 5000 r/min"
+       ],
+       "note": "Same in petrol and CNG mode",
+       "page": 20
+      },
+      {
+       "label": "Max torque",
+       "unit": "",
+       "values": [
+        "200 Nm @ 1500-3500 r/min"
+       ],
+       "note": "Same in petrol and CNG mode",
+       "page": 20
+      },
+      {
+       "label": "Transmission",
+       "unit": "",
+       "values": [
+        "6 MT"
+       ],
+       "note": null,
+       "page": 20
+      }
+     ]
+    },
+    {
+     "group": "Dimensions",
+     "rows": [
+      {
+       "label": "Overall length",
+       "unit": "mm",
+       "values": [
+        "3990"
+       ],
+       "note": null,
+       "page": 20
+      },
+      {
+       "label": "Overall width",
+       "unit": "mm",
+       "values": [
+        "1821"
+       ],
+       "note": null,
+       "page": 20
+      },
+      {
+       "label": "Overall height",
+       "unit": "mm",
+       "values": [
+        "1647"
+       ],
+       "note": "With ski racks",
+       "page": 20
+      },
+      {
+       "label": "Wheelbase",
+       "unit": "mm",
+       "values": [
+        "2600"
+       ],
+       "note": null,
+       "page": 20
+      },
+      {
+       "label": "Fuel tank capacity",
+       "unit": "",
+       "values": [
+        "Petrol 42 L; CNG 60 L (water equivalent)"
+       ],
+       "note": null,
+       "page": 20
+      },
+      {
+       "label": "Boot space",
+       "unit": "litres",
+       "values": [
+        "270"
+       ],
+       "note": "As per ISO V215",
+       "page": 20
+      }
+     ]
+    },
+    {
+     "group": "Suspension & brakes",
+     "rows": [
+      {
+       "label": "Front suspension",
+       "unit": "",
+       "values": [
+        "McPherson Strut with Anti-roll Bar"
+       ],
+       "note": null,
+       "page": 20
+      },
+      {
+       "label": "Rear suspension",
+       "unit": "",
+       "values": [
+        "Twist Beam Suspension with Coil Spring"
+       ],
+       "note": null,
+       "page": 20
+      },
+      {
+       "label": "Front brakes",
+       "unit": "",
+       "values": [
+        "Disc"
+       ],
+       "note": null,
+       "page": 20
+      },
+      {
+       "label": "Rear brakes",
+       "unit": "",
+       "values": [
+        "Disc"
+       ],
+       "note": null,
+       "page": 20
+      },
+      {
+       "label": "Turning radius",
+       "unit": "m",
+       "values": [
+        "5.3"
+       ],
+       "note": null,
+       "page": 20
+      }
+     ]
+    },
+    {
+     "group": "Wheels & tyres",
+     "rows": [
+      {
+       "label": "Tyres",
+       "unit": "",
+       "values": [
+        "205/65 R16"
+       ],
+       "note": null,
+       "page": 20
+      },
+      {
+       "label": "Spare",
+       "unit": "",
+       "values": [
+        "135/90 R16"
+       ],
+       "note": null,
+       "page": 20
+      }
+     ]
+    }
+   ],
+   "features": [
+    {
+     "section": "Standard on MX Edge",
+     "page": 19,
+     "rows": [
+      {
+       "cat": null,
+       "label": "26.03 cm HD Infotainment",
+       "cells": [
+        "S",
+        "S",
+        "-",
+        "-"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Wireless Android Auto TM & Wired Apple CarPlayTM",
+       "cells": [
+        "S",
+        "S",
+        "-",
+        "-"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "4 Speakers",
+       "cells": [
+        "S",
+        "S",
+        "-",
+        "-"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Steering Audio controls",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Rear View Camera",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Cruise Control",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "R16 Steel Wheel with Wheel Covers",
+       "cells": [
+        "S",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Front USB 15 W Type C",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Bi-Halogen Projector Headlamps",
+       "cells": [
+        "S",
+        "S",
+        "-",
+        "-"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "LED Signature lamp with front turn Indicator",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "LED Indicator on ORVM",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "LED Tail Lamp",
+       "cells": [
+        "S",
+        "S",
+        "-",
+        "-"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Remote keyless entry",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Electrically Adjustable ORVM",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Engine Start/Stop",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Smart Steering Modes",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Power Window - Front & Rear",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Power Window : 1- Touch Down (Driver)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Front Armrest with Storage",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "60:40 Split Rear Seat",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Rear AC Vents",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Rear USB - C",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "12V Socket",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Follow Me Home Headlamp",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Adjustable Headrest for 2nd Row",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Electronic Trumpet Horn",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Reverse Parking Sensors",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "6 Airbags",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Electronic Stability Control (ESC)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "ISOFIX",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Seat Belt Reminder for all Passengers",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Front Height Adjustable Seat Belt",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "3 - Points Seat Belt for all Passengers",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Econ mode",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      }
+     ]
+    },
+    {
+     "section": "Added on REVX Edge (O)",
+     "page": 19,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Skyroof",
+       "cells": [
+        "-",
+        "S",
+        "-",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Roofrails",
+       "cells": [
+        "-",
+        "S",
+        "-",
+        "-"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Electrically Foldable ORVM",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Auto Headlamps + Auto Wiper",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Passive Keyless Entry",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Push Button Start",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Black Leatherette Seats",
+       "cells": [
+        "-",
+        "S",
+        "-",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Height Adjustable Driver Seat",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Body Colored/Gunmetal Grey Grille#",
+       "cells": [
+        "-",
+        "S",
+        "-",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Dual Tone Roof",
+       "cells": [
+        "-",
+        "S",
+        "-",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "R16 Steel Wheel with Black Wheel Covers",
+       "cells": [
+        "-",
+        "S",
+        "-",
+        "-"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Rear Arm-rest with cup-holder",
+       "cells": [
+        "-",
+        "S",
+        "-",
+        "-"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Adjustable Headrest for 2nd Row Middle Passenger",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      }
+     ]
+    },
+    {
+     "section": "Added on AX5",
+     "page": 19,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Twin HD 26.03 cm Infotainment & 26.03 cm Digital Cluster Screen",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "6 Speakers",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "R16 Diamond Cut Alloy",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "-"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Single Pane Sunroof",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "-"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "LED projector headlamps & LED DRLs",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Infinity LED tail lamp",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Adrenox Connect with Built-in Alexa",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Online Navigation",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Wireless Android Auto & Apple CarPlay",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Dual Zone Climate Control",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "65 W USB-C Fast Charging",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Leather Steering & Gear Knob",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Tyre Pressure Monitoring System",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Rear Armrest with Cup Holder",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Rear Wiper & Wash",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Roof Rails & Rear Spoiler",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Rear Defogger",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Power Window : -1 Touch Up (Driver)",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 19
+      }
+     ]
+    },
+    {
+     "section": "Added on RevX A",
+     "page": 19,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Dolby Atmos",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "R16 Painted Black Alloys",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 19
+      }
+     ]
+    }
+   ],
+   "footnotes": [
+    "# Gunmetal Grey grille, only in Stealth Black.",
+    "The brochure lists each trim as additions to another trim. Where a later trim lists an upgrade of the same item, only the newer item is shown."
+   ],
+   "colours": {
+    "page": 18,
+    "note": null,
+    "groups": [
+     {
+      "name": "XUV 3XO ZNG",
+      "page": 18,
+      "items": [
+       {
+        "name": "Jeans Blue",
+        "hex": "#3b5a7a",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Tango Red",
+        "hex": "#c0172b",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Everest White",
+        "hex": "#f4f4f2",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Galaxy Grey",
+        "hex": "#6c7075",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Nebula Blue",
+        "hex": "#1f2d4f",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Stealth Black",
+        "hex": "#141414",
+        "matte": false,
+        "roof": null,
+        "new": false
+       }
+      ],
+      "interior": null
+     }
+    ]
+   },
+   "warranty": {
+    "page": 26,
+    "items": [
+     {
+      "label": "Standard",
+      "text": "3-year standard warranty"
+     },
+     {
+      "label": "Roadside assistance",
+      "text": "3 years free roadside assistance"
+     },
+     {
+      "label": "Extended",
+      "text": "Add-on extended warranty available (term not stated)"
+     }
+    ]
+   },
+   "flags": [],
+   "price": {
+    "cities": [
+     "Jaipur"
+    ],
+    "status": "pending",
+    "checked": null,
+    "source": null,
+    "brochure": null,
+    "byTrim": {},
+    "jaipur": null
+   }
+  }
+ ]
+}
