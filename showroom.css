@@ -47,7 +47,7 @@ body.in-sr .sr-cmpbtn.show{visibility:visible;transform:none;transition:transfor
 .sr-trims::-webkit-scrollbar{display:none}
 .sr-trim{flex:none;appearance:none;border:1px solid var(--line);background:var(--card);color:var(--ink);font:500 14px/1 var(--body);padding:0 16px;border-radius:999px;cursor:pointer;min-height:44px;transition:background .25s,color .25s}
 .sr-trim[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:var(--acc-ink);font-weight:600}
-.sr-hero{padding:64px 0 28px}
+.sr-hero{padding-top:64px;padding-bottom:28px}
 .sr-hero .k{font:600 13px/1 var(--body);letter-spacing:.08em;text-transform:uppercase;color:var(--label)}
 .sr-hero h2{font-size:clamp(48px,9vw,104px);margin:16px 0 8px;line-height:1}
 .sr-hero .sub{font-size:20px;color:var(--muted)}
@@ -61,7 +61,7 @@ body.in-sr .sr-cmpbtn.show{visibility:visible;transform:none;transition:transfor
 .sr-nav::-webkit-scrollbar{display:none}
 .sr-nav a{flex:none;display:inline-flex;align-items:center;min-height:44px;color:var(--muted);text-decoration:none;font:500 14px/1 var(--body);padding:0 12px;border-bottom:2px solid transparent}
 .sr-nav a.on{color:var(--ink);border-bottom-color:var(--acc)}
-.sr-sec{padding:64px 0 8px;scroll-margin-top:150px}
+.sr-sec{padding-top:64px;padding-bottom:8px;scroll-margin-top:150px}
 .sr-sec>h3{font-size:clamp(30px,4.4vw,48px);margin-bottom:10px}
 .sr-sec>.lead{color:var(--muted);margin:0 0 28px;max-width:640px}
 .sr-cite{display:inline-block;font:600 11px/1 var(--body);letter-spacing:.04em;color:var(--muted);border:1px solid var(--field-line);border-radius:6px;padding:4px 6px;margin-left:6px;vertical-align:middle;white-space:nowrap}
@@ -72,7 +72,7 @@ body.in-sr .sr-cmpbtn.show{visibility:visible;transform:none;transition:transfor
 .sr-tbl thead th{font:600 12px/1.3 var(--body);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);position:sticky;top:0;background:var(--bg)}
 .sr-tbl tbody th{font-weight:500;color:var(--ink);width:34%}
 .sr-tbl .grp td{padding-top:30px;font:600 22px/1 var(--head);letter-spacing:-.02em;color:var(--ink);border-bottom-color:var(--field-line)}
-.sr-scroll{overflow-x:auto;border-radius:16px}
+.sr-scroll{overflow-x:auto;border-radius:16px;scrollbar-color:var(--line) transparent}
 .sr-plan td{text-align:center}
 .sr-plan td.on{color:var(--acc-ink);background:var(--acc);font-weight:700;border-radius:8px}
 .sr-plan td.cur,.sr-plan th.cur{outline:2px solid var(--ink);outline-offset:-2px}
