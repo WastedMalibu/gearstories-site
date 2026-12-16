@@ -36,7 +36,7 @@
 
   /* Service cost estimator */
   var keys=Object.keys(svc);
-  $('statSvc').textContent=keys.length;
+  $('statSvc').textContent=keys.map(function(k){return svc[k].n.replace(/\s*\(.*\)$/,'')}).filter(function(v,i,a){return a.indexOf(v)===i}).length;
   var sSel=$('sModel');
   var savedCar=store.get('car'); if(savedCar&&svc[savedCar])sSel.value=savedCar;
   function est(){

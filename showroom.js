@@ -100,7 +100,7 @@
     var html='<div class="wrap">'+
       '<div class="sr-hero"><div class="k">'+esc(b.name)+' · '+esc(m.body)+(f.kind==='nline'?' · N Line':f.kind==='fleet'?' · Fleet / taxi':'')+'</div><h2>'+esc(f.name)+'</h2><div class="sub">'+esc(f.trims.length)+' trim'+(f.trims.length>1?'s':'')+' · '+esc(f.specCols.join(' · '))+'</div>'+famPills+
       '<div class="sr-kpis">'+kp.map(function(k){return '<div class="sr-kpi"><b>'+esc(k[0])+'</b><span>'+esc(k[1])+'</span></div>'}).join('')+'</div>'+
-      '<p class="sr-note">Every figure below is taken from the '+esc(src)+'. The small page tag next to each section shows where to find it.</p></div>'+
+      '<p class="sr-note">Every figure below is taken from the '+esc(src)+' unless a note beside it names another source. The small page tag next to each section shows where to find it.</p></div>'+
       '<nav class="sr-nav" aria-label="Sections">'+[['ov','Trims'],['sp','Specifications'],['fe','Features'],['co','Colours'],['wa','Warranty'],['pr','Price'],['nt','Notes']].map(function(x,i){return '<a href="#" data-to="sr-'+x[0]+'"'+(i?'':' class="on"')+'>'+x[1]+'</a>'}).join('')+'</nav></div>';
     // trims & plan
     html+='<section class="sr-sec wrap" id="sr-ov"><h3>Trims and powertrains</h3><p class="lead">Pick a trim above to see exactly what it gets. Highlighted cells show the gearboxes each trim is sold with.'+cite(f.plan.length?(f.features[0]&&f.features[0].rows[0]?f.features[0].rows[0].page:f.specPage):f.specPage,src)+'</p>'+
