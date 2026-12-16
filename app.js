@@ -34,10 +34,9 @@
   var rng2=function(a,b){return a===b?inr(a):inr(a)+'–'+inr(b);};
   $('yr').textContent=new Date().getFullYear();
   var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
-  /* Hero photo: drifts down a little and blends into the page as you scroll (off when reduced motion is on) */
-  (function(){var h=document.querySelector('.hero'),bg=h&&h.querySelector('.hero-bg'),t=0; if(!bg||reduce)return;
-    function f(){t=0; var H=h.offsetHeight||1, y=Math.min(Math.max(window.pageYOffset||0,0),H), q=Math.max(0,(y/H-0.25)/0.75);
-      bg.style.transform='translate3d(0,'+(y*0.35).toFixed(1)+'px,0)'; bg.style.opacity=(1-0.7*q*q*(3-2*q)).toFixed(3);}
+  /* Hero photo: sinks slower than the page as you scroll, so it melts away behind the words (off when reduced motion is on) */
+  (function(){var h=document.querySelector('.hero'),pic=h&&h.querySelector('.hero-bg picture'),t=0; if(!pic||reduce)return;
+    function f(){t=0; var y=Math.min(Math.max(window.pageYOffset||0,0),h.offsetHeight); pic.style.transform='translate3d(0,'+(y*0.4).toFixed(1)+'px,0) scale('+(1+y/h.offsetHeight*0.06).toFixed(4)+')';}
     window.addEventListener('scroll',function(){if(!t)t=requestAnimationFrame(f);},{passive:true}); window.addEventListener('resize',f); f();})();
   var hasIO='IntersectionObserver' in window;
 
