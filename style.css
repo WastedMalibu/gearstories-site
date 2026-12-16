@@ -248,30 +248,30 @@ footer .legal{border-top:1px solid var(--line);margin-top:36px;padding-top:20px;
 }
 
 /* Section blends: each band melts into the next over a soft S-curve instead of a hard edge.
-   A section's bottom half-blend and the next section's top half-blend meet at the same 50/50 tone. */
-:root{--blend-h:150px;--pad-y:160px}
+   Light-to-dark seams pass through champagne and a muted brass before the racing green.
+   A band's bottom half-blend and the next band's top half-blend meet at the same tone. */
+:root{--blend-h:150px;--pad-y:160px;
+  --news-bot:linear-gradient(to bottom,#FFFFFF 0%,#FEFEFD 12.5%,#FDFCF9 25%,#FBF8F2 37.5%,#F8F3E8 50%,#F4EEDE 62.5%,#F0E7D1 75%,#DFD2B3 87.5%,#CCB990 100%);
+  --service-top:linear-gradient(to bottom,#CCB990 0%,#B8A06E 12.5%,#A08750 25%,#796E43 37.5%,#575838 50%,#39452F 62.5%,#233728 75%,#142D24 87.5%,#0F2A22 100%);
+  --service-bot:linear-gradient(to bottom,#0F2A22 0%,#142D24 12.5%,#233728 25%,#39452F 37.5%,#575838 50%,#796E43 62.5%,#A08750 75%,#B79E6B 87.5%,#C9B68B 100%);
+  --variant-top:linear-gradient(to bottom,#C9B68B 0%,#DBCDAB 12.5%,#EBE0C6 25%,#EDE4CE 37.5%,#EFE8D5 50%,#F1EBDB 62.5%,#F3EDE0 75%,#F4EEE3 87.5%,#F4EFE4 100%);
+  --variant-bot:linear-gradient(to bottom,#F4EFE4 0%,#F4EFE4 12.5%,#F4F0E5 25%,#F5F0E6 37.5%,#F6F2E8 50%,#F7F3EA 62.5%,#F7F4ED 75%,#F8F6EF 87.5%,#FAF7F2 100%);
+  --showroom-top:linear-gradient(to bottom,#FAF7F2 0%,#FBF8F4 12.5%,#FCFAF6 25%,#FCFBF9 37.5%,#FDFCFB 50%,#FEFEFD 62.5%,#FFFEFE 75%,#FFFFFF 87.5%,#FFFFFF 100%);
+  --showroom-bot:linear-gradient(to bottom,#FFFFFF 0%,#FEFEFD 12.5%,#FDFCF9 25%,#FBF8F2 37.5%,#F8F3E8 50%,#F4EEDE 62.5%,#F0E7D1 75%,#DFD2B3 87.5%,#CCB990 100%);
+  --reels-top:linear-gradient(to bottom,#CCB990 0%,#B8A06E 12.5%,#A08750 25%,#796E43 37.5%,#575838 50%,#39452F 62.5%,#233728 75%,#142D24 87.5%,#0F2A22 100%);
+  --reels-bot:linear-gradient(to bottom,#0F2A22 0%,#142D24 12.5%,#233728 25%,#39452F 37.5%,#575838 50%,#796E43 62.5%,#A08750 75%,#B79E6B 87.5%,#C9B68B 100%);
+  --about-top:linear-gradient(to bottom,#C9B68B 0%,#DBCDAB 12.5%,#EBE0C6 25%,#EDE4CE 37.5%,#EFE8D5 50%,#F1EBDB 62.5%,#F3EDE0 75%,#F4EEE3 87.5%,#F4EFE4 100%);
+  --about-bot:linear-gradient(to bottom,#F4EFE4 0%,#F4EEE3 12.5%,#F3EDE0 25%,#F1EBDB 37.5%,#EFE8D5 50%,#EDE4CE 62.5%,#EBE0C6 75%,#DBCDAB 87.5%,#C9B68B 100%);
+  --footer-top:linear-gradient(to bottom,#C9B68B 0%,#B79E6B 12.5%,#A08750 25%,#796E43 37.5%,#575838 50%,#39452F 62.5%,#233728 75%,#142D24 87.5%,#0F2A22 100%);
+  --none:linear-gradient(transparent,transparent)}
 @media(max-width:720px){:root{--blend-h:96px;--pad-y:104px}}
-body>section,body>footer{--top:var(--bg);--bot:var(--bg)}
-#news{--bot:#0F2A22}
-#service{--top:#FFFFFF;--bot:#F4EFE4}
-#variant{--top:#0F2A22;--bot:#FFFFFF}
-#showroom{--top:#F4EFE4;--bot:#0F2A22}
-#reels{--top:#FFFFFF;--bot:#F4EFE4}
-#about{--top:#0F2A22;--bot:#0F2A22}
-footer.s-dark{--top:#F4EFE4}
 #news,#service,#variant,#showroom,#reels,#about,footer.s-dark{
-  background:linear-gradient(to bottom,
-    color-mix(in oklab,var(--top) 50%,var(--bg)) 0,
-    color-mix(in oklab,var(--top) 31.6%,var(--bg)) calc(var(--blend-h)*.25),
-    color-mix(in oklab,var(--top) 15.6%,var(--bg)) calc(var(--blend-h)*.5),
-    color-mix(in oklab,var(--top) 4.3%,var(--bg)) calc(var(--blend-h)*.75),
-    var(--bg) var(--blend-h),
-    var(--bg) calc(100% - var(--blend-h)),
-    color-mix(in oklab,var(--bot) 4.3%,var(--bg)) calc(100% - var(--blend-h)*.75),
-    color-mix(in oklab,var(--bot) 15.6%,var(--bg)) calc(100% - var(--blend-h)*.5),
-    color-mix(in oklab,var(--bot) 31.6%,var(--bg)) calc(100% - var(--blend-h)*.25),
-    color-mix(in oklab,var(--bot) 50%,var(--bg)) 100%)}
-#news{padding-top:112px}
+  background:var(--g-top,var(--none)) top/100% var(--blend-h) no-repeat,var(--g-bot,var(--none)) bottom/100% var(--blend-h) no-repeat,var(--bg)}
+#news{--g-bot:var(--news-bot);padding-top:112px}
+#service{--g-top:var(--service-top);--g-bot:var(--service-bot)}
+#variant{--g-top:var(--variant-top);--g-bot:var(--variant-bot)}
+#showroom{--g-top:var(--showroom-top);--g-bot:var(--showroom-bot)}
+#reels{--g-top:var(--reels-top);--g-bot:var(--reels-bot);padding:var(--pad-y) 0}
+#about{--g-top:var(--about-top);--g-bot:var(--about-bot)}
+footer.s-dark{--g-top:var(--footer-top);padding-top:calc(var(--blend-h) + 24px)}
 @media(max-width:720px){#news{padding-top:64px}}
-.reels{padding:var(--pad-y) 0}
-footer.s-dark{padding-top:calc(var(--blend-h) + 24px)}
