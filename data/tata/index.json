@@ -1,0 +1,321 @@
+{
+ "schema": 1,
+ "brand": "tata",
+ "name": "Tata",
+ "asOf": "2026-12-16",
+ "source": "Tata Motors brochures supplied to GearStories India",
+ "models": [
+  {
+   "id": "tiago",
+   "name": "Tiago",
+   "body": "Hatchback",
+   "file": "data/tata/tiago.json",
+   "families": [
+    {
+     "id": "tiago",
+     "name": "Tiago",
+     "kind": "base",
+     "trims": 6
+    }
+   ],
+   "trims": 6,
+   "psMin": 75.5,
+   "psMax": 86.0,
+   "kwMin": null,
+   "kwMax": null,
+   "fuels": [
+    "CNG",
+    "Petrol"
+   ],
+   "length": "3813",
+   "brochurePrice": null,
+   "fromJaipur": 479990,
+   "priceNoCity": false
+  },
+  {
+   "id": "altroz",
+   "name": "Altroz",
+   "body": "Hatchback",
+   "file": "data/tata/altroz.json",
+   "families": [
+    {
+     "id": "altroz",
+     "name": "Altroz",
+     "kind": "base",
+     "trims": 7
+    }
+   ],
+   "trims": 7,
+   "psMin": 73.5,
+   "psMax": 90.0,
+   "kwMin": null,
+   "kwMax": null,
+   "fuels": [
+    "CNG",
+    "Diesel",
+    "Petrol"
+   ],
+   "length": "3990",
+   "brochurePrice": null,
+   "fromJaipur": 599990,
+   "priceNoCity": false
+  },
+  {
+   "id": "aeris",
+   "name": "Aeris",
+   "body": "Sedan",
+   "file": "data/tata/aeris.json",
+   "families": [
+    {
+     "id": "aeris",
+     "name": "Aeris",
+     "kind": "base",
+     "trims": 5
+    }
+   ],
+   "trims": 5,
+   "psMin": 75.5,
+   "psMax": 86.0,
+   "kwMin": null,
+   "kwMax": null,
+   "fuels": [
+    "CNG",
+    "Petrol"
+   ],
+   "length": "3995",
+   "brochurePrice": null,
+   "fromJaipur": 529990,
+   "priceNoCity": false
+  },
+  {
+   "id": "punch",
+   "name": "Punch",
+   "body": "SUV",
+   "file": "data/tata/punch.json",
+   "families": [
+    {
+     "id": "punch",
+     "name": "Punch",
+     "kind": "base",
+     "trims": 8
+    },
+    {
+     "id": "punch-ev",
+     "name": "Punch.ev",
+     "kind": "ev",
+     "trims": 6
+    }
+   ],
+   "trims": 14,
+   "psMin": 73.4,
+   "psMax": 120.0,
+   "kwMin": null,
+   "kwMax": null,
+   "fuels": [
+    "CNG",
+    "Electric",
+    "Petrol"
+   ],
+   "length": "3876",
+   "brochurePrice": null,
+   "fromJaipur": 579990,
+   "priceNoCity": false
+  },
+  {
+   "id": "nexon",
+   "name": "Nexon",
+   "body": "SUV",
+   "file": "data/tata/nexon.json",
+   "families": [
+    {
+     "id": "nexon",
+     "name": "Nexon",
+     "kind": "base",
+     "trims": 10
+    },
+    {
+     "id": "nexon-ev",
+     "name": "Nexon.ev",
+     "kind": "ev",
+     "trims": 6
+    }
+   ],
+   "trims": 16,
+   "psMin": null,
+   "psMax": null,
+   "kwMin": 73.52,
+   "kwMax": 106.0,
+   "fuels": [
+    "CNG",
+    "Diesel",
+    "Electric",
+    "Petrol"
+   ],
+   "length": "3995",
+   "brochurePrice": null,
+   "fromJaipur": 739990,
+   "priceNoCity": false
+  },
+  {
+   "id": "curvv",
+   "name": "Curvv",
+   "body": "SUV",
+   "file": "data/tata/curvv.json",
+   "families": [
+    {
+     "id": "curvv",
+     "name": "Curvv",
+     "kind": "base",
+     "trims": 6
+    },
+    {
+     "id": "curvv-ev",
+     "name": "Curvv.ev",
+     "kind": "ev",
+     "trims": 2
+    }
+   ],
+   "trims": 8,
+   "psMin": null,
+   "psMax": null,
+   "kwMin": 86.7,
+   "kwMax": 123.0,
+   "fuels": [
+    "Diesel",
+    "Electric",
+    "Petrol"
+   ],
+   "length": "4308",
+   "brochurePrice": null,
+   "fromJaipur": 999990,
+   "priceNoCity": false
+  },
+  {
+   "id": "sierra",
+   "name": "Sierra",
+   "body": "SUV",
+   "file": "data/tata/sierra.json",
+   "families": [
+    {
+     "id": "sierra",
+     "name": "Sierra",
+     "kind": "base",
+     "trims": 10
+    },
+    {
+     "id": "sierra-dark",
+     "name": "Sierra #DARK",
+     "kind": "variant",
+     "trims": 6
+    },
+    {
+     "id": "sierra-ev",
+     "name": "Sierra.ev",
+     "kind": "ev",
+     "trims": 8
+    }
+   ],
+   "trims": 24,
+   "psMin": 106.0,
+   "psMax": 238.0,
+   "kwMin": null,
+   "kwMax": null,
+   "fuels": [
+    "Diesel",
+    "Electric",
+    "Petrol"
+   ],
+   "length": "4340",
+   "brochurePrice": null,
+   "fromJaipur": 1159000,
+   "priceNoCity": false
+  },
+  {
+   "id": "harrier",
+   "name": "Harrier",
+   "body": "SUV",
+   "file": "data/tata/harrier.json",
+   "families": [
+    {
+     "id": "harrier",
+     "name": "Harrier",
+     "kind": "base",
+     "trims": 7
+    },
+    {
+     "id": "harrier-ev",
+     "name": "Harrier.ev",
+     "kind": "ev",
+     "trims": 7
+    }
+   ],
+   "trims": 14,
+   "psMin": 170.0,
+   "psMax": 238.0,
+   "kwMin": null,
+   "kwMax": null,
+   "fuels": [
+    "Diesel",
+    "Electric",
+    "Petrol"
+   ],
+   "length": "4605",
+   "brochurePrice": null,
+   "fromJaipur": 1299990,
+   "priceNoCity": false
+  },
+  {
+   "id": "safari",
+   "name": "Safari",
+   "body": "SUV",
+   "file": "data/tata/safari.json",
+   "families": [
+    {
+     "id": "safari",
+     "name": "Safari",
+     "kind": "base",
+     "trims": 6
+    }
+   ],
+   "trims": 6,
+   "psMin": 170.0,
+   "psMax": 170.0,
+   "kwMin": null,
+   "kwMax": null,
+   "fuels": [
+    "Diesel",
+    "Petrol"
+   ],
+   "length": "4668",
+   "brochurePrice": null,
+   "fromJaipur": 1339990,
+   "priceNoCity": false
+  },
+  {
+   "id": "tigor-ev",
+   "name": "Tigor.ev",
+   "body": "Electric",
+   "file": "data/tata/tigor-ev.json",
+   "families": [
+    {
+     "id": "tigor-ev",
+     "name": "Tigor.ev",
+     "kind": "ev",
+     "trims": 4
+    }
+   ],
+   "trims": 4,
+   "psMin": 74.7,
+   "psMax": 74.7,
+   "kwMin": null,
+   "kwMax": null,
+   "fuels": [
+    "Electric"
+   ],
+   "length": "3993",
+   "brochurePrice": null,
+   "fromJaipur": 1249000,
+   "priceNoCity": false
+  }
+ ]
+}

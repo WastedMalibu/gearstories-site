@@ -14,6 +14,13 @@
    "maker": "Mahindra & Mahindra",
    "file": "data/mahindra/index.json",
    "models": 9
+  },
+  {
+   "id": "tata",
+   "name": "Tata",
+   "maker": "Tata Motors",
+   "file": "data/tata/index.json",
+   "models": 10
   }
  ]
 }

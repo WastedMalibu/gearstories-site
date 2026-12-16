@@ -1,0 +1,1235 @@
+{
+ "schema": 1,
+ "brand": "tata",
+ "id": "tigor-ev",
+ "name": "Tigor.ev",
+ "body": "Electric",
+ "asOf": "2026-12-16",
+ "families": [
+  {
+   "id": "tigor-ev",
+   "name": "Tigor.ev",
+   "kind": "ev",
+   "source": {
+    "file": "tigor-ev-brochure.pdf",
+    "label": "Tigor.ev brochure"
+   },
+   "trims": [
+    "XE",
+    "XT",
+    "XZ+",
+    "XZ+ Lux"
+   ],
+   "plan": [
+    {
+     "label": "26 kWh battery, single speed automatic",
+     "cells": [
+      "Yes",
+      "Yes",
+      "Yes",
+      "Yes"
+     ]
+    }
+   ],
+   "specCols": [
+    "Tigor.ev"
+   ],
+   "specPage": 24,
+   "specs": [
+    {
+     "group": "Electric drivetrain",
+     "rows": [
+      {
+       "label": "Motor",
+       "unit": "",
+       "values": [
+        "Permanent magnet synchronous motor"
+       ],
+       "note": null,
+       "page": 24
+      },
+      {
+       "label": "Max power",
+       "unit": "",
+       "values": [
+        "55 kW (74.7 PS)"
+       ],
+       "note": null,
+       "page": 24
+      },
+      {
+       "label": "Max torque",
+       "unit": "",
+       "values": [
+        "170 Nm"
+       ],
+       "note": null,
+       "page": 24
+      },
+      {
+       "label": "Battery",
+       "unit": "",
+       "values": [
+        "26 kWh lithium-ion, liquid cooled, IP67 (motor and battery)"
+       ],
+       "note": null,
+       "page": 24
+      },
+      {
+       "label": "Drive modes",
+       "unit": "",
+       "values": [
+        "Drive, Sport"
+       ],
+       "note": null,
+       "page": 24
+      },
+      {
+       "label": "Regen",
+       "unit": "",
+       "values": [
+        "4 levels (0 to 3)"
+       ],
+       "note": null,
+       "page": 24
+      },
+      {
+       "label": "0-60 km/h",
+       "unit": "s",
+       "values": [
+        "5.7"
+       ],
+       "note": "As per Tata internal testing.",
+       "page": 24
+      },
+      {
+       "label": "Max restart gradeability",
+       "unit": "",
+       "values": [
+        "29%"
+       ],
+       "note": null,
+       "page": 24
+      },
+      {
+       "label": "Range (ARAI)",
+       "unit": "km",
+       "values": [
+        "315"
+       ],
+       "note": "ARAI certified, standard test conditions.",
+       "page": 25
+      },
+      {
+       "label": "Transmission",
+       "unit": "",
+       "values": [
+        "Single speed automatic"
+       ],
+       "note": null,
+       "page": 24
+      }
+     ]
+    },
+    {
+     "group": "Charging",
+     "rows": [
+      {
+       "label": "15A plug point, 10-100%",
+       "unit": "h",
+       "values": [
+        "9.4"
+       ],
+       "note": null,
+       "page": 24
+      },
+      {
+       "label": "AC home wall box, 10-100%",
+       "unit": "h",
+       "values": [
+        "9.4"
+       ],
+       "note": null,
+       "page": 24
+      },
+      {
+       "label": "DC fast charger, 10-80%",
+       "unit": "min",
+       "values": [
+        "59"
+       ],
+       "note": null,
+       "page": 24
+      }
+     ]
+    },
+    {
+     "group": "Dimensions",
+     "rows": [
+      {
+       "label": "Overall length",
+       "unit": "",
+       "values": [
+        "3993"
+       ],
+       "note": null,
+       "page": 24
+      },
+      {
+       "label": "Overall width",
+       "unit": "",
+       "values": [
+        "1677"
+       ],
+       "note": null,
+       "page": 24
+      },
+      {
+       "label": "Overall height",
+       "unit": "",
+       "values": [
+        "1532"
+       ],
+       "note": null,
+       "page": 24
+      },
+      {
+       "label": "Wheelbase",
+       "unit": "",
+       "values": [
+        "2450"
+       ],
+       "note": null,
+       "page": 24
+      },
+      {
+       "label": "Boot space",
+       "unit": "L",
+       "values": [
+        "316"
+       ],
+       "note": null,
+       "page": 24
+      },
+      {
+       "label": "Turning radius",
+       "unit": "m",
+       "values": [
+        "5.1"
+       ],
+       "note": null,
+       "page": 24
+      },
+      {
+       "label": "Tyres",
+       "unit": "",
+       "values": [
+        "175/65 R14, low rolling resistance"
+       ],
+       "note": null,
+       "page": 24
+      }
+     ]
+    },
+    {
+     "group": "Brakes & suspension",
+     "rows": [
+      {
+       "label": "Front / rear brakes",
+       "unit": "",
+       "values": [
+        "Disc / Drum"
+       ],
+       "note": null,
+       "page": 24
+      },
+      {
+       "label": "Front suspension",
+       "unit": "",
+       "values": [
+        "Independent MacPherson strut with coil spring"
+       ],
+       "note": null,
+       "page": 24
+      },
+      {
+       "label": "Rear suspension",
+       "unit": "",
+       "values": [
+        "Twist beam with dual path strut"
+       ],
+       "note": null,
+       "page": 24
+      }
+     ]
+    }
+   ],
+   "features": [
+    {
+     "section": "Exteriors",
+     "page": 25,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Piano Black Roof",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "Yes"
+       ],
+       "page": 25
+      },
+      {
+       "cat": null,
+       "label": "Body Coloured Bumper",
+       "cells": [
+        "Yes",
+        "Yes",
+        "Yes",
+        "Yes"
+       ],
+       "page": 25
+      },
+      {
+       "cat": null,
+       "label": "EV Blue Accents on Humanity Line",
+       "cells": [
+        "Yes",
+        "Yes",
+        "Yes",
+        "Yes"
+       ],
+       "page": 25
+      },
+      {
+       "cat": null,
+       "label": "Striking Projector Head Lamps",
+       "cells": [
+        "-",
+        "-",
+        "Yes",
+        "Yes"
+       ],
+       "page": 25
+      },
+      {
+       "cat": null,
+       "label": "Signature LED DRLs",
+       "cells": [
+        "-",
+        "-",
+        "Yes",
+        "Yes"
+       ],
+       "page": 25
+      },
+      {
+       "cat": null,
+       "label": "Crystal Inspired LED Tail Lamps",
+       "cells": [
+        "Yes",
+        "Yes",
+        "Yes",
+        "Yes"
+       ],
+       "page": 25
+      },
+      {
+       "cat": null,
+       "label": "High Mounted LED Tail Lamps",
+       "cells": [
+        "Yes",
+        "Yes",
+        "Yes",
+        "Yes"
+       ],
+       "page": 25
+      },
+      {
+       "cat": null,
+       "label": "ORVMs with Turn Indicators",
+       "cells": [
+        "-",
+        "-",
+        "Yes",
+        "Yes"
+       ],
+       "page": 25
+      },
+      {
+       "cat": null,
+       "label": "Full Wheel Covers",
+       "cells": [
+        "Hub Cap",
+        "Steel",
+        "Hyperstyle",
+        "Hyperstyle"
+       ],
+       "page": 25
+      },
+      {
+       "cat": null,
+       "label": "Sparkling Chrome Finish along Window Line",
+       "cells": [
+        "-",
+        "-",
+        "Yes",
+        "Yes"
+       ],
+       "page": 25
+      },
+      {
+       "cat": null,
+       "label": "Piano Black Shark Fin Antenna",
+       "cells": [
+        "-",
+        "-",
+        "Yes",
+        "Yes"
+       ],
+       "page": 25
+      }
+     ]
+    },
+    {
+     "section": "Interiors",
+     "page": 25,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Premium Light Grey & Black Interior Theme",
+       "cells": [
+        "Yes",
+        "Yes",
+        "Yes",
+        "Yes"
+       ],
+       "page": 25
+      },
+      {
+       "cat": null,
+       "label": "EV Blue Accents around AC Vents",
+       "cells": [
+        "Yes",
+        "Yes",
+        "Yes",
+        "Yes"
+       ],
+       "page": 25
+      },
+      {
+       "cat": null,
+       "label": "Interior Lamps with Theatre Dimming",
+       "cells": [
+        "-",
+        "Yes",
+        "Yes",
+        "Yes"
+       ],
+       "page": 25
+      },
+      {
+       "cat": null,
+       "label": "Flat Bottom Steering Wheel",
+       "cells": [
+        "Yes",
+        "Yes",
+        "Yes",
+        "Yes"
+       ],
+       "page": 25
+      },
+      {
+       "cat": null,
+       "label": "Premium Knitted Roof Liner",
+       "cells": [
+        "-",
+        "-",
+        "Yes",
+        "Yes"
+       ],
+       "page": 25
+      },
+      {
+       "cat": null,
+       "label": "Leatherette Steering Wheel",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "Yes"
+       ],
+       "page": 25
+      },
+      {
+       "cat": null,
+       "label": "Seats with Full Fabric Upholstery",
+       "cells": [
+        "Yes",
+        "Yes",
+        "Yes",
+        "-"
+       ],
+       "page": 25
+      },
+      {
+       "cat": null,
+       "label": "Seats with Leatherette Upholstery",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "Yes"
+       ],
+       "page": 25
+      },
+      {
+       "cat": null,
+       "label": "Prismatic IRVM",
+       "cells": [
+        "-",
+        "Yes",
+        "Yes",
+        "Yes"
+       ],
+       "page": 25
+      }
+     ]
+    },
+    {
+     "section": "Comfort and Convenience",
+     "page": 25,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Fully Automatic Temperature Control",
+       "cells": [
+        "Yes",
+        "Yes",
+        "Yes",
+        "Yes"
+       ],
+       "page": 25
+      },
+      {
+       "cat": null,
+       "label": "Height Adjustable Driver Seat",
+       "cells": [
+        "Yes",
+        "Yes",
+        "Yes",
+        "Yes"
+       ],
+       "page": 25
+      },
+      {
+       "cat": null,
+       "label": "Electronic Power Steering",
+       "cells": [
+        "Yes",
+        "Yes",
+        "Yes",
+        "Yes"
+       ],
+       "page": 25
+      },
+      {
+       "cat": null,
+       "label": "Tilt Adjustable Steering",
+       "cells": [
+        "Yes",
+        "Yes",
+        "Yes",
+        "Yes"
+       ],
+       "page": 25
+      },
+      {
+       "cat": null,
+       "label": "Remote Central Lock",
+       "cells": [
+        "-",
+        "Flip Key",
+        "Yes",
+        "Yes"
+       ],
+       "page": 25
+      },
+      {
+       "cat": null,
+       "label": "Smart Key with Push-Button Start (PEPS)",
+       "cells": [
+        "-",
+        "-",
+        "Yes",
+        "Yes"
+       ],
+       "page": 25
+      },
+      {
+       "cat": null,
+       "label": "Power Windows (All 4)",
+       "cells": [
+        "Front",
+        "Yes",
+        "Yes",
+        "Yes"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Foldable Rear Armrest with Cup Holders",
+       "cells": [
+        "-",
+        "-",
+        "Yes",
+        "Yes"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "USB Port at Front",
+       "cells": [
+        "-",
+        "Yes",
+        "Yes",
+        "Yes"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "12V Front Power Outlet",
+       "cells": [
+        "Yes",
+        "Yes",
+        "Yes",
+        "Yes"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "12V Rear Power Outlet",
+       "cells": [
+        "-",
+        "-",
+        "Yes",
+        "Yes"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "One Shot Down on Driver Side Window",
+       "cells": [
+        "-",
+        "-",
+        "Yes",
+        "Yes"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Cooled Glovebox",
+       "cells": [
+        "-",
+        "-",
+        "Yes",
+        "Yes"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Electrically Operated ORVM",
+       "cells": [
+        "Manual",
+        "Manual",
+        "Auto Fold",
+        "Auto Fold"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Cruise Control",
+       "cells": [
+        "-",
+        "-",
+        "Yes",
+        "Yes"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Rain Sensing Wipers",
+       "cells": [
+        "-",
+        "-",
+        "Yes",
+        "Yes"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Puncture Repair Kit",
+       "cells": [
+        "Yes",
+        "Yes",
+        "Yes",
+        "Yes"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Multi-mode Regen",
+       "cells": [
+        "Yes",
+        "Yes",
+        "Yes",
+        "Yes"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Auto Headlamps",
+       "cells": [
+        "-",
+        "-",
+        "Yes",
+        "Yes"
+       ],
+       "page": 26
+      }
+     ]
+    },
+    {
+     "section": "Car Infotainment",
+     "page": 26,
+     "rows": [
+      {
+       "cat": null,
+       "label": "17.78 cm ConnectNext Floating Dash-Top Touchscreen Infotainment by HARMAN",
+       "cells": [
+        "-",
+        "Yes",
+        "Yes",
+        "Yes"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "HARMAN Sound System with 4 Speakers + 4 Tweeters",
+       "cells": [
+        "-",
+        "4 Speakers",
+        "Yes",
+        "Yes"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "FM, USB, iPod Connectivity",
+       "cells": [
+        "-",
+        "Yes",
+        "Yes",
+        "Yes"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Bluetooth Connectivity",
+       "cells": [
+        "-",
+        "Yes",
+        "Yes",
+        "Yes"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Phone Book access",
+       "cells": [
+        "-",
+        "Yes",
+        "Yes",
+        "Yes"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Audio Streaming",
+       "cells": [
+        "-",
+        "Yes",
+        "Yes",
+        "Yes"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Incoming SMS Notifications and Read-outs",
+       "cells": [
+        "-",
+        "Yes",
+        "Yes",
+        "Yes"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Apple CarPlay & Android Auto",
+       "cells": [
+        "-",
+        "Yes",
+        "Yes",
+        "Yes"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Call Reject with SMS Feature",
+       "cells": [
+        "-",
+        "Yes",
+        "Yes",
+        "Yes"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Steering Mounted Audio, Phone and Voice Controls",
+       "cells": [
+        "-",
+        "Yes",
+        "Yes",
+        "Yes"
+       ],
+       "page": 26
+      }
+     ]
+    },
+    {
+     "section": "Instrument Cluster",
+     "page": 26,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Digital Instrument Cluster with EV Blue Accents",
+       "cells": [
+        "Yes",
+        "Yes",
+        "Yes",
+        "Yes"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Door Open and Key in Reminder",
+       "cells": [
+        "Yes",
+        "Yes",
+        "Yes",
+        "Yes"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Driver and Co-driver Seat Belt Reminder",
+       "cells": [
+        "Yes",
+        "Yes",
+        "Yes",
+        "Yes"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "New Digital Instrument Cluster",
+       "cells": [
+        "Yes",
+        "Yes",
+        "Yes",
+        "Yes"
+       ],
+       "page": 26
+      }
+     ]
+    },
+    {
+     "section": "Safety and Security",
+     "page": 26,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Dual Airbags",
+       "cells": [
+        "Yes",
+        "Yes",
+        "Yes",
+        "Yes"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "ABS with EBD and Corner Stability Control",
+       "cells": [
+        "Yes",
+        "Yes",
+        "Yes",
+        "Yes"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Child-Safety Rear Door Locks",
+       "cells": [
+        "Yes",
+        "Yes",
+        "Yes",
+        "Yes"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Reverse Park Assist (with display)",
+       "cells": [
+        "Sensor",
+        "Yes",
+        "-",
+        "-"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Camera-based Reverse Park Assist (with dynamic guideways)",
+       "cells": [
+        "-",
+        "-",
+        "Yes",
+        "Yes"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Follow-me-home Headlamps",
+       "cells": [
+        "-",
+        "-",
+        "Yes",
+        "Yes"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Speed Dependent Auto Door Locks",
+       "cells": [
+        "-",
+        "Yes",
+        "Yes",
+        "Yes"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Front Fog Lamps",
+       "cells": [
+        "-",
+        "-",
+        "Yes",
+        "Yes"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Rear Defogger",
+       "cells": [
+        "-",
+        "-",
+        "Yes",
+        "Yes"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "iTPMS",
+       "cells": [
+        "Yes",
+        "Yes",
+        "Yes",
+        "Yes"
+       ],
+       "page": 27
+      }
+     ]
+    },
+    {
+     "section": "ZConnect connected car (iRA) app",
+     "page": 27,
+     "rows": [
+      {
+       "cat": null,
+       "label": "SOS button, stolen vehicle tracking, valet mode, time and geo fence alerts, door and lamp status, over speed alert",
+       "cells": [
+        "Yes",
+        "Yes",
+        "Yes",
+        "Yes"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Panic Notification",
+       "cells": [
+        "-",
+        "Yes",
+        "Yes",
+        "Yes"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Remote immobilisation for stolen car, intrusion alert",
+       "cells": [
+        "-",
+        "-",
+        "Yes",
+        "Yes"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Trip history, driving behaviour, messages on cluster",
+       "cells": [
+        "Yes",
+        "Yes",
+        "Yes",
+        "Yes"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Find my car, share location, nearest charging station, navigation, weather",
+       "cells": [
+        "Yes",
+        "Yes",
+        "Yes",
+        "Yes"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Remote lamp on/off, remote climate control",
+       "cells": [
+        "Yes",
+        "Yes",
+        "Yes",
+        "Yes"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Remote door lock/unlock, horn",
+       "cells": [
+        "-",
+        "Yes",
+        "Yes",
+        "Yes"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Roadside assistance, distance to empty, charging status and history, car health dashboard",
+       "cells": [
+        "Yes",
+        "Yes",
+        "Yes",
+        "Yes"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Limited over the air updates",
+       "cells": [
+        "-",
+        "-",
+        "Yes",
+        "Yes"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Smartwatch: charge, range, remote lights, remote climate control",
+       "cells": [
+        "Yes",
+        "Yes",
+        "Yes",
+        "Yes"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Smartwatch: remote lock/unlock, remote horn",
+       "cells": [
+        "-",
+        "Yes",
+        "Yes",
+        "Yes"
+       ],
+       "page": 27
+      }
+     ]
+    }
+   ],
+   "footnotes": [
+    "Charging times are under test ambient temperature conditions (page 27).",
+    "ZConnect services are free for one year from activation; after that they are paid (page 27)."
+   ],
+   "colours": {
+    "page": 27,
+    "note": "XZ+ Lux has a piano black roof (page 25).",
+    "groups": [
+     {
+      "name": "All trims",
+      "page": 27,
+      "items": [
+       {
+        "name": "Magnetic Red",
+        "hex": "#8e1f24",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Signature Teal Blue",
+        "hex": "#1f6f78",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Daytona Grey",
+        "hex": "#5f6166",
+        "matte": false,
+        "roof": null,
+        "new": false
+       }
+      ],
+      "interior": null
+     }
+    ]
+   },
+   "warranty": {
+    "page": 25,
+    "items": [
+     {
+      "label": "Battery pack and motor",
+      "text": "8 years or 1,60,000 km, whichever is earlier"
+     },
+     {
+      "label": "Vehicle",
+      "text": "3 years or 1,25,000 km, whichever is earlier"
+     }
+    ]
+   },
+   "flags": [
+    "The brochure refers to ZConnect availability from February 2023, so it may be an older edition; check trims with a dealer."
+   ],
+   "price": {
+    "cities": [
+     "Jaipur"
+    ],
+    "noCity": false,
+    "status": "checked",
+    "checked": "16 Dec 2026",
+    "source": "CarDekho Jaipur price page (www.cardekho.com/tata/tigor-ev/price-in-jaipur)",
+    "brochure": null,
+    "byTrim": {
+     "XE": {
+      "Jaipur": 1249000
+     },
+     "XT": {
+      "Jaipur": 1299000
+     },
+     "XZ+": {
+      "Jaipur": 1349000
+     },
+     "XZ+ Lux": {
+      "Jaipur": 1375000
+     }
+    },
+    "jaipur": {
+     "rows": [
+      {
+       "variant": "XE",
+       "price": 1249000,
+       "trim": "XE",
+       "dualTone": false
+      },
+      {
+       "variant": "XT",
+       "price": 1299000,
+       "trim": "XT",
+       "dualTone": false
+      },
+      {
+       "variant": "XZ Plus",
+       "price": 1349000,
+       "trim": "XZ+",
+       "dualTone": false
+      },
+      {
+       "variant": "XZ Plus LUX",
+       "price": 1375000,
+       "trim": "XZ+ Lux",
+       "dualTone": false
+      }
+     ],
+     "from": 1249000,
+     "note": null
+    }
+   }
+  }
+ ]
+}

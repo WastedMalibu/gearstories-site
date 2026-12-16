@@ -1,0 +1,2518 @@
+{
+ "schema": 1,
+ "brand": "tata",
+ "id": "safari",
+ "name": "Safari",
+ "body": "SUV",
+ "asOf": "2026-12-16",
+ "families": [
+  {
+   "id": "safari",
+   "name": "Safari",
+   "kind": "base",
+   "source": {
+    "file": "safari-master-brochure-compressed.pdf",
+    "label": "Safari master brochure"
+   },
+   "trims": [
+    "Smart",
+    "Pure X",
+    "Adventure X+",
+    "Accomplished X",
+    "Accomplished X+",
+    "Accomplished Ultra"
+   ],
+   "plan": [
+    {
+     "label": "1.5L Hyperion turbo GDi petrol, 6MT",
+     "cells": [
+      "Yes",
+      "Yes",
+      "Yes",
+      "Yes",
+      "Yes",
+      "Yes"
+     ]
+    },
+    {
+     "label": "1.5L Hyperion turbo GDi petrol, 6AT",
+     "cells": [
+      "-",
+      "Yes",
+      "Yes",
+      "Yes",
+      "Yes",
+      "Yes"
+     ]
+    },
+    {
+     "label": "2.0L Kryotec diesel, 6MT",
+     "cells": [
+      "Yes",
+      "Yes",
+      "Yes",
+      "Yes",
+      "Yes",
+      "Yes"
+     ]
+    },
+    {
+     "label": "2.0L Kryotec diesel, 6AT",
+     "cells": [
+      "-",
+      "Yes",
+      "Yes",
+      "Yes",
+      "Yes",
+      "Yes"
+     ]
+    },
+    {
+     "label": "Seating",
+     "cells": [
+      "7 seats",
+      "7 seats",
+      "7 seats",
+      "7 seats",
+      "6 or 7 seats",
+      "6 or 7 seats"
+     ]
+    }
+   ],
+   "specCols": [
+    "1.5L Hyperion petrol",
+    "2.0L Kryotec diesel"
+   ],
+   "specPage": 36,
+   "specs": [
+    {
+     "group": "Engine",
+     "rows": [
+      {
+       "label": "Architecture",
+       "unit": "",
+       "values": [
+        "OMEGARC, derived from Land Rover D8 platform",
+        "OMEGARC, derived from Land Rover D8 platform"
+       ],
+       "note": null,
+       "page": 36
+      },
+      {
+       "label": "Engine capacity",
+       "unit": "",
+       "values": [
+        "1498 cc, 4 cylinders",
+        "1956 cc, 4 cylinders"
+       ],
+       "note": null,
+       "page": 36
+      },
+      {
+       "label": "Emission norm",
+       "unit": "",
+       "values": [
+        "BS6 Phase 2",
+        "BS6 Phase 2"
+       ],
+       "note": null,
+       "page": 36
+      },
+      {
+       "label": "Max power",
+       "unit": "",
+       "values": [
+        "125 kW (170 PS) @ 5000 rpm",
+        "125 kW (170 PS) @ 3750 rpm"
+       ],
+       "note": null,
+       "page": 36
+      },
+      {
+       "label": "Max torque",
+       "unit": "",
+       "values": [
+        "280 Nm @ 1750-3500 rpm",
+        "350 Nm @ 1750-2500 rpm"
+       ],
+       "note": null,
+       "page": 36
+      },
+      {
+       "label": "Gearboxes",
+       "unit": "",
+       "values": [
+        "6 speed MT on all; 6 speed AT from Pure X",
+        "6 speed MT on all; 6 speed AT from Pure X"
+       ],
+       "note": null,
+       "page": 36
+      }
+     ]
+    },
+    {
+     "group": "Dimensions",
+     "rows": [
+      {
+       "label": "Overall length",
+       "unit": "",
+       "values": [
+        "4668",
+        "4668"
+       ],
+       "note": null,
+       "page": 36
+      },
+      {
+       "label": "Overall width",
+       "unit": "",
+       "values": [
+        "1922",
+        "1922"
+       ],
+       "note": "Width without ORVMs.",
+       "page": 36
+      },
+      {
+       "label": "Overall height",
+       "unit": "",
+       "values": [
+        "1795",
+        "1795"
+       ],
+       "note": null,
+       "page": 36
+      },
+      {
+       "label": "Wheelbase",
+       "unit": "",
+       "values": [
+        "2741",
+        "2741"
+       ],
+       "note": null,
+       "page": 36
+      },
+      {
+       "label": "Boot space",
+       "unit": "L",
+       "values": [
+        "420 (V211) / 680 (V215) with 3rd row folded; 827 (V212) / 1550 (V214) with 2nd and 3rd rows folded",
+        "420 (V211) / 680 (V215) with 3rd row folded; 827 (V212) / 1550 (V214) with 2nd and 3rd rows folded"
+       ],
+       "note": null,
+       "page": 36
+      },
+      {
+       "label": "Fuel tank",
+       "unit": "L",
+       "values": [
+        "50",
+        "50"
+       ],
+       "note": null,
+       "page": 36
+      },
+      {
+       "label": "Seating capacity",
+       "unit": "",
+       "values": [
+        "7 on all; 6 from Accomplished X+",
+        "7 on all; 6 from Accomplished X+"
+       ],
+       "note": null,
+       "page": 36
+      }
+     ]
+    },
+    {
+     "group": "Brakes, suspension & tyres",
+     "rows": [
+      {
+       "label": "Brakes",
+       "unit": "",
+       "values": [
+        "Disc / disc on all",
+        "Disc / disc on all"
+       ],
+       "note": null,
+       "page": 36
+      },
+      {
+       "label": "Front suspension",
+       "unit": "",
+       "values": [
+        "Independent lower wishbone, McPherson strut with coil spring and anti-roll bar",
+        "Independent lower wishbone, McPherson strut with coil spring and anti-roll bar"
+       ],
+       "note": null,
+       "page": 36
+      },
+      {
+       "label": "Rear suspension",
+       "unit": "",
+       "values": [
+        "Semi-independent twist blade with Panhard rod and coil spring",
+        "Semi-independent twist blade with Panhard rod and coil spring"
+       ],
+       "note": null,
+       "page": 36
+      },
+      {
+       "label": "Tyres",
+       "unit": "",
+       "values": [
+        "235/65 R17 on Smart, Pure X; 235/60 R18 on Pure X #DARK, Adventure X+; 245/55 R19 on Adventure X+ #DARK, Accomplished X #DARK, Accomplished X+ and above",
+        "235/65 R17 on Smart, Pure X; 235/60 R18 on Pure X #DARK, Adventure X+; 245/55 R19 on Adventure X+ #DARK, Accomplished X #DARK, Accomplished X+ and above"
+       ],
+       "note": null,
+       "page": 36
+      },
+      {
+       "label": "Spare",
+       "unit": "",
+       "values": [
+        "235/70 R16 steel from Accomplished X; puncture repair kit up to Adventure X+ #DARK",
+        "235/70 R16 steel from Accomplished X; puncture repair kit up to Adventure X+ #DARK"
+       ],
+       "note": null,
+       "page": 36
+      }
+     ]
+    }
+   ],
+   "features": [
+    {
+     "section": "Standard on Smart",
+     "page": 34,
+     "rows": [
+      {
+       "cat": null,
+       "label": "17.78 cm Digital Cockpit",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 34
+      },
+      {
+       "cat": null,
+       "label": "R17 Alloy Wheels",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 34
+      },
+      {
+       "cat": null,
+       "label": "6 Airbags (Driver, Co-Driver, Curtain & Side)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 34
+      },
+      {
+       "cat": null,
+       "label": "All Wheel Disc Brakes",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 34
+      },
+      {
+       "cat": null,
+       "label": "All Power Windows",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 34
+      },
+      {
+       "cat": null,
+       "label": "Fully Automatic Temperature Control",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 34
+      },
+      {
+       "cat": null,
+       "label": "Bi-LED Projector Head Lamp",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 34
+      },
+      {
+       "cat": null,
+       "label": "Tilt and Telescopic Steering Wheel with Illuminated Logo",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 34
+      },
+      {
+       "cat": null,
+       "label": "LED Turn Indicators",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 34
+      },
+      {
+       "cat": null,
+       "label": "LED Tail Lamps",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 34
+      },
+      {
+       "cat": null,
+       "label": "Front LED DRLs",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 34
+      },
+      {
+       "cat": null,
+       "label": "Traction Control",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 34
+      },
+      {
+       "cat": null,
+       "label": "ISOFIX",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 34
+      },
+      {
+       "cat": null,
+       "label": "Hill Assist (Hill Ascent)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 34
+      },
+      {
+       "cat": null,
+       "label": "2nd Row Seats with 60:40",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 34
+      },
+      {
+       "cat": null,
+       "label": "3rd Row Seats with 50:50",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 34
+      },
+      {
+       "cat": null,
+       "label": "Adjustable Headrest for 1st, 2nd and 3rd Row Seats",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 34
+      },
+      {
+       "cat": null,
+       "label": "ABS with EBD",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 34
+      },
+      {
+       "cat": null,
+       "label": "Rear Parking Sensor",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 34
+      },
+      {
+       "cat": null,
+       "label": "2nd Row AC Vents",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 34
+      },
+      {
+       "cat": null,
+       "label": "3 Point Seatbelt with Reminder",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 34
+      },
+      {
+       "cat": null,
+       "label": "Perimetric Alarm System",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 34
+      },
+      {
+       "cat": null,
+       "label": "Smart A-type and C-type Chargers in the Front Row",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 34
+      },
+      {
+       "cat": null,
+       "label": "Electric Tailgate Release",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 34
+      },
+      {
+       "cat": null,
+       "label": "Front Row Umbrella Holders",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 34
+      },
+      {
+       "cat": null,
+       "label": "Electronic Stability Program (ESP)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 34
+      },
+      {
+       "cat": null,
+       "label": "Roll Over Mitigation",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 34
+      },
+      {
+       "cat": null,
+       "label": "Corner Stability Control",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 34
+      },
+      {
+       "cat": null,
+       "label": "Brake Disc Wiping",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 34
+      },
+      {
+       "cat": null,
+       "label": "Panic Brake Alert",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 34
+      },
+      {
+       "cat": null,
+       "label": "After Impact Braking",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 34
+      },
+      {
+       "cat": null,
+       "label": "Sprinkler Nozzle",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 34
+      }
+     ]
+    },
+    {
+     "section": "Added on Pure X",
+     "page": 34,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Voice-Assisted Panoramic Sunroof",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 34
+      },
+      {
+       "cat": null,
+       "label": "360° HD Surround View System",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 34
+      },
+      {
+       "cat": null,
+       "label": "Ultra View 26.03 cm HD Harman Infotainment Touchscreen",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 34
+      },
+      {
+       "cat": null,
+       "label": "Ultra View 26.03 cm HD Digital Cluster",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 34
+      },
+      {
+       "cat": null,
+       "label": "Cruise Control",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 34
+      },
+      {
+       "cat": null,
+       "label": "Electrically Adjustable ORVMs with Autofold",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 34
+      },
+      {
+       "cat": null,
+       "label": "Auto Headlamps",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 34
+      },
+      {
+       "cat": null,
+       "label": "Rain Sensing Wipers",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 34
+      },
+      {
+       "cat": null,
+       "label": "Wireless Android Auto & Apple CarPlay",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 34
+      },
+      {
+       "cat": null,
+       "label": "Front Armrest with Storage",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 34
+      },
+      {
+       "cat": null,
+       "label": "Push Button Start with Remote Key",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 34
+      },
+      {
+       "cat": null,
+       "label": "4 Way Height Adjustable Driver Seat",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 34
+      },
+      {
+       "cat": null,
+       "label": "4 Speakers",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 34
+      },
+      {
+       "cat": null,
+       "label": "Remote Central Locking",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 34
+      },
+      {
+       "cat": null,
+       "label": "Rear Washer Wiper",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 34
+      },
+      {
+       "cat": null,
+       "label": "Leather Wrapped Steering Wheel",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 34
+      },
+      {
+       "cat": null,
+       "label": "Paddle Shifters (AT)",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 34
+      },
+      {
+       "cat": null,
+       "label": "Command Shifter (AT)",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 34
+      },
+      {
+       "cat": null,
+       "label": "250+ Native Voice Commands",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 34
+      },
+      {
+       "cat": null,
+       "label": "Shark Fin Antenna",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 34
+      },
+      {
+       "cat": null,
+       "label": "Front Docking Module with Smart A & C Type Chargers",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 34
+      }
+     ]
+    },
+    {
+     "section": "Added on Adventure X+",
+     "page": 34,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Adventure Oak Leatherette Interiors",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 34
+      },
+      {
+       "cat": null,
+       "label": "ADAS with Adaptive Cruise Control (AT) and 12 other functionalities",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 34
+      },
+      {
+       "cat": null,
+       "label": "R18 Apex Forged Alloys",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 34
+      },
+      {
+       "cat": null,
+       "label": "Ergo Lux powered Driver Seat with Memory & Welcome",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 34
+      },
+      {
+       "cat": null,
+       "label": "Trail Response Modes (Normal, Rough, Wet)",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 34
+      },
+      {
+       "cat": null,
+       "label": "Trail Hold Electronic Park Brake (EPB) with Auto Hold",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 34
+      },
+      {
+       "cat": null,
+       "label": "Advanced ESP with Driver Doze-off Alert",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 34
+      },
+      {
+       "cat": null,
+       "label": "Multi Drive Modes (City, Sports & Eco)",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 34
+      },
+      {
+       "cat": null,
+       "label": "6 Speakers (4 Speakers + 2 Tweeters)",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 34
+      },
+      {
+       "cat": null,
+       "label": "Rear Defogger",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 34
+      },
+      {
+       "cat": null,
+       "label": "One Touch Auto-up Driver Door Window with Anti Pinch",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 34
+      },
+      {
+       "cat": null,
+       "label": "Boss Mode",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 34
+      },
+      {
+       "cat": null,
+       "label": "Front 45W C-Type Charger Slot and A-type Docking Module",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 34
+      },
+      {
+       "cat": null,
+       "label": "Light in Glove Box",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 34
+      },
+      {
+       "cat": null,
+       "label": "First Row Roof lamp with 2 Reading Lamps",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 34
+      },
+      {
+       "cat": null,
+       "label": "Front Seat Back Pockets",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 34
+      }
+     ]
+    },
+    {
+     "section": "Added on Accomplished X",
+     "page": 35,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Oyster White & Titan Brown Interior Theme",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 35
+      },
+      {
+       "cat": null,
+       "label": "Ultra View 31.24 cm HD Harman Infotainment Touchscreen",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 35
+      },
+      {
+       "cat": null,
+       "label": "9 JBL Speakers with Subwoofer",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 35
+      },
+      {
+       "cat": null,
+       "label": "Ventilated Front Row Seats (Driver & Co-Driver)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 35
+      },
+      {
+       "cat": null,
+       "label": "Gesture Controlled Powered Tailgate",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 35
+      },
+      {
+       "cat": null,
+       "label": "Voice-Assisted Dual Zone Fully Automatic Air Conditioning",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 35
+      },
+      {
+       "cat": null,
+       "label": "Winged Comfort Head Rest on 2nd Row Seats",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 35
+      },
+      {
+       "cat": null,
+       "label": "Front and Rear Connected Lamps",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 35
+      },
+      {
+       "cat": null,
+       "label": "Sequential Turn Indicators on Front and Rear LED DRL",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 35
+      },
+      {
+       "cat": null,
+       "label": "Wireless Charger",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 35
+      },
+      {
+       "cat": null,
+       "label": "Mood Lights on Dashboard & Door",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 35
+      },
+      {
+       "cat": null,
+       "label": "Tyre Pressure Monitoring System (TPMS)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 35
+      },
+      {
+       "cat": null,
+       "label": "Smart Key Entry",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 35
+      },
+      {
+       "cat": null,
+       "label": "2nd Row Roll-up Sun Blinds",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 35
+      },
+      {
+       "cat": null,
+       "label": "Auto-Dimming IRVM",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 35
+      },
+      {
+       "cat": null,
+       "label": "Illuminated Vanity Mirror for Co-driver",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 35
+      },
+      {
+       "cat": null,
+       "label": "2nd Row Arm Rest with Cup Holders",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 35
+      },
+      {
+       "cat": null,
+       "label": "Harman AudioworX Enhanced with JBL Audio Modes",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 35
+      },
+      {
+       "cat": null,
+       "label": "Follow Me Headlamps",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 35
+      },
+      {
+       "cat": null,
+       "label": "3rd Row AC Unit with Speed Control",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 35
+      }
+     ]
+    },
+    {
+     "section": "Added on Accomplished X+",
+     "page": 35,
+     "rows": [
+      {
+       "cat": null,
+       "label": "ADAS Level 2 with Lane Keep Assist, Autonomous Emergency Braking, Forward Collision Warning and 17 more functionalities",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 35
+      },
+      {
+       "cat": null,
+       "label": "10 JBL Speakers with Central Speaker & Subwoofer",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 35
+      },
+      {
+       "cat": null,
+       "label": "R19 Dual-Tone Diamond Cut Spider Alloy Wheels",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 35
+      },
+      {
+       "cat": null,
+       "label": "7 Airbags (Driver, Co-Driver, Side, Curtain & Driver Knee)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 35
+      },
+      {
+       "cat": null,
+       "label": "4 Way Powered Co-Driver Seat",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 35
+      },
+      {
+       "cat": null,
+       "label": "Electric Boss Mode",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 35
+      },
+      {
+       "cat": null,
+       "label": "2nd Row Ventilated Captain Seats (6 seater only)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 35
+      },
+      {
+       "cat": null,
+       "label": "Connected Vehicle Technology with iRA 2.0",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 35
+      },
+      {
+       "cat": null,
+       "label": "Alexa Voice Commands with Car to Home Functionality",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 35
+      },
+      {
+       "cat": null,
+       "label": "Voice-Assisted Panoramic Sunroof with Mood Lighting",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 35
+      },
+      {
+       "cat": null,
+       "label": "Air Purifier with AQI Display",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 35
+      },
+      {
+       "cat": null,
+       "label": "Bejeweled Terrain Response Mode Selector with Display",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 35
+      },
+      {
+       "cat": null,
+       "label": "Welcome & Goodbye Animation on Front and Rear LED DRL",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 35
+      },
+      {
+       "cat": null,
+       "label": "Harman AudioworX \"Advanced\" with 13 JBL Audio modes",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 35
+      },
+      {
+       "cat": null,
+       "label": "Front LED Fog Lamps with Cornering Function",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 35
+      },
+      {
+       "cat": null,
+       "label": "Rear Fog lamp",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 35
+      },
+      {
+       "cat": null,
+       "label": "Front Parking Sensors",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 35
+      },
+      {
+       "cat": null,
+       "label": "Emergency Call & Breakdown Call Assist",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 35
+      },
+      {
+       "cat": null,
+       "label": "Hill Descent control",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 35
+      },
+      {
+       "cat": null,
+       "label": "Front Armrest with Cooled Storage",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 35
+      },
+      {
+       "cat": null,
+       "label": "IntelliStart with Climate Sync ****",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 35
+      }
+     ]
+    },
+    {
+     "section": "Added on Accomplished Ultra",
+     "page": 35,
+     "rows": [
+      {
+       "cat": null,
+       "label": "36.9 cm Cinematic Infotainment by Harman, Samsung Neo QLED Display Technology",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 35
+      },
+      {
+       "cat": null,
+       "label": "ADAS Level 2+ with Intelligent Speed Assist (Map and Traffic Sign) and 20 other functionalities",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 35
+      },
+      {
+       "cat": null,
+       "label": "VisioneX E-IRVM",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 35
+      },
+      {
+       "cat": null,
+       "label": "Built in DashCam & DVR",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 35
+      },
+      {
+       "cat": null,
+       "label": "Dolby Atmos",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 35
+      },
+      {
+       "cat": null,
+       "label": "Oyster White & Gold Interior Theme",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 35
+      },
+      {
+       "cat": null,
+       "label": "Arcade App Suite (Amazon Prime Video, JioHotstar, etc apps)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 35
+      },
+      {
+       "cat": null,
+       "label": "Built-in Navigation with Mappls Auto",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 35
+      },
+      {
+       "cat": null,
+       "label": "Sliding Arm Rest",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 35
+      },
+      {
+       "cat": null,
+       "label": "Alexa Home2Car & Car2Home Connectivity",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 35
+      },
+      {
+       "cat": null,
+       "label": "VisionSync Memory ORVM with Auto Reverse Dip",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 35
+      },
+      {
+       "cat": null,
+       "label": "ClearView Dual-Camera Washer",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 35
+      },
+      {
+       "cat": null,
+       "label": "Fast Charge USB Type-C 65W",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 35
+      }
+     ]
+    },
+    {
+     "section": "#DARK, Red #DARK and Stealth editions",
+     "page": 34,
+     "rows": [
+      {
+       "cat": null,
+       "label": "#DARK: R18 Dark Alloy Wheels, Blackstone Interior Theme, #DARK Badging",
+       "cells": [
+        "-",
+        "#DARK",
+        "-",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 34
+      },
+      {
+       "cat": null,
+       "label": "#DARK: R19 Dark Alloy Wheels, Blackstone Interior Theme, #DARK Badging",
+       "cells": [
+        "-",
+        "-",
+        "#DARK",
+        "#DARK",
+        "#DARK",
+        "#DARK"
+       ],
+       "page": 35
+      },
+      {
+       "cat": null,
+       "label": "Red #DARK: Blackstone R19 Alloys with Red Calipers, Carnelian Red interior and leatherette seats, Red #DARK Badging",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "Red #DARK"
+       ],
+       "page": 35
+      },
+      {
+       "cat": null,
+       "label": "Stealth: Matte Stealth Black paint, Stealth Mascot, R19 Matte Stealth Black Alloy Wheels, Carbon Noir Interior Theme",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "Stealth"
+       ],
+       "page": 35
+      }
+     ]
+    }
+   ],
+   "footnotes": [
+    "Each trim gets everything in the trim before it, as the brochure's persona pages list it (Smart, Pure X, Adventure X+, Accomplished X, Accomplished X+, Accomplished Ultra).",
+    "The brochure lists key differentiating features only; it says the full list is with dealers (page 36).",
+    "Where a later trim lists an upgrade of an item (screen, wheels, speakers, ADAS), both rows show as fitted; the upgrade replaces the earlier item.",
+    "Edition rows apply only to that edition of the trim.",
+    "The Smart list ends with a note, \"^ Only outboard seats\", but no item on page 34 carries the ^ mark.",
+    "Adaptive cruise control is available in AT only.",
+    "**** Available in Petrol MT and AT, and Diesel AT only."
+   ],
+   "colours": {
+    "page": 36,
+    "note": "The colour chart shows the Accomplished trims as dual tone with a black roof.",
+    "groups": [
+     {
+      "name": "Smart",
+      "page": 36,
+      "items": [
+       {
+        "name": "Pure Grey",
+        "hex": "#a9abad",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Frost White",
+        "hex": "#eef0ee",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Daytona Grey",
+        "hex": "#5f6166",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Royal Blue",
+        "hex": "#24396f",
+        "matte": false,
+        "roof": null,
+        "new": false
+       }
+      ],
+      "interior": null
+     },
+     {
+      "name": "Pure X",
+      "page": 36,
+      "items": [
+       {
+        "name": "Pure Grey",
+        "hex": "#a9abad",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Frost White",
+        "hex": "#eef0ee",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Daytona Grey",
+        "hex": "#5f6166",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Royal Blue",
+        "hex": "#24396f",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "#DARK",
+        "hex": "#1b1b1d",
+        "matte": false,
+        "roof": null,
+        "new": false
+       }
+      ],
+      "interior": null
+     },
+     {
+      "name": "Adventure X+",
+      "page": 36,
+      "items": [
+       {
+        "name": "Pure Grey",
+        "hex": "#a9abad",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Frost White",
+        "hex": "#eef0ee",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Daytona Grey",
+        "hex": "#5f6166",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Royal Blue",
+        "hex": "#24396f",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Supernova Copper",
+        "hex": "#9a5a3a",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Cosmic Gold",
+        "hex": "#b8a27a",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "#DARK",
+        "hex": "#1b1b1d",
+        "matte": false,
+        "roof": null,
+        "new": false
+       }
+      ],
+      "interior": null
+     },
+     {
+      "name": "Accomplished X, Accomplished X+",
+      "page": 36,
+      "items": [
+       {
+        "name": "Pure Grey with black roof",
+        "hex": "#a9abad",
+        "matte": false,
+        "roof": "#1b1b1d",
+        "new": false
+       },
+       {
+        "name": "Frost White with black roof",
+        "hex": "#eef0ee",
+        "matte": false,
+        "roof": "#1b1b1d",
+        "new": false
+       },
+       {
+        "name": "Daytona Grey with black roof",
+        "hex": "#5f6166",
+        "matte": false,
+        "roof": "#1b1b1d",
+        "new": false
+       },
+       {
+        "name": "Royal Blue with black roof",
+        "hex": "#24396f",
+        "matte": false,
+        "roof": "#1b1b1d",
+        "new": false
+       },
+       {
+        "name": "Supernova Copper with black roof",
+        "hex": "#9a5a3a",
+        "matte": false,
+        "roof": "#1b1b1d",
+        "new": false
+       },
+       {
+        "name": "Cosmic Gold with black roof",
+        "hex": "#b8a27a",
+        "matte": false,
+        "roof": "#1b1b1d",
+        "new": false
+       },
+       {
+        "name": "#DARK",
+        "hex": "#1b1b1d",
+        "matte": false,
+        "roof": null,
+        "new": false
+       }
+      ],
+      "interior": null
+     },
+     {
+      "name": "Accomplished Ultra",
+      "page": 36,
+      "items": [
+       {
+        "name": "Frost White with black roof",
+        "hex": "#eef0ee",
+        "matte": false,
+        "roof": "#1b1b1d",
+        "new": false
+       },
+       {
+        "name": "#DARK",
+        "hex": "#1b1b1d",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Stealth",
+        "hex": "#2a2b2d",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Red #DARK",
+        "hex": "#1b1b1d",
+        "matte": false,
+        "roof": null,
+        "new": false
+       }
+      ],
+      "interior": null
+     }
+    ]
+   },
+   "warranty": {
+    "page": 36,
+    "items": [
+     {
+      "label": "Standard",
+      "text": "3 years or 1,00,000 km, whichever ends earlier"
+     }
+    ]
+   },
+   "flags": [
+    "GNCAP rating applies across diesel variants, excluding Accomplished Ultra and above (page 36)."
+   ],
+   "price": {
+    "cities": [
+     "Jaipur"
+    ],
+    "noCity": false,
+    "status": "checked",
+    "checked": "12 Oct 2026",
+    "source": "CarDekho Jaipur price page (www.cardekho.com/tata-safari/car-price-in-jaipur.htm)",
+    "brochure": null,
+    "byTrim": {
+     "Smart": {
+      "Jaipur": 1339990
+     },
+     "Pure X": {
+      "Jaipur": 1684990
+     },
+     "Adventure X+": {
+      "Jaipur": 1814990
+     },
+     "Accomplished X": {
+      "Jaipur": 2129990
+     },
+     "Accomplished X+": {
+      "Jaipur": 2304990
+     },
+     "Accomplished Ultra": {
+      "Jaipur": 2364990
+     }
+    },
+    "jaipur": {
+     "rows": [
+      {
+       "variant": "Smart Petrol",
+       "price": 1339990,
+       "trim": "Smart",
+       "dualTone": false
+      },
+      {
+       "variant": "Smart Diesel",
+       "price": 1484990,
+       "trim": "Smart",
+       "dualTone": false
+      },
+      {
+       "variant": "Pure X Petrol",
+       "price": 1684990,
+       "trim": "Pure X",
+       "dualTone": false
+      },
+      {
+       "variant": "Pure X DARK Petrol",
+       "price": 1734990,
+       "trim": "Pure X",
+       "dualTone": false
+      },
+      {
+       "variant": "Pure X Diesel",
+       "price": 1794990,
+       "trim": "Pure X",
+       "dualTone": false
+      },
+      {
+       "variant": "Adventure X Plus Petrol",
+       "price": 1814990,
+       "trim": "Adventure X+",
+       "dualTone": false
+      },
+      {
+       "variant": "Pure X Petrol AT",
+       "price": 1834990,
+       "trim": "Pure X",
+       "dualTone": false
+      },
+      {
+       "variant": "Pure X Dark Diesel",
+       "price": 1859990,
+       "trim": "Pure X",
+       "dualTone": false
+      },
+      {
+       "variant": "Adventure X Plus DARK Petrol",
+       "price": 1869990,
+       "trim": "Adventure X+",
+       "dualTone": false
+      },
+      {
+       "variant": "Pure X DARK Petrol AT",
+       "price": 1884990,
+       "trim": "Pure X",
+       "dualTone": false
+      },
+      {
+       "variant": "Adventure X Plus Diesel",
+       "price": 1939990,
+       "trim": "Adventure X+",
+       "dualTone": false
+      },
+      {
+       "variant": "Pure X Diesel AT",
+       "price": 1944990,
+       "trim": "Pure X",
+       "dualTone": false
+      },
+      {
+       "variant": "Adventure X Plus Petrol AT",
+       "price": 1979990,
+       "trim": "Adventure X+",
+       "dualTone": false
+      },
+      {
+       "variant": "Adventure X Plus Dark Diesel",
+       "price": 1994990,
+       "trim": "Adventure X+",
+       "dualTone": false
+      },
+      {
+       "variant": "Pure X Dark Diesel AT",
+       "price": 1999990,
+       "trim": "Pure X",
+       "dualTone": false
+      },
+      {
+       "variant": "Adventure X Plus DARK Petrol AT",
+       "price": 2029990,
+       "trim": "Adventure X+",
+       "dualTone": false
+      },
+      {
+       "variant": "Adventure X Plus Diesel AT",
+       "price": 2104990,
+       "trim": "Adventure X+",
+       "dualTone": false
+      },
+      {
+       "variant": "Accomplished X Petrol",
+       "price": 2129990,
+       "trim": "Accomplished X",
+       "dualTone": false
+      },
+      {
+       "variant": "Adventure X Plus Dark Diesel AT",
+       "price": 2159990,
+       "trim": "Adventure X+",
+       "dualTone": false
+      },
+      {
+       "variant": "Accomplished X DARK Petrol",
+       "price": 2174990,
+       "trim": "Accomplished X",
+       "dualTone": false
+      },
+      {
+       "variant": "Accomplished X Diesel",
+       "price": 2234990,
+       "trim": "Accomplished X",
+       "dualTone": false
+      },
+      {
+       "variant": "Accomplished X Petrol AT",
+       "price": 2289990,
+       "trim": "Accomplished X",
+       "dualTone": false
+      },
+      {
+       "variant": "Accomplished X Dark Diesel",
+       "price": 2289990,
+       "trim": "Accomplished X",
+       "dualTone": false
+      },
+      {
+       "variant": "Accomplished X Plus Petrol",
+       "price": 2304990,
+       "trim": "Accomplished X+",
+       "dualTone": false
+      },
+      {
+       "variant": "Accomplished X Plus 6S Petrol",
+       "price": 2314990,
+       "trim": "Accomplished X+",
+       "dualTone": false
+      },
+      {
+       "variant": "Accomplished X DARK Petrol AT",
+       "price": 2339990,
+       "trim": "Accomplished X",
+       "dualTone": false
+      },
+      {
+       "variant": "Accomplished X Plus DARK Petrol",
+       "price": 2339990,
+       "trim": "Accomplished X+",
+       "dualTone": false
+      },
+      {
+       "variant": "Accomplished X Plus 6S DARK Petrol",
+       "price": 2349990,
+       "trim": "Accomplished X+",
+       "dualTone": false
+      },
+      {
+       "variant": "Accomplished Ultra Petrol",
+       "price": 2364990,
+       "trim": "Accomplished Ultra",
+       "dualTone": false
+      },
+      {
+       "variant": "Accomplished Ultra 6S Petrol",
+       "price": 2374990,
+       "trim": "Accomplished Ultra",
+       "dualTone": false
+      },
+      {
+       "variant": "Accomplished Ultra DARK Petrol",
+       "price": 2389990,
+       "trim": "Accomplished Ultra",
+       "dualTone": false
+      },
+      {
+       "variant": "Accomplished Ultra 6S DARK Petrol",
+       "price": 2399990,
+       "trim": "Accomplished Ultra",
+       "dualTone": false
+      },
+      {
+       "variant": "Accomplished Ultra Red DARK Petrol",
+       "price": 2399990,
+       "trim": "Accomplished Ultra",
+       "dualTone": false
+      },
+      {
+       "variant": "Accomplished X Diesel AT",
+       "price": 2399990,
+       "trim": "Accomplished X",
+       "dualTone": false
+      },
+      {
+       "variant": "Accomplished Ultra Red DARK 6S Petrol",
+       "price": 2409990,
+       "trim": "Accomplished Ultra",
+       "dualTone": false
+      },
+      {
+       "variant": "Accomplished X Plus Diesel",
+       "price": 2414990,
+       "trim": "Accomplished X+",
+       "dualTone": false
+      },
+      {
+       "variant": "Accomplished X Plus 6S Diesel",
+       "price": 2424990,
+       "trim": "Accomplished X+",
+       "dualTone": false
+      },
+      {
+       "variant": "Accomplished Ultra Stealth Petrol",
+       "price": 2425990,
+       "trim": "Accomplished Ultra",
+       "dualTone": false
+      },
+      {
+       "variant": "Accomplished X Plus Petrol AT",
+       "price": 2449990,
+       "trim": "Accomplished X+",
+       "dualTone": false
+      },
+      {
+       "variant": "Accomplished X Plus 6S Petrol AT",
+       "price": 2459990,
+       "trim": "Accomplished X+",
+       "dualTone": false
+      },
+      {
+       "variant": "Accomplished X Plus DARK Petrol AT",
+       "price": 2484990,
+       "trim": "Accomplished X+",
+       "dualTone": false
+      }
+     ],
+     "from": 1339990,
+     "note": "CarDekho's Jaipur page lists more versions than we could read; the dearest versions may be missing here. 6S = six-seater."
+    }
+   },
+   "knight": {
+    "text": "#DARK on Pure X, Adventure X+ and the Accomplished trims; Red #DARK and Stealth on Accomplished Ultra (pages 34-36).",
+    "page": 34
+   }
+  }
+ ]
+}
