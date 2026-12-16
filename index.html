@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>GearStories: Content, without the confusion.</title>
-<meta name="claude:search" content="The GearStories website: honest, buyer-first car advice for Indian car buyers. Visitors read the day's Indian auto news, estimate five-year service costs for popular cars and find the best value variant for their budget. Black, white and yellow design with a car studio photo, like an automotive magazine site or car buying guide.">
+<meta name="claude:search" content="The GearStories website: honest, buyer-first car advice for Indian car buyers. Visitors read the day's Indian auto news, estimate five-year service costs for popular cars and find the best value variant for their budget. Racing green, cream and brass design with a framed car studio photo, like a heritage automotive magazine or car buying guide.">
 <meta name="description" content="Content, without the confusion. Honest, buyer-first car advice for India: daily auto news, 5-year service cost estimates and the best value variant for your budget. From @gearstories.in.">
-<meta name="theme-color" content="#0b0b0c">
+<meta name="theme-color" content="#F4EFE4">
 <link rel="canonical" href="https://gearstories.in/">
 <meta name="robots" content="index, follow">
 <meta property="og:type" content="website">
@@ -18,11 +18,10 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="img/favicon-64.png" type="image/png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
-<link rel="preload" as="image" href="img/studio-wide-1600.webp" media="(min-width: 901px)">
-<link rel="preload" as="image" href="img/studio-tall-900.webp" media="(max-width: 900px)">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@1,700;1,800&family=Inter:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,600&family=Exo+2:ital,wght@1,800&text=Content%2C%20without%20the%20confusion.GearStories&display=swap">
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="showroom.css">
 <script type="application/ld+json">
@@ -47,8 +46,8 @@
 <header class="top">
   <div class="wrap">
     <a class="brand" href="#top" aria-label="GearStories home">
-      <img class="mark" src="img/logo-mark.webp" width="240" height="172" alt="">
-      <img class="word" src="img/logo-wordmark.webp" width="520" height="70" alt="GearStories">
+      <span class="badge"><img src="img/logo-mark.webp" width="240" height="172" alt=""></span>
+      <span class="wm">GearStories.in</span>
     </a>
     <nav class="nav" aria-label="Sections">
       <a href="#news">Auto news</a>
@@ -63,44 +62,39 @@
   </div>
 </header>
 
-<section class="hero" id="top">
-  <picture>
-    <source media="(max-width: 900px)" srcset="img/studio-tall-600.webp 600w, img/studio-tall-900.webp 900w" sizes="100vw">
-    <img src="img/studio-wide-1600.webp" srcset="img/studio-wide-960.webp 960w, img/studio-wide-1600.webp 1600w" sizes="100vw" width="1600" height="898" alt="The GearStories studio: a black pegboard wall with the GearStories.in logo, model cars, a steering wheel and a racing helmet under warm yellow lights">
-  </picture>
-  <div class="over">
-    <div class="wrap">
-      <h1>Buy smarter.<br><span>Drive happier.</span></h1>
-      <p>Honest, buyer-first car advice for India. Catch today's auto news, see what your car really costs to service over 5 years, and find the variant that gives you the most car for your budget.</p>
-      <div class="cta">
-        <a class="btn" href="#variant">Find my best variant</a>
-        <a class="btn ghost" href="#news">Read today's news</a>
-      </div>
+<section class="hero s-cream" id="top">
+  <div class="wrap">
+    <p class="tagline"><i aria-hidden="true"></i><span>Content, without the confusion.</span><i aria-hidden="true"></i></p>
+    <h1>Buy smarter.<br><span>Drive happier.</span></h1>
+    <p class="lede">Honest, buyer-first car advice for India. Catch today's auto news, see what your car really costs to service over 5 years, and find the variant that gives you the most car for your budget.</p>
+    <div class="cta">
+      <a class="btn" href="#variant">Find my best variant</a>
+      <a class="btn ghost" href="#news">Read today's news</a>
     </div>
+    <figure class="hero-photo"><img src="img/studio-wide-1600.webp" srcset="img/studio-wide-960.webp 960w, img/studio-wide-1600.webp 1600w" sizes="(min-width: 1352px) 1240px, calc(100vw - 40px)" width="1600" height="898" alt="The GearStories studio: a black pegboard wall with the GearStories.in logo, model cars, a steering wheel and a racing helmet under warm yellow lights"></figure>
   </div>
 </section>
-<div class="wrap">
+<div class="s-cream"><div class="wrap">
   <div class="dials" aria-label="On the site today">
     <div class="dial"><svg aria-hidden="true"><use href="#gauge"/></svg><div><strong id="statNews">12</strong><span>auto news stories today</span></div></div>
     <div class="dial"><svg aria-hidden="true"><use href="#gauge"/></svg><div><strong id="statSvc">22</strong><span>cars with 5-year service costs</span></div></div>
     <div class="dial"><svg aria-hidden="true"><use href="#gauge"/></svg><div><strong id="statVar">63</strong><span>variants in the finder</span></div></div>
   </div>
-</div>
-<div class="stripe" aria-hidden="true"></div>
+</div></div>
 
-<section class="band" id="news">
+<section class="band s-white" id="news">
   <div class="wrap">
     <div class="head">
       <div><h2>Today's auto news</h2><p>The day's biggest Indian car stories from leading publishers, in one place. Tap a headline to read the full story on the publisher's site.</p></div>
       <span class="chip" id="newsDate">Updated daily</span>
     </div>
     <div class="filters" id="newsFilters" role="group" aria-label="Filter news"></div>
-    <div class="grid" id="newsGrid"><p class="note">Loading today's stories…</p></div>
+    <div class="grid" id="newsGrid"><p class="sr">Loading today's stories…</p><div class="skel" aria-hidden="true"></div><div class="skel" aria-hidden="true"></div><div class="skel" aria-hidden="true"></div><div class="skel" aria-hidden="true"></div></div>
     <p class="fine">Headlines and links belong to Autocar India, CarDekho, Rushlane, CarTOQ and other publishers. Short summaries are written by GearStories or taken from the publisher's own feed.</p>
   </div>
 </section>
 
-<section class="band alt" id="service">
+<section class="band s-dark" id="service">
   <div class="wrap">
     <div class="head">
       <div><h2>Service cost estimator</h2><p>Pick your car to see what scheduled servicing at an authorised workshop costs, year by year, over the first 5 years.</p></div>
@@ -126,18 +120,19 @@
           </div>
         </div>
         <p class="note" id="sNote"></p>
+        <button class="btn ghost sm share" type="button" id="sShare">Share this estimate</button>
         <p class="src">Source: Spinny's 5-year running cost guides for each model, updated November to December 2026. For the XUV 7XO, Spinny gives only a 5-year total, so the yearly figures come from V3Cars. These are third-party estimates, not brand price lists. They leave out tyres, accident repairs and extended warranty, and actual bills vary by city and dealer.</p>
       </div>
       <div class="card out">
         <div class="label">Estimated scheduled service cost over 5 years</div>
-        <div class="big" id="sTotal">₹17,939</div>
+        <div class="big" id="sTotal" aria-hidden="true">₹17,939</div><p class="sr" id="sTotalSr" aria-live="polite">₹17,939</p>
         <div class="bars" id="sBars"></div>
       </div>
     </div>
   </div>
 </section>
 
-<section class="band" id="variant">
+<section class="band s-cream" id="variant">
   <div class="wrap">
     <div class="head">
       <div><h2>Best value variant finder</h2><p>Set your budget and needs. For each model, we show the best-equipped variant that still fits your budget.</p></div>
@@ -160,21 +155,22 @@
               <select id="vTrans"><option value="any">Any</option><option>Manual</option><option>Automatic</option></select></div>
           </div>
         </div>
+        <button class="btn ghost sm share" type="button" id="vShare">Share this search</button>
         <p class="src">Prices: ex-showroom in Jaipur, from CarDekho's Jaipur price pages, checked 16 December 2026. The XUV 3XO uses Mahindra's own website price, which names no city, and its card says so. Insurance, registration and other on-road costs are extra. The variants listed are a GearStories shortlist of sensible mid trims, not a brand or CarDekho rating. Always confirm the final price with a dealer.</p>
       </div>
-      <div class="vlist" id="vOut" aria-live="polite"><p class="note">Loading prices…</p></div>
+      <div class="vlist" id="vOut" aria-live="polite"><p class="sr">Loading prices…</p><div class="skel" aria-hidden="true"></div><div class="skel" aria-hidden="true"></div><div class="skel" aria-hidden="true"></div></div>
     </div>
   </div>
 </section>
 
-<section class="sr-band" id="showroom">
+<section class="sr-band s-white" id="showroom">
   <div class="wrap">
     <div class="sr-head">
       <div><p class="sr-kicker">Showroom</p><h2>Every trim. Every spec.</h2><p>Spec sheets, features, colours and warranty for each car, taken line by line from the maker's own brochures. Pick a car, choose a trim, and compare up to four.</p></div>
       <div class="sr-brands" id="srBrands" role="group" aria-label="Brand"></div>
     </div>
     <div class="sr-bar"><div class="sr-chips" id="srBodies" role="group" aria-label="Body type"></div><span class="chip" id="srAsOf">Loading…</span></div>
-    <div class="sr-grid" id="srGrid"><p class="sr-note">Loading the showroom…</p></div>
+    <div class="sr-grid" id="srGrid"><p class="sr">Loading the showroom…</p><div class="skel" aria-hidden="true"></div><div class="skel" aria-hidden="true"></div><div class="skel" aria-hidden="true"></div><div class="skel" aria-hidden="true"></div></div>
     <p class="sr-note">More brands are on the way. Prices are tentative ex-showroom figures from the maker's own website: Jaipur where the maker has a Jaipur price page, otherwise the maker's national price with no city named.</p>
   </div>
 </section>
@@ -182,7 +178,7 @@
 <button class="sr-cmpbtn" id="srCmpBtn" type="button">Compare (0)</button>
 <div class="sr-toast" id="srToast" role="status" aria-live="polite"></div>
 
-<section class="reels" id="reels">
+<section class="reels s-dark" id="reels">
   <div class="wrap">
     <div>
       <h2>Watch the reels on Instagram</h2>
@@ -193,7 +189,7 @@
   </div>
 </section>
 
-<section class="band" id="about">
+<section class="band s-cream" id="about">
   <div class="wrap about">
     <div>
       <h2>Content, without the confusion.</h2>
@@ -208,7 +204,7 @@
   </div>
 </section>
 
-<footer>
+<footer class="s-dark">
   <div class="wrap">
     <div class="cols">
       <div>

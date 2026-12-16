@@ -33,35 +33,80 @@
   var inr=function(n){return '₹'+Math.round(n).toLocaleString('en-IN');};
   var rng2=function(a,b){return a===b?inr(a):inr(a)+'–'+inr(b);};
   $('yr').textContent=new Date().getFullYear();
+  var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var hasIO='IntersectionObserver' in window;
+
+  /* Small toast and share helper (share links for the estimator and the variant finder) */
+  function toast(t){var el=$('srToast'); if(!el)return; el.textContent=t; el.classList.add('show'); clearTimeout(toast.t); toast.t=setTimeout(function(){el.classList.remove('show');},2200);}
+  function shareLink(hash,title){
+    var url=location.href.split('#')[0]+hash;
+    var keep=function(){try{history.replaceState(null,'',hash);}catch(e){} toast('Copy the link from your address bar');};
+    if(navigator.share&&/Mobi|Android|iPhone|iPad/i.test(navigator.userAgent)){navigator.share({title:title,url:url}).catch(function(){});return;}
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(url).then(function(){toast('Link copied');},keep);}else keep();
+  }
+
+  /* Scroll reveal: script adds the class, so nothing hides if the script fails */
+  var rvIO=(!reduce&&hasIO)?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');rvIO.unobserve(e.target);}});},{rootMargin:'0px 0px -40px'}):null;
+  function reveal(els,stagger){if(!rvIO)return; [].forEach.call(els,function(el,i){el.classList.add('rv'); if(stagger)el.style.transitionDelay=Math.min(i,7)*40+'ms'; rvIO.observe(el);});}
+  reveal(document.querySelectorAll('.band .head,.sr-head,.reels h2,.about>div:first-child,.pillar,.dial'));
 
   /* Service cost estimator */
   var keys=Object.keys(svc);
   $('statSvc').textContent=keys.map(function(k){return svc[k].n.replace(/\s*\(.*\)$/,'')}).filter(function(v,i,a){return a.indexOf(v)===i}).length;
   var sSel=$('sModel');
   var savedCar=store.get('car'); if(savedCar&&svc[savedCar])sSel.value=savedCar;
+  var shown={lo:0,hi:0}, seen=reduce||!hasIO, raf=0;
+  function countTo(lo,hi){
+    var el=$('sTotal'), from={lo:shown.lo,hi:shown.hi}, t0=null;
+    el.classList.toggle('long',lo!==hi);
+    cancelAnimationFrame(raf);
+    if(reduce||!seen){shown={lo:lo,hi:hi}; el.textContent=rng2(lo,hi); return;}
+    var step=function(t){
+      if(t0===null)t0=t; var k=Math.min(1,(t-t0)/450), e=1-Math.pow(1-k,3);
+      var a=from.lo+(lo-from.lo)*e, b=from.hi+(hi-from.hi)*e;
+      el.textContent=lo===hi?inr(a):inr(a)+'–'+inr(b);
+      if(k<1)raf=requestAnimationFrame(step); else {shown={lo:lo,hi:hi}; el.textContent=rng2(lo,hi);}
+    };
+    raf=requestAnimationFrame(step);
+  }
   function est(){
     var c=svc[sSel.value]; if(!c)return;
     store.set('car',sSel.value);
-    var lo=0,hi=0,max=0;
-    c.y.forEach(function(r){lo+=r[0];hi+=r[1];if(r[1]>max)max=r[1];});
-    $('sTotal').textContent=rng2(lo,hi);
+    var lo=0,hi=0,max=0,mi=0;
+    c.y.forEach(function(r,i){lo+=r[0];hi+=r[1];if(r[1]>max){max=r[1];mi=i;}});
+    $('sTotalSr').textContent='Estimated 5-year total: '+rng2(lo,hi);
+    countTo(lo,hi);
+    var old=[].map.call($('sBars').querySelectorAll('.fill'),function(f){return f.style.width;});
     $('sBars').innerHTML=c.y.map(function(r,i){
       var w=Math.max(4,Math.round(r[1]/max*100));
-      return '<div class="bar"><span>Year '+(i+1)+'</span><div class="track"><div class="fill" style="width:'+w+'%"></div></div><span class="amt">'+rng2(r[0],r[1])+'</span></div>';
+      var start=seen&&!reduce?(old[i]||'0%'):(seen?w+'%':'0%');
+      return '<div class="bar'+(i===mi?' max':'')+'"><span>Year '+(i+1)+'</span><div class="track"><div class="fill" data-w="'+w+'" style="width:'+start+'"></div></div><span class="amt">'+rng2(r[0],r[1])+'</span></div>';
     }).join('');
+    if(seen)growBars();
     $('sNote').textContent=c.n+'. Service interval: '+c.k+'.'+(c.note?' '+c.note:'');
+  }
+  function growBars(){
+    var fills=$('sBars').querySelectorAll('.fill');
+    void $('sBars').offsetWidth;
+    requestAnimationFrame(function(){[].forEach.call(fills,function(f){f.style.width=f.getAttribute('data-w')+'%';});});
   }
   sSel.addEventListener('change',est);
   est();
+  if(!seen){
+    var svIO=new IntersectionObserver(function(es){if(es[0].isIntersecting){svIO.disconnect(); seen=true; var t=shown; shown={lo:0,hi:0}; countTo(t.lo,t.hi); growBars();}},{threshold:.35});
+    svIO.observe($('sBars'));
+  }
+  $('sShare').addEventListener('click',function(){shareLink('#service/'+sSel.value,'GearStories service cost: '+svc[sSel.value].n);});
 
   /* News */
-  var news=[],tag='All';
+  var news=[],tag='All',firstNews=true;
   function drawNews(){
     var list=tag==='All'?news:news.filter(function(i){return i.tag===tag;});
     $('newsGrid').innerHTML=list.map(function(i){
       var u=/^https:\/\//.test(i.url)?i.url:'#';
       return '<article class="news"><span class="tag">'+esc(i.tag)+'</span><h3><a href="'+esc(u)+'" target="_blank" rel="noopener">'+esc(i.title)+'</a></h3>'+(i.summary?'<p>'+esc(i.summary)+'</p>':'')+'<span class="meta">'+esc(i.publisher)+' · '+esc(i.date)+'</span></article>';
     }).join('')||'<p class="note">No stories in this topic today.</p>';
+    if(firstNews){firstNews=false; reveal($('newsGrid').querySelectorAll('.news'),true);}
   }
   function drawFilters(){
     var tags=['All'];
@@ -85,6 +130,7 @@
   var rng=$('vBudget'),fields=['vBody','vFuel','vTrans'];
   var sb=store.get('budget'); if(sb&&!isNaN(+sb))rng.value=sb;
   fields.forEach(function(id){var v=store.get(id); if(v){var el=$(id); if([].some.call(el.options,function(o){return o.value===v;}))el.value=v;}});
+  function chipCls(k){return k==='OR'?'k-or':(k==='NS'?'k-ns':'k-ex');}
   function showBudget(){$('vBudgetTxt').textContent='₹'+(+rng.value).toFixed(1)+' lakh';}
   function pick(){
     showBudget();
@@ -96,17 +142,44 @@
     var seen={},out=[];
     list.forEach(function(c){if(!seen[c.m]){seen[c.m]=1;out.push(c);}});
     var el=$('vOut');
-    if(!out.length){el.innerHTML='<p class="note">Nothing matches yet. Try a higher budget or set a filter to Any.</p>';return;}
+    if(!out.length){
+      var anyF=fields.some(function(id){return $(id).value!=='any';});
+      el.innerHTML='<div class="empty"><p class="note">Nothing matches yet. Try a higher budget or set a filter to Any.</p>'+(anyF?'<button class="btn sm" type="button" data-reset>Reset filters</button>':'')+'</div>';
+      return;
+    }
     el.innerHTML=out.slice(0,8).map(function(c,i){
-      return '<div class="vcard'+(i===0?' top1':'')+'"><div>'+(i===0?'<span class="best">Most car for your budget</span>':'')+'<h4>'+esc(c.m)+'</h4><div class="v">'+esc(c.v)+' · '+esc(c.f)+' · '+esc(c.t)+'</div><p>'+esc(c.w)+'</p></div><div class="price">₹'+(+c.p).toFixed(2)+' L</div></div>';
+      return '<div class="vcard'+(i===0?' top1':'')+'"><div>'+(i===0?'<span class="best">Most car for your budget</span>':'')+'<h4>'+esc(c.m)+'</h4><div class="v">'+esc(c.v)+' · '+esc(c.f)+' · '+esc(c.t)+'</div><span class="bchip '+chipCls(c.k)+'">'+esc(c.w)+'</span></div><div class="price">₹'+(+c.p).toFixed(2)+' L</div></div>';
     }).join('');
   }
   rng.addEventListener('input',pick);
+  $('vOut').addEventListener('click',function(e){
+    if(!e.target.closest('[data-reset]'))return;
+    fields.forEach(function(id){$(id).value='any';}); pick(); $('vBody').focus();
+  });
+  $('vShare').addEventListener('click',function(){
+    var q='b='+encodeURIComponent(rng.value)+'&body='+encodeURIComponent($('vBody').value)+'&fuel='+encodeURIComponent($('vFuel').value)+'&tr='+encodeURIComponent($('vTrans').value);
+    shareLink('#variant?'+q,'GearStories variant finder');
+  });
+
+  /* Share-link routes: #service/<car> and #variant?b=&body=&fuel=&tr= (the showroom keeps #car/ and #compare) */
+  function openShared(){
+    var h=location.hash||'', m;
+    if((m=h.match(/^#service\/([\w-]+)$/))&&svc[m[1]]){sSel.value=m[1]; est(); go('service');}
+    else if(/^#variant\?/.test(h)){
+      var ps={}; h.slice(9).split('&').forEach(function(kv){var p=kv.split('=');if(p[0])ps[p[0]]=decodeURIComponent(p[1]||'');});
+      var b=parseFloat(ps.b); if(!isNaN(b))rng.value=Math.min(+rng.max,Math.max(+rng.min,b));
+      [['vBody',ps.body],['vFuel',ps.fuel],['vTrans',ps.tr]].forEach(function(x){var el=$(x[0]); if(x[1]&&[].some.call(el.options,function(o){return o.value===x[1];}))el.value=x[1];});
+      pick(); go('variant');
+    }
+  }
+  function go(id){setTimeout(function(){var el=$(id); if(el)el.scrollIntoView({behavior:reduce?'auto':'smooth'});},60);}
+  window.addEventListener('hashchange',openShared);
+  openShared();
   fields.forEach(function(id){$(id).addEventListener('change',pick);});
   showBudget();
   fetch('prices.json',{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(j){
     if(j&&j.basis_codes)for(var k in j.basis_codes)B[k]=j.basis_codes[k];
-    cars=((j&&j.cars)||[]).map(function(c){return {m:c.model,v:c.variant,p:+c.price_lakh,b:c.body,f:c.fuel,t:c.transmission,w:B[c.basis]||c.basis};});
+    cars=((j&&j.cars)||[]).map(function(c){return {m:c.model,v:c.variant,p:+c.price_lakh,b:c.body,f:c.fuel,t:c.transmission,w:B[c.basis]||c.basis,k:c.basis};});
     $('statVar').textContent=cars.length;
     if(j.updated)$('pUpd').textContent='Prices checked '+j.updated;
     pick();

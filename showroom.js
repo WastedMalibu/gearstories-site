@@ -26,7 +26,7 @@
     var sec=$('#showroom'); if(!sec) return;
     get('data/brands.json').then(function(b){
       brands=b.brands||[]; if(!brands.length) return;
-      $('#srBrands').innerHTML=brands.map(function(x,i){return '<button class="sr-pill y" type="button" data-b="'+esc(x.id)+'" aria-pressed="'+(i===0)+'">'+esc(x.name)+' <span style="opacity:.6">'+x.models+'</span></button>'}).join('');
+      $('#srBrands').innerHTML=brands.map(function(x,i){return '<button class="sr-pill y" type="button" data-b="'+esc(x.id)+'" aria-pressed="'+(i===0)+'">'+esc(x.name)+' <span class="n">'+x.models+'</span></button>'}).join('');
       $('#srBrands').addEventListener('click',function(e){var t=e.target.closest('[data-b]'); if(t) loadBrand(t.getAttribute('data-b'))});
       return loadBrand(brands[0].id);
     }).then(route).catch(function(){ $('#srGrid').innerHTML='<p class="sr-note">The showroom could not load just now. Please refresh the page.</p>'});
@@ -36,6 +36,8 @@
     $('#srCmpBtn').addEventListener('click',function(){location.hash='#compare'});
     document.addEventListener('keydown',function(e){if(e.key==='Escape'&&$('#srSheet').classList.contains('open'))close()});
     cmpBtn();
+    // Show the Compare button only while the showroom is on screen
+    if('IntersectionObserver' in window){new IntersectionObserver(function(es){document.body.classList.toggle('in-sr',es[0].isIntersecting)},{rootMargin:'0px 0px -30% 0px'}).observe(sec)} else document.body.classList.add('in-sr');
   }
   function loadBrand(id){
     var b=brands.filter(function(x){return x.id===id})[0]; curBrand=b;
@@ -50,10 +52,10 @@
       var fam=m.families.filter(function(f){return f.kind!=='base'}).map(function(f){return f.name}).join(' · ');
       var pu=m.psMin?'PS':(m.kwMin?'kW':'PS'), lo=m.psMin||m.kwMin, hi=m.psMin?m.psMax:m.kwMax; var ps=lo?(lo===hi?lo:lo+'–'+hi):'—';
       return '<button type="button" class="sr-card" data-m="'+esc(m.id)+'"><span class="body">'+esc(m.body)+' · '+esc(m.fuels.join(', '))+'</span><h3>'+esc(m.name)+'</h3><span class="fams">'+(fam?'Also: '+esc(fam):'&nbsp;')+'</span>'+(m.fromJaipur?'<span class="from">From <b>'+lakh(m.fromJaipur)+'</b> · ex-showroom '+(m.priceNoCity?'(no city named)':'Jaipur')+'</span>':'')+
-        '<span class="stats"><span><b>'+esc(m.trims)+'</b><span>trims</span></span><span><b>'+esc(String(ps).replace('.0',''))+'</b><span>'+pu+'</span></span><span><b>'+esc(m.length||'—')+'</b><span>mm long</span></span></span><span class="go" aria-hidden="true">→</span></button>';
+        '<span class="rows"><span class="row"><span>Trims</span><b>'+esc(m.trims)+'</b></span><span class="row"><span>Power</span><b>'+(ps==='—'?'—':esc(String(ps).replace('.0',''))+' '+pu)+'</b></span><span class="row"><span>Length</span><b>'+(m.length?esc(m.length)+' mm':'—')+'</b></span></span></button>';
     }).join('');
     var cards=$$('#srGrid .sr-card');
-    if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -40px'}); cards.forEach(function(c,i){c.style.transitionDelay=(i%4)*60+'ms';io.observe(c)})} else cards.forEach(function(c){c.classList.add('in')});
+    if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -40px'}); cards.forEach(function(c,i){c.style.transitionDelay=(i%4)*50+'ms';io.observe(c)})} else cards.forEach(function(c){c.classList.add('in')});
   }
 
   // ---------- routing ----------
