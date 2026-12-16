@@ -31,6 +31,7 @@
 .sr-note{color:var(--muted);font-size:14px;margin-top:26px}
 .sr-cmpbtn{position:fixed;right:20px;bottom:20px;z-index:40;background:#0F2A22;color:#fff;border:0;border-radius:999px;font:600 15px/1 var(--body);padding:0 24px;min-height:52px;box-shadow:0 12px 30px -10px rgba(15,42,34,.55);cursor:pointer;visibility:hidden;transform:translateY(120px);transition:transform .45s cubic-bezier(.2,.7,.2,1),visibility 0s .45s}
 body.in-sr .sr-cmpbtn.show{visibility:visible;transform:none;transition:transform .45s cubic-bezier(.2,.7,.2,1)}
+body.sr-car .sr-cmpbtn.show{visibility:visible;transform:none;z-index:70;transition:transform .45s cubic-bezier(.2,.7,.2,1)}
 
 /* Model sheet: racing green */
 .sr-sheet{

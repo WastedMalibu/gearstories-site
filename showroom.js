@@ -71,13 +71,13 @@
     if($('#srSheet').classList.contains('open')) close(true);
   }
   function close(fromRoute){
-    var s=$('#srSheet'); s.classList.remove('open'); document.body.classList.remove('sr-lock');
+    var s=$('#srSheet'); s.classList.remove('open'); document.body.classList.remove('sr-lock','sr-car');
     if(!fromRoute){ history.pushState('', document.title, location.pathname+location.search+'#showroom'); }
   }
   function sheet(title,html){
     var s=$('#srSheet'); s.innerHTML='<div class="sr-top"><div class="wrap"><span class="ttl">'+esc(title)+'</span><button class="sr-x" type="button" aria-label="Close">×</button></div><div class="wrap" id="srTopx"></div></div>'+html;
     $('.sr-x',s).addEventListener('click',function(){close()});
-    s.classList.add('open'); document.body.classList.add('sr-lock'); s.scrollTop=0; s.focus();
+    s.classList.add('open'); document.body.classList.add('sr-lock'); document.body.classList.toggle('sr-car',title!=='Compare'); s.scrollTop=0; s.focus();
   }
 
   // ---------- model sheet ----------
