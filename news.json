@@ -1,17 +1,101 @@
 {
-  "updated": "15 Dec 2026",
+  "updated": "16 Dec 2026",
   "items": [
-    {"tag": "Price change", "title": "Hyundai to hike prices by up to Rs 30,000 in January 2027", "summary": "The increase applies across Hyundai's range from January 2027.", "publisher": "Autocar India", "date": "14 Dec 2026", "url": "https://www.autocarindia.com/car-news/hyundai-to-hike-prices-by-up-to-rs-30000-in-january-2027-441568"},
-    {"tag": "Comparison", "title": "2026 Toyota Innova Hycross facelift vs BYD eMAX7: would you choose an EV over India's favourite MPV?", "summary": "A hybrid versus electric look at two family MPVs.", "publisher": "CarDekho", "date": "15 Dec 2026", "url": "https://www.cardekho.com/news/general/2026-toyota-innova-hycross-facelift-vs-byd-emax7-would-you-choose-an-ev-over-indias-favourite-mpv-37111.htm"},
-    {"tag": "Launch", "title": "Mercedes-Benz S 680 Guard launched at Rs 12.90 crore", "summary": "The armoured S-Class, rated VR10, is now on sale in India.", "publisher": "Autocar India", "date": "14 Dec 2026", "url": "https://www.autocarindia.com/car-news/mercedes-benz-s-680-guard-launched-at-rs-1290-crore-441576"},
-    {"tag": "Sales", "title": "Top 10 bestselling cars in November 2026", "summary": "Maruti holds the top five spots, and one model climbed eight places to second.", "publisher": "CarDekho", "date": "14 Dec 2026", "url": "https://www.cardekho.com/news/general/top-10-bestselling-cars-in-november-2026-this-maruti-just-jumped-8-spots-to-take-second-position-37109.htm"},
-    {"tag": "Spy shots", "title": "2027 Tata Harrier EV spied with triple-screen dashboard", "summary": "Spy photos show a three-screen layout, with launch reported as likely next month.", "publisher": "Rushlane", "date": "14 Dec 2026", "url": "https://www.rushlane.com/2027-tata-harrier-ev-spied-with-triple-screen-dashboard-12563398.html"},
-    {"tag": "Safety", "title": "Kia Seltos scores 5-star safety rating in Australia NCAP", "summary": "The Seltos earned the top rating in Australian crash testing.", "publisher": "Rushlane", "date": "14 Dec 2026", "url": "https://www.rushlane.com/kia-seltos-scores-5-star-safety-rating-in-australia-ncap-12563431.html"},
-    {"tag": "EV", "title": "MG Windsor facelift spied, reported to get a 61 kWh battery", "summary": "A test car with a new front end was spotted; launch is expected in 2027.", "publisher": "CarTOQ", "date": "14 Dec 2026", "url": "https://www.cartoq.com/car-news/mg-windsor-ev-facelift-61kwh-battery-spotted/"},
-    {"tag": "Industry", "title": "Bombay High Court dismisses Volkswagen customs duty plea", "summary": "The court rejected Skoda Volkswagen's challenge in a large import duty case.", "publisher": "CarTOQ", "date": "14 Dec 2026", "url": "https://www.cartoq.com/car-news/volkswagen-customs-duty-bombay-high-court-verdict/"},
-    {"tag": "Upcoming", "title": "New sub-4m SUV launches in 2027 from Maruti, Tata, Mahindra, Hyundai, Kia, VW and Renault", "summary": "A roundup of the compact SUVs due next year.", "publisher": "Rushlane", "date": "14 Dec 2026", "url": "https://www.rushlane.com/new-sub-4m-suv-launches-2027-maruti-tata-mahindra-hyundai-kia-vw-renault-12563406.html"},
-    {"tag": "Upcoming", "title": "Upcoming Maruti Suzuki cars in 2027: 8 new models", "summary": "From a hatchback facelift to Maruti's first electric seven-seater.", "publisher": "CarDekho", "date": "14 Dec 2026", "url": "https://www.cardekho.com/news/general/upcoming-maruti-suzuki-cars-in-2027-8-new-models-you-should-watch-out-for-37107.htm"},
-    {"tag": "Luxury", "title": "BMW Alpina ultra-luxury brand to debut in India on January 14", "summary": "BMW's Alpina brand arrives in India next month.", "publisher": "Rushlane", "date": "14 Dec 2026", "url": "https://www.rushlane.com/bmw-alpina-ultra-luxury-brand-india-debut-on-january-14-12563261.html"},
-    {"tag": "Industry", "title": "How Volkswagen plans to double its sales in India", "summary": "A sub-4m SUV due next year is central, with CNG and EV options being explored.", "publisher": "CarTOQ", "date": "14 Dec 2026", "url": "https://www.cartoq.com/car-news/volkswagen-sub-4-metre-suv-india-sales-growth/"}
+    {
+      "tag": "Sales",
+      "title": "Mahindra Sales Breakup Nov 2026 – Scorpio, XUV 3XO, Bolero, 7XO, Thar ROXX, OG, XEV 9S",
+      "summary": "Mahindra sold 56,424 SUVs in India in November. XEV 9S led its dedicated electric SUV range with 3,960 units.",
+      "publisher": "Rushlane",
+      "date": "16 Dec 2026",
+      "url": "https://www.rushlane.com/mahindra-sales-breakup-nov-2026-scorpio-xuv-3xo-bolero-xuv7xo-12563519.html"
+    },
+    {
+      "tag": "Price change",
+      "title": "Maruti 2027 Price Hike Up To Rs 30,000 Announced – Details",
+      "summary": "Similar to previous price hikes, this latest price hike by Maruti is being attributed to an increase in input costs",
+      "publisher": "Rushlane",
+      "date": "16 Dec 2026",
+      "url": "https://www.rushlane.com/maruti-2027-price-hike-up-to-rs-30000-announced-details-12563510.html"
+    },
+    {
+      "tag": "News",
+      "title": "Rohit Sharma Is The Only Person In Entire Maharashtra Who Legally Has Window Tints",
+      "summary": "",
+      "publisher": "CarTOQ",
+      "date": "16 Dec 2026",
+      "url": "https://www.cartoq.com/car-news/black-film-ban-rohit-sharma-special-permission/"
+    },
+    {
+      "tag": "News",
+      "title": "Kia Seltos Wins Indian Car Of The Year 2027 (ICOTY) Award",
+      "summary": "",
+      "publisher": "CarTOQ",
+      "date": "16 Dec 2026",
+      "url": "https://www.cartoq.com/car-news/kia-seltos-icoty-2027-award/"
+    },
+    {
+      "tag": "News",
+      "title": "Honda December Offers: Save Rs 1.86 Lakh On The City, Up To Rs 1.04 Lakh On The Elevate",
+      "summary": "",
+      "publisher": "CarTOQ",
+      "date": "16 Dec 2026",
+      "url": "https://www.cartoq.com/car-news/honda-city-elevate-amaze-december-2026-offers/"
+    },
+    {
+      "tag": "News",
+      "title": "Mahindra Vision S: Is It A Mini Thar or Mini Scorpio N?",
+      "summary": "",
+      "publisher": "CarTOQ",
+      "date": "16 Dec 2026",
+      "url": "https://www.cartoq.com/car-news/mahindra-vision-s-mini-thar-scorpio-n/"
+    },
+    {
+      "tag": "News",
+      "title": "I Will Not Allow Driverless Cars In India: Nitin Gadkari",
+      "summary": "",
+      "publisher": "CarTOQ",
+      "date": "16 Dec 2026",
+      "url": "https://www.cartoq.com/car-news/gadkari-opposes-driverless-cars-india-jobs/"
+    },
+    {
+      "tag": "News",
+      "title": "EU Just Unbanned Petrol And Diesel Cars",
+      "summary": "",
+      "publisher": "CarTOQ",
+      "date": "16 Dec 2026",
+      "url": "https://www.cartoq.com/car-news/european-parliament-relax-2035-petrol-diesel-ban/"
+    },
+    {
+      "tag": "News",
+      "title": "Nissan Skyline Debuts – 3L Twin-Turbo V6, Manual, RWD",
+      "summary": "The new 14th Gen Nissan Skyline has just debuted with a 3.0L Twin Turbo V6 Petrol engine, Manual gearbox option, RWD and more",
+      "publisher": "Rushlane",
+      "date": "15 Dec 2026",
+      "url": "https://www.rushlane.com/nissan-skyline-globally-debuts-3l-twin-turbo-v6-manual-rwd-12563495.html"
+    },
+    {
+      "tag": "Launch",
+      "title": "MG Comet Facelift Launch In 2027 With Bigger 24 kWh Battery – Report",
+      "summary": "The upcoming MG Comet facelift is expected to launch in 2027 and as per a latest report, it will come with a larger 24 kWh battery",
+      "publisher": "Rushlane",
+      "date": "15 Dec 2026",
+      "url": "https://www.rushlane.com/mg-comet-facelift-launch-in-2027-with-bigger-24-kwh-battery-report-12563486.html"
+    },
+    {
+      "tag": "News",
+      "title": "Top 10 Cars, SUVs Nov 2026 – Dzire, Brezza, Nexon, Scorpio, Creta, Seltos, Venue",
+      "summary": "Maruti Dzire topped India’s November sales chart with 20,853 units, finishing 439 units ahead of Swift. Maruti Brezza led the SUV rankings with 18,368 units…",
+      "publisher": "Rushlane",
+      "date": "15 Dec 2026",
+      "url": "https://www.rushlane.com/top-10-cars-suvs-nov-2026-dzire-brezza-nexon-scorpio-creta-seltos-venue-12563482.html"
+    },
+    {
+      "tag": "Spy shots",
+      "title": "New Mahindra BE 7 Spy Shots Confirm Digital Mirrors Like Audi eTron",
+      "summary": "New Mahindra BE 7 is spied testing camera-based Digital Mirrors, replacing regular ORVMs, to become the first-ever car in India to do so",
+      "publisher": "Rushlane",
+      "date": "15 Dec 2026",
+      "url": "https://www.rushlane.com/new-mahindra-be-7-spy-shots-confirm-digital-mirrors-like-audi-etron-12563474.html"
+    }
   ]
 }
