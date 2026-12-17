@@ -160,11 +160,11 @@
        "page": 19
       },
       {
-       "label": "Motor torque",
-       "unit": "Nm",
+       "label": "Max torque",
+       "unit": "",
        "values": [
-        "189",
-        "189"
+        "189 Nm",
+        "189 Nm"
        ],
        "note": null,
        "page": 19

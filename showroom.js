@@ -94,7 +94,7 @@
     cur={b:b,m:m,f:f,ti:ti};
     var src=f.source.label;
     var kpi=function(label){for(var g=0;g<f.specs.length;g++)for(var r=0;r<f.specs[g].rows.length;r++){var row=f.specs[g].rows[r]; if(row.label===label) return row}};
-    var pw=kpi('Max power'), tq=kpi('Max torque'), len=kpi('Overall length'), wb=kpi('Wheelbase'), rng=kpi('Range (MIDC P1+P2, ARAI)')||kpi('Range (MIDC P1+P2)')||kpi('Range (ARAI)');
+    var pw=kpi('Max power'), tq=kpi('Max torque'), len=kpi('Overall length'), wb=kpi('Wheelbase'), rng=kpi('Range (MIDC P1+P2, ARAI)')||kpi('Range*')||kpi('Range (MIDC P1+P2)')||kpi('Range (ARAI)');
     var unitOf=function(re){return pw?pw.values.map(function(v){var x=v.match(re);return x?x.map(function(y){return y.replace(/[^\d.]/g,'')}).join('/'):''}).filter(Boolean):[]};
     var ps=unitOf(/[\d.]+ ?PS\b/g), pwu='PS'; if(!ps.length){ps=unitOf(/[\d.]+ ?kW/g); pwu='kW';}
     var uniq=function(a){return a.filter(function(v,i){return a.indexOf(v)===i})};
