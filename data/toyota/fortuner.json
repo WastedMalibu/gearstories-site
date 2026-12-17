@@ -227,11 +227,11 @@
       },
       {
        "label": "Motor power",
-       "unit": "kW",
+       "unit": "",
        "values": [
         "-",
         "-",
-        "8.5"
+        "8.5 kW"
        ],
        "note": null,
        "page": 1
@@ -1413,11 +1413,11 @@
       },
       {
        "label": "Motor power",
-       "unit": "kW",
+       "unit": "",
        "values": [
         "-",
         "-",
-        "8.5"
+        "8.5 kW"
        ],
        "note": null,
        "page": 1

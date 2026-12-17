@@ -284,11 +284,11 @@
       },
       {
        "label": "Fuel tank",
-       "unit": "L",
+       "unit": "",
        "values": [
-        "Petrol 45; CNG 55 (water equivalent)",
-        "45",
-        "45"
+        "Petrol 45 L; CNG 55 L (water equivalent)",
+        "45 L",
+        "45 L"
        ],
        "note": null,
        "page": 14
