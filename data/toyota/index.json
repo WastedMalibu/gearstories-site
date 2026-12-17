@@ -1,0 +1,340 @@
+{
+ "schema": 1,
+ "brand": "toyota",
+ "name": "Toyota",
+ "asOf": "2026-12-17",
+ "source": "Toyota Kirloskar Motor brochures supplied to GearStories India",
+ "models": [
+  {
+   "id": "glanza",
+   "name": "Glanza",
+   "body": "Hatchback",
+   "file": "data/toyota/glanza.json",
+   "families": [
+    {
+     "id": "glanza",
+     "name": "Glanza",
+     "kind": "base",
+     "trims": 7
+    }
+   ],
+   "trims": 7,
+   "psMin": null,
+   "psMax": null,
+   "kwMin": 61.0,
+   "kwMax": 61.0,
+   "fuels": [
+    "CNG",
+    "Petrol"
+   ],
+   "length": "3990",
+   "brochurePrice": null,
+   "fromJaipur": 673000,
+   "priceNoCity": false
+  },
+  {
+   "id": "taisor",
+   "name": "Urban Cruiser Taisor",
+   "body": "SUV",
+   "file": "data/toyota/taisor.json",
+   "families": [
+    {
+     "id": "taisor",
+     "name": "Urban Cruiser Taisor",
+     "kind": "base",
+     "trims": 5
+    }
+   ],
+   "trims": 5,
+   "psMin": null,
+   "psMax": null,
+   "kwMin": 66.0,
+   "kwMax": 73.6,
+   "fuels": [
+    "CNG",
+    "Petrol"
+   ],
+   "length": "3995",
+   "brochurePrice": null,
+   "fromJaipur": 743000,
+   "priceNoCity": false
+  },
+  {
+   "id": "rumion",
+   "name": "Rumion",
+   "body": "MPV",
+   "file": "data/toyota/rumion.json",
+   "families": [
+    {
+     "id": "rumion",
+     "name": "Rumion",
+     "kind": "base",
+     "trims": 4
+    }
+   ],
+   "trims": 4,
+   "psMin": null,
+   "psMax": null,
+   "kwMin": 74.0,
+   "kwMax": 75.8,
+   "fuels": [
+    "CNG",
+    "Petrol"
+   ],
+   "length": "4460",
+   "brochurePrice": null,
+   "fromJaipur": 979000,
+   "priceNoCity": false
+  },
+  {
+   "id": "hyryder",
+   "name": "Urban Cruiser Hyryder",
+   "body": "SUV",
+   "file": "data/toyota/hyryder.json",
+   "families": [
+    {
+     "id": "hyryder",
+     "name": "Urban Cruiser Hyryder",
+     "kind": "base",
+     "trims": 8
+    }
+   ],
+   "trims": 8,
+   "psMin": null,
+   "psMax": null,
+   "kwMin": 68.0,
+   "kwMax": 75.8,
+   "fuels": [
+    "CNG",
+    "Hybrid",
+    "Petrol"
+   ],
+   "length": "4365",
+   "brochurePrice": null,
+   "fromJaipur": 1282000,
+   "priceNoCity": false
+  },
+  {
+   "id": "innova-crysta",
+   "name": "Innova Crysta",
+   "body": "MPV",
+   "file": "data/toyota/innova-crysta.json",
+   "families": [
+    {
+     "id": "innova-crysta",
+     "name": "Innova Crysta",
+     "kind": "base",
+     "trims": 5
+    }
+   ],
+   "trims": 5,
+   "psMin": null,
+   "psMax": null,
+   "kwMin": 110.0,
+   "kwMax": 110.0,
+   "fuels": [
+    "Diesel"
+   ],
+   "length": null,
+   "brochurePrice": null,
+   "fromJaipur": 1995000,
+   "priceNoCity": false
+  },
+  {
+   "id": "innova-hycross",
+   "name": "Innova Hycross",
+   "body": "MPV",
+   "file": "data/toyota/innova-hycross.json",
+   "families": [
+    {
+     "id": "innova-hycross",
+     "name": "Innova Hycross",
+     "kind": "base",
+     "trims": 5
+    }
+   ],
+   "trims": 5,
+   "psMin": null,
+   "psMax": null,
+   "kwMin": 127.0,
+   "kwMax": 147.0,
+   "fuels": [
+    "Hybrid",
+    "Petrol"
+   ],
+   "length": "4755",
+   "brochurePrice": null,
+   "fromJaipur": 1959000,
+   "priceNoCity": false
+  },
+  {
+   "id": "fortuner",
+   "name": "Fortuner",
+   "body": "SUV",
+   "file": "data/toyota/fortuner.json",
+   "families": [
+    {
+     "id": "fortuner",
+     "name": "Fortuner",
+     "kind": "base",
+     "trims": 3
+    },
+    {
+     "id": "fortuner-legender",
+     "name": "Fortuner Legender",
+     "kind": "variant",
+     "trims": 3
+    },
+    {
+     "id": "fortuner-gr-s",
+     "name": "Fortuner GR-S",
+     "kind": "variant",
+     "trims": 1
+    }
+   ],
+   "trims": 7,
+   "psMin": null,
+   "psMax": null,
+   "kwMin": 122.0,
+   "kwMax": 150.0,
+   "fuels": [
+    "Diesel",
+    "Petrol"
+   ],
+   "length": "4795",
+   "brochurePrice": null,
+   "fromJaipur": 3511000,
+   "priceNoCity": false
+  },
+  {
+   "id": "hilux",
+   "name": "Hilux",
+   "body": "Pickup",
+   "file": "data/toyota/hilux.json",
+   "families": [
+    {
+     "id": "hilux",
+     "name": "Hilux",
+     "kind": "base",
+     "trims": 3
+    }
+   ],
+   "trims": 3,
+   "psMin": null,
+   "psMax": null,
+   "kwMin": 150.0,
+   "kwMax": 150.0,
+   "fuels": [
+    "Diesel"
+   ],
+   "length": "5320",
+   "brochurePrice": null,
+   "fromJaipur": 3199000,
+   "priceNoCity": false
+  },
+  {
+   "id": "camry",
+   "name": "Camry",
+   "body": "Sedan",
+   "file": "data/toyota/camry.json",
+   "families": [
+    {
+     "id": "camry",
+     "name": "Camry",
+     "kind": "base",
+     "trims": 1
+    }
+   ],
+   "trims": 1,
+   "psMin": null,
+   "psMax": null,
+   "kwMin": 169.0,
+   "kwMax": 169.0,
+   "fuels": [
+    "Hybrid"
+   ],
+   "length": "4920",
+   "brochurePrice": null,
+   "fromJaipur": 4869000,
+   "priceNoCity": false
+  },
+  {
+   "id": "urban-cruiser-ebella",
+   "name": "Urban Cruiser Ebella",
+   "body": "Electric",
+   "file": "data/toyota/urban-cruiser-ebella.json",
+   "families": [
+    {
+     "id": "urban-cruiser-ebella",
+     "name": "Urban Cruiser Ebella",
+     "kind": "base",
+     "trims": 3
+    }
+   ],
+   "trims": 3,
+   "psMin": null,
+   "psMax": null,
+   "kwMin": 106.0,
+   "kwMax": 128.0,
+   "fuels": [
+    "Electric"
+   ],
+   "length": "4285",
+   "brochurePrice": null,
+   "fromJaipur": 2360000,
+   "priceNoCity": false
+  },
+  {
+   "id": "vellfire",
+   "name": "Vellfire",
+   "body": "MPV",
+   "file": "data/toyota/vellfire.json",
+   "families": [
+    {
+     "id": "vellfire",
+     "name": "Vellfire",
+     "kind": "base",
+     "trims": 2
+    }
+   ],
+   "trims": 2,
+   "psMin": null,
+   "psMax": null,
+   "kwMin": 142.0,
+   "kwMax": 142.0,
+   "fuels": [
+    "Hybrid"
+   ],
+   "length": "5005",
+   "brochurePrice": null,
+   "fromJaipur": 11999000,
+   "priceNoCity": false
+  },
+  {
+   "id": "land-cruiser-300",
+   "name": "Land Cruiser 300",
+   "body": "SUV",
+   "file": "data/toyota/land-cruiser-300.json",
+   "families": [
+    {
+     "id": "land-cruiser-300",
+     "name": "Land Cruiser 300",
+     "kind": "base",
+     "trims": 2
+    }
+   ],
+   "trims": 2,
+   "psMin": null,
+   "psMax": null,
+   "kwMin": 227.0,
+   "kwMax": 227.0,
+   "fuels": [
+    "Diesel"
+   ],
+   "length": "4985",
+   "brochurePrice": null,
+   "fromJaipur": 21775000,
+   "priceNoCity": false
+  }
+ ]
+}

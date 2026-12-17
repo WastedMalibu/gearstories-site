@@ -1,0 +1,1163 @@
+{
+ "schema": 1,
+ "brand": "toyota",
+ "id": "hilux",
+ "name": "Hilux",
+ "body": "Pickup",
+ "asOf": "2026-12-17",
+ "families": [
+  {
+   "id": "hilux",
+   "name": "Hilux",
+   "kind": "base",
+   "source": {
+    "file": "e-brochure-hilux.pdf",
+    "label": "Hilux brochure"
+   },
+   "trims": [
+    "GX 4x2 AT",
+    "GX 4x4 AT",
+    "VX 4x4 AT"
+   ],
+   "plan": [
+    {
+     "label": "2.8L diesel, 6-speed automatic",
+     "cells": [
+      "Yes",
+      "Yes",
+      "Yes"
+     ]
+    },
+    {
+     "label": "4x2",
+     "cells": [
+      "Yes",
+      "-",
+      "-"
+     ]
+    },
+    {
+     "label": "4x4",
+     "cells": [
+      "-",
+      "Yes",
+      "Yes"
+     ]
+    }
+   ],
+   "specCols": [
+    "2.8L diesel"
+   ],
+   "specPage": 27,
+   "specs": [
+    {
+     "group": "Dimensions",
+     "rows": [
+      {
+       "label": "Overall length",
+       "unit": "mm",
+       "values": [
+        "5320"
+       ],
+       "note": null,
+       "page": 27
+      },
+      {
+       "label": "Overall width",
+       "unit": "mm",
+       "values": [
+        "1855"
+       ],
+       "note": null,
+       "page": 27
+      },
+      {
+       "label": "Overall height",
+       "unit": "mm",
+       "values": [
+        "1815"
+       ],
+       "note": null,
+       "page": 27
+      },
+      {
+       "label": "Wheelbase",
+       "unit": "mm",
+       "values": [
+        "3085"
+       ],
+       "note": null,
+       "page": 27
+      },
+      {
+       "label": "Fuel tank capacity",
+       "unit": "L",
+       "values": [
+        "80"
+       ],
+       "note": null,
+       "page": 27
+      },
+      {
+       "label": "Minimum turning radius",
+       "unit": "m",
+       "values": [
+        "6.3"
+       ],
+       "note": null,
+       "page": 27
+      },
+      {
+       "label": "Seating capacity",
+       "unit": "",
+       "values": [
+        "5"
+       ],
+       "note": null,
+       "page": 27
+      },
+      {
+       "label": "Gross vehicle weight",
+       "unit": "kg",
+       "values": [
+        "2650 (4x2) / 2750 (4x4)"
+       ],
+       "note": null,
+       "page": 27
+      }
+     ]
+    },
+    {
+     "group": "Engine & transmission",
+     "rows": [
+      {
+       "label": "Fuel",
+       "unit": "",
+       "values": [
+        "Diesel"
+       ],
+       "note": null,
+       "page": 27
+      },
+      {
+       "label": "Configuration",
+       "unit": "",
+       "values": [
+        "4 cylinder, inline"
+       ],
+       "note": null,
+       "page": 27
+      },
+      {
+       "label": "Displacement",
+       "unit": "cc",
+       "values": [
+        "2755"
+       ],
+       "note": "Brochure gives 2755 cm3 (0.002755 m3).",
+       "page": 27
+      },
+      {
+       "label": "Max power",
+       "unit": "",
+       "values": [
+        "150 kW"
+       ],
+       "note": null,
+       "page": 27
+      },
+      {
+       "label": "Max torque",
+       "unit": "",
+       "values": [
+        "500 Nm"
+       ],
+       "note": null,
+       "page": 27
+      },
+      {
+       "label": "Transmission",
+       "unit": "",
+       "values": [
+        "6-speed automatic"
+       ],
+       "note": null,
+       "page": 27
+      }
+     ]
+    },
+    {
+     "group": "Suspension & brakes",
+     "rows": [
+      {
+       "label": "Front suspension",
+       "unit": "",
+       "values": [
+        "Double wishbone"
+       ],
+       "note": null,
+       "page": 27
+      },
+      {
+       "label": "Rear suspension",
+       "unit": "",
+       "values": [
+        "Leaf spring rigid axle"
+       ],
+       "note": null,
+       "page": 27
+      },
+      {
+       "label": "Front brakes",
+       "unit": "",
+       "values": [
+        "Ventilated discs"
+       ],
+       "note": null,
+       "page": 27
+      },
+      {
+       "label": "Rear brakes",
+       "unit": "",
+       "values": [
+        "Drum"
+       ],
+       "note": null,
+       "page": 27
+      }
+     ]
+    },
+    {
+     "group": "Tyres",
+     "rows": [
+      {
+       "label": "Tyres",
+       "unit": "",
+       "values": [
+        "265/65 R17 alloys"
+       ],
+       "note": null,
+       "page": 27
+      },
+      {
+       "label": "Spare tyre",
+       "unit": "",
+       "values": [
+        "265/65 R17 steel wheel"
+       ],
+       "note": null,
+       "page": 27
+      },
+      {
+       "label": "Stabiliser",
+       "unit": "",
+       "values": [
+        "Front pitch & bounce control"
+       ],
+       "note": null,
+       "page": 27
+      }
+     ]
+    }
+   ],
+   "features": [
+    {
+     "section": "Safety",
+     "page": 26,
+     "rows": [
+      {
+       "cat": null,
+       "label": "SRS airbags (7)",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "ABS",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Vehicle stability control with brake assist",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Anti-theft alarm",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Tyre pressure monitoring system (direct)",
+       "cells": [
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Front seat belts with pretensioner & force limiter",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Height adjustable front seat belts",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "3-point ELR seat belts, all seats",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Seat belt reminder, all seats",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "ISOFIX child seat anchors + tether, 2nd row",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Emergency brake signal",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Impact absorbing structure",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Impact sensing auto door unlock",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Speed sensing door lock",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Inside rear view mirror, day & night",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Parking assist: back camera",
+       "cells": [
+        "S",
+        "S",
+        "-"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Panoramic view monitor",
+       "cells": [
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 26
+      }
+     ]
+    },
+    {
+     "section": "Off-road",
+     "page": 26,
+     "rows": [
+      {
+       "cat": null,
+       "label": "4WD with high (H4) & low (L4) range",
+       "cells": [
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Downhill assist control",
+       "cells": [
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Traction control: multi terrain select",
+       "cells": [
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Electronic drive control (2WD / 4WD)",
+       "cells": [
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Electronic differential lock",
+       "cells": [
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 26
+      }
+     ]
+    },
+    {
+     "section": "Exterior",
+     "page": 26,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Front bumper: new design, Cyber Sumo architectural design",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Front grille: rugged honeycomb",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Side step: hexagonal grip",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Integrated rear bed step",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Tailgate: assisted rear deck door with lock",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Headlamp with integrated turn indicator",
+       "cells": [
+        "LED",
+        "LED",
+        "LED premium with welcome lamp"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "DRL (LED)",
+       "cells": [
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Welcome door lamps",
+       "cells": [
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Hood ornament",
+       "cells": [
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Wheel arch liners",
+       "cells": [
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Front fog lamps (LED)",
+       "cells": [
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Rear fog lamp",
+       "cells": [
+        "Bulb",
+        "Bulb",
+        "LED"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Rear tail lamp",
+       "cells": [
+        "Bulb",
+        "Bulb",
+        "LED"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "ORVM: electrically adjustable",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "ORVM: retractable",
+       "cells": [
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "ORVM: side turn indicators",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "ORVM finish",
+       "cells": [
+        "Matte",
+        "Matte",
+        "Glossy"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Outside door handles",
+       "cells": [
+        "Matte",
+        "Matte",
+        "Glossy"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Antenna",
+       "cells": [
+        "Pole",
+        "Pole",
+        "Sharkfin"
+       ],
+       "page": 26
+      }
+     ]
+    },
+    {
+     "section": "Interior",
+     "page": 26,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Interiors",
+       "cells": [
+        "All-black themed",
+        "All-black themed",
+        "All-black themed with premium dashboard"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Height adjustable headrests, front & rear",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Driver seat adjust: manual 6-way",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Passenger seat adjust: manual 4-way",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Inside door handles: black",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Door scuff plates: illuminated",
+       "cells": [
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Windshield glass: green laminated",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "TFT multi information display instrument cluster",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Infotainment",
+       "cells": [
+        "8 inch",
+        "8 inch",
+        "12.3 inch"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Speakers",
+       "cells": [
+        "4",
+        "4",
+        "8"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Hydraulic power steering",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      }
+     ]
+    },
+    {
+     "section": "Comfort & convenience",
+     "page": 26,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Air conditioning: manual",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Wireless charger",
+       "cells": [
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Drive modes: Sport, Normal, Eco",
+       "cells": [
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Steering switches: volume, MID, tel, voice command",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Cruise control",
+       "cells": [
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Key type",
+       "cells": [
+        "Foldable key",
+        "Foldable key",
+        "Smart entry with push start stop"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Front seat armrest with storage",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Rear centre armrest with cupholders",
+       "cells": [
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Additional upper glove box",
+       "cells": [
+        "S",
+        "S",
+        "With retractable lid"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Cupholders on dashboard",
+       "cells": [
+        "S",
+        "S",
+        "With retractable lid"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Steering adjustment: tilt & telescopic",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Apple CarPlay & Android Auto",
+       "cells": [
+        "Wired",
+        "Wired",
+        "Wireless"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Bluetooth connectivity",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Power windows: all, with jam protection",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "USB Type-C chargers",
+       "cells": [
+        "1",
+        "1",
+        "3"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "12V power outlets",
+       "cells": [
+        "2",
+        "2",
+        "1"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "220V power outlet",
+       "cells": [
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Vanity mirror, passenger side",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Map lamps",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Room lamp",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Sunglasses holder",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Air filter",
+       "cells": [
+        "Regular",
+        "Regular",
+        "PM 2.5"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Toyota i-Connect",
+       "cells": [
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 26
+      }
+     ]
+    }
+   ],
+   "footnotes": [
+    "Exterior features shown in the brochure pictures are not standard items and are available as Toyota Genuine Accessories.",
+    "* Sulphur Metallic and Attitude Black are only available in the VX grade.",
+    "The brochure does not give engine speeds for power and torque, or fuel efficiency.",
+    "Toyota may change specifications and equipment without notice."
+   ],
+   "colours": {
+    "page": 27,
+    "note": "* Sulphur Metallic and Attitude Black are only available in the VX grade.",
+    "groups": [
+     {
+      "name": "Colours",
+      "page": 27,
+      "items": [
+       {
+        "name": "Sulphur Metallic*",
+        "hex": "#e8b400",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Emotional Red",
+        "hex": "#b0001e",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "White Pearl Crystal Shine",
+        "hex": "#dcdcd8",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Ash",
+        "hex": "#98989a",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Super White",
+        "hex": "#ffffff",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Attitude Black*",
+        "hex": "#0a0a0a",
+        "matte": false,
+        "roof": null,
+        "new": false
+       }
+      ],
+      "interior": null
+     }
+    ]
+   },
+   "warranty": {
+    "page": 25,
+    "items": [
+     {
+      "label": "Standard",
+      "text": "3 years / 1,00,000 km (T&C apply)"
+     }
+    ]
+   },
+   "flags": [],
+   "price": {
+    "cities": [
+     "Jaipur"
+    ],
+    "noCity": false,
+    "status": "checked",
+    "checked": "17 Dec 2026",
+    "source": "CarDekho Jaipur price page (www.cardekho.com/toyota/hilux/price-in-jaipur)",
+    "brochure": null,
+    "byTrim": {
+     "GX 4x2 AT": {
+      "Jaipur": 3199000
+     },
+     "GX 4x4 AT": {
+      "Jaipur": 3369000
+     },
+     "VX 4x4 AT": {
+      "Jaipur": 3669000
+     }
+    },
+    "jaipur": {
+     "rows": [
+      {
+       "variant": "GX 4x2 AT",
+       "price": 3199000,
+       "trim": "GX 4x2 AT",
+       "dualTone": false
+      },
+      {
+       "variant": "GX 4x4 AT",
+       "price": 3369000,
+       "trim": "GX 4x4 AT",
+       "dualTone": false
+      },
+      {
+       "variant": "VX 4x4 AT",
+       "price": 3669000,
+       "trim": "VX 4x4 AT",
+       "dualTone": false
+      }
+     ],
+     "from": 3199000,
+     "note": null
+    }
+   }
+  }
+ ]
+}

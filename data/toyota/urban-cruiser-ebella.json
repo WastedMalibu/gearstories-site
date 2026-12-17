@@ -1,0 +1,1587 @@
+{
+ "schema": 1,
+ "brand": "toyota",
+ "id": "urban-cruiser-ebella",
+ "name": "Urban Cruiser Ebella",
+ "body": "Electric",
+ "asOf": "2026-12-17",
+ "families": [
+  {
+   "id": "urban-cruiser-ebella",
+   "name": "Urban Cruiser Ebella",
+   "kind": "base",
+   "source": {
+    "file": "e-brochure-urbancruiser-ebella.pdf",
+    "label": "Urban Cruiser Ebella brochure"
+   },
+   "trims": [
+    "E1",
+    "E2",
+    "E3"
+   ],
+   "plan": [
+    {
+     "label": "49 kWh battery, 106 kW",
+     "cells": [
+      "Yes",
+      "-",
+      "-"
+     ]
+    },
+    {
+     "label": "61 kWh battery, 128 kW",
+     "cells": [
+      "-",
+      "Yes",
+      "Yes"
+     ]
+    },
+    {
+     "label": "Dual-tone paint",
+     "cells": [
+      "-",
+      "-",
+      "Yes"
+     ]
+    }
+   ],
+   "specCols": [
+    "49 kWh (E1)",
+    "61 kWh (E2, E3)"
+   ],
+   "specPage": 19,
+   "specs": [
+    {
+     "group": "Dimensions",
+     "rows": [
+      {
+       "label": "Overall length",
+       "unit": "mm",
+       "values": [
+        "4285",
+        "4285"
+       ],
+       "note": null,
+       "page": 19
+      },
+      {
+       "label": "Overall width",
+       "unit": "mm",
+       "values": [
+        "1800",
+        "1800"
+       ],
+       "note": null,
+       "page": 19
+      },
+      {
+       "label": "Overall height (unladen)",
+       "unit": "mm",
+       "values": [
+        "1640",
+        "1640"
+       ],
+       "note": null,
+       "page": 19
+      },
+      {
+       "label": "Wheelbase",
+       "unit": "mm",
+       "values": [
+        "2700",
+        "2700"
+       ],
+       "note": null,
+       "page": 19
+      },
+      {
+       "label": "Seating capacity",
+       "unit": "",
+       "values": [
+        "5",
+        "5"
+       ],
+       "note": null,
+       "page": 19
+      },
+      {
+       "label": "Minimum turning radius",
+       "unit": "m",
+       "values": [
+        "5.2",
+        "5.2"
+       ],
+       "note": null,
+       "page": 19
+      }
+     ]
+    },
+    {
+     "group": "Electric powertrain & chassis",
+     "rows": [
+      {
+       "label": "Fuel",
+       "unit": "",
+       "values": [
+        "Electric",
+        "Electric"
+       ],
+       "note": null,
+       "page": 19
+      },
+      {
+       "label": "Battery type",
+       "unit": "",
+       "values": [
+        "Lithium iron-phosphate",
+        "Lithium iron-phosphate"
+       ],
+       "note": null,
+       "page": 19
+      },
+      {
+       "label": "Battery capacity",
+       "unit": "kWh",
+       "values": [
+        "49",
+        "61"
+       ],
+       "note": null,
+       "page": 19
+      },
+      {
+       "label": "Max power",
+       "unit": "",
+       "values": [
+        "106 kW",
+        "128 kW"
+       ],
+       "note": null,
+       "page": 19
+      },
+      {
+       "label": "Motor torque",
+       "unit": "Nm",
+       "values": [
+        "189",
+        "189"
+       ],
+       "note": null,
+       "page": 19
+      },
+      {
+       "label": "Drive type",
+       "unit": "",
+       "values": [
+        "FWD",
+        "FWD"
+       ],
+       "note": null,
+       "page": 19
+      },
+      {
+       "label": "Range*",
+       "unit": "km",
+       "values": [
+        "440",
+        "543"
+       ],
+       "note": "440 km is as per AIS 040 (Rev.1). The brochure says 543 km is in-house certified for the 61 kWh version, with full-charge range certification pending.",
+       "page": 19
+      },
+      {
+       "label": "Front & rear brakes",
+       "unit": "",
+       "values": [
+        "18 inch ventilated discs",
+        "18 inch ventilated discs"
+       ],
+       "note": null,
+       "page": 19
+      },
+      {
+       "label": "Parking brake",
+       "unit": "",
+       "values": [
+        "Electric parking brake",
+        "Electric parking brake"
+       ],
+       "note": null,
+       "page": 19
+      },
+      {
+       "label": "Front suspension",
+       "unit": "",
+       "values": [
+        "MacPherson strut with stabiliser",
+        "MacPherson strut with stabiliser"
+       ],
+       "note": null,
+       "page": 19
+      },
+      {
+       "label": "Rear suspension",
+       "unit": "",
+       "values": [
+        "Multi-link",
+        "Multi-link"
+       ],
+       "note": null,
+       "page": 19
+      },
+      {
+       "label": "Tyres",
+       "unit": "",
+       "values": [
+        "225/55 R18",
+        "225/55 R18"
+       ],
+       "note": null,
+       "page": 19
+      }
+     ]
+    },
+    {
+     "group": "Weight",
+     "rows": [
+      {
+       "label": "Kerb weight",
+       "unit": "kg",
+       "values": [
+        "1725",
+        "1785 (E2) / 1815 (E3)"
+       ],
+       "note": null,
+       "page": 19
+      },
+      {
+       "label": "Gross vehicle weight",
+       "unit": "kg",
+       "values": [
+        "2180",
+        "2250"
+       ],
+       "note": null,
+       "page": 19
+      }
+     ]
+    }
+   ],
+   "features": [
+    {
+     "section": "Exterior",
+     "page": 19,
+     "rows": [
+      {
+       "cat": null,
+       "label": "LED headlamp",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "LED DRL",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Auto headlights",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Headlamp levelling",
+       "cells": [
+        "Manual",
+        "Manual",
+        "Auto"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "ORVM side turn indicator",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Welcome home lamp",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Tail lamp",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Brake lamp",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Emergency stop signal",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "High mount stop lamp",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Licence lamp",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Alloy wheels 225/55 R18, machine cut, with centre cap",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Spare tyre: 18 inch alloy wheel",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Tyre pressure monitor system (TPMS)",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Body side moulding",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Windscreen wiper with rain sensor",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Rear wiper & washer",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Front windshield with noise shut & IR cut",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Shark fin roof antenna",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Wheel arch with extension",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Roof end spoiler",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Body coloured ORVMs: electric adjust, fold, key linked",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Dual-tone exterior (in selected colours)",
+       "cells": [
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 19
+      }
+     ]
+    },
+    {
+     "section": "Interior",
+     "page": 19,
+     "rows": [
+      {
+       "cat": null,
+       "label": "EPS with synthetic leather steering wheel",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Tilt & telescopic steering",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Driver seat height adjust",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Front & rear pillow-type headrests",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Rear centre armrest with cupholder",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "40:20:40 split rear seats",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Reclining rear seat cushion",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Sliding rear seat",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Seatback pocket, passenger side",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Centre console with cupholder & accessory socket",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Centre lower box",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Luggage shelf",
+       "cells": [
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Ventilated seats, driver & front passenger",
+       "cells": [
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Seat upholstery",
+       "cells": [
+        "Fabric",
+        "Fabric",
+        "Synthetic leather + fabric"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Panoramic roof with fixed glass",
+       "cells": [
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Power driver seat",
+       "cells": [
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 19
+      }
+     ]
+    },
+    {
+     "section": "Safety",
+     "page": 19,
+     "rows": [
+      {
+       "cat": null,
+       "label": "SRS airbags#",
+       "cells": [
+        "7 (driver, passenger, front side, curtain, driver knee)",
+        "7 (driver, passenger, front side, curtain, driver knee)",
+        "7 (driver, passenger, front side, curtain, driver knee)"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Front & rear 3-point ELR seat belts",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "ISOFIX child seat restraint system",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Front seat belt pretensioners with force limiters",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Day/night rear view mirror",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Back camera",
+       "cells": [
+        "-",
+        "S",
+        "-"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Panoramic 360-degree monitor camera",
+       "cells": [
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "ABS / EBD / VSC",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Hill hold control",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Multi-collision brake",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Regenerative braking system",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Immobiliser",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "ADAS**: adaptive cruise control, lane keep assist, lane departure warning, rear cross traffic alert, stagger warning, blind spot monitor, pre-collision system*** & adaptive high beam",
+       "cells": [
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Security alarm: door, hood, shock sensor & siren",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Acoustic vehicle alerting system",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Front and rear parking sensors",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Seat belt reminder: driver, passenger, rear (alarm + lamp)",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Rear defogger (electric)",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Overspeed alert",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Door lock status",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Adaptive cruise control steering commands",
+       "cells": [
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Lane keep assist steering wheel commands",
+       "cells": [
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 19
+      }
+     ]
+    },
+    {
+     "section": "Infotainment",
+     "page": 19,
+     "rows": [
+      {
+       "cat": null,
+       "label": "10.1 inch multimedia screen",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Wireless Android Auto & Apple CarPlay^",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "4 speakers",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Tweeter",
+       "cells": [
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Subwoofer",
+       "cells": [
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "IP speaker",
+       "cells": [
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "JBL premium audio",
+       "cells": [
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 19
+      }
+     ]
+    },
+    {
+     "section": "Comfort & convenience",
+     "page": 19,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Wireless smartphone charger",
+       "cells": [
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Front power windows, auto up/down",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Rear power windows, auto up/down",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Tailgate opener, electronic",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Charge port opener, internal",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Driver door key cylinder",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Power door lock",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Keyless entry",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Keyless push start/stop",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Auto door lock by speed",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Drive mode switch",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "10.25 inch TFT instrument cluster",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Switch illumination: white",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Audio commands on steering",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Voice commands on steering",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Info display button on steering",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Automatic climate control with rear vents",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Spot map lamp, roof front",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Reading lamp, roof side",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Luggage room lamp",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Glove box lamp",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Front footwell lamp",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Ambient light: door line and console spot",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Driver sun visor with vanity mirror & ticket holder",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Passenger sun visor with vanity mirror & ticket holder",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Driver foot rest",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Overhead console",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "USB sockets: 2 front, 2 rear",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Front centre armrest",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Air purifier with PM 2.5 filter",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Snow mode switch",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      }
+     ]
+    },
+    {
+     "section": "Charging",
+     "page": 19,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Charge lid light",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Portable charge cable",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Vehicle connector: Type 2",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "EV plug: Type M",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "AC wall-mount charger compatibility (7.2 kW)",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Fast charge inlet: CCS2",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      }
+     ]
+    },
+    {
+     "section": "Connected car",
+     "page": 19,
+     "rows": [
+      {
+       "cat": null,
+       "label": "EV features: charging, battery state of charge & scheduling",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "EV charging history & summary",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Remote commands: AC, seat ventilation, door locks & windows",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Emergency call (SOS)",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Location services: find my car, location sharing & summary",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Guest driver monitor: geo-fencing, speed limiting & alerts",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Convenience: smartwatch connectivity, Siri, etc.",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Security: theft / immobilisation",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      }
+     ]
+    }
+   ],
+   "footnotes": [
+    "* Range as per AIS 040 (Rev.1), ARAI certification under controlled conditions for a new battery pack. Actual range varies with driving and conditions. 543 km is Toyota's in-house certified range for the 61 kWh version; full-charge range certification under Rule 124 of the Central Motor Vehicles Rules, 1989 is pending.",
+    "# For details on how the airbags work, see the owner's manual.",
+    "** and *** The driver stays responsible for watching the road; these systems have limits. The pre-collision system works at about 5 to 180 km/h.",
+    "^ App features depend on the phone's operating system.",
+    "Speed warning: two beeps above 80 km/h, continuous beeps above 120 km/h.",
+    "The brochure gives the 8-year battery warranty but not the vehicle warranty or the battery warranty's km limit.",
+    "Toyota may change prices, specifications and equipment without notice."
+   ],
+   "colours": {
+    "page": 18,
+    "note": "Dual-tone exterior is on the E3 only. The brochure says dual-tone carries an extra charge on the top grade.",
+    "groups": [
+     {
+      "name": "Monotone",
+      "page": 18,
+      "items": [
+       {
+        "name": "Sportin' Red",
+        "hex": "#a3142e",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Café White",
+        "hex": "#e6e6e3",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Enticing Silver",
+        "hex": "#a9abae",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Gaming Grey",
+        "hex": "#4a4b4d",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Bluish Black",
+        "hex": "#151a26",
+        "matte": false,
+        "roof": null,
+        "new": false
+       }
+      ],
+      "interior": null
+     },
+     {
+      "name": "Dual-tone (E3)",
+      "page": 18,
+      "items": [
+       {
+        "name": "Sportin' Red with Black Roof",
+        "hex": "#a3142e",
+        "matte": false,
+        "roof": "Black",
+        "new": false
+       },
+       {
+        "name": "Café White with Black Roof",
+        "hex": "#e6e6e3",
+        "matte": false,
+        "roof": "Black",
+        "new": false
+       },
+       {
+        "name": "Enticing Silver with Black Roof",
+        "hex": "#a9abae",
+        "matte": false,
+        "roof": "Black",
+        "new": false
+       },
+       {
+        "name": "Land Breeze Green with Black Roof",
+        "hex": "#56603f",
+        "matte": false,
+        "roof": "Black",
+        "new": false
+       }
+      ],
+      "interior": null
+     }
+    ]
+   },
+   "warranty": {
+    "page": 15,
+    "items": [
+     {
+      "label": "Battery",
+      "text": "8 years (T&C apply; km limit not stated)"
+     },
+     {
+      "label": "Vehicle",
+      "text": "Not stated in brochure"
+     },
+     {
+      "label": "Assured buyback",
+      "text": "60% after 3 years (T&C apply)"
+     },
+     {
+      "label": "Roadside assistance",
+      "text": "24x7, across the country"
+     }
+    ]
+   },
+   "flags": [],
+   "price": {
+    "cities": [
+     "Jaipur"
+    ],
+    "noCity": false,
+    "status": "checked",
+    "checked": "3 Oct 2026",
+    "source": "CarDekho Jaipur price page (www.cardekho.com/toyota/urban-cruiser-ebella/price-in-jaipur)",
+    "brochure": null,
+    "byTrim": {
+     "E3": {
+      "Jaipur": 2360000
+     }
+    },
+    "jaipur": {
+     "rows": [
+      {
+       "variant": "E3",
+       "price": 2360000,
+       "trim": "E3",
+       "dualTone": false
+      }
+     ],
+     "from": 2360000,
+     "note": "CarDekho only served a stored copy of this page dated 3 Oct 2026, and it lists the E3 only."
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,1010 @@
+{
+ "schema": 1,
+ "brand": "toyota",
+ "id": "land-cruiser-300",
+ "name": "Land Cruiser 300",
+ "body": "SUV",
+ "asOf": "2026-12-17",
+ "families": [
+  {
+   "id": "land-cruiser-300",
+   "name": "Land Cruiser 300",
+   "kind": "base",
+   "source": {
+    "file": "e-brochure-lc-300.pdf",
+    "label": "Land Cruiser 300 brochure"
+   },
+   "trims": [
+    "ZX",
+    "GR-S"
+   ],
+   "plan": [
+    {
+     "label": "3.3L V6 diesel, 10AT, AWD",
+     "cells": [
+      "Yes",
+      "Yes"
+     ]
+    }
+   ],
+   "specCols": [
+    "ZX",
+    "GR-S"
+   ],
+   "specPage": 23,
+   "specs": [
+    {
+     "group": "Engine & transmission",
+     "rows": [
+      {
+       "label": "Engine",
+       "unit": "",
+       "values": [
+        "V6 3.3L turbo diesel",
+        "V6 3.3L turbo diesel"
+       ],
+       "note": null,
+       "page": 23
+      },
+      {
+       "label": "Cylinders",
+       "unit": "",
+       "values": [
+        "6",
+        "6"
+       ],
+       "note": null,
+       "page": 23
+      },
+      {
+       "label": "Displacement",
+       "unit": "cc",
+       "values": [
+        "3346",
+        "3346"
+       ],
+       "note": "Brochure gives 0.00335 m3 (3.346 L).",
+       "page": 23
+      },
+      {
+       "label": "Max power",
+       "unit": "",
+       "values": [
+        "227 kW @ 4000 rpm",
+        "227 kW @ 4000 rpm"
+       ],
+       "note": null,
+       "page": 23
+      },
+      {
+       "label": "Max torque",
+       "unit": "",
+       "values": [
+        "700 Nm @ 1600 to 2600 rpm",
+        "700 Nm @ 1600 to 2600 rpm"
+       ],
+       "note": null,
+       "page": 23
+      },
+      {
+       "label": "Transmission",
+       "unit": "",
+       "values": [
+        "10-speed automatic with manual shift mode",
+        "10-speed automatic with manual shift mode"
+       ],
+       "note": null,
+       "page": 23
+      },
+      {
+       "label": "Driveline",
+       "unit": "",
+       "values": [
+        "AWD",
+        "AWD"
+       ],
+       "note": null,
+       "page": 23
+      }
+     ]
+    },
+    {
+     "group": "Chassis",
+     "rows": [
+      {
+       "label": "Suspension",
+       "unit": "",
+       "values": [
+        "Front double wishbone independent; rear 4-link rigid; pitch & bounce control",
+        "New stability control for off-road (sporty usage & enhanced stability); pitch & bounce control"
+       ],
+       "note": null,
+       "page": 23
+      },
+      {
+       "label": "Tyres",
+       "unit": "",
+       "values": [
+        "265/55 R20 alloys",
+        "265/65 R18 alloys"
+       ],
+       "note": null,
+       "page": 23
+      },
+      {
+       "label": "Steering",
+       "unit": "",
+       "values": [
+        "Rack & pinion, integral power steering",
+        "Rack & pinion, integral power steering"
+       ],
+       "note": null,
+       "page": 23
+      }
+     ]
+    },
+    {
+     "group": "Dimensions",
+     "rows": [
+      {
+       "label": "Overall length",
+       "unit": "mm",
+       "values": [
+        "4985",
+        "4965"
+       ],
+       "note": "Brochure gives cm; the dimensions page notes they are under confirmation.",
+       "page": 23
+      },
+      {
+       "label": "Overall width",
+       "unit": "mm",
+       "values": [
+        "1980",
+        "1990"
+       ],
+       "note": null,
+       "page": 23
+      },
+      {
+       "label": "Overall height",
+       "unit": "mm",
+       "values": [
+        "1955",
+        "1955"
+       ],
+       "note": null,
+       "page": 23
+      },
+      {
+       "label": "Wheelbase",
+       "unit": "mm",
+       "values": [
+        "2850",
+        "2850"
+       ],
+       "note": null,
+       "page": 23
+      },
+      {
+       "label": "Ground clearance",
+       "unit": "mm",
+       "values": [
+        "230",
+        "230"
+       ],
+       "note": null,
+       "page": 23
+      },
+      {
+       "label": "Approach / departure angle",
+       "unit": "",
+       "values": [
+        "23 / 25 degrees",
+        "31 / 25 degrees"
+       ],
+       "note": null,
+       "page": 22
+      },
+      {
+       "label": "Min. turning radius",
+       "unit": "m",
+       "values": [
+        "5.9",
+        "5.9"
+       ],
+       "note": null,
+       "page": 23
+      },
+      {
+       "label": "Fuel tank",
+       "unit": "L",
+       "values": [
+        "80",
+        "80"
+       ],
+       "note": null,
+       "page": 23
+      },
+      {
+       "label": "Seating capacity",
+       "unit": "",
+       "values": [
+        "5",
+        "5"
+       ],
+       "note": null,
+       "page": 23
+      }
+     ]
+    }
+   ],
+   "features": [
+    {
+     "section": "Exterior",
+     "page": 23,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Headlamps",
+       "cells": [
+        "LED with auto-levelling and headlamp washers",
+        "LED with auto-levelling and headlamp washers"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Rear combi lamp",
+       "cells": [
+        "LED",
+        "LED"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Turn indicators (front & rear)",
+       "cells": [
+        "Sequential",
+        "Sequential"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Fog lamps (front & rear)",
+       "cells": [
+        "LED",
+        "LED"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Outside rear view mirror",
+       "cells": [
+        "Powered, heated, anti-glare, chrome plated with puddle lamps",
+        "Powered, heated, anti-glare, with puddle lamps"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Side steps",
+       "cells": [
+        "Illuminated side steps",
+        "Premium side steps"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Grille",
+       "cells": [
+        "Premium grille",
+        "Unique front and rear lower bumper design and black wheel arch mouldings"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Door mouldings",
+       "cells": [
+        "Chrome window mouldings, painted lower door mouldings",
+        "Black lower door mouldings, outer mirror covers, door handles, window mouldings and Land Cruiser logo"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "GR Sport badge",
+       "cells": [
+        "-",
+        "On grille, front doors & back door"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Sunroof with jam protection",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Roof rails",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Premium body coating with rich gloss",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 23
+      }
+     ]
+    },
+    {
+     "section": "Comfort & convenience",
+     "page": 23,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Smooth leather upholstery",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Seat ventilation & heating",
+       "cells": [
+        "Front & rear",
+        "Front & rear"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Cool box (large)",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Electronic parking brake",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "40:20:40 split rear seat with recline",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Drive modes",
+       "cells": [
+        "5 drive modes + customise",
+        "5 drive modes + customise"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Defogger (front + rear)",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Individual adjustable headrests",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Convertible rear armrest with cup holder",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Smart entry system with start/stop button",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Hydraulic power steering (electric tilt + telescopic)",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "8-way power adjustable front seats (lumbar support for driver seat)",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Head-up display",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Wireless charger for front seats",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Auto-dimming interior rear view mirror",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Power back door",
+       "cells": [
+        "With kick sensor",
+        "S"
+       ],
+       "page": 23
+      }
+     ]
+    },
+    {
+     "section": "Interior",
+     "page": 24,
+     "rows": [
+      {
+       "cat": null,
+       "label": "LED door courtesy lamp",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "4-zone automatic air conditioning",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Green laminated acoustic glass with heat shield",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Illuminated entry system",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "31.24 cm display audio system",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Speakers",
+       "cells": [
+        "14",
+        "14"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Apple CarPlay & Android Auto",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Rear seat entertainment (2 headrest-mounted screens)",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Leather accented gear shift knob",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "GR logo on steering wheel and smart start engine button",
+       "cells": [
+        "-",
+        "S"
+       ],
+       "page": 24
+      }
+     ]
+    },
+    {
+     "section": "Off-road",
+     "page": 24,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Adaptive variable suspension",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Differential",
+       "cells": [
+        "Rear torque-sensing limited slip differential",
+        "Front and rear differential locks"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Crawl control",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Downhill assist control",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Hill-start assist control",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Multi-terrain select",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "4-camera multi-terrain monitor with panoramic view monitor",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Vehicle dynamics integrated management",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Active traction control",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 24
+      }
+     ]
+    },
+    {
+     "section": "Safety & security",
+     "page": 24,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Toyota Safety Sense 3.0#: pre-collision system (PCS), lane departure alert (LDA), dynamic radar cruise control (DRCC), lane tracing assist (LTA), adaptive high-beam system (AHS)",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Anti-theft system (immobiliser + siren + intrusion + tilt sensor)",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "3-point ELR seatbelts (pre-tensioner + load limiter + reminder)",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Child restraint system",
+       "cells": [
+        "2",
+        "2"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "SRS airbags",
+       "cells": [
+        "10",
+        "10"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "360 degree panoramic view monitor",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Disc brakes",
+       "cells": [
+        "Front & rear",
+        "Front & rear"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Vehicle stability control (multi terrain system)",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Speed sensing door lock",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Impact sensing door unlock",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "One touch power windows with jam protector & remote",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Warning system (speed, door ajar, seat belt, light reminder, key reminder, tyre pressure)",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Parking sensors",
+       "cells": [
+        "Front & rear",
+        "Front & rear"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Anti-skid brake system",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Vehicle dynamic management",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Brake assist",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Crawl control with turn assist",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Blind spot monitor (BSM)",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Tyre pressure warning system",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 24
+      }
+     ]
+    },
+    {
+     "section": "Toyota connected services",
+     "page": 24,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Toyota connected services",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Toyota i-Connect app",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Remote air conditioner package",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Stolen vehicle tracking",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Automatic collision notification",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "SOS emergency call",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 24
+      }
+     ]
+    }
+   ],
+   "footnotes": [
+    "# Toyota Safety Sense: the driver is always responsible for paying attention; the system has limits.",
+    "The dimensions page says the dimensions are under confirmation.",
+    "The brochure gives dimensions in cm; we show mm.",
+    "For more details on the SRS airbags, see the owner's manual.",
+    "Features are grade specific; Toyota may change specifications without notice."
+   ],
+   "colours": {
+    "page": 22,
+    "note": null,
+    "groups": [
+     {
+      "name": "Colours",
+      "page": 22,
+      "items": [
+       {
+        "name": "Precious White Pearl (090)",
+        "hex": "#eeeeea",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Attitude Black (218)",
+        "hex": "#111112",
+        "matte": false,
+        "roof": null,
+        "new": false
+       }
+      ],
+      "interior": "Interior: Neutral Beige (ZX only), Black (ZX & GR-S), Black & Dark Red (GR-S only)"
+     }
+    ]
+   },
+   "warranty": {
+    "page": 24,
+    "items": [
+     {
+      "label": "Standard",
+      "text": "Not stated in brochure"
+     }
+    ]
+   },
+   "flags": [],
+   "price": {
+    "cities": [
+     "Jaipur"
+    ],
+    "noCity": false,
+    "status": "checked",
+    "checked": "17 Dec 2026",
+    "source": "CarDekho Jaipur price page (www.cardekho.com/toyota/land-cruiser-300/price-in-jaipur)",
+    "brochure": null,
+    "byTrim": {
+     "ZX": {
+      "Jaipur": 21775000
+     },
+     "GR-S": {
+      "Jaipur": 22493300
+     }
+    },
+    "jaipur": {
+     "rows": [
+      {
+       "variant": "ZX",
+       "price": 21775000,
+       "trim": "ZX",
+       "dualTone": false
+      },
+      {
+       "variant": "GR-S",
+       "price": 22493300,
+       "trim": "GR-S",
+       "dualTone": false
+      }
+     ],
+     "from": 21775000,
+     "note": null
+    }
+   }
+  }
+ ]
+}

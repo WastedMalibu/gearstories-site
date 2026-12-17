@@ -1,0 +1,848 @@
+{
+ "schema": 1,
+ "brand": "toyota",
+ "id": "innova-crysta",
+ "name": "Innova Crysta",
+ "body": "MPV",
+ "asOf": "2026-12-17",
+ "families": [
+  {
+   "id": "innova-crysta",
+   "name": "Innova Crysta",
+   "kind": "base",
+   "source": {
+    "file": "e-brochure-innova-crysta.pdf",
+    "label": "Innova Crysta brochure"
+   },
+   "trims": [
+    "G",
+    "GX",
+    "GX+",
+    "VX",
+    "ZX"
+   ],
+   "plan": [
+    {
+     "label": "2.4L diesel, 5MT",
+     "cells": [
+      "Yes",
+      "Yes",
+      "Yes",
+      "Yes",
+      "Yes"
+     ]
+    },
+    {
+     "label": "7 seats",
+     "cells": [
+      "Yes",
+      "Yes",
+      "Yes",
+      "Yes",
+      "Yes"
+     ]
+    },
+    {
+     "label": "8 seats",
+     "cells": [
+      "Yes",
+      "Yes",
+      "Yes",
+      "Yes",
+      "-"
+     ]
+    }
+   ],
+   "specCols": [
+    "2.4L diesel"
+   ],
+   "specPage": 6,
+   "specs": [
+    {
+     "group": "Engine & transmission",
+     "rows": [
+      {
+       "label": "Fuel",
+       "unit": "",
+       "values": [
+        "Diesel"
+       ],
+       "note": null,
+       "page": 6
+      },
+      {
+       "label": "Engine",
+       "unit": "",
+       "values": [
+        "2.4L diesel"
+       ],
+       "note": null,
+       "page": 6
+      },
+      {
+       "label": "Displacement",
+       "unit": "cc",
+       "values": [
+        "2393"
+       ],
+       "note": "Brochure gives 0.002393 m3 (2393 cm3).",
+       "page": 6
+      },
+      {
+       "label": "Emission",
+       "unit": "",
+       "values": [
+        "BS6 Phase 2"
+       ],
+       "note": null,
+       "page": 6
+      },
+      {
+       "label": "Drive modes",
+       "unit": "",
+       "values": [
+        "ECO & Power"
+       ],
+       "note": null,
+       "page": 6
+      },
+      {
+       "label": "Max power",
+       "unit": "",
+       "values": [
+        "110 kW (150 PS) @ 3400 rpm"
+       ],
+       "note": "Brochure gives 56.66 s-1, which is 3400 rpm.",
+       "page": 6
+      },
+      {
+       "label": "Max torque",
+       "unit": "",
+       "values": [
+        "343 Nm @ 1400 to 2800 rpm"
+       ],
+       "note": "Brochure gives 23.33 to 46.66 s-1.",
+       "page": 6
+      },
+      {
+       "label": "Transmission",
+       "unit": "",
+       "values": [
+        "5-speed manual"
+       ],
+       "note": null,
+       "page": 6
+      }
+     ]
+    },
+    {
+     "group": "Seating & tyres",
+     "rows": [
+      {
+       "label": "Seating capacity",
+       "unit": "",
+       "values": [
+        "7 / 8 (ZX: 7)"
+       ],
+       "note": null,
+       "page": 6
+      },
+      {
+       "label": "Tyres",
+       "unit": "",
+       "values": [
+        "205/65 R16 (G steel; GX, GX+, VX alloy); ZX 215/55 R17 alloy"
+       ],
+       "note": "###Spare wheel is steel, spare tyre 205/65 R16.",
+       "page": 6
+      }
+     ]
+    }
+   ],
+   "features": [
+    {
+     "section": "Exterior",
+     "page": 6,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Radiator grille",
+       "cells": [
+        "Black",
+        "Black & silver",
+        "New design silver",
+        "New design chrome",
+        "New design chrome"
+       ],
+       "page": 6
+      },
+      {
+       "cat": null,
+       "label": "Bumper emblem",
+       "cells": [
+        "\"CRYSTA\" embossed",
+        "\"CRYSTA\" embossed",
+        "Silver",
+        "Chrome",
+        "Chrome"
+       ],
+       "page": 6
+      },
+      {
+       "cat": null,
+       "label": "Headlamp",
+       "cells": [
+        "Multireflector",
+        "Multireflector",
+        "Multireflector",
+        "Automatic LED projector, halogen with LED clearance lamp",
+        "Automatic LED projector, halogen with LED clearance lamp"
+       ],
+       "page": 6
+      },
+      {
+       "cat": null,
+       "label": "Front fog lamp",
+       "cells": [
+        "-",
+        "-",
+        "Not offered (silver garnish fitted)",
+        "Halogen with chrome garnish",
+        "Halogen with chrome garnish"
+       ],
+       "page": 6
+      },
+      {
+       "cat": null,
+       "label": "Front bumper",
+       "cells": [
+        "Body coloured",
+        "Body coloured",
+        "Body coloured",
+        "Body coloured with black",
+        "Body coloured with black"
+       ],
+       "page": 6
+      },
+      {
+       "cat": null,
+       "label": "Rear bumper",
+       "cells": [
+        "Body coloured",
+        "Body coloured",
+        "Body coloured",
+        "Body coloured with chrome garnish & blackout tape (no blackout tape on Attitude Black)",
+        "Body coloured with chrome garnish & blackout tape (no blackout tape on Attitude Black)"
+       ],
+       "page": 6
+      },
+      {
+       "cat": null,
+       "label": "Wheels",
+       "cells": [
+        "Steel wheel with full wheel cap",
+        "Alloy wheels",
+        "Alloy wheels",
+        "Alloy wheels",
+        "Alloy wheels"
+       ],
+       "page": 6
+      },
+      {
+       "cat": null,
+       "label": "Outside rear view mirror",
+       "cells": [
+        "Body coloured, electric adjust with side turn indicators",
+        "Body coloured, electric adjust with side turn indicators",
+        "Body coloured, electric adjust & retract, welcome lights with side turn indicators",
+        "Body coloured, electric adjust & retract, welcome lights with side turn indicators",
+        "Chrome, electric adjust & retract, welcome lights with side turn indicators"
+       ],
+       "page": 6
+      },
+      {
+       "cat": null,
+       "label": "Side P mold",
+       "cells": [
+        "-",
+        "-",
+        "Chrome",
+        "-",
+        "-"
+       ],
+       "page": 6
+      },
+      {
+       "cat": null,
+       "label": "Black-out door frame",
+       "cells": [
+        "-",
+        "S",
+        "S with side visor chrome",
+        "S",
+        "S"
+       ],
+       "page": 6
+      },
+      {
+       "cat": null,
+       "label": "Door outside handle",
+       "cells": [
+        "Body colour",
+        "Body colour",
+        "Chrome",
+        "Chrome",
+        "Chrome"
+       ],
+       "page": 6
+      }
+     ]
+    },
+    {
+     "section": "Interior",
+     "page": 6,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Indirect blue ambient illumination",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 6
+      },
+      {
+       "cat": null,
+       "label": "Steering wheel",
+       "cells": [
+        "Urethane with silver ornament",
+        "Urethane with silver ornament",
+        "Urethane with silver ornament",
+        "Leather wrap with Grace Copper ornament",
+        "Leather wrap with Grace Copper ornament"
+       ],
+       "page": 6
+      },
+      {
+       "cat": null,
+       "label": "Speedometer",
+       "cells": [
+        "With multi information display",
+        "With multi information display",
+        "With multi information display",
+        "Blue illumination, 3D design with TFT multi information display & illumination control",
+        "Blue illumination, 3D design with TFT multi information display & illumination control"
+       ],
+       "page": 6
+      },
+      {
+       "cat": null,
+       "label": "Multi information display (MID)",
+       "cells": [
+        "Dot type MID with drive information (fuel consumption, cruising range, average speed, elapsed time, ECO indicator), outside temperature",
+        "Dot type MID with drive information (fuel consumption, cruising range, average speed, elapsed time, ECO indicator), outside temperature",
+        "Dot type MID with drive information (fuel consumption, cruising range, average speed, elapsed time, ECO indicator), outside temperature",
+        "TFT MID with drive information (fuel consumption, cruising range, average speed, elapsed time, ECO drive indicator & ECO score, ECO wallet), outside temperature, audio display, phone caller display, warning message",
+        "TFT MID with drive information (fuel consumption, cruising range, average speed, elapsed time, ECO drive indicator & ECO score, ECO wallet, cruise control display), outside temperature, audio display, phone caller display, warning message"
+       ],
+       "page": 6
+      },
+      {
+       "cat": null,
+       "label": "Shift lever knob",
+       "cells": [
+        "Urethane",
+        "Urethane",
+        "Leather wrap with chrome ornament (hydrographic)",
+        "Leather wrap with chrome ornament",
+        "Leather wrap with chrome ornament"
+       ],
+       "page": 6
+      },
+      {
+       "cat": null,
+       "label": "Door inner garnish",
+       "cells": [
+        "Material colour",
+        "Material colour",
+        "Front and rear: wood-finish",
+        "Front: Grace Copper & Piano Black; rear: Grace Copper & Piano Black",
+        "Front: Grace Copper & Piano Black; rear: Grace Copper & wood-finish"
+       ],
+       "page": 6
+      }
+     ]
+    },
+    {
+     "section": "Seats, comfort & convenience",
+     "page": 6,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Air conditioner",
+       "cells": [
+        "Manual control",
+        "Manual control",
+        "Manual control",
+        "Automatic climate control with cool start and register ornament",
+        "Automatic climate control with cool start and register ornament"
+       ],
+       "page": 6
+      },
+      {
+       "cat": null,
+       "label": "Front seat",
+       "cells": [
+        "Separate seats with slide & recline",
+        "Separate seats with slide & recline, driver seat height adjust",
+        "Separate seats with slide & recline, driver seat height adjust",
+        "Separate seats with slide & recline, driver seat height adjust",
+        "Separate seats with slide & recline, driver seat height adjust"
+       ],
+       "page": 6
+      },
+      {
+       "cat": null,
+       "label": "8-way power adjust driver seat",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 6
+      },
+      {
+       "cat": null,
+       "label": "Seat material",
+       "cells": [
+        "Black fabric",
+        "Black fabric",
+        "Premium black fabric",
+        "Premium black fabric with stitched \"CRYSTA\" insignia",
+        "Dual tone: black + Hazel Brown leather#"
+       ],
+       "page": 6
+      },
+      {
+       "cat": null,
+       "label": "Audio",
+       "cells": [
+        "-",
+        "Display audio, capacitive touch screen, flick & drag function, Bluetooth",
+        "Display audio, capacitive touch screen, flick & drag function, Bluetooth",
+        "Display audio, capacitive touch screen, flick & drag function, Bluetooth",
+        "Display audio, capacitive touch screen, flick & drag function, Bluetooth"
+       ],
+       "page": 6
+      },
+      {
+       "cat": null,
+       "label": "Android Auto / Apple CarPlay",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 6
+      },
+      {
+       "cat": null,
+       "label": "Accessory connector 12V DC",
+       "cells": [
+        "2 numbers",
+        "2 numbers",
+        "2 numbers",
+        "2 numbers",
+        "2 numbers"
+       ],
+       "page": 6
+      },
+      {
+       "cat": null,
+       "label": "Smart entry system",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 6
+      },
+      {
+       "cat": null,
+       "label": "Wireless door lock",
+       "cells": [
+        "With jack-knife key",
+        "With jack-knife key",
+        "With jack-knife key",
+        "With smart entry key & push start/stop button",
+        "With smart entry key & push start/stop button"
+       ],
+       "page": 6
+      },
+      {
+       "cat": null,
+       "label": "Easy closer back door",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 6
+      },
+      {
+       "cat": null,
+       "label": "Cruise control",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 6
+      },
+      {
+       "cat": null,
+       "label": "Seat back pocket",
+       "cells": [
+        "-",
+        "With shopping hook",
+        "With shopping hook",
+        "With shopping hook",
+        "With shopping hook"
+       ],
+       "page": 6
+      },
+      {
+       "cat": null,
+       "label": "Seat back table",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S with wood-finish ornament"
+       ],
+       "page": 6
+      },
+      {
+       "cat": null,
+       "label": "Tilt & telescopic steering column",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 6
+      },
+      {
+       "cat": null,
+       "label": "Wireless charger",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 6
+      },
+      {
+       "cat": null,
+       "label": "Tire pressure monitoring system",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 6
+      }
+     ]
+    },
+    {
+     "section": "Safety & security",
+     "page": 6,
+     "rows": [
+      {
+       "cat": null,
+       "label": "SRS airbags##",
+       "cells": [
+        "Driver, front passenger & driver knee airbags (3)",
+        "Driver, front passenger & driver knee airbags (3)",
+        "Driver, front passenger & driver knee airbags (3)",
+        "Driver, front passenger, driver knee, front side, curtain shield airbags (7)",
+        "Driver, front passenger, driver knee, front side, curtain shield airbags (7)"
+       ],
+       "page": 6
+      },
+      {
+       "cat": null,
+       "label": "ABS with EBD & BA",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 6
+      },
+      {
+       "cat": null,
+       "label": "Vehicle stability control",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 6
+      },
+      {
+       "cat": null,
+       "label": "Hill start assist control",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 6
+      },
+      {
+       "cat": null,
+       "label": "Back monitor",
+       "cells": [
+        "-",
+        "-",
+        "S with DVR",
+        "S",
+        "S"
+       ],
+       "page": 6
+      },
+      {
+       "cat": null,
+       "label": "Front clearance sonar with MID indication",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 6
+      },
+      {
+       "cat": null,
+       "label": "Seat belt warning (all 3 rows)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 6
+      }
+     ]
+    }
+   ],
+   "footnotes": [
+    "# Mix of genuine and synthetic leather.",
+    "## For more details on how the airbags work, see the owner's manual.",
+    "### Spare wheel is steel; spare tyre size is 205/65 R16.",
+    "^ BS6 Phase 2 compliant.",
+    "The brochure gives engine speed in s-1 (revolutions per second); we also show rpm.",
+    "The brochure does not give dimensions, weight or fuel efficiency.",
+    "Toyota may change specifications and equipment without notice."
+   ],
+   "colours": {
+    "page": 6,
+    "note": null,
+    "groups": [
+     {
+      "name": "Colours",
+      "page": 6,
+      "items": [
+       {
+        "name": "Super White",
+        "hex": "#f4f4f2",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Attitude Black Mica",
+        "hex": "#0b0b0c",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Avant-Garde Bronze Metallic",
+        "hex": "#bfb3a7",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Platinum White Pearl",
+        "hex": "#e3e3dc",
+        "matte": false,
+        "roof": null,
+        "new": false
+       }
+      ],
+      "interior": null
+     }
+    ]
+   },
+   "warranty": {
+    "page": 1,
+    "items": [
+     {
+      "label": "Standard",
+      "text": "Up to 3 years or 1,00,000 km"
+     },
+     {
+      "label": "Extended",
+      "text": "Up to 5 years or 2,20,000 km"
+     }
+    ]
+   },
+   "flags": [],
+   "price": {
+    "cities": [
+     "Jaipur"
+    ],
+    "noCity": false,
+    "status": "checked",
+    "checked": "17 Dec 2026",
+    "source": "CarDekho Jaipur price page (www.cardekho.com/toyota/innova-crysta/price-in-jaipur)",
+    "brochure": null,
+    "byTrim": {
+     "GX": {
+      "Jaipur": 1995000
+     },
+     "GX+": {
+      "Jaipur": 2141000
+     },
+     "VX": {
+      "Jaipur": 2524000
+     },
+     "ZX": {
+      "Jaipur": 2696000
+     }
+    },
+    "jaipur": {
+     "rows": [
+      {
+       "variant": "2.4 GX 7 Seater",
+       "price": 1995000,
+       "trim": "GX",
+       "dualTone": false
+      },
+      {
+       "variant": "2.4 GX 8 Seater",
+       "price": 1999000,
+       "trim": "GX",
+       "dualTone": false
+      },
+      {
+       "variant": "2.4 GX 7 Seater Platinum White Pearl",
+       "price": 2009000,
+       "trim": "GX",
+       "dualTone": false
+      },
+      {
+       "variant": "2.4 GX 8 Seater Platinum White Pearl",
+       "price": 2013000,
+       "trim": "GX",
+       "dualTone": false
+      },
+      {
+       "variant": "2.4 GX Plus 7 Seater",
+       "price": 2141000,
+       "trim": "GX+",
+       "dualTone": false
+      },
+      {
+       "variant": "2.4 GX Plus 8 Seater",
+       "price": 2147000,
+       "trim": "GX+",
+       "dualTone": false
+      },
+      {
+       "variant": "2.4 GX Plus 7 Seater Platinum White Pearl",
+       "price": 2155000,
+       "trim": "GX+",
+       "dualTone": false
+      },
+      {
+       "variant": "2.4 GX Plus 8 Seater Platinum White Pearl",
+       "price": 2161000,
+       "trim": "GX+",
+       "dualTone": false
+      },
+      {
+       "variant": "2.4 VX 7 Seater",
+       "price": 2524000,
+       "trim": "VX",
+       "dualTone": false
+      },
+      {
+       "variant": "2.4 VX 8 Seater",
+       "price": 2529000,
+       "trim": "VX",
+       "dualTone": false
+      },
+      {
+       "variant": "2.4 VX 7 Seater Platinum White Pearl",
+       "price": 2538000,
+       "trim": "VX",
+       "dualTone": false
+      },
+      {
+       "variant": "2.4 VX 8 Seater Platinum White Pearl",
+       "price": 2543000,
+       "trim": "VX",
+       "dualTone": false
+      },
+      {
+       "variant": "2.4 ZX 7 Seater",
+       "price": 2696000,
+       "trim": "ZX",
+       "dualTone": false
+      },
+      {
+       "variant": "2.4 ZX 7 Seater Platinum White Pearl",
+       "price": 2710000,
+       "trim": "ZX",
+       "dualTone": false
+      }
+     ],
+     "from": 1995000,
+     "note": "Platinum White Pearl versions cost more for the paint. CarDekho also lists GX Fleet 7 and 8 seater (Rs 19,95,000 and Rs 19,99,000), which the brochure does not name; they are left out. The G trim is not listed."
+    }
+   }
+  }
+ ]
+}

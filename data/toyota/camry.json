@@ -1,0 +1,1006 @@
+{
+ "schema": 1,
+ "brand": "toyota",
+ "id": "camry",
+ "name": "Camry",
+ "body": "Sedan",
+ "asOf": "2026-12-17",
+ "families": [
+  {
+   "id": "camry",
+   "name": "Camry",
+   "kind": "base",
+   "source": {
+    "file": "e-brochure-camry-hybrid.pdf",
+    "label": "Camry Hybrid brochure"
+   },
+   "trims": [
+    "Elegant"
+   ],
+   "plan": [
+    {
+     "label": "2.5L strong hybrid, e-CVT",
+     "cells": [
+      "Yes"
+     ]
+    }
+   ],
+   "specCols": [
+    "2.5L hybrid"
+   ],
+   "specPage": 13,
+   "specs": [
+    {
+     "group": "Engine",
+     "rows": [
+      {
+       "label": "Engine",
+       "unit": "",
+       "values": [
+        "2.5L Dynamic Force petrol, 4-cylinder in-line"
+       ],
+       "note": null,
+       "page": 13
+      },
+      {
+       "label": "Displacement",
+       "unit": "cc",
+       "values": [
+        "2487"
+       ],
+       "note": "Brochure gives 2.487 L.",
+       "page": 13
+      },
+      {
+       "label": "Emission",
+       "unit": "",
+       "values": [
+        "BS6 Phase 2"
+       ],
+       "note": null,
+       "page": 13
+      },
+      {
+       "label": "Engine power",
+       "unit": "",
+       "values": [
+        "137 kW (187 PS) @ 6000 rpm"
+       ],
+       "note": null,
+       "page": 13
+      },
+      {
+       "label": "Engine torque",
+       "unit": "",
+       "values": [
+        "221 Nm @ 3600 to 5200 rpm"
+       ],
+       "note": null,
+       "page": 13
+      }
+     ]
+    },
+    {
+     "group": "Hybrid system",
+     "rows": [
+      {
+       "label": "Max power",
+       "unit": "",
+       "values": [
+        "169 kW (230 PS) system"
+       ],
+       "note": null,
+       "page": 13
+      },
+      {
+       "label": "EV mode",
+       "unit": "",
+       "values": [
+        "Yes"
+       ],
+       "note": null,
+       "page": 13
+      },
+      {
+       "label": "Battery",
+       "unit": "",
+       "values": [
+        "Lithium-ion, 251.6 V nominal"
+       ],
+       "note": null,
+       "page": 13
+      },
+      {
+       "label": "Motor",
+       "unit": "",
+       "values": [
+        "Permanent magnet synchronous; 100 kW (136 PS), 208 Nm"
+       ],
+       "note": null,
+       "page": 13
+      }
+     ]
+    },
+    {
+     "group": "Chassis & transmission",
+     "rows": [
+      {
+       "label": "Suspension front / rear",
+       "unit": "",
+       "values": [
+        "MacPherson strut / double wishbone"
+       ],
+       "note": null,
+       "page": 13
+      },
+      {
+       "label": "Brakes",
+       "unit": "",
+       "values": [
+        "Front & rear disc"
+       ],
+       "note": null,
+       "page": 13
+      },
+      {
+       "label": "Tyres",
+       "unit": "",
+       "values": [
+        "235/45 R18 alloys"
+       ],
+       "note": null,
+       "page": 13
+      },
+      {
+       "label": "Transmission",
+       "unit": "",
+       "values": [
+        "e-CVT (PB11)"
+       ],
+       "note": null,
+       "page": 13
+      },
+      {
+       "label": "Driving modes",
+       "unit": "",
+       "values": [
+        "Sport, Eco, Normal"
+       ],
+       "note": null,
+       "page": 13
+      }
+     ]
+    },
+    {
+     "group": "Dimensions & weight",
+     "rows": [
+      {
+       "label": "Overall length",
+       "unit": "mm",
+       "values": [
+        "4920"
+       ],
+       "note": "Brochure gives metres.",
+       "page": 13
+      },
+      {
+       "label": "Overall width",
+       "unit": "mm",
+       "values": [
+        "1840"
+       ],
+       "note": null,
+       "page": 13
+      },
+      {
+       "label": "Overall height",
+       "unit": "mm",
+       "values": [
+        "1455"
+       ],
+       "note": null,
+       "page": 13
+      },
+      {
+       "label": "Wheelbase",
+       "unit": "mm",
+       "values": [
+        "2825"
+       ],
+       "note": null,
+       "page": 13
+      },
+      {
+       "label": "Track front / rear",
+       "unit": "mm",
+       "values": [
+        "1580 / 1590"
+       ],
+       "note": null,
+       "page": 13
+      },
+      {
+       "label": "Min. turning radius",
+       "unit": "m",
+       "values": [
+        "5.7"
+       ],
+       "note": null,
+       "page": 13
+      },
+      {
+       "label": "Fuel tank",
+       "unit": "L",
+       "values": [
+        "50"
+       ],
+       "note": null,
+       "page": 13
+      },
+      {
+       "label": "Seating capacity",
+       "unit": "",
+       "values": [
+        "5"
+       ],
+       "note": null,
+       "page": 13
+      },
+      {
+       "label": "Kerb weight",
+       "unit": "kg",
+       "values": [
+        "1645"
+       ],
+       "note": null,
+       "page": 13
+      },
+      {
+       "label": "Gross weight",
+       "unit": "kg",
+       "values": [
+        "2100"
+       ],
+       "note": null,
+       "page": 13
+      }
+     ]
+    }
+   ],
+   "features": [
+    {
+     "section": "Performance",
+     "page": 15,
+     "rows": [
+      {
+       "cat": null,
+       "label": "2.5L Dynamic Force engine",
+       "cells": [
+        "S"
+       ],
+       "page": 15
+      },
+      {
+       "cat": null,
+       "label": "e-CVT with Sport, Eco and Normal driving modes",
+       "cells": [
+        "S"
+       ],
+       "page": 15
+      },
+      {
+       "cat": null,
+       "label": "Sequential shift mode",
+       "cells": [
+        "S"
+       ],
+       "page": 15
+      },
+      {
+       "cat": null,
+       "label": "5th generation Toyota hybrid system with lithium-ion battery",
+       "cells": [
+        "S"
+       ],
+       "page": 15
+      },
+      {
+       "cat": null,
+       "label": "MacPherson strut (front) and double wishbone (rear) suspension",
+       "cells": [
+        "S"
+       ],
+       "page": 15
+      }
+     ]
+    },
+    {
+     "section": "Exterior",
+     "page": 15,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Signature LED daytime running light (DRL) system",
+       "cells": [
+        "S"
+       ],
+       "page": 15
+      },
+      {
+       "cat": null,
+       "label": "ORVM with automatic retract, turn signal and auto-reverse tilt",
+       "cells": [
+        "S"
+       ],
+       "page": 15
+      },
+      {
+       "cat": null,
+       "label": "Newly designed alloy wheels",
+       "cells": [
+        "S"
+       ],
+       "page": 15
+      },
+      {
+       "cat": null,
+       "label": "High solar energy absorbing (HSEA) UV-cut glass",
+       "cells": [
+        "S"
+       ],
+       "page": 15
+      }
+     ]
+    },
+    {
+     "section": "Interior",
+     "page": 15,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Soft upholstery with high-intensity silver metal finishes",
+       "cells": [
+        "S"
+       ],
+       "page": 15
+      },
+      {
+       "cat": null,
+       "label": "Yellow brown soft leather upholstery (mix of genuine and synthetic leather)",
+       "cells": [
+        "S"
+       ],
+       "page": 15
+      },
+      {
+       "cat": null,
+       "label": "Ornament instrument panel",
+       "cells": [
+        "S"
+       ],
+       "page": 15
+      },
+      {
+       "cat": null,
+       "label": "Piano black front console box",
+       "cells": [
+        "S"
+       ],
+       "page": 15
+      },
+      {
+       "cat": null,
+       "label": "Power windows with auto up/down and jam protection (all windows)",
+       "cells": [
+        "S"
+       ],
+       "page": 15
+      },
+      {
+       "cat": null,
+       "label": "Guitar-shaped audio garnish",
+       "cells": [
+        "S"
+       ],
+       "page": 15
+      },
+      {
+       "cat": null,
+       "label": "3-zone climate control",
+       "cells": [
+        "S"
+       ],
+       "page": 15
+      },
+      {
+       "cat": null,
+       "label": "nanoe X ion generator",
+       "cells": [
+        "S"
+       ],
+       "page": 15
+      },
+      {
+       "cat": null,
+       "label": "Interior illumination package / entry system (fade-out smart room lamp, door inside handles, 4 footwell lamps)",
+       "cells": [
+        "S"
+       ],
+       "page": 15
+      }
+     ]
+    },
+    {
+     "section": "Comfort & convenience",
+     "page": 15,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Toyota i-Connect telematics with data communication module (DCM)",
+       "cells": [
+        "S"
+       ],
+       "page": 15
+      },
+      {
+       "cat": null,
+       "label": "10-way power adjust driver and passenger seats with lumbar support (driver seat with memory)",
+       "cells": [
+        "S"
+       ],
+       "page": 15
+      },
+      {
+       "cat": null,
+       "label": "Rear armrest with touch controls for audio, rear seat recline, rear sunshade and climate",
+       "cells": [
+        "S"
+       ],
+       "page": 15
+      },
+      {
+       "cat": null,
+       "label": "Rear power sunshade, rear door manual sunshades",
+       "cells": [
+        "S"
+       ],
+       "page": 15
+      },
+      {
+       "cat": null,
+       "label": "31.24 cm full graphic multi-information display (MID)",
+       "cells": [
+        "S"
+       ],
+       "page": 15
+      },
+      {
+       "cat": null,
+       "label": "Moon roof with tilt and slide",
+       "cells": [
+        "S"
+       ],
+       "page": 15
+      },
+      {
+       "cat": null,
+       "label": "Ventilated front seats",
+       "cells": [
+        "S"
+       ],
+       "page": 15
+      },
+      {
+       "cat": null,
+       "label": "Two-way front headrests",
+       "cells": [
+        "S"
+       ],
+       "page": 15
+      },
+      {
+       "cat": null,
+       "label": "Easy access function on passenger seat",
+       "cells": [
+        "S"
+       ],
+       "page": 15
+      },
+      {
+       "cat": null,
+       "label": "Smart entry with start/stop button",
+       "cells": [
+        "S"
+       ],
+       "page": 15
+      },
+      {
+       "cat": null,
+       "label": "Memory for ORVM, driver seat and steering position",
+       "cells": [
+        "S"
+       ],
+       "page": 15
+      },
+      {
+       "cat": null,
+       "label": "Power tilt/telescopic steering column with memory",
+       "cells": [
+        "S"
+       ],
+       "page": 15
+      },
+      {
+       "cat": null,
+       "label": "Wireless smartphone charger (Qi-compatible phones)",
+       "cells": [
+        "S"
+       ],
+       "page": 15
+      },
+      {
+       "cat": null,
+       "label": "Automatic rain-sensing wipers",
+       "cells": [
+        "S"
+       ],
+       "page": 15
+      },
+      {
+       "cat": null,
+       "label": "Rear seats with power recline and trunk access",
+       "cells": [
+        "S"
+       ],
+       "page": 15
+      },
+      {
+       "cat": null,
+       "label": "Electrochromic inside rear-view mirror",
+       "cells": [
+        "S"
+       ],
+       "page": 15
+      },
+      {
+       "cat": null,
+       "label": "Front & rear door courtesy lamps",
+       "cells": [
+        "S"
+       ],
+       "page": 15
+      },
+      {
+       "cat": null,
+       "label": "Genuine leather steering wheel with audio, infotainment, telephone and driving assist (TSS, DRCC, LTA) controls",
+       "cells": [
+        "S"
+       ],
+       "page": 15
+      },
+      {
+       "cat": null,
+       "label": "Head-up display (HUD)",
+       "cells": [
+        "S"
+       ],
+       "page": 15
+      },
+      {
+       "cat": null,
+       "label": "Smart & electric back door release",
+       "cells": [
+        "S"
+       ],
+       "page": 15
+      },
+      {
+       "cat": null,
+       "label": "Rear USB-C charging ports (12 V x 2)",
+       "cells": [
+        "S"
+       ],
+       "page": 15
+      },
+      {
+       "cat": null,
+       "label": "Rear window defogger with timer",
+       "cells": [
+        "S"
+       ],
+       "page": 15
+      },
+      {
+       "cat": null,
+       "label": "25.65 cm rotatable rear seat entertainment#",
+       "cells": [
+        "Dealer-fitted accessory#"
+       ],
+       "page": 15
+      }
+     ]
+    },
+    {
+     "section": "Infotainment",
+     "page": 16,
+     "rows": [
+      {
+       "cat": null,
+       "label": "31.24 cm multimedia system",
+       "cells": [
+        "S"
+       ],
+       "page": 16
+      },
+      {
+       "cat": null,
+       "label": "9-speaker premium JBL audio",
+       "cells": [
+        "S"
+       ],
+       "page": 16
+      },
+      {
+       "cat": null,
+       "label": "Navigation, AM/FM, USB, Aux-in, Bluetooth, wireless Apple CarPlay & Android Auto, car information system, apps",
+       "cells": [
+        "S"
+       ],
+       "page": 16
+      },
+      {
+       "cat": null,
+       "label": "Onboard navigation service with personalised assistance",
+       "cells": [
+        "S"
+       ],
+       "page": 16
+      }
+     ]
+    },
+    {
+     "section": "Safety",
+     "page": 16,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Toyota Safety Sense#: lane tracing assist (LTA), lane departure alert (LDA), pre-collision system (PCS), dynamic radar cruise control (DRCC) with full-speed range, automatic high beam (AHB)",
+       "cells": [
+        "S"
+       ],
+       "page": 16
+      },
+      {
+       "cat": null,
+       "label": "9 SRS airbags (front driver & passenger, front side, rear side, curtain shield, driver knee)",
+       "cells": [
+        "S"
+       ],
+       "page": 16
+      },
+      {
+       "cat": null,
+       "label": "360-degree panoramic view monitor",
+       "cells": [
+        "S"
+       ],
+       "page": 16
+      },
+      {
+       "cat": null,
+       "label": "ABS with EBD and brake assist",
+       "cells": [
+        "S"
+       ],
+       "page": 16
+      },
+      {
+       "cat": null,
+       "label": "Front 3-point ELR seatbelts with pre-tensioner & force limiter",
+       "cells": [
+        "S"
+       ],
+       "page": 16
+      },
+      {
+       "cat": null,
+       "label": "ISOFIX and top tether anchors",
+       "cells": [
+        "S"
+       ],
+       "page": 16
+      },
+      {
+       "cat": null,
+       "label": "Rear seat reminder",
+       "cells": [
+        "S"
+       ],
+       "page": 16
+      },
+      {
+       "cat": null,
+       "label": "Vehicle approach notice system",
+       "cells": [
+        "S"
+       ],
+       "page": 16
+      },
+      {
+       "cat": null,
+       "label": "Electronic parking brake with brake hold",
+       "cells": [
+        "S"
+       ],
+       "page": 16
+      },
+      {
+       "cat": null,
+       "label": "Vehicle stability and traction control (with off switch)",
+       "cells": [
+        "S"
+       ],
+       "page": 16
+      },
+      {
+       "cat": null,
+       "label": "Electric power steering with speed sensing",
+       "cells": [
+        "S"
+       ],
+       "page": 16
+      },
+      {
+       "cat": null,
+       "label": "Parking assist: back guide monitor, clearance and back sonar",
+       "cells": [
+        "S"
+       ],
+       "page": 16
+      },
+      {
+       "cat": null,
+       "label": "Impact sensing fuel cut-off",
+       "cells": [
+        "S"
+       ],
+       "page": 16
+      },
+      {
+       "cat": null,
+       "label": "Speed sensing door auto-lock",
+       "cells": [
+        "S"
+       ],
+       "page": 16
+      },
+      {
+       "cat": null,
+       "label": "Tyre pressure monitoring system",
+       "cells": [
+        "S"
+       ],
+       "page": 16
+      },
+      {
+       "cat": null,
+       "label": "Front & rear seatbelt warning with buzzer",
+       "cells": [
+        "S"
+       ],
+       "page": 16
+      },
+      {
+       "cat": null,
+       "label": "Hill start assist control",
+       "cells": [
+        "S"
+       ],
+       "page": 16
+      },
+      {
+       "cat": null,
+       "label": "Uphill / downhill assist",
+       "cells": [
+        "S"
+       ],
+       "page": 16
+      },
+      {
+       "cat": null,
+       "label": "Smart key reminder warning",
+       "cells": [
+        "S"
+       ],
+       "page": 16
+      },
+      {
+       "cat": null,
+       "label": "Immobiliser with alarm",
+       "cells": [
+        "S"
+       ],
+       "page": 16
+      }
+     ]
+    },
+    {
+     "section": "Toyota i-Connect",
+     "page": 18,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Theft alarm",
+       "cells": [
+        "S"
+       ],
+       "page": 18
+      },
+      {
+       "cat": null,
+       "label": "SOS button",
+       "cells": [
+        "S"
+       ],
+       "page": 18
+      },
+      {
+       "cat": null,
+       "label": "Remote immobilisation",
+       "cells": [
+        "S"
+       ],
+       "page": 18
+      },
+      {
+       "cat": null,
+       "label": "Vehicle health report",
+       "cells": [
+        "S"
+       ],
+       "page": 18
+      },
+      {
+       "cat": null,
+       "label": "Find my car",
+       "cells": [
+        "S"
+       ],
+       "page": 18
+      },
+      {
+       "cat": null,
+       "label": "Remote trunk lock/unlock",
+       "cells": [
+        "S"
+       ],
+       "page": 18
+      },
+      {
+       "cat": null,
+       "label": "Remote start/stop",
+       "cells": [
+        "S"
+       ],
+       "page": 18
+      },
+      {
+       "cat": null,
+       "label": "Remote seat ventilation",
+       "cells": [
+        "S"
+       ],
+       "page": 18
+      }
+     ]
+    }
+   ],
+   "footnotes": [
+    "# Toyota Safety Sense: the driver is always responsible for paying attention; the system has limits.",
+    "# Rear seat entertainment is a third-party accessory fitted by the dealer at the customer's option, not standard fitment from Toyota.",
+    "The brochure lists features without grade columns; Camry is sold in one version (Elegant, named on the accessories page).",
+    "The brochure gives dimensions in metres; we show mm.",
+    "For more details on the SRS airbags, see the owner's manual.",
+    "Toyota may change specifications without notice."
+   ],
+   "colours": {
+    "page": 19,
+    "note": null,
+    "groups": [
+     {
+      "name": "Colours",
+      "page": 19,
+      "items": [
+       {
+        "name": "Attitude Black (218)",
+        "hex": "#111112",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Cement Grey (1H5)",
+        "hex": "#8e9690",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Emotional Red (3U5)",
+        "hex": "#b3121b",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Dark Blue (8X8)",
+        "hex": "#1d2740",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Precious Metal (1L5)",
+        "hex": "#5d6265",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Platinum White Pearl (089)",
+        "hex": "#eeeeea",
+        "matte": false,
+        "roof": null,
+        "new": false
+       }
+      ],
+      "interior": null
+     }
+    ]
+   },
+   "warranty": {
+    "page": 22,
+    "items": [
+     {
+      "label": "Standard",
+      "text": "Not stated in brochure"
+     }
+    ]
+   },
+   "flags": [],
+   "price": {
+    "cities": [
+     "Jaipur"
+    ],
+    "noCity": false,
+    "status": "checked",
+    "checked": "17 Dec 2026",
+    "source": "CarDekho Jaipur price page (www.cardekho.com/toyota/camry/price-in-jaipur)",
+    "brochure": null,
+    "byTrim": {
+     "Elegant": {
+      "Jaipur": 4869000
+     }
+    },
+    "jaipur": {
+     "rows": [
+      {
+       "variant": "Elegance",
+       "price": 4869000,
+       "trim": "Elegant",
+       "dualTone": false
+      },
+      {
+       "variant": "Sprint Edition",
+       "price": 4869000,
+       "trim": "Elegant",
+       "dualTone": false
+      }
+     ],
+     "from": 4869000,
+     "note": "The Sprint Edition is not in the brochure; it is shown against the Elegant trim."
+    }
+   }
+  }
+ ]
+}

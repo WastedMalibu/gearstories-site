@@ -1,0 +1,2839 @@
+{
+ "schema": 1,
+ "brand": "toyota",
+ "id": "fortuner",
+ "name": "Fortuner",
+ "body": "SUV",
+ "asOf": "2026-12-17",
+ "families": [
+  {
+   "id": "fortuner",
+   "name": "Fortuner",
+   "kind": "base",
+   "source": {
+    "file": "combined-brochure-mobile.pdf",
+    "label": "Fortuner brochure"
+   },
+   "trims": [
+    "Petrol",
+    "Diesel",
+    "Diesel neoDrive 48V"
+   ],
+   "plan": [
+    {
+     "label": "Manual",
+     "cells": [
+      "5MT",
+      "6MT with iMT",
+      "-"
+     ]
+    },
+    {
+     "label": "Automatic",
+     "cells": [
+      "6AT",
+      "6AT",
+      "6AT"
+     ]
+    },
+    {
+     "label": "4WD",
+     "cells": [
+      "-",
+      "Yes",
+      "Yes"
+     ]
+    }
+   ],
+   "specCols": [
+    "Petrol",
+    "Diesel",
+    "Diesel neoDrive 48V"
+   ],
+   "specPage": 1,
+   "specs": [
+    {
+     "group": "Dimensions & weight",
+     "rows": [
+      {
+       "label": "Overall length",
+       "unit": "mm",
+       "values": [
+        "4795",
+        "4795",
+        "4795"
+       ],
+       "note": "Brochure gives 479.5 cm x 185.5 cm x 183.5 cm.",
+       "page": 1
+      },
+      {
+       "label": "Overall width",
+       "unit": "mm",
+       "values": [
+        "1855",
+        "1855",
+        "1855"
+       ],
+       "note": null,
+       "page": 1
+      },
+      {
+       "label": "Overall height",
+       "unit": "mm",
+       "values": [
+        "1835",
+        "1835",
+        "1835"
+       ],
+       "note": null,
+       "page": 1
+      },
+      {
+       "label": "Wheelbase",
+       "unit": "mm",
+       "values": [
+        "2745",
+        "2745",
+        "2745"
+       ],
+       "note": "Brochure gives 274.5 cm.",
+       "page": 1
+      },
+      {
+       "label": "Min. turning radius",
+       "unit": "m",
+       "values": [
+        "5.8",
+        "5.8",
+        "5.8"
+       ],
+       "note": "Brochure gives 580 cm.",
+       "page": 1
+      },
+      {
+       "label": "Fuel tank",
+       "unit": "L",
+       "values": [
+        "80",
+        "80",
+        "80"
+       ],
+       "note": null,
+       "page": 1
+      },
+      {
+       "label": "Seating capacity",
+       "unit": "",
+       "values": [
+        "7",
+        "7",
+        "7"
+       ],
+       "note": null,
+       "page": 1
+      },
+      {
+       "label": "Gross vehicle weight",
+       "unit": "kg",
+       "values": [
+        "2510 (2WD)",
+        "2610 (2WD) / 2735 (4WD)",
+        "2735 (4WD)"
+       ],
+       "note": null,
+       "page": 1
+      }
+     ]
+    },
+    {
+     "group": "Engine",
+     "rows": [
+      {
+       "label": "Fuel",
+       "unit": "",
+       "values": [
+        "Petrol^",
+        "Diesel^",
+        "Diesel with neoDrive 48V"
+       ],
+       "note": null,
+       "page": 1
+      },
+      {
+       "label": "Displacement",
+       "unit": "cc",
+       "values": [
+        "2694",
+        "2755",
+        "2755"
+       ],
+       "note": null,
+       "page": 1
+      },
+      {
+       "label": "Valve train",
+       "unit": "",
+       "values": [
+        "DOHC, 16-valve",
+        "DOHC, 16-valve",
+        "DOHC, 16-valve"
+       ],
+       "note": null,
+       "page": 1
+      },
+      {
+       "label": "Charging system",
+       "unit": "",
+       "values": [
+        "Variable nozzle turbocharger with intercooler",
+        "Variable nozzle turbocharger with intercooler",
+        "Variable nozzle turbocharger with intercooler"
+       ],
+       "note": "The brochure runs this row across all three columns, petrol included.",
+       "page": 1
+      },
+      {
+       "label": "Cylinders",
+       "unit": "",
+       "values": [
+        "4, in-line",
+        "4, in-line",
+        "4, in-line"
+       ],
+       "note": null,
+       "page": 1
+      },
+      {
+       "label": "Max power",
+       "unit": "",
+       "values": [
+        "122 kW (166 PS) @ 5220 rpm",
+        "150 kW (204 PS) @ 3420 rpm (MT); @ 3000 to 3420 rpm (AT)",
+        "150 kW (204 PS) @ 3000 to 3420 rpm"
+       ],
+       "note": "Brochure gives engine speed in s-1 (87, 57, 50 to 57); we show rpm.",
+       "page": 1
+      },
+      {
+       "label": "Battery",
+       "unit": "",
+       "values": [
+        "-",
+        "-",
+        "48 V"
+       ],
+       "note": null,
+       "page": 1
+      },
+      {
+       "label": "Motor power",
+       "unit": "kW",
+       "values": [
+        "-",
+        "-",
+        "8.5"
+       ],
+       "note": null,
+       "page": 1
+      },
+      {
+       "label": "Max torque",
+       "unit": "",
+       "values": [
+        "245 Nm @ 4020 rpm",
+        "420 Nm @ 1380 to 3420 rpm (MT); 500 Nm @ 1620 to 2820 rpm (AT)",
+        "500 Nm @ 1620 to 2820 rpm"
+       ],
+       "note": "Brochure gives s-1 (67; 23 to 57; 27 to 47).",
+       "page": 1
+      }
+     ]
+    },
+    {
+     "group": "Chassis",
+     "rows": [
+      {
+       "label": "Front suspension",
+       "unit": "",
+       "values": [
+        "Double wishbone",
+        "Double wishbone",
+        "Double wishbone"
+       ],
+       "note": null,
+       "page": 1
+      },
+      {
+       "label": "Rear suspension",
+       "unit": "",
+       "values": [
+        "4-link with coil spring",
+        "4-link with coil spring",
+        "4-link with coil spring"
+       ],
+       "note": null,
+       "page": 1
+      },
+      {
+       "label": "Brakes front & rear",
+       "unit": "",
+       "values": [
+        "Ventilated discs",
+        "Ventilated discs",
+        "Ventilated discs"
+       ],
+       "note": null,
+       "page": 1
+      },
+      {
+       "label": "Tyres",
+       "unit": "",
+       "values": [
+        "265/65 R17",
+        "265/65 R17 (2WD); 265/60 R18 (4WD)",
+        "265/60 R18"
+       ],
+       "note": null,
+       "page": 1
+      },
+      {
+       "label": "Stabiliser",
+       "unit": "",
+       "values": [
+        "Front & rear",
+        "Front & rear; pitch & bounce control",
+        "Front & rear; pitch & bounce control"
+       ],
+       "note": null,
+       "page": 1
+      },
+      {
+       "label": "Transmission",
+       "unit": "",
+       "values": [
+        "5MT; 6AT (sequential shift + paddle shift + shiftlock)",
+        "6MT with iMT; 6AT (sequential shift + paddle shift + shiftlock)",
+        "6AT (sequential shift + paddle shift + shiftlock)"
+       ],
+       "note": null,
+       "page": 1
+      },
+      {
+       "label": "Drive",
+       "unit": "",
+       "values": [
+        "2WD",
+        "2WD / 4WD",
+        "4WD"
+       ],
+       "note": null,
+       "page": 1
+      }
+     ]
+    }
+   ],
+   "features": [
+    {
+     "section": "Safety & security",
+     "page": 1,
+     "rows": [
+      {
+       "cat": null,
+       "label": "VSC (vehicle stability control) with BA (brake assist)",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "HAC (hill assist control)",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "TRC (traction control system)",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "7 SRS airbags*",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Seat belt reminder (2nd & 3rd row seats)",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Anti-theft alarm with ultrasonic sensor and glass break sensor",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Front seats: WIL concept seats (whiplash injury lessening)",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Child restraint system: ISOFIX + tether anchor on 2nd row",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Front row seatbelts with pre-tensioner + force limiter",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "ABS",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Speed auto lock with emergency unlock",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Impact absorbing structure with pedestrian protection support",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Emergency brake signal",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      }
+     ]
+    },
+    {
+     "section": "Exterior",
+     "page": 1,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Dusk sensing LED headlamps with LED line-guide",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "New design split LED rear combination lamps",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "New design front DRL with integrated turn indicators",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "New design front bumper with skid plate",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Bold new trapezoid shaped grille with chrome highlights",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "SMART entry and push start/stop",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Illuminated entry system: puddle lamps under outside mirror",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Chrome plated door handles and window beltline",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Alloy wheels",
+       "cells": [
+        "Machine finish alloy wheels (2WD)",
+        "Machine finish alloy wheels (2WD); new design super chrome alloy wheels (4WD)",
+        "New design super chrome alloy wheels (4WD)"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "LED front fog lamp",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Rear fog lamp",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Fully automatic power back door with height adjust memory and jam protection",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Electrically adjustable, retractable side mirrors with side turn indicators",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Aero-stabilising fins on ORVM base and rear combination lamps",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      }
+     ]
+    },
+    {
+     "section": "Interior, comfort & convenience",
+     "page": 1,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Leather seats**",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Ventilated front seats with perforation",
+       "cells": [
+        "S",
+        "S",
+        "-"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Two seat colour options (Chamois and Black)#",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Cabin wrapped in soft upholstery, metallic accents and woodgrain-patterned ornamentation",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Heat rejection glass",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Cruise control",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Large TFT multi-information display",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "New Optitron Cool-Blue combimeter with chrome accents and illumination control",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Audio, MID, tel, voice recognition switches on steering wheel",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Tilt & telescopic steering column",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Dual zone automatic climate control (dual A/C)",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Electrochromic inside rear view mirror",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "20.32 cm (8.0) DA touch screen audio with capacitive switches (BT, USB, Android Auto / Apple CarPlay)",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Speakers",
+       "cells": [
+        "6 speakers",
+        "Premium JBL, 11 speakers including subwoofer & amplifier (4WD only)",
+        "Premium JBL, 11 speakers including subwoofer & amplifier"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Centre console box with soft armrest",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Start & stop function",
+       "cells": [
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "360 degree camera##",
+       "cells": [
+        "-",
+        "-",
+        "Dealer-fitted accessory##"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Wireless charger##",
+       "cells": [
+        "-",
+        "-",
+        "Dealer-fitted accessory##"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "MTS (multi-terrain system): mud / sand / rock / dirt / deep snow",
+       "cells": [
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Power windows: all windows auto up/down with jam protection",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Cooled upper glovebox",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Power back door access on SMART key, back door and driver control",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Driving modes: ECO / NORMAL / SPORT",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Power adjust driver and front passenger seats",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "2nd row: 60:40 split fold, slide, recline and one-touch tumble",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "3rd row: one-touch easy space-up with recline",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Park assist: back monitor, front and rear sensors with MID indication",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Power steering with VFC (variable flow control)",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      }
+     ]
+    },
+    {
+     "section": "Off-road",
+     "page": 1,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Tough frame with exceptional torsional and bending rigidity",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "High (H4) and low (L4) range",
+       "cells": [
+        "-",
+        "S 4WD versions",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "DAC (downhill assist control)",
+       "cells": [
+        "-",
+        "S 4WD versions",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "A-TRC (active traction control)",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Electronic drive (2WD/4WD) control",
+       "cells": [
+        "-",
+        "S 4WD versions",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Approach / departure angle",
+       "cells": [
+        "0.51 rad / 0.44 rad",
+        "0.51 rad / 0.44 rad",
+        "0.51 rad / 0.44 rad"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Lockable differential",
+       "cells": [
+        "-",
+        "S 4WD versions",
+        "S"
+       ],
+       "page": 1
+      }
+     ]
+    },
+    {
+     "section": "Connected features",
+     "page": 1,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Emergency call: SOS, auto collision notification",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Vehicle security: tow alert",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Remote check: odometer, distance to empty, hazard & head lamps",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Vehicle health e-care: warning malfunction indicator, vehicle health report",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Smart watch connect, Siri voice assistant (iOS)",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Real time service booking appointment",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "20+ additional features",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      }
+     ]
+    }
+   ],
+   "footnotes": [
+    "* For more details on how the airbags work, see the owner's manual.",
+    "** Seat materials are a mix of genuine and synthetic leather.",
+    "# Chamois seat colour is available in 4x2 diesel AT and 4x4 diesel versions only.",
+    "## The 360 degree camera and wireless charger shown are third-party accessories fitted by the dealer at the customer's option, not standard fitment from Toyota.",
+    "^ BS6 Phase 2 compliant.",
+    "The brochure gives dimensions in cm and engine speed in s-1; we show mm and rpm.",
+    "Features are grade specific; Toyota may change specifications without notice."
+   ],
+   "colours": {
+    "page": 1,
+    "note": null,
+    "groups": [
+     {
+      "name": "Colours",
+      "page": 1,
+      "items": [
+       {
+        "name": "Platinum White Pearl",
+        "hex": "#e9e9e4",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Super White",
+        "hex": "#f4f4f2",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Attitude Black",
+        "hex": "#111112",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Avant-Garde Bronze",
+        "hex": "#bfb3a7",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Sparkling Black Crystal Shine",
+        "hex": "#1c1c20",
+        "matte": false,
+        "roof": null,
+        "new": false
+       }
+      ],
+      "interior": null
+     }
+    ]
+   },
+   "warranty": {
+    "page": 1,
+    "items": [
+     {
+      "label": "Standard",
+      "text": "Not stated in this brochure",
+      "src": "Toyota's Fortuner GR-S brochure (page 8) gives 3 years / 1,00,000 km, and extended warranty up to 5 years / 2,20,000 km (conditions apply)."
+     }
+    ]
+   },
+   "flags": [],
+   "price": {
+    "cities": [
+     "Jaipur"
+    ],
+    "noCity": false,
+    "status": "checked",
+    "checked": "17 Dec 2026",
+    "source": "CarDekho Jaipur price page (www.cardekho.com/toyota/fortuner/price-in-jaipur)",
+    "brochure": null,
+    "byTrim": {
+     "Petrol": {
+      "Jaipur": 3511000
+     },
+     "Diesel": {
+      "Jaipur": 3575000
+     },
+     "Diesel neoDrive 48V": {
+      "Jaipur": 4355000
+     }
+    },
+    "jaipur": {
+     "rows": [
+      {
+       "variant": "4X2 AT (Petrol)",
+       "price": 3511000,
+       "trim": "Petrol",
+       "dualTone": false
+      },
+      {
+       "variant": "4X2 Diesel",
+       "price": 3575000,
+       "trim": "Diesel",
+       "dualTone": false
+      },
+      {
+       "variant": "Leader Edition 4X2 Diesel MT",
+       "price": 3651000,
+       "trim": "Diesel",
+       "dualTone": false
+      },
+      {
+       "variant": "4X2 Diesel AT",
+       "price": 3799000,
+       "trim": "Diesel",
+       "dualTone": false
+      },
+      {
+       "variant": "Leader Edition 4X2 Diesel AT",
+       "price": 3872000,
+       "trim": "Diesel",
+       "dualTone": false
+      },
+      {
+       "variant": "4X4 Diesel",
+       "price": 3974000,
+       "trim": "Diesel",
+       "dualTone": false
+      },
+      {
+       "variant": "Neo Drive",
+       "price": 4355000,
+       "trim": "Diesel neoDrive 48V",
+       "dualTone": false
+      }
+     ],
+     "from": 3511000,
+     "note": "Leader Edition versions are not in the brochure; they are shown against the Diesel trim."
+    }
+   }
+  },
+  {
+   "id": "fortuner-legender",
+   "name": "Fortuner Legender",
+   "kind": "variant",
+   "source": {
+    "file": "legender-brochure-mobile.pdf",
+    "label": "Legender brochure"
+   },
+   "trims": [
+    "Legender 4x2 AT",
+    "Legender 4x4 MT",
+    "Legender neoDrive 48V 4x4 AT"
+   ],
+   "plan": [
+    {
+     "label": "Diesel 6AT, 2WD",
+     "cells": [
+      "Yes",
+      "-",
+      "-"
+     ]
+    },
+    {
+     "label": "Diesel 6MT with iMT, 4WD",
+     "cells": [
+      "-",
+      "Yes",
+      "-"
+     ]
+    },
+    {
+     "label": "Diesel neoDrive 48V 6AT, 4WD",
+     "cells": [
+      "-",
+      "-",
+      "Yes"
+     ]
+    }
+   ],
+   "specCols": [
+    "Legender 4x2 AT",
+    "Legender 4x4 MT",
+    "Legender neoDrive 48V 4x4 AT"
+   ],
+   "specPage": 1,
+   "specs": [
+    {
+     "group": "Dimensions & weight",
+     "rows": [
+      {
+       "label": "Overall length",
+       "unit": "mm",
+       "values": [
+        "4795",
+        "4795",
+        "4795"
+       ],
+       "note": "Brochure gives 479.5 cm x 185.5 cm x 183.5 cm.",
+       "page": 1
+      },
+      {
+       "label": "Overall width",
+       "unit": "mm",
+       "values": [
+        "1855",
+        "1855",
+        "1855"
+       ],
+       "note": null,
+       "page": 1
+      },
+      {
+       "label": "Overall height",
+       "unit": "mm",
+       "values": [
+        "1835",
+        "1835",
+        "1835"
+       ],
+       "note": null,
+       "page": 1
+      },
+      {
+       "label": "Wheelbase",
+       "unit": "mm",
+       "values": [
+        "2745",
+        "2745",
+        "2745"
+       ],
+       "note": null,
+       "page": 1
+      },
+      {
+       "label": "Min. turning radius",
+       "unit": "m",
+       "values": [
+        "5.8",
+        "5.8",
+        "5.8"
+       ],
+       "note": null,
+       "page": 1
+      },
+      {
+       "label": "Fuel tank",
+       "unit": "L",
+       "values": [
+        "80",
+        "80",
+        "80"
+       ],
+       "note": null,
+       "page": 1
+      },
+      {
+       "label": "Seating capacity",
+       "unit": "",
+       "values": [
+        "7",
+        "7",
+        "7"
+       ],
+       "note": null,
+       "page": 1
+      },
+      {
+       "label": "Gross vehicle weight",
+       "unit": "kg",
+       "values": [
+        "2510 (2WD)",
+        "2735 (4WD)",
+        "2735 (4WD)"
+       ],
+       "note": null,
+       "page": 1
+      }
+     ]
+    },
+    {
+     "group": "Engine",
+     "rows": [
+      {
+       "label": "Fuel",
+       "unit": "",
+       "values": [
+        "Diesel^",
+        "Diesel^",
+        "Diesel with neoDrive 48V"
+       ],
+       "note": null,
+       "page": 1
+      },
+      {
+       "label": "Displacement",
+       "unit": "cc",
+       "values": [
+        "2755",
+        "2755",
+        "2755"
+       ],
+       "note": null,
+       "page": 1
+      },
+      {
+       "label": "Valve train",
+       "unit": "",
+       "values": [
+        "DOHC, 16-valve",
+        "DOHC, 16-valve",
+        "DOHC, 16-valve"
+       ],
+       "note": null,
+       "page": 1
+      },
+      {
+       "label": "Charging system",
+       "unit": "",
+       "values": [
+        "Variable nozzle turbocharger with intercooler",
+        "Variable nozzle turbocharger with intercooler",
+        "Variable nozzle turbocharger with intercooler"
+       ],
+       "note": null,
+       "page": 1
+      },
+      {
+       "label": "Cylinders",
+       "unit": "",
+       "values": [
+        "4, in-line",
+        "4, in-line",
+        "4, in-line"
+       ],
+       "note": null,
+       "page": 1
+      },
+      {
+       "label": "Max power",
+       "unit": "",
+       "values": [
+        "150 kW (204 PS) @ 3000 to 3420 rpm",
+        "150 kW (204 PS) @ 3420 rpm",
+        "150 kW (204 PS) @ 3000 to 3420 rpm"
+       ],
+       "note": "Brochure gives s-1 (50 to 57; 57); we show rpm.",
+       "page": 1
+      },
+      {
+       "label": "Battery",
+       "unit": "",
+       "values": [
+        "-",
+        "-",
+        "48 V"
+       ],
+       "note": null,
+       "page": 1
+      },
+      {
+       "label": "Motor power",
+       "unit": "kW",
+       "values": [
+        "-",
+        "-",
+        "8.5"
+       ],
+       "note": null,
+       "page": 1
+      },
+      {
+       "label": "Max torque",
+       "unit": "",
+       "values": [
+        "500 Nm @ 1620 to 2820 rpm",
+        "420 Nm @ 1380 to 3420 rpm",
+        "500 Nm @ 1620 to 2820 rpm"
+       ],
+       "note": "Brochure gives s-1 (27 to 47; 23 to 57).",
+       "page": 1
+      }
+     ]
+    },
+    {
+     "group": "Chassis",
+     "rows": [
+      {
+       "label": "Front suspension",
+       "unit": "",
+       "values": [
+        "Double wishbone",
+        "Double wishbone",
+        "Double wishbone"
+       ],
+       "note": null,
+       "page": 1
+      },
+      {
+       "label": "Rear suspension",
+       "unit": "",
+       "values": [
+        "4-link with coil spring",
+        "4-link with coil spring",
+        "4-link with coil spring"
+       ],
+       "note": null,
+       "page": 1
+      },
+      {
+       "label": "Brakes front & rear",
+       "unit": "",
+       "values": [
+        "Ventilated discs",
+        "Ventilated discs",
+        "Ventilated discs"
+       ],
+       "note": null,
+       "page": 1
+      },
+      {
+       "label": "Tyres",
+       "unit": "",
+       "values": [
+        "265/65 R17",
+        "265/60 R18",
+        "265/60 R18"
+       ],
+       "note": null,
+       "page": 1
+      },
+      {
+       "label": "Stabiliser",
+       "unit": "",
+       "values": [
+        "Front & rear; pitch & bounce control",
+        "Front & rear; pitch & bounce control",
+        "Front & rear; pitch & bounce control"
+       ],
+       "note": null,
+       "page": 1
+      },
+      {
+       "label": "Transmission",
+       "unit": "",
+       "values": [
+        "6AT (sequential shift + paddle shift + shiftlock)",
+        "6MT with iMT",
+        "6AT (sequential shift + paddle shift + shiftlock)"
+       ],
+       "note": null,
+       "page": 1
+      },
+      {
+       "label": "Drive",
+       "unit": "",
+       "values": [
+        "2WD",
+        "4WD",
+        "4WD"
+       ],
+       "note": null,
+       "page": 1
+      }
+     ]
+    }
+   ],
+   "features": [
+    {
+     "section": "Safety & security",
+     "page": 1,
+     "rows": [
+      {
+       "cat": null,
+       "label": "VSC (vehicle stability control) with BA (brake assist)",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "HAC (hill assist control)",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "TRC (traction control system)",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "7 SRS airbags*",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Seat belt reminder (2nd & 3rd row seats)",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Anti-theft alarm with ultrasonic sensor and glass break sensor",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Front seats: WIL concept seats (whiplash injury lessening)",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Child restraint system: ISOFIX + tether anchor on 2nd row",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Front row seatbelts with pre-tensioner + force limiter",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "ABS",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Speed auto lock with emergency unlock",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Impact absorbing structure with pedestrian protection support",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Emergency brake signal",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      }
+     ]
+    },
+    {
+     "section": "Exterior",
+     "page": 1,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Split quad LED headlamps with waterfall LED line guide signature",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "New design split LED rear combination lamps",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Sequential turn indicators (front & rear)",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Catamaran style front and rear bumper",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Sleek and cool design theme grille with piano black highlights",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Dual tone black roof",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "SMART entry and push start/stop",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Illuminated entry system: puddle lamps under outside mirror",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Chrome plated door handles and window beltline",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Alloy wheels",
+       "cells": [
+        "Machine finish alloy wheels (2WD)",
+        "New design super chrome alloy wheels (4WD)",
+        "New design super chrome alloy wheels (4WD)"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "LED front fog lamp",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Rear fog lamp",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Fully automatic power back door with height adjust memory and jam protection",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Electrically adjustable, retractable side mirrors with side turn indicators",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Aero-stabilising fins on ORVM base and rear combination lamps",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      }
+     ]
+    },
+    {
+     "section": "Interior, comfort & convenience",
+     "page": 1,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Leather seats**",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Ventilated front seats",
+       "cells": [
+        "S",
+        "S",
+        "-"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Dual tone (black & maroon) upholstery",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Cabin wrapped in soft upholstery, metallic accents and Galaxy Black patterned ornamentation",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Interior ambient illumination (instrument centre garnish area, front door trims, footwell area)",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Heat rejection glass",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Cruise control",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Contrast maroon stitch across interior",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Large TFT multi-information display",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "New Optitron black dial combimeter with illumination control and white illumination bar",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Audio, MID, tel, voice recognition switches on steering wheel",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Tilt & telescopic steering column",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Dual zone automatic climate control (dual A/C)",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Electrochromic inside rear view mirror",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "20.32 cm (8.0) DA touch screen audio with capacitive switches (BT, USB, Android Auto / Apple CarPlay)",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Speakers",
+       "cells": [
+        "6 speakers",
+        "Premium JBL, 11 speakers including subwoofer & amplifier",
+        "Premium JBL, 11 speakers including subwoofer & amplifier"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Rear USB port",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Centre console box with soft armrest",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Wireless charger",
+       "cells": [
+        "S",
+        "-",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Start & stop function",
+       "cells": [
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "360 degree camera#",
+       "cells": [
+        "-",
+        "-",
+        "Dealer-fitted accessory#"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "MTS (multi-terrain system): mud / sand / rock / dirt / deep snow",
+       "cells": [
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Power windows: all windows auto up/down with jam protection; electronic inside rear view mirror",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Cooled upper glovebox",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Power back door access on SMART key, back door and driver control",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Kick sensor for back door opening",
+       "cells": [
+        "S",
+        "-",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Driving modes: ECO / NORMAL / SPORT",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Power adjust driver and front passenger seats",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "2nd row: 60:40 split fold, slide, recline and one-touch tumble",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "3rd row: one-touch easy space-up with recline",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Park assist: back monitor, front and rear sensors with MID indication",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Power steering with VFC (variable flow control)",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      }
+     ]
+    },
+    {
+     "section": "Off-road",
+     "page": 1,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Tough frame with exceptional torsional and bending rigidity",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "High (H4) and low (L4) range",
+       "cells": [
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "DAC (downhill assist control)",
+       "cells": [
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "A-TRC (active traction control)",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Electronic drive (2WD/4WD) control",
+       "cells": [
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Approach / departure angle",
+       "cells": [
+        "0.51 rad / 0.44 rad",
+        "0.51 rad / 0.44 rad",
+        "0.51 rad / 0.44 rad"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Lockable differential",
+       "cells": [
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 1
+      }
+     ]
+    },
+    {
+     "section": "Connected features",
+     "page": 1,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Emergency call: SOS, auto collision notification",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Vehicle security: tow alert",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Remote check: odometer, distance to empty, hazard & head lamps",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Vehicle health e-care: warning malfunction indicator, vehicle health report",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Smart watch connect, Siri voice assistant (iOS)",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Real time service booking appointment",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "20+ additional features",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      }
+     ]
+    }
+   ],
+   "footnotes": [
+    "* For more details on how the airbags work, see the owner's manual.",
+    "** Seat materials are a mix of genuine and synthetic leather.",
+    "# The 360 degree camera is a third-party accessory fitted by the dealer at the customer's option, not standard fitment from Toyota.",
+    "^ BS6 Phase 2 compliant.",
+    "The brochure gives dimensions in cm and engine speed in s-1; we show mm and rpm.",
+    "Features are grade specific; Toyota may change specifications without notice."
+   ],
+   "colours": {
+    "page": 1,
+    "note": "Legender comes only in Platinum White Pearl with a black roof.",
+    "groups": [
+     {
+      "name": "Colours",
+      "page": 1,
+      "items": [
+       {
+        "name": "Platinum White Pearl with Black Roof",
+        "hex": "#e9e9e4",
+        "matte": false,
+        "roof": "Black",
+        "new": false
+       }
+      ],
+      "interior": null
+     }
+    ]
+   },
+   "warranty": {
+    "page": 1,
+    "items": [
+     {
+      "label": "Standard",
+      "text": "Not stated in this brochure",
+      "src": "Toyota's Fortuner GR-S brochure (page 8) gives 3 years / 1,00,000 km, and extended warranty up to 5 years / 2,20,000 km (conditions apply)."
+     }
+    ]
+   },
+   "flags": [],
+   "price": {
+    "cities": [
+     "Jaipur"
+    ],
+    "noCity": false,
+    "status": "checked",
+    "checked": "17 Dec 2026",
+    "source": "CarDekho Jaipur price page (www.cardekho.com/toyota/fortuner-legender/price-in-jaipur)",
+    "brochure": null,
+    "byTrim": {
+     "Legender 4x2 AT": {
+      "Jaipur": 4335000
+     },
+     "Legender 4x4 MT": {
+      "Jaipur": 4553000
+     },
+     "Legender neoDrive 48V 4x4 AT": {
+      "Jaipur": 4877000
+     }
+    },
+    "jaipur": {
+     "rows": [
+      {
+       "variant": "4x2 AT",
+       "price": 4335000,
+       "trim": "Legender 4x2 AT",
+       "dualTone": false
+      },
+      {
+       "variant": "Limited Edition 4X2 AT",
+       "price": 4335000,
+       "trim": "Legender 4x2 AT",
+       "dualTone": false
+      },
+      {
+       "variant": "4x4",
+       "price": 4553000,
+       "trim": "Legender 4x4 MT",
+       "dualTone": false
+      },
+      {
+       "variant": "Neo Drive",
+       "price": 4877000,
+       "trim": "Legender neoDrive 48V 4x4 AT",
+       "dualTone": false
+      }
+     ],
+     "from": 4335000,
+     "note": "The Limited Edition is not in the brochure; it is shown against the 4x2 AT."
+    }
+   }
+  },
+  {
+   "id": "fortuner-gr-s",
+   "name": "Fortuner GR-S",
+   "kind": "variant",
+   "source": {
+    "file": "gr_mobile-brochure_360x640pix.pdf",
+    "label": "Fortuner GR-S brochure"
+   },
+   "trims": [
+    "GR-S 4x4 AT"
+   ],
+   "plan": [
+    {
+     "label": "Diesel 6AT, 4WD",
+     "cells": [
+      "Yes"
+     ]
+    }
+   ],
+   "specCols": [
+    "GR-S 4x4 AT"
+   ],
+   "specPage": 8,
+   "specs": [
+    {
+     "group": "Engine & chassis",
+     "rows": [
+      {
+       "label": "Fuel",
+       "unit": "",
+       "values": [
+        "Diesel"
+       ],
+       "note": null,
+       "page": 8
+      },
+      {
+       "label": "Displacement",
+       "unit": "cc",
+       "values": [
+        "2755"
+       ],
+       "note": null,
+       "page": 8
+      },
+      {
+       "label": "Max power",
+       "unit": "",
+       "values": [
+        "150 kW (204 PS) @ 3000 to 3400 rpm"
+       ],
+       "note": null,
+       "page": 8
+      },
+      {
+       "label": "Max torque",
+       "unit": "",
+       "values": [
+        "500 Nm @ 1600 to 2800 rpm"
+       ],
+       "note": null,
+       "page": 8
+      },
+      {
+       "label": "Front suspension",
+       "unit": "",
+       "values": [
+        "Double wishbone & monotube shock absorber (GR sports-tuned)"
+       ],
+       "note": null,
+       "page": 8
+      },
+      {
+       "label": "Rear suspension",
+       "unit": "",
+       "values": [
+        "4-link with coil spring & monotube shock absorber"
+       ],
+       "note": null,
+       "page": 8
+      },
+      {
+       "label": "Brakes",
+       "unit": "",
+       "values": [
+        "Front & rear ventilated discs + red calipers with GR emblem"
+       ],
+       "note": null,
+       "page": 8
+      },
+      {
+       "label": "Tyres",
+       "unit": "",
+       "values": [
+        "265/60 R18"
+       ],
+       "note": null,
+       "page": 8
+      },
+      {
+       "label": "Transmission",
+       "unit": "",
+       "values": [
+        "6-speed automatic with sequential shift and paddle shift; automatic idling stop/start (4WD AT)"
+       ],
+       "note": "Gearbox from page 7; stop/start from page 8.",
+       "page": 8
+      },
+      {
+       "label": "Stabiliser",
+       "unit": "",
+       "values": [
+        "Pitch & bounce control"
+       ],
+       "note": null,
+       "page": 8
+      }
+     ]
+    }
+   ],
+   "features": [
+    {
+     "section": "Safety & security",
+     "page": 8,
+     "rows": [
+      {
+       "cat": null,
+       "label": "VSC (vehicle stability control) with BA (brake assist), ABS with EBD & emergency brake signal",
+       "cells": [
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "TRC (traction control system), HAC (hill assist control), anti-theft alarm with ultrasonic sensor and glass break sensor, 7 SRS airbags**",
+       "cells": [
+        "S"
+       ],
+       "page": 8
+      }
+     ]
+    },
+    {
+     "section": "Interior, comfort & convenience",
+     "page": 8,
+     "rows": [
+      {
+       "cat": null,
+       "label": "GR exclusive sporty black leather + suede seats with contrast red stitching*",
+       "cells": [
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Instrument panel & centre cluster with Smoke Silver metallic + matte carbon + red stitching",
+       "cells": [
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Cabin wrapped in soft upholstery, metallic Smoke Silver finish accents",
+       "cells": [
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Special genuine leather wrapped steering wheel with GR badge",
+       "cells": [
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Heat rejection glass, cruise control, dual zone automatic climate control (dual A/C)",
+       "cells": [
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "New Optitron black dial combimeter with illumination control",
+       "cells": [
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "20.32 cm (8.0) DA touch screen audio with capacitive switches (BT, USB, Android Auto / Apple CarPlay)",
+       "cells": [
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Speakers",
+       "cells": [
+        "6"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Connected car technology (geo-fencing, real-time vehicle tracking, walk to car and more), wireless smartphone charger",
+       "cells": [
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Power back door access on SMART key, back door and driver control; kick sensor for back door opening",
+       "cells": [
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Driving modes: ECO / NORMAL / SPORT; power steering with VFC (variable flow control)",
+       "cells": [
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "GR combination meter",
+       "cells": [
+        "S"
+       ],
+       "page": 5
+      },
+      {
+       "cat": null,
+       "label": "GR push start button",
+       "cells": [
+        "S"
+       ],
+       "page": 5
+      }
+     ]
+    },
+    {
+     "section": "Exterior",
+     "page": 8,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Split quad LED headlamps with waterfall LED line guide signature",
+       "cells": [
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Sequential turn indicators (front & rear), catamaran style front and rear bumper",
+       "cells": [
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "LED front & rear fog lamp",
+       "cells": [
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Sporty black grille inspired by GR",
+       "cells": [
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Multi-layered sporty all black alloys",
+       "cells": [
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Fully automatic power back door with height adjust memory and jam protection",
+       "cells": [
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Electrically adjustable, retractable side mirrors with side turn indicators",
+       "cells": [
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Aero-stabilising fins on ORVM base and rear combination lamps",
+       "cells": [
+        "S"
+       ],
+       "page": 8
+      }
+     ]
+    },
+    {
+     "section": "Off-road",
+     "page": 8,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Tough frame with exceptional torsional and bending rigidity",
+       "cells": [
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "DAC (downhill assist control)",
+       "cells": [
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "High (H4) and low (L4) range",
+       "cells": [
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Electronic drive (2WD/4WD) control",
+       "cells": [
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Lockable differential",
+       "cells": [
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Approach / departure angle",
+       "cells": [
+        "0.51 rad / 0.44 rad"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "A-TRC (active traction control)",
+       "cells": [
+        "S"
+       ],
+       "page": 8
+      }
+     ]
+    }
+   ],
+   "footnotes": [
+    "* Seat materials are a mix of genuine and synthetic leather.",
+    "** For more details on how the airbags work, see the owner's manual.",
+    "The GR-S brochure has no dimensions; they match the Fortuner (see the Fortuner tab).",
+    "Features are grade specific; Toyota may change specifications without notice."
+   ],
+   "colours": {
+    "page": 8,
+    "note": null,
+    "groups": [
+     {
+      "name": "Colours",
+      "page": 8,
+      "items": [
+       {
+        "name": "Platinum White Pearl",
+        "hex": "#e9e9e4",
+        "matte": false,
+        "roof": null,
+        "new": false
+       }
+      ],
+      "interior": null
+     }
+    ]
+   },
+   "warranty": {
+    "page": 8,
+    "items": [
+     {
+      "label": "Standard",
+      "text": "3 years / 1,00,000 km (conditions apply)"
+     },
+     {
+      "label": "Extended",
+      "text": "Up to 5 years / 2,20,000 km (conditions apply)"
+     }
+    ]
+   },
+   "flags": [],
+   "price": {
+    "cities": [
+     "Jaipur"
+    ],
+    "noCity": false,
+    "status": "checked",
+    "checked": "17 Dec 2026",
+    "source": "CarDekho Jaipur price page (www.cardekho.com/toyota/fortuner/price-in-jaipur)",
+    "brochure": null,
+    "byTrim": {
+     "GR-S 4x4 AT": {
+      "Jaipur": 5097000
+     }
+    },
+    "jaipur": {
+     "rows": [
+      {
+       "variant": "GR S 4X4 Diesel AT",
+       "price": 5097000,
+       "trim": "GR-S 4x4 AT",
+       "dualTone": false
+      }
+     ],
+     "from": 5097000,
+     "note": null
+    }
+   }
+  }
+ ]
+}

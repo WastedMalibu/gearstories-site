@@ -10,7 +10,7 @@
   function toast(t){var el=$('#srToast'); el.textContent=t; el.classList.add('show'); clearTimeout(toast.t); toast.t=setTimeout(function(){el.classList.remove('show')},1800)}
   function cite(p,src){return '<span class="sr-cite" title="'+esc(src||'Brochure')+'">p.'+esc(p)+'</span>'}
   function inr(n){return '₹'+Number(n).toLocaleString('en-IN')}
-  function lakh(n){return '₹'+(n/100000).toFixed(2).replace(/\.?0+$/,'')+' lakh'}
+  function lakh(n){return n>=10000000?'₹'+String(+(n/10000000).toFixed(2))+' crore':'₹'+String(+(n/100000).toFixed(2))+' lakh'}
   function status(v,full){
     v=(v==null?'':String(v)).trim();
     if(v==='')return '<span class="st q">Not stated</span>';

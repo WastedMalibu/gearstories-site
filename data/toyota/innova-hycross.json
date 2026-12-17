@@ -1,0 +1,1393 @@
+{
+ "schema": 1,
+ "brand": "toyota",
+ "id": "innova-hycross",
+ "name": "Innova Hycross",
+ "body": "MPV",
+ "asOf": "2026-12-17",
+ "families": [
+  {
+   "id": "innova-hycross",
+   "name": "Innova Hycross",
+   "kind": "base",
+   "source": {
+    "file": "e-brochure-hycross.pdf",
+    "label": "Innova Hycross brochure"
+   },
+   "trims": [
+    "GX",
+    "G-SLF Hybrid",
+    "GX Hybrid",
+    "VX Hybrid",
+    "ZX Hybrid"
+   ],
+   "plan": [
+    {
+     "label": "2.0L petrol, CVT",
+     "cells": [
+      "Yes",
+      "-",
+      "-",
+      "-",
+      "-"
+     ]
+    },
+    {
+     "label": "2.0L strong hybrid, e-Drive",
+     "cells": [
+      "-",
+      "Yes",
+      "Yes",
+      "Yes",
+      "Yes"
+     ]
+    },
+    {
+     "label": "7 seats",
+     "cells": [
+      "Yes",
+      "Yes",
+      "Yes",
+      "Yes",
+      "Yes"
+     ]
+    },
+    {
+     "label": "8 seats",
+     "cells": [
+      "Yes",
+      "Yes",
+      "Yes",
+      "Yes",
+      "-"
+     ]
+    }
+   ],
+   "specCols": [
+    "2.0L petrol",
+    "2.0L hybrid"
+   ],
+   "specPage": 14,
+   "specs": [
+    {
+     "group": "Engine & transmission",
+     "rows": [
+      {
+       "label": "Fuel",
+       "unit": "",
+       "values": [
+        "Petrol (up to E20)",
+        "Petrol hybrid (E20 to E85 flex-fuel)"
+       ],
+       "note": null,
+       "page": 14
+      },
+      {
+       "label": "Engine",
+       "unit": "",
+       "values": [
+        "TNGA 2.0L 4-cylinder in-line, 16-valve DOHC VVT-i",
+        "TNGA 5th generation hybrid with 2.0L 4-cylinder in-line, 16-valve DOHC VVT-i"
+       ],
+       "note": null,
+       "page": 14
+      },
+      {
+       "label": "Displacement",
+       "unit": "cc",
+       "values": [
+        "1987",
+        "1987"
+       ],
+       "note": null,
+       "page": 14
+      },
+      {
+       "label": "Emission",
+       "unit": "",
+       "values": [
+        "BS6 Phase 2",
+        "BS6 Phase 2"
+       ],
+       "note": null,
+       "page": 14
+      },
+      {
+       "label": "Battery",
+       "unit": "",
+       "values": [
+        "-",
+        "56-cell lithium-ion"
+       ],
+       "note": null,
+       "page": 14
+      },
+      {
+       "label": "EV mode",
+       "unit": "",
+       "values": [
+        "-",
+        "Yes"
+       ],
+       "note": null,
+       "page": 14
+      },
+      {
+       "label": "Driving modes",
+       "unit": "",
+       "values": [
+        "Eco only",
+        "Eco + Normal + Power"
+       ],
+       "note": null,
+       "page": 14
+      },
+      {
+       "label": "Max power",
+       "unit": "",
+       "values": [
+        "127 kW (170.31 hp)",
+        "147 kW (197.13 hp) system"
+       ],
+       "note": "The brochure gives hp, not PS.",
+       "page": 14
+      },
+      {
+       "label": "Engine torque",
+       "unit": "",
+       "values": [
+        "206 Nm @ 4400 to 4600 rpm",
+        "188 Nm @ 4400 to 5200 rpm"
+       ],
+       "note": null,
+       "page": 14
+      },
+      {
+       "label": "Motor torque",
+       "unit": "",
+       "values": [
+        "-",
+        "206 Nm"
+       ],
+       "note": null,
+       "page": 14
+      },
+      {
+       "label": "Transmission",
+       "unit": "",
+       "values": [
+        "Direct shift CVT with sequential shift",
+        "e-Drive with sequential shift"
+       ],
+       "note": null,
+       "page": 14
+      },
+      {
+       "label": "Speed limiting (80 km/h)",
+       "unit": "",
+       "values": [
+        "-",
+        "G-SLF only"
+       ],
+       "note": null,
+       "page": 14
+      }
+     ]
+    },
+    {
+     "group": "Dimensions",
+     "rows": [
+      {
+       "label": "Overall length",
+       "unit": "mm",
+       "values": [
+        "4755",
+        "4755"
+       ],
+       "note": null,
+       "page": 14
+      },
+      {
+       "label": "Overall width",
+       "unit": "mm",
+       "values": [
+        "1845",
+        "1845"
+       ],
+       "note": null,
+       "page": 14
+      },
+      {
+       "label": "Overall height",
+       "unit": "mm",
+       "values": [
+        "1790",
+        "1790"
+       ],
+       "note": null,
+       "page": 14
+      },
+      {
+       "label": "Wheelbase",
+       "unit": "mm",
+       "values": [
+        "2850",
+        "2850"
+       ],
+       "note": null,
+       "page": 14
+      },
+      {
+       "label": "Fuel tank",
+       "unit": "L",
+       "values": [
+        "52",
+        "52"
+       ],
+       "note": null,
+       "page": 14
+      },
+      {
+       "label": "Seating",
+       "unit": "",
+       "values": [
+        "7 / 8",
+        "7 / 8 (ZX: 7)"
+       ],
+       "note": null,
+       "page": 14
+      }
+     ]
+    },
+    {
+     "group": "Chassis & tyres",
+     "rows": [
+      {
+       "label": "Tyres",
+       "unit": "",
+       "values": [
+        "215/60 R17 alloy with centre cap",
+        "215/60 R17 alloy with centre cap; ZX 225/50 R18 alloy with centre cap"
+       ],
+       "note": null,
+       "page": 14
+      },
+      {
+       "label": "Front suspension",
+       "unit": "",
+       "values": [
+        "MacPherson strut",
+        "MacPherson strut"
+       ],
+       "note": null,
+       "page": 14
+      },
+      {
+       "label": "Rear suspension",
+       "unit": "",
+       "values": [
+        "Semi-independent torsion beam",
+        "Semi-independent torsion beam"
+       ],
+       "note": null,
+       "page": 14
+      },
+      {
+       "label": "Brakes",
+       "unit": "",
+       "values": [
+        "Front & rear disc",
+        "Front & rear disc"
+       ],
+       "note": null,
+       "page": 14
+      }
+     ]
+    }
+   ],
+   "features": [
+    {
+     "section": "Exterior",
+     "page": 14,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Panoramic sunroof",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Automatic LED headlamps",
+       "cells": [
+        "Dual LED",
+        "Projector LED",
+        "Projector LED",
+        "Projector LED",
+        "Projector LED with auto high beam"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Rear combi lamps",
+       "cells": [
+        "Full LED",
+        "Full LED",
+        "Full LED",
+        "Full LED",
+        "Full LED"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Dual function daytime running lamp (DRL + turn)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Wheel arch cladding",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Rocker moulding & roof end spoiler",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Outside rear view mirror",
+       "cells": [
+        "Electric adjust & retract, auto folding, welcome lights with side turn indicators",
+        "Electric adjust & retract, auto folding, welcome lights with side turn indicators",
+        "Electric adjust & retract, auto folding, welcome lights with side turn indicators",
+        "Electric adjust & retract, auto folding, welcome lights with side turn indicators",
+        "Electric adjust & retract, auto folding, welcome lights with blind spot monitor & side turn indicators"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "LED front fog lamps",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Chrome door belt line garnish",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Outside door handle",
+       "cells": [
+        "Black",
+        "Black",
+        "Black",
+        "Black",
+        "Chrome lining"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Rear chrome garnish",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S jet black chrome plated"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "LED high mounted stop lamp",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Front wiper",
+       "cells": [
+        "Intermittent + mist",
+        "Intermittent + mist",
+        "Intermittent + mist",
+        "Intermittent with time adjust + mist",
+        "Intermittent with time adjust + mist"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Intermittent rear window wiper & washer",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Rear window demister",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 14
+      }
+     ]
+    },
+    {
+     "section": "Seats, comfort & convenience",
+     "page": 14,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Power back door",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Front air conditioner with brushed silver register",
+       "cells": [
+        "Manual",
+        "Manual",
+        "Manual",
+        "Automatic climate control",
+        "Automatic climate control with pollution filter"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Rear air conditioner / cooler",
+       "cells": [
+        "Manual blower control",
+        "Manual blower control",
+        "Manual blower control",
+        "Automatic blower control",
+        "Automatic climate control (2nd zone) with pollution filter"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Front seats",
+       "cells": [
+        "Separate seats with slide & recline, driver seat height adjust",
+        "Separate seats with slide & recline, driver seat height adjust",
+        "Separate seats with slide & recline, driver seat height adjust",
+        "Separate seats with slide & recline, driver seat height adjust",
+        "Ventilated, separate seats with slide & recline, driver seat height adjust"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "8-way power adjustable driver seat with memory + slide return & away function",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "2nd row seat (8 seater) with long slide",
+       "cells": [
+        "60:40 split with walk-in slide",
+        "60:40 split with walk-in slide",
+        "60:40 split with walk-in slide",
+        "60:40 split with walk-in slide",
+        "-"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "2nd row seat (7 seater) with long slide",
+       "cells": [
+        "Captain seats with walk-in slide + side table",
+        "Captain seats with walk-in slide + side table",
+        "Captain seats with walk-in slide + side table",
+        "Captain seats with walk-in slide + side table",
+        "Captain seats with walk-in slide + side table"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Powered ottoman 2nd row seats",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "3rd row seats",
+       "cells": [
+        "50:50 split tilt-down",
+        "50:50 split tilt-down",
+        "50:50 split tilt-down",
+        "50:50 split tilt-down",
+        "50:50 split tilt-down"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Reclining rear seats (2nd & 3rd row)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S with powered 2nd row"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Seat material",
+       "cells": [
+        "Black fabric",
+        "Black fabric",
+        "Black fabric",
+        "Dual tone (Chestnut & Black) fabric",
+        "Quilted Dark Chestnut art leather with perforation"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Seat back pocket (driver & passenger)",
+       "cells": [
+        "S with passenger side shopping hook",
+        "S with passenger side shopping hook",
+        "S with passenger side shopping hook",
+        "S with passenger side shopping hook",
+        "S with passenger side shopping hook"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Rear headrest (adjustable for all passengers)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Rear armrest (7 seater)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "Adjustable"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Rear centre armrest with cupholder (8 seater)",
+       "cells": [
+        "S",
+        "-",
+        "S",
+        "S",
+        "-"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Electric power steering, tilt & telescopic adjustable",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Paddle shift & tyre pressure monitoring system",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "20.32 cm (8\") audio with USB, microphone & amplifier",
+       "cells": [
+        "Display audio, capacitive touch, flick & drag function, Bluetooth",
+        "-",
+        "Display audio, capacitive touch, flick & drag function, Bluetooth",
+        "-",
+        "-"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "31.2 cm (12.3\") audio with USB, microphone & amplifier",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "Display audio, capacitive touch, flick & drag function, Android Auto, Apple CarPlay, Bluetooth",
+        "Display audio, capacitive touch, flick & drag function, Android Auto, Apple CarPlay, Bluetooth"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Speakers",
+       "cells": [
+        "4",
+        "6",
+        "6",
+        "6",
+        "9 (including subwoofer)"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Wireless Android Auto & Apple CarPlay",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "JBL premium audio system",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Telematics",
+       "cells": [
+        "S",
+        "-",
+        "S",
+        "S with A/C control",
+        "S with A/C control"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Steering wheel switches",
+       "cells": [
+        "Audio + telephone + voice + MID",
+        "MID only",
+        "Audio + telephone + voice + MID",
+        "Audio + telephone + voice + MID + cruise control",
+        "Audio + telephone + voice + MID + cruise control + TSS3"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "USB charger",
+       "cells": [
+        "Front A-type + C-type; rear C-type x2",
+        "Front A-type + C-type; rear C-type x2",
+        "Front A-type + C-type; rear C-type x2",
+        "Front A-type + C-type; rear C-type x2",
+        "Front A-type + C-type; rear C-type x2"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Front & rear electric windows (up/down auto & jam protection)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Central locking with speed auto lock, impact sensing door unlock & wireless door lock",
+       "cells": [
+        "S",
+        "Central locking & wireless door lock only",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Smart entry system with push button start",
+       "cells": [
+        "S",
+        "Push button start only",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Day/night rear view mirror",
+       "cells": [
+        "Manual",
+        "Manual",
+        "Manual",
+        "Auto",
+        "Auto"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Rear retractable sunshade",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Windshield",
+       "cells": [
+        "Green laminated",
+        "Green laminated",
+        "Green laminated",
+        "Green laminated + acoustic",
+        "Green laminated + acoustic + IR cut"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Cruise control",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S with adaptive cruise control"
+       ],
+       "page": 14
+      }
+     ]
+    },
+    {
+     "section": "Safety & security",
+     "page": 14,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Toyota Safety Sense* (dynamic radar cruise control, lane trace assist, rear cross traffic alert, blind spot monitor, pre-collision system**, auto high beam)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "SRS airbags#",
+       "cells": [
+        "6 airbags",
+        "6 airbags",
+        "6 airbags",
+        "6 airbags",
+        "6 airbags"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Vehicle stability control + hill start assist",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Panoramic view monitor with dynamic back guide",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "SOS (e-call)",
+       "cells": [
+        "S",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "EPB with auto hold; ABS with EBD",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Front & reverse parking sensor",
+       "cells": [
+        "-",
+        "S reverse only",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Reverse parking camera",
+       "cells": [
+        "S",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Seat belt reminder (2nd & 3rd row seats)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Child restraint system",
+       "cells": [
+        "ISOFIX x2 + tether anchor",
+        "ISOFIX x2 + tether anchor",
+        "ISOFIX x2 + tether anchor",
+        "ISOFIX x2 + tether anchor",
+        "ISOFIX x2 + tether anchor"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Anti-theft device",
+       "cells": [
+        "Immobiliser with siren",
+        "Immobiliser only",
+        "Immobiliser with siren",
+        "Immobiliser with siren + ultrasonic & glass break sensor",
+        "Immobiliser with siren + ultrasonic & glass break sensor"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Acoustic vehicle alert system",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 14
+      }
+     ]
+    },
+    {
+     "section": "Interior",
+     "page": 14,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Multi information display",
+       "cells": [
+        "17.8 cm colour MID with drive information (energy monitor, fuel consumption, cruising range, average speed, elapsed time, ECO drive indicator & ECO score, ECO wallet), outside temperature, audio display, phone caller display, warning message, shift position indicator, drive mode based theme, TPMS, clock",
+        "17.8 cm colour MID with drive information (energy monitor, fuel consumption, cruising range, average speed, elapsed time, ECO drive indicator & ECO score, ECO wallet), outside temperature, audio display, phone caller display, warning message, shift position indicator, drive mode based theme, TPMS, clock",
+        "17.8 cm colour MID with drive information (energy monitor, fuel consumption, cruising range, average speed, elapsed time, ECO drive indicator & ECO score, ECO wallet), outside temperature, audio display, phone caller display, warning message, shift position indicator, drive mode based theme, TPMS, clock",
+        "31.2 cm colour MID with drive information (drive assistance info, energy monitor, fuel consumption, cruising range, average speed, elapsed time, ECO drive indicator & ECO score, ECO wallet), outside temperature, audio display, phone caller display, warning message, shift position indicator, drive mode based theme, TPMS, clock",
+        "31.2 cm colour MID with drive information (drive assistance info, energy monitor, fuel consumption, cruising range, average speed, elapsed time, ECO drive indicator & ECO score, ECO wallet), outside temperature, audio display, phone caller display, warning message, shift position indicator, drive mode based theme, TPMS, clock"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Economy indicator",
+       "cells": [
+        "Eco lamp + zone display",
+        "HV Eco area",
+        "HV Eco area",
+        "HV Eco area",
+        "HV Eco area"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Tachometer / energy meter",
+       "cells": [
+        "Tachometer",
+        "Energy meter",
+        "Energy meter",
+        "Energy meter",
+        "Energy meter"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Speedometer",
+       "cells": [
+        "Digital + analogue (in 17.8 cm TFT)",
+        "Digital + analogue (in 17.8 cm TFT)",
+        "Digital + analogue (in 17.8 cm TFT)",
+        "Digital (in 31.2 cm TFT)",
+        "Digital (in 31.2 cm TFT)"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Soft touch dashboard",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Chrome inside door handle",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Door trim",
+       "cells": [
+        "Material colour",
+        "Material colour",
+        "Material colour",
+        "Material colour",
+        "Soft touch + silver + stitch; rear: material colour"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "IP garnish (passenger side)",
+       "cells": [
+        "Brushed silver",
+        "Brushed silver",
+        "Brushed silver",
+        "Brushed silver",
+        "Brushed silver"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "IP centre cluster",
+       "cells": [
+        "Silver surround + material colour",
+        "Silver surround + material colour",
+        "Silver surround + material colour",
+        "Silver surround + Piano Black",
+        "Silver surround + Piano Black"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "IP switch base",
+       "cells": [
+        "Material colour",
+        "Material colour",
+        "Material colour",
+        "Piano Black",
+        "Piano Black"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Leather steering wheel & shift knob",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "VTD ready",
+       "cells": [
+        "-",
+        "S",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Indirect blue ambient illumination",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Luggage board (for flat floor)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Centre console with cupholder",
+       "cells": [
+        "S with silver ornament",
+        "S",
+        "S with silver ornament",
+        "S with silver ornament & illumination",
+        "S with silver ornament & illumination"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Accessory socket (12V)",
+       "cells": [
+        "Front x1 + 2nd row x1",
+        "Front x1 + 2nd row x1",
+        "Front x1 + 2nd row x1",
+        "Front x1 + 2nd row x1",
+        "Front x1 + 2nd row x1"
+       ],
+       "page": 14
+      }
+     ]
+    }
+   ],
+   "footnotes": [
+    "G-SLF is the speed-limited (80 km/h) hybrid grade.",
+    "* The driver is always responsible for paying attention to the surroundings; these systems have limits.",
+    "** Pre-collision system works at about 5 to 180 km/h; braking ability varies with road and driving conditions.",
+    "# For more details on how the airbags work, see the owner's manual.",
+    "^ BS6 Phase 2 compliant.",
+    "Features are grade specific; Toyota may change specifications without notice."
+   ],
+   "colours": {
+    "page": 14,
+    "note": null,
+    "groups": [
+     {
+      "name": "Colours",
+      "page": 14,
+      "items": [
+       {
+        "name": "Blackish Ageha Glass Flake",
+        "hex": "#24273a",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Platinum White Pearl",
+        "hex": "#e9e9e4",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Silver Metallic",
+        "hex": "#a9abad",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Attitude Black Mica",
+        "hex": "#111112",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Super White",
+        "hex": "#f4f4f2",
+        "matte": false,
+        "roof": null,
+        "new": false
+       }
+      ],
+      "interior": null
+     }
+    ]
+   },
+   "warranty": {
+    "page": 15,
+    "items": [
+     {
+      "label": "Standard",
+      "text": "Up to 3 years or 1,00,000 km"
+     },
+     {
+      "label": "Extended",
+      "text": "Up to 5 years or 2,20,000 km"
+     }
+    ]
+   },
+   "flags": [],
+   "price": {
+    "cities": [
+     "Jaipur"
+    ],
+    "noCity": false,
+    "status": "checked",
+    "checked": "17 Dec 2026",
+    "source": "CarDekho Jaipur price page (www.cardekho.com/toyota/innova-hycross/price-in-jaipur)",
+    "brochure": null,
+    "byTrim": {
+     "GX": {
+      "Jaipur": 1959000
+     },
+     "G-SLF Hybrid": {
+      "Jaipur": 1999000
+     },
+     "GX Hybrid": {
+      "Jaipur": 2399000
+     },
+     "VX Hybrid": {
+      "Jaipur": 2879000
+     },
+     "ZX Hybrid": {
+      "Jaipur": 3199000
+     }
+    },
+    "jaipur": {
+     "rows": [
+      {
+       "variant": "GX Petrol 7 Seater",
+       "price": 1959000,
+       "trim": "GX",
+       "dualTone": false
+      },
+      {
+       "variant": "GX Petrol 8 Seater",
+       "price": 1964000,
+       "trim": "GX",
+       "dualTone": false
+      },
+      {
+       "variant": "G Hybrid 7 Seater",
+       "price": 1999000,
+       "trim": "G-SLF Hybrid",
+       "dualTone": false
+      },
+      {
+       "variant": "G Hybrid 8 Seater",
+       "price": 1999000,
+       "trim": "G-SLF Hybrid",
+       "dualTone": false
+      },
+      {
+       "variant": "GX Hybrid 7 Seater",
+       "price": 2399000,
+       "trim": "GX Hybrid",
+       "dualTone": false
+      },
+      {
+       "variant": "GX Hybrid 8 Seater",
+       "price": 2404000,
+       "trim": "GX Hybrid",
+       "dualTone": false
+      },
+      {
+       "variant": "VX Hybrid 7 Seater",
+       "price": 2879000,
+       "trim": "VX Hybrid",
+       "dualTone": false
+      },
+      {
+       "variant": "VX Hybrid 8 Seater",
+       "price": 2884000,
+       "trim": "VX Hybrid",
+       "dualTone": false
+      },
+      {
+       "variant": "ZX Hybrid 7 Seater",
+       "price": 3199000,
+       "trim": "ZX Hybrid",
+       "dualTone": false
+      }
+     ],
+     "from": 1959000,
+     "note": "CarDekho's G Hybrid is shown against the brochure's G-SLF Hybrid."
+    }
+   }
+  }
+ ]
+}

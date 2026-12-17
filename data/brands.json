@@ -21,6 +21,13 @@
    "maker": "Tata Motors",
    "file": "data/tata/index.json",
    "models": 10
+  },
+  {
+   "id": "toyota",
+   "name": "Toyota",
+   "maker": "Toyota Kirloskar Motor",
+   "file": "data/toyota/index.json",
+   "models": 12
   }
  ]
 }

@@ -1,0 +1,770 @@
+{
+ "schema": 1,
+ "brand": "toyota",
+ "id": "vellfire",
+ "name": "Vellfire",
+ "body": "MPV",
+ "asOf": "2026-12-17",
+ "families": [
+  {
+   "id": "vellfire",
+   "name": "Vellfire",
+   "kind": "base",
+   "source": {
+    "file": "e-brochure-vellfire.pdf",
+    "label": "Vellfire brochure"
+   },
+   "trims": [
+    "Hi",
+    "VIP Executive Lounge"
+   ],
+   "plan": [
+    {
+     "label": "2.5L strong hybrid, CVT",
+     "cells": [
+      "Yes",
+      "Yes"
+     ]
+    }
+   ],
+   "specCols": [
+    "2.5L hybrid"
+   ],
+   "specPage": 11,
+   "specs": [
+    {
+     "group": "Engine & transmission",
+     "rows": [
+      {
+       "label": "Platform",
+       "unit": "",
+       "values": [
+        "TNGA (GA-K)"
+       ],
+       "note": null,
+       "page": 11
+      },
+      {
+       "label": "Engine",
+       "unit": "",
+       "values": [
+        "Toyota hybrid system with 2.5L petrol engine"
+       ],
+       "note": null,
+       "page": 11
+      },
+      {
+       "label": "Displacement",
+       "unit": "cc",
+       "values": [
+        "2487"
+       ],
+       "note": "Brochure gives 0.002487 m3.",
+       "page": 11
+      },
+      {
+       "label": "Emission",
+       "unit": "",
+       "values": [
+        "BS6 Phase 2"
+       ],
+       "note": null,
+       "page": 11
+      },
+      {
+       "label": "Max power",
+       "unit": "",
+       "values": [
+        "142 kW (193 PS) @ 6000 rpm"
+       ],
+       "note": "Brochure gives 100 s-1; we show rpm.",
+       "page": 11
+      },
+      {
+       "label": "Max torque",
+       "unit": "",
+       "values": [
+        "240 Nm @ 4296 to 4500 rpm"
+       ],
+       "note": "Brochure gives 71.6 to 75 s-1.",
+       "page": 11
+      },
+      {
+       "label": "Transmission",
+       "unit": "",
+       "values": [
+        "CVT"
+       ],
+       "note": null,
+       "page": 11
+      }
+     ]
+    },
+    {
+     "group": "Chassis",
+     "rows": [
+      {
+       "label": "Tyres",
+       "unit": "",
+       "values": [
+        "225/55 R19"
+       ],
+       "note": null,
+       "page": 11
+      },
+      {
+       "label": "Front suspension",
+       "unit": "",
+       "values": [
+        "MacPherson strut"
+       ],
+       "note": null,
+       "page": 11
+      },
+      {
+       "label": "Rear suspension",
+       "unit": "",
+       "values": [
+        "Double wishbone"
+       ],
+       "note": null,
+       "page": 11
+      },
+      {
+       "label": "Brakes",
+       "unit": "",
+       "values": [
+        "Front & rear disc"
+       ],
+       "note": null,
+       "page": 11
+      },
+      {
+       "label": "Pitch & bounce control",
+       "unit": "",
+       "values": [
+        "Yes"
+       ],
+       "note": null,
+       "page": 11
+      }
+     ]
+    },
+    {
+     "group": "Dimensions",
+     "rows": [
+      {
+       "label": "Overall length",
+       "unit": "mm",
+       "values": [
+        "5005"
+       ],
+       "note": "Brochure gives cm.",
+       "page": 11
+      },
+      {
+       "label": "Overall width",
+       "unit": "mm",
+       "values": [
+        "1850"
+       ],
+       "note": null,
+       "page": 11
+      },
+      {
+       "label": "Overall height",
+       "unit": "mm",
+       "values": [
+        "1950"
+       ],
+       "note": null,
+       "page": 11
+      },
+      {
+       "label": "Wheelbase",
+       "unit": "mm",
+       "values": [
+        "3000"
+       ],
+       "note": null,
+       "page": 11
+      },
+      {
+       "label": "Seating capacity",
+       "unit": "",
+       "values": [
+        "7"
+       ],
+       "note": null,
+       "page": 11
+      },
+      {
+       "label": "Min. turning radius",
+       "unit": "m",
+       "values": [
+        "5.9"
+       ],
+       "note": null,
+       "page": 11
+      },
+      {
+       "label": "Fuel tank",
+       "unit": "L",
+       "values": [
+        "60"
+       ],
+       "note": null,
+       "page": 11
+      }
+     ]
+    }
+   ],
+   "features": [
+    {
+     "section": "Exterior",
+     "page": 11,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Dark chrome front grille",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "3-lens LED headlamps with DRL",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Connected LED tail lamps",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Dual tone machine finish bright & dark alloy wheels",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Turn signal lamp integrated in ORVM",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Chrome back door garnish",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Chrome door handles",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Body colour ORVMs",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 11
+      }
+     ]
+    },
+    {
+     "section": "Interior",
+     "page": 11,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Premium dual tone dashboard with leather finish & wooden inserts",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Genuine leather seats with memory foam",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Electro shiftmatic gear with leather finish & ornamentation",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Genuine leather wrapped steering wheel with wooden decor",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Electric inner mirror",
+       "cells": [
+        "-",
+        "S"
+       ],
+       "page": 11
+      }
+     ]
+    },
+    {
+     "section": "Comfort & convenience",
+     "page": 11,
+     "rows": [
+      {
+       "cat": null,
+       "label": "One touch power slide rear door with protector",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Extra large captain seats with ottoman, 2nd row",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Seat massage function, 2nd row",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Detachable control device",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Multi-function foldable rotary tray with vanity mirror",
+       "cells": [
+        "-",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "8-way power adjustable driver seat with memory",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "One touch comfort mode switch with memory, 2nd row",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Power roll down sunblinds for rear seats",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Independently operable dual sunroof",
+       "cells": [
+        "-",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Super long overhead console",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Ambient lighting with 14 colour options",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "35.5 cm infotainment system with 15 JBL speakers",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "35.5 cm rear entertainment system",
+       "cells": [
+        "-",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Full TFT multi information display",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Wireless smartphone charger",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Head-up display",
+       "cells": [
+        "-",
+        "S"
+       ],
+       "page": 11
+      }
+     ]
+    },
+    {
+     "section": "Connected features",
+     "page": 11,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Emergency services",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Remote door & window operation (open / close)",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Remote air conditioning",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Stolen vehicle tracking",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "eCare vehicle diagnostics",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Guest driver monitor",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Notifications & alerts",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 11
+      }
+     ]
+    },
+    {
+     "section": "Safety",
+     "page": 11,
+     "rows": [
+      {
+       "cat": null,
+       "label": "6 SRS airbags",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Pre-collision safety",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Adaptive cruise control",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Adaptive high beam LED headlamps",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Lane trace assist",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Blind spot monitor",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Panoramic view monitor",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Vehicle stability control",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Stop hold function",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Impact sensing fuel cut",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "ABS with EBD & BA",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 11
+      }
+     ]
+    }
+   ],
+   "footnotes": [
+    "* Available on the VIP Executive Lounge grade only.",
+    "The brochure also marks the electric inner mirror with #, its note for Hi grade captain seats with ottoman; we follow the * (VIP only).",
+    "Both grades have 2nd row captain seats with ottoman.",
+    "The brochure gives dimensions in cm and engine speed in s-1; we show mm and rpm.",
+    "Toyota may change specifications without notice."
+   ],
+   "colours": {
+    "page": 10,
+    "note": null,
+    "groups": [
+     {
+      "name": "Colours",
+      "page": 10,
+      "items": [
+       {
+        "name": "Platinum White Pearl",
+        "hex": "#eeeeea",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Black",
+        "hex": "#111112",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Precious Metal",
+        "hex": "#5d6265",
+        "matte": false,
+        "roof": null,
+        "new": false
+       }
+      ],
+      "interior": "Interior: Sunset Brown (new), Neutral Beige, Black"
+     }
+    ]
+   },
+   "warranty": {
+    "page": 12,
+    "items": [
+     {
+      "label": "Standard",
+      "text": "3 years / 1,00,000 km (conditions apply)"
+     },
+     {
+      "label": "Roadside assistance",
+      "text": "5 years complimentary"
+     }
+    ]
+   },
+   "flags": [],
+   "price": {
+    "cities": [
+     "Jaipur"
+    ],
+    "noCity": false,
+    "status": "checked",
+    "checked": "17 Dec 2026",
+    "source": "CarDekho Jaipur price page (www.cardekho.com/toyota/vellfire/price-in-jaipur)",
+    "brochure": null,
+    "byTrim": {
+     "Hi": {
+      "Jaipur": 11999000
+     },
+     "VIP Executive Lounge": {
+      "Jaipur": 12999000
+     }
+    },
+    "jaipur": {
+     "rows": [
+      {
+       "variant": "Hi",
+       "price": 11999000,
+       "trim": "Hi",
+       "dualTone": false
+      },
+      {
+       "variant": "VIP Executive Lounge",
+       "price": 12999000,
+       "trim": "VIP Executive Lounge",
+       "dualTone": false
+      }
+     ],
+     "from": 11999000,
+     "note": null
+    }
+   }
+  }
+ ]
+}
