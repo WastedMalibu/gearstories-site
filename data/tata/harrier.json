@@ -2374,30 +2374,30 @@
     ],
     "noCity": false,
     "status": "checked",
-    "checked": "21 Oct 2026",
-    "source": "CarDekho Jaipur price page (www.cardekho.com/tata/harrier/price-in-jaipur)",
+    "checked": "17 Dec 2026",
+    "source": "CarDekho Jaipur price page (www.cardekho.com/tata-harrier/car-price-in-jaipur.htm)",
     "brochure": null,
     "byTrim": {
      "Smart": {
       "Jaipur": 1299990
      },
      "Pure X": {
-      "Jaipur": 1639990
+      "Jaipur": 1651990
      },
      "Adventure X": {
-      "Jaipur": 1724990
+      "Jaipur": 1736990
      },
      "Adventure X+": {
-      "Jaipur": 1759990
+      "Jaipur": 1771990
      },
      "Fearless X": {
-      "Jaipur": 2024990
+      "Jaipur": 2036990
      },
      "Fearless X+": {
-      "Jaipur": 2234990
+      "Jaipur": 2246990
      },
      "Fearless Ultra": {
-      "Jaipur": 2294990
+      "Jaipur": 2306990
      }
     },
     "jaipur": {
@@ -2416,235 +2416,247 @@
       },
       {
        "variant": "Pure X Petrol",
-       "price": 1639990,
+       "price": 1651990,
        "trim": "Pure X",
        "dualTone": false
       },
       {
        "variant": "Pure X DARK Petrol",
-       "price": 1704990,
+       "price": 1716990,
        "trim": "Pure X",
        "dualTone": false
       },
       {
        "variant": "Adventure X Petrol",
-       "price": 1724990,
+       "price": 1736990,
        "trim": "Adventure X",
        "dualTone": false
       },
       {
        "variant": "Pure X Diesel",
-       "price": 1749990,
+       "price": 1757990,
        "trim": "Pure X",
        "dualTone": false
       },
       {
        "variant": "Adventure X Plus Petrol",
-       "price": 1759990,
+       "price": 1771990,
        "trim": "Adventure X+",
        "dualTone": false
       },
       {
        "variant": "Adventure X DARK Petrol",
-       "price": 1779990,
+       "price": 1791990,
        "trim": "Adventure X",
        "dualTone": false
       },
       {
        "variant": "Pure X Petrol AT",
-       "price": 1789990,
+       "price": 1801990,
        "trim": "Pure X",
        "dualTone": false
       },
       {
        "variant": "Adventure X Plus DARK Petrol",
-       "price": 1809990,
+       "price": 1821990,
        "trim": "Adventure X+",
        "dualTone": false
       },
       {
        "variant": "Pure X Dark Diesel",
-       "price": 1814990,
+       "price": 1822990,
        "trim": "Pure X",
        "dualTone": false
       },
       {
        "variant": "Pure X DARK Petrol AT",
-       "price": 1834990,
+       "price": 1846990,
        "trim": "Pure X",
        "dualTone": false
       },
       {
        "variant": "Adventure X Diesel",
-       "price": 1849990,
+       "price": 1857990,
        "trim": "Adventure X",
        "dualTone": false
       },
       {
        "variant": "Adventure X Petrol AT",
-       "price": 1884990,
+       "price": 1896990,
        "trim": "Adventure X",
        "dualTone": false
       },
       {
        "variant": "Adventure X Plus Diesel",
-       "price": 1889990,
+       "price": 1897990,
        "trim": "Adventure X+",
        "dualTone": false
       },
       {
        "variant": "Pure X Diesel AT",
-       "price": 1899990,
+       "price": 1907990,
        "trim": "Pure X",
        "dualTone": false
       },
       {
        "variant": "Adventure X Dark Diesel",
-       "price": 1904990,
+       "price": 1912990,
        "trim": "Adventure X",
        "dualTone": false
       },
       {
        "variant": "Adventure X Plus Petrol AT",
-       "price": 1919990,
+       "price": 1931990,
        "trim": "Adventure X+",
        "dualTone": false
       },
       {
        "variant": "Adventure X DARK Petrol AT",
-       "price": 1929990,
+       "price": 1941990,
        "trim": "Adventure X",
        "dualTone": false
       },
       {
        "variant": "Adventure X Plus Dark Diesel",
-       "price": 1939990,
+       "price": 1947990,
        "trim": "Adventure X+",
        "dualTone": false
       },
       {
        "variant": "Pure X Dark Diesel AT",
-       "price": 1954990,
+       "price": 1962990,
        "trim": "Pure X",
        "dualTone": false
       },
       {
        "variant": "Adventure X Plus DARK Petrol AT",
-       "price": 1969990,
+       "price": 1981990,
        "trim": "Adventure X+",
        "dualTone": false
       },
       {
        "variant": "Adventure X Diesel AT",
-       "price": 1999990,
+       "price": 2007990,
        "trim": "Adventure X",
        "dualTone": false
       },
       {
        "variant": "Fearless X Petrol",
-       "price": 2024990,
+       "price": 2036990,
        "trim": "Fearless X",
        "dualTone": false
       },
       {
        "variant": "Adventure X Plus Diesel AT",
-       "price": 2044990,
+       "price": 2052990,
        "trim": "Adventure X+",
        "dualTone": false
       },
       {
        "variant": "Adventure X Dark Diesel AT",
-       "price": 2054990,
+       "price": 2062990,
        "trim": "Adventure X",
        "dualTone": false
       },
       {
-       "variant": "Fearless X DARK Petrol",
-       "price": 2094990,
-       "trim": "Fearless X",
-       "dualTone": false
-      },
-      {
        "variant": "Adventure X Plus Dark Diesel AT",
-       "price": 2094990,
+       "price": 2102990,
        "trim": "Adventure X+",
        "dualTone": false
       },
       {
-       "variant": "Fearless X Diesel",
-       "price": 2144990,
+       "variant": "Fearless X DARK Petrol",
+       "price": 2106990,
        "trim": "Fearless X",
        "dualTone": false
       },
       {
-       "variant": "Fearless X Petrol AT",
-       "price": 2199990,
+       "variant": "Fearless X Diesel",
+       "price": 2152990,
        "trim": "Fearless X",
        "dualTone": false
       },
       {
        "variant": "Fearless X Dark Diesel",
-       "price": 2199990,
+       "price": 2207990,
+       "trim": "Fearless X",
+       "dualTone": false
+      },
+      {
+       "variant": "Fearless X Petrol AT",
+       "price": 2211990,
        "trim": "Fearless X",
        "dualTone": false
       },
       {
        "variant": "Fearless X Plus Petrol",
-       "price": 2234990,
+       "price": 2246990,
        "trim": "Fearless X+",
        "dualTone": false
       },
       {
        "variant": "Fearless X DARK Petrol AT",
-       "price": 2254990,
+       "price": 2266990,
        "trim": "Fearless X",
        "dualTone": false
       },
       {
        "variant": "Fearless X Plus DARK Petrol",
-       "price": 2289990,
+       "price": 2301990,
        "trim": "Fearless X+",
        "dualTone": false
       },
       {
        "variant": "Fearless Ultra Petrol",
-       "price": 2294990,
+       "price": 2306990,
        "trim": "Fearless Ultra",
        "dualTone": false
       },
       {
        "variant": "Fearless X Diesel AT",
-       "price": 2299990,
+       "price": 2307990,
        "trim": "Fearless X",
        "dualTone": false
       },
       {
+       "variant": "Fearless Ultra DARK Petrol",
+       "price": 2339990,
+       "trim": "Fearless Ultra",
+       "dualTone": false
+      },
+      {
        "variant": "Fearless X Plus Diesel",
-       "price": 2344990,
+       "price": 2352990,
        "trim": "Fearless X+",
        "dualTone": false
       },
       {
+       "variant": "Fearless Ultra Stealth Petrol",
+       "price": 2355990,
+       "trim": "Fearless Ultra",
+       "dualTone": false
+      },
+      {
        "variant": "Fearless Ultra Red DARK Petrol",
-       "price": 2349990,
+       "price": 2361990,
        "trim": "Fearless Ultra",
        "dualTone": false
       },
       {
        "variant": "Fearless X Dark Diesel AT",
-       "price": 2354990,
+       "price": 2362990,
        "trim": "Fearless X",
        "dualTone": false
       },
       {
        "variant": "Fearless X Plus Petrol AT",
-       "price": 2379990,
+       "price": 2391990,
        "trim": "Fearless X+",
        "dualTone": false
       },
       {
        "variant": "Fearless X Plus DARK Petrol AT",
-       "price": 2434990,
+       "price": 2446990,
        "trim": "Fearless X+",
        "dualTone": false
       }
@@ -4843,144 +4855,144 @@
     ],
     "noCity": false,
     "status": "checked",
-    "checked": "12 Oct 2026",
-    "source": "CarDekho Jaipur price page (www.cardekho.com/tata/harrier-ev/price-in-jaipur)",
+    "checked": "17 Dec 2026",
+    "source": "CarDekho Jaipur price page (www.cardekho.com/tata-harrier-ev/car-price-in-jaipur.htm)",
     "brochure": null,
     "byTrim": {
      "Adventure 65": {
-      "Jaipur": 2179000
+      "Jaipur": 2189000
      },
      "Adventure S 65": {
-      "Jaipur": 2229000
+      "Jaipur": 2239000
      },
      "Fearless+ 65": {
-      "Jaipur": 2429000
+      "Jaipur": 2439000
      },
      "Fearless+ 75": {
-      "Jaipur": 2529000
+      "Jaipur": 2539000
      },
      "Fearless+ QWD 75": {
-      "Jaipur": 2679000
+      "Jaipur": 2689000
      },
      "Empowered 75": {
-      "Jaipur": 2779000
+      "Jaipur": 2789000
      },
      "Empowered QWD 75": {
-      "Jaipur": 2929000
+      "Jaipur": 2939000
      }
     },
     "jaipur": {
      "rows": [
       {
        "variant": "Adventure 65",
-       "price": 2179000,
+       "price": 2189000,
        "trim": "Adventure 65",
        "dualTone": false
       },
       {
        "variant": "Adventure 65 ACFC",
-       "price": 2229000,
+       "price": 2239000,
        "trim": "Adventure 65",
        "dualTone": false
       },
       {
        "variant": "Adventure S 65",
-       "price": 2229000,
+       "price": 2239000,
        "trim": "Adventure S 65",
        "dualTone": false
       },
       {
        "variant": "Adventure S 65 ACFC",
-       "price": 2279000,
+       "price": 2289000,
        "trim": "Adventure S 65",
        "dualTone": false
       },
       {
        "variant": "Fearless Plus 65",
-       "price": 2429000,
+       "price": 2439000,
        "trim": "Fearless+ 65",
        "dualTone": false
       },
       {
        "variant": "Fearless Plus 65 ACFC",
-       "price": 2479000,
+       "price": 2489000,
        "trim": "Fearless+ 65",
        "dualTone": false
       },
       {
        "variant": "Fearless Plus 75",
-       "price": 2529000,
+       "price": 2539000,
        "trim": "Fearless+ 75",
        "dualTone": false
       },
       {
        "variant": "Fearless Plus 75 ACFC",
-       "price": 2579000,
+       "price": 2589000,
        "trim": "Fearless+ 75",
        "dualTone": false
       },
       {
        "variant": "Fearless Plus QWD 75",
-       "price": 2679000,
+       "price": 2689000,
        "trim": "Fearless+ QWD 75",
        "dualTone": false
       },
       {
        "variant": "Fearless Plus QWD 75 ACFC",
-       "price": 2729000,
+       "price": 2739000,
        "trim": "Fearless+ QWD 75",
        "dualTone": false
       },
       {
        "variant": "Empowered 75",
-       "price": 2779000,
+       "price": 2789000,
        "trim": "Empowered 75",
        "dualTone": false
       },
       {
        "variant": "Empowered 75 ACFC",
-       "price": 2829000,
+       "price": 2839000,
        "trim": "Empowered 75",
        "dualTone": false
       },
       {
        "variant": "Empowered 75 Stealth",
-       "price": 2854000,
+       "price": 2864000,
        "trim": "Empowered 75",
        "dualTone": false
       },
       {
        "variant": "Empowered 75 Stealth ACFC",
-       "price": 2904000,
+       "price": 2914000,
        "trim": "Empowered 75",
        "dualTone": false
       },
       {
        "variant": "Empowered QWD 75",
-       "price": 2929000,
+       "price": 2939000,
        "trim": "Empowered QWD 75",
        "dualTone": false
       },
       {
        "variant": "Empowered QWD 75 ACFC",
-       "price": 2979000,
+       "price": 2989000,
        "trim": "Empowered QWD 75",
        "dualTone": false
       },
       {
        "variant": "Empowered QWD 75 Stealth",
-       "price": 3004000,
+       "price": 3014000,
        "trim": "Empowered QWD 75",
        "dualTone": false
       },
       {
        "variant": "Empowered QWD 75 Stealth ACFC",
-       "price": 3054000,
+       "price": 3064000,
        "trim": "Empowered QWD 75",
        "dualTone": false
       }
      ],
-     "from": 2179000,
+     "from": 2189000,
      "note": "ACFC versions include an AC fast charger."
     }
    }

@@ -2233,27 +2233,27 @@
     ],
     "noCity": false,
     "status": "checked",
-    "checked": "12 Oct 2026",
-    "source": "CarDekho Jaipur price page (www.cardekho.com/tata-safari/car-price-in-jaipur.htm)",
+    "checked": "17 Dec 2026",
+    "source": "CarDekho Jaipur price page (www.cardekho.com/tata/safari/price-in-jaipur)",
     "brochure": null,
     "byTrim": {
      "Smart": {
       "Jaipur": 1339990
      },
      "Pure X": {
-      "Jaipur": 1684990
+      "Jaipur": 1696990
      },
      "Adventure X+": {
-      "Jaipur": 1814990
+      "Jaipur": 1826990
      },
      "Accomplished X": {
-      "Jaipur": 2129990
+      "Jaipur": 2141990
      },
      "Accomplished X+": {
-      "Jaipur": 2304990
+      "Jaipur": 2316990
      },
      "Accomplished Ultra": {
-      "Jaipur": 2364990
+      "Jaipur": 2376990
      }
     },
     "jaipur": {
@@ -2272,235 +2272,235 @@
       },
       {
        "variant": "Pure X Petrol",
-       "price": 1684990,
+       "price": 1696990,
        "trim": "Pure X",
        "dualTone": false
       },
       {
        "variant": "Pure X DARK Petrol",
-       "price": 1734990,
+       "price": 1746990,
        "trim": "Pure X",
        "dualTone": false
       },
       {
        "variant": "Pure X Diesel",
-       "price": 1794990,
+       "price": 1802990,
        "trim": "Pure X",
        "dualTone": false
       },
       {
        "variant": "Adventure X Plus Petrol",
-       "price": 1814990,
+       "price": 1826990,
        "trim": "Adventure X+",
        "dualTone": false
       },
       {
        "variant": "Pure X Petrol AT",
-       "price": 1834990,
+       "price": 1846990,
        "trim": "Pure X",
        "dualTone": false
       },
       {
        "variant": "Pure X Dark Diesel",
-       "price": 1859990,
+       "price": 1867990,
        "trim": "Pure X",
        "dualTone": false
       },
       {
        "variant": "Adventure X Plus DARK Petrol",
-       "price": 1869990,
+       "price": 1881990,
        "trim": "Adventure X+",
        "dualTone": false
       },
       {
        "variant": "Pure X DARK Petrol AT",
-       "price": 1884990,
+       "price": 1896990,
        "trim": "Pure X",
        "dualTone": false
       },
       {
        "variant": "Adventure X Plus Diesel",
-       "price": 1939990,
+       "price": 1947990,
        "trim": "Adventure X+",
        "dualTone": false
       },
       {
        "variant": "Pure X Diesel AT",
-       "price": 1944990,
+       "price": 1952990,
        "trim": "Pure X",
        "dualTone": false
       },
       {
        "variant": "Adventure X Plus Petrol AT",
-       "price": 1979990,
+       "price": 1991990,
        "trim": "Adventure X+",
        "dualTone": false
       },
       {
        "variant": "Adventure X Plus Dark Diesel",
-       "price": 1994990,
+       "price": 2002990,
        "trim": "Adventure X+",
        "dualTone": false
       },
       {
        "variant": "Pure X Dark Diesel AT",
-       "price": 1999990,
+       "price": 2007990,
        "trim": "Pure X",
        "dualTone": false
       },
       {
        "variant": "Adventure X Plus DARK Petrol AT",
-       "price": 2029990,
+       "price": 2041990,
        "trim": "Adventure X+",
        "dualTone": false
       },
       {
        "variant": "Adventure X Plus Diesel AT",
-       "price": 2104990,
+       "price": 2112990,
        "trim": "Adventure X+",
        "dualTone": false
       },
       {
        "variant": "Accomplished X Petrol",
-       "price": 2129990,
+       "price": 2141990,
        "trim": "Accomplished X",
        "dualTone": false
       },
       {
        "variant": "Adventure X Plus Dark Diesel AT",
-       "price": 2159990,
+       "price": 2167990,
        "trim": "Adventure X+",
        "dualTone": false
       },
       {
        "variant": "Accomplished X DARK Petrol",
-       "price": 2174990,
+       "price": 2186990,
        "trim": "Accomplished X",
        "dualTone": false
       },
       {
        "variant": "Accomplished X Diesel",
-       "price": 2234990,
-       "trim": "Accomplished X",
-       "dualTone": false
-      },
-      {
-       "variant": "Accomplished X Petrol AT",
-       "price": 2289990,
+       "price": 2242990,
        "trim": "Accomplished X",
        "dualTone": false
       },
       {
        "variant": "Accomplished X Dark Diesel",
-       "price": 2289990,
+       "price": 2297990,
+       "trim": "Accomplished X",
+       "dualTone": false
+      },
+      {
+       "variant": "Accomplished X Petrol AT",
+       "price": 2301990,
        "trim": "Accomplished X",
        "dualTone": false
       },
       {
        "variant": "Accomplished X Plus Petrol",
-       "price": 2304990,
+       "price": 2316990,
        "trim": "Accomplished X+",
        "dualTone": false
       },
       {
        "variant": "Accomplished X Plus 6S Petrol",
-       "price": 2314990,
+       "price": 2326990,
        "trim": "Accomplished X+",
        "dualTone": false
       },
       {
        "variant": "Accomplished X DARK Petrol AT",
-       "price": 2339990,
+       "price": 2351990,
        "trim": "Accomplished X",
        "dualTone": false
       },
       {
        "variant": "Accomplished X Plus DARK Petrol",
-       "price": 2339990,
+       "price": 2351990,
        "trim": "Accomplished X+",
        "dualTone": false
       },
       {
        "variant": "Accomplished X Plus 6S DARK Petrol",
-       "price": 2349990,
+       "price": 2361990,
        "trim": "Accomplished X+",
        "dualTone": false
       },
       {
        "variant": "Accomplished Ultra Petrol",
-       "price": 2364990,
+       "price": 2376990,
        "trim": "Accomplished Ultra",
        "dualTone": false
       },
       {
        "variant": "Accomplished Ultra 6S Petrol",
-       "price": 2374990,
+       "price": 2386990,
        "trim": "Accomplished Ultra",
        "dualTone": false
       },
       {
        "variant": "Accomplished Ultra DARK Petrol",
-       "price": 2389990,
-       "trim": "Accomplished Ultra",
-       "dualTone": false
-      },
-      {
-       "variant": "Accomplished Ultra 6S DARK Petrol",
-       "price": 2399990,
-       "trim": "Accomplished Ultra",
-       "dualTone": false
-      },
-      {
-       "variant": "Accomplished Ultra Red DARK Petrol",
-       "price": 2399990,
+       "price": 2401990,
        "trim": "Accomplished Ultra",
        "dualTone": false
       },
       {
        "variant": "Accomplished X Diesel AT",
-       "price": 2399990,
+       "price": 2407990,
        "trim": "Accomplished X",
        "dualTone": false
       },
       {
+       "variant": "Accomplished Ultra 6S DARK Petrol",
+       "price": 2411990,
+       "trim": "Accomplished Ultra",
+       "dualTone": false
+      },
+      {
+       "variant": "Accomplished Ultra Red DARK Petrol",
+       "price": 2411990,
+       "trim": "Accomplished Ultra",
+       "dualTone": false
+      },
+      {
        "variant": "Accomplished Ultra Red DARK 6S Petrol",
-       "price": 2409990,
+       "price": 2422990,
        "trim": "Accomplished Ultra",
        "dualTone": false
       },
       {
        "variant": "Accomplished X Plus Diesel",
-       "price": 2414990,
+       "price": 2422990,
        "trim": "Accomplished X+",
        "dualTone": false
       },
       {
        "variant": "Accomplished X Plus 6S Diesel",
-       "price": 2424990,
+       "price": 2432990,
        "trim": "Accomplished X+",
        "dualTone": false
       },
       {
        "variant": "Accomplished Ultra Stealth Petrol",
-       "price": 2425990,
+       "price": 2437990,
        "trim": "Accomplished Ultra",
        "dualTone": false
       },
       {
        "variant": "Accomplished X Plus Petrol AT",
-       "price": 2449990,
+       "price": 2461990,
        "trim": "Accomplished X+",
        "dualTone": false
       },
       {
        "variant": "Accomplished X Plus 6S Petrol AT",
-       "price": 2459990,
+       "price": 2471990,
        "trim": "Accomplished X+",
        "dualTone": false
       },
       {
        "variant": "Accomplished X Plus DARK Petrol AT",
-       "price": 2484990,
+       "price": 2496990,
        "trim": "Accomplished X+",
        "dualTone": false
       }

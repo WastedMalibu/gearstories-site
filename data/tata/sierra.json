@@ -2580,7 +2580,7 @@
     ],
     "noCity": false,
     "status": "checked",
-    "checked": "16 Dec 2026",
+    "checked": "17 Dec 2026",
     "source": "CarDekho Jaipur price page (www.cardekho.com/tata-sierra/car-price-in-jaipur.htm)",
     "brochure": null,
     "byTrim": {
@@ -2610,6 +2610,9 @@
      },
      "Accomplished": {
       "Jaipur": 1809000
+     },
+     "Accomplished+": {
+      "Jaipur": 2039000
      }
     },
     "jaipur": {
@@ -2792,6 +2795,12 @@
        "variant": "Accomplished Diesel",
        "price": 1909000,
        "trim": "Accomplished",
+       "dualTone": false
+      },
+      {
+       "variant": "Accomplished Plus Diesel",
+       "price": 2039000,
+       "trim": "Accomplished+",
        "dualTone": false
       }
      ],
@@ -4353,7 +4362,7 @@
     ],
     "noCity": false,
     "status": "checked",
-    "checked": "16 Dec 2026",
+    "checked": "17 Dec 2026",
     "source": "CarDekho Jaipur price page (www.cardekho.com/tata-sierra/car-price-in-jaipur.htm)",
     "brochure": null,
     "byTrim": {
@@ -4371,6 +4380,9 @@
      },
      "Accomplished": {
       "Jaipur": 1839000
+     },
+     "Accomplished+": {
+      "Jaipur": 2069000
      }
     },
     "jaipur": {
@@ -4469,6 +4481,12 @@
        "variant": "Adventure Plus L Dark Turbo Petrol",
        "price": 1939000,
        "trim": "Adventure+ L",
+       "dualTone": false
+      },
+      {
+       "variant": "Accomplished Plus Dark Diesel",
+       "price": 2069000,
+       "trim": "Accomplished+",
        "dualTone": false
       }
      ],
@@ -6971,135 +6989,135 @@
     ],
     "noCity": false,
     "status": "checked",
-    "checked": "3 Oct 2026",
-    "source": "CarDekho Jaipur price page (www.cardekho.com/tata-sierra-ev/car-price-in-jaipur.htm)",
+    "checked": "17 Dec 2026",
+    "source": "CarDekho Jaipur price page (www.cardekho.com/tata/sierra-ev/price-in-jaipur)",
     "brochure": null,
     "byTrim": {
      "Pure 63": {
-      "Jaipur": 1879000
+      "Jaipur": 1889000
      },
      "Pure S 63": {
-      "Jaipur": 1999000
+      "Jaipur": 2009000
      },
      "Adventure 63": {
-      "Jaipur": 2099000
+      "Jaipur": 2109000
      },
      "Adventure 75": {
-      "Jaipur": 2219000
+      "Jaipur": 2229000
      },
      "Empowered 63": {
-      "Jaipur": 2279000
+      "Jaipur": 2289000
      },
      "Empowered 75": {
-      "Jaipur": 2379000
+      "Jaipur": 2389000
      },
      "Empowered A 75": {
-      "Jaipur": 2479000
+      "Jaipur": 2489000
      },
      "Empowered A AWD 75": {
-      "Jaipur": 2599000
+      "Jaipur": 2609000
      }
     },
     "jaipur": {
      "rows": [
       {
        "variant": "Pure 63 RWD",
-       "price": 1879000,
+       "price": 1889000,
        "trim": "Pure 63",
        "dualTone": false
       },
       {
        "variant": "Pure 63 RWD ACFC",
-       "price": 1928000,
+       "price": 1938000,
        "trim": "Pure 63",
        "dualTone": false
       },
       {
        "variant": "Pure S 63 RWD",
-       "price": 1999000,
+       "price": 2009000,
        "trim": "Pure S 63",
        "dualTone": false
       },
       {
        "variant": "Pure S 63 RWD ACFC",
-       "price": 2048000,
+       "price": 2058000,
        "trim": "Pure S 63",
        "dualTone": false
       },
       {
        "variant": "Adventure 63 RWD",
-       "price": 2099000,
+       "price": 2109000,
        "trim": "Adventure 63",
        "dualTone": false
       },
       {
        "variant": "Adventure 63 RWD ACFC",
-       "price": 2148000,
+       "price": 2158000,
        "trim": "Adventure 63",
        "dualTone": false
       },
       {
        "variant": "Adventure 75 RWD",
-       "price": 2219000,
+       "price": 2229000,
        "trim": "Adventure 75",
        "dualTone": false
       },
       {
        "variant": "Adventure 75 RWD ACFC",
-       "price": 2268000,
+       "price": 2278000,
        "trim": "Adventure 75",
        "dualTone": false
       },
       {
        "variant": "Empowered 63 RWD",
-       "price": 2279000,
+       "price": 2289000,
        "trim": "Empowered 63",
        "dualTone": false
       },
       {
        "variant": "Empowered 63 RWD ACFC",
-       "price": 2328000,
+       "price": 2338000,
        "trim": "Empowered 63",
        "dualTone": false
       },
       {
        "variant": "Empowered 75 RWD",
-       "price": 2379000,
+       "price": 2389000,
        "trim": "Empowered 75",
        "dualTone": false
       },
       {
        "variant": "Empowered 75 RWD ACFC",
-       "price": 2428000,
+       "price": 2438000,
        "trim": "Empowered 75",
        "dualTone": false
       },
       {
        "variant": "Empowered A 75 RWD",
-       "price": 2479000,
+       "price": 2489000,
        "trim": "Empowered A 75",
        "dualTone": false
       },
       {
        "variant": "Empowered A 75 RWD ACFC",
-       "price": 2528000,
+       "price": 2538000,
        "trim": "Empowered A 75",
        "dualTone": false
       },
       {
        "variant": "Empowered A 75 AWD",
-       "price": 2599000,
+       "price": 2609000,
        "trim": "Empowered A AWD 75",
        "dualTone": false
       },
       {
        "variant": "Empowered A 75 AWD ACFC",
-       "price": 2648000,
+       "price": 2658000,
        "trim": "Empowered A AWD 75",
        "dualTone": false
       }
      ],
-     "from": 1879000,
+     "from": 1889000,
      "note": "ACFC versions include an AC fast charger."
     }
    }

@@ -3194,39 +3194,39 @@
     ],
     "noCity": false,
     "status": "checked",
-    "checked": "9 Oct 2026",
-    "source": "CarDekho Jaipur price page (www.cardekho.com/tata/curvv-ev/price-in-jaipur)",
+    "checked": "17 Dec 2026",
+    "source": "CarDekho Jaipur price page (www.cardekho.com/tata-curvv-ev/car-price-in-jaipur.htm)",
     "brochure": null,
     "byTrim": {
      "Accomplished X 55": {
-      "Jaipur": 1719000
+      "Jaipur": 1729000
      },
      "Empowered X 55": {
-      "Jaipur": 1939000
+      "Jaipur": 1949000
      }
     },
     "jaipur": {
      "rows": [
       {
        "variant": "Accomplished X 55",
-       "price": 1719000,
+       "price": 1729000,
        "trim": "Accomplished X 55",
        "dualTone": false
       },
       {
        "variant": "Empowered X 55",
-       "price": 1939000,
+       "price": 1949000,
        "trim": "Empowered X 55",
        "dualTone": false
       },
       {
        "variant": "Empowered X 55 Dark",
-       "price": 1969000,
+       "price": 1979000,
        "trim": "Empowered X 55",
        "dualTone": false
       }
      ],
-     "from": 1719000,
+     "from": 1729000,
      "note": null
     }
    }

@@ -3578,69 +3578,69 @@
     ],
     "noCity": false,
     "status": "checked",
-    "checked": "26 Sep 2026",
-    "source": "CarDekho Jaipur price page (www.cardekho.com/tata/punch-ev/price-in-jaipur)",
+    "checked": "17 Dec 2026",
+    "source": "CarDekho Jaipur price page (www.cardekho.com/tata-punch-ev/car-price-in-jaipur.htm)",
     "brochure": null,
     "byTrim": {
      "Smart 30": {
-      "Jaipur": 979000
+      "Jaipur": 989000
      },
      "Smart+ 30": {
-      "Jaipur": 1039000
+      "Jaipur": 1049000
      },
      "Smart+ 40": {
-      "Jaipur": 1119000
+      "Jaipur": 1129000
      },
      "Adventure 40": {
-      "Jaipur": 1194000
+      "Jaipur": 1204000
      },
      "Empowered 40": {
-      "Jaipur": 1269000
+      "Jaipur": 1279000
      },
      "Empowered+ S 40": {
-      "Jaipur": 1299000
+      "Jaipur": 1309000
      }
     },
     "jaipur": {
      "rows": [
       {
        "variant": "Smart 30",
-       "price": 979000,
+       "price": 989000,
        "trim": "Smart 30",
        "dualTone": false
       },
       {
        "variant": "Smart Plus 30",
-       "price": 1039000,
+       "price": 1049000,
        "trim": "Smart+ 30",
        "dualTone": false
       },
       {
        "variant": "Smart Plus 40",
-       "price": 1119000,
+       "price": 1129000,
        "trim": "Smart+ 40",
        "dualTone": false
       },
       {
        "variant": "Adventure 40",
-       "price": 1194000,
+       "price": 1204000,
        "trim": "Adventure 40",
        "dualTone": false
       },
       {
        "variant": "Empowered 40",
-       "price": 1269000,
+       "price": 1279000,
        "trim": "Empowered 40",
        "dualTone": false
       },
       {
        "variant": "Empowered Plus S 40",
-       "price": 1299000,
+       "price": 1309000,
        "trim": "Empowered+ S 40",
        "dualTone": false
       }
      ],
-     "from": 979000,
+     "from": 989000,
      "note": null
     }
    }

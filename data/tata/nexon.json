@@ -2262,300 +2262,303 @@
     ],
     "noCity": false,
     "status": "checked",
-    "checked": "11 Oct 2026",
+    "checked": "17 Dec 2026",
     "source": "CarDekho Jaipur price page (www.cardekho.com/tata/nexon/price-in-jaipur)",
     "brochure": null,
     "byTrim": {
      "Smart": {
-      "Jaipur": 739990
+      "Jaipur": 744990
      },
      "Smart +": {
-      "Jaipur": 821990
+      "Jaipur": 826990
      },
      "Smart + S": {
-      "Jaipur": 851990
+      "Jaipur": 856990
      },
      "Pure +": {
-      "Jaipur": 906990
+      "Jaipur": 911990
      },
      "Pure + S": {
-      "Jaipur": 939990
+      "Jaipur": 941990
      },
      "Pure + PS": {
-      "Jaipur": 971990
+      "Jaipur": 976990
      },
      "Creative": {
-      "Jaipur": 1016990
+      "Jaipur": 1021990
      },
      "Creative + S": {
-      "Jaipur": 1046990
+      "Jaipur": 1051990
      },
      "Creative + PS": {
-      "Jaipur": 1139990
+      "Jaipur": 1151990
+     },
+     "Fearless + PS": {
+      "Jaipur": 1246990
      }
     },
     "jaipur": {
      "rows": [
       {
        "variant": "Smart Petrol",
-       "price": 739990,
+       "price": 744990,
        "trim": "Smart",
        "dualTone": false
       },
       {
        "variant": "Smart Plus Petrol",
-       "price": 821990,
+       "price": 826990,
        "trim": "Smart +",
        "dualTone": false
       },
       {
        "variant": "Smart CNG",
-       "price": 834990,
+       "price": 839990,
        "trim": "Smart",
        "dualTone": false
       },
       {
        "variant": "Smart Plus S Petrol",
-       "price": 851990,
+       "price": 856990,
        "trim": "Smart + S",
        "dualTone": false
       },
       {
        "variant": "Smart Plus Petrol AMT",
-       "price": 891990,
+       "price": 896990,
        "trim": "Smart +",
        "dualTone": false
       },
       {
        "variant": "Pure Plus Petrol",
-       "price": 906990,
+       "price": 911990,
        "trim": "Pure +",
        "dualTone": false
       },
       {
        "variant": "Smart Plus CNG",
-       "price": 926990,
+       "price": 931990,
        "trim": "Smart +",
        "dualTone": false
       },
       {
        "variant": "Smart Plus Diesel",
-       "price": 926990,
+       "price": 931990,
        "trim": "Smart +",
        "dualTone": false
       },
       {
        "variant": "Pure Plus S Petrol",
-       "price": 939990,
+       "price": 941990,
        "trim": "Pure + S",
        "dualTone": false
       },
       {
-       "variant": "Smart Plus S CNG",
-       "price": 956990,
+       "variant": "Smart Plus S Diesel",
+       "price": 961990,
        "trim": "Smart + S",
        "dualTone": false
       },
       {
-       "variant": "Smart Plus S Diesel",
-       "price": 956990,
+       "variant": "Smart Plus S CNG",
+       "price": 961990,
        "trim": "Smart + S",
        "dualTone": false
       },
       {
        "variant": "Pure Plus Petrol AMT",
-       "price": 971990,
+       "price": 976990,
        "trim": "Pure +",
        "dualTone": false
       },
       {
        "variant": "Pure Plus PS Petrol",
-       "price": 971990,
+       "price": 976990,
        "trim": "Pure + PS",
        "dualTone": false
       },
       {
        "variant": "Pure Plus S Petrol AMT",
-       "price": 999990,
+       "price": 1004990,
        "trim": "Pure + S",
        "dualTone": false
       },
       {
        "variant": "Pure Plus CNG",
-       "price": 999990,
-       "trim": "Pure +",
-       "dualTone": false
-      },
-      {
-       "variant": "Pure Plus S CNG",
-       "price": 999990,
-       "trim": "Pure + S",
-       "dualTone": false
-      },
-      {
-       "variant": "Pure Plus Diesel",
-       "price": 999990,
+       "price": 1004990,
        "trim": "Pure +",
        "dualTone": false
       },
       {
        "variant": "Creative Petrol",
-       "price": 1016990,
+       "price": 1021990,
        "trim": "Creative",
        "dualTone": false
       },
       {
        "variant": "Creative CAMO Petrol",
-       "price": 1016990,
+       "price": 1021990,
        "trim": "Creative",
        "dualTone": false
       },
       {
-       "variant": "Pure Plus PS Petrol AMT",
+       "variant": "Pure Plus Diesel",
        "price": 1026990,
+       "trim": "Pure +",
+       "dualTone": false
+      },
+      {
+       "variant": "Pure Plus S CNG",
+       "price": 1026990,
+       "trim": "Pure + S",
+       "dualTone": false
+      },
+      {
+       "variant": "Pure Plus PS Petrol AMT",
+       "price": 1031990,
        "trim": "Pure + PS",
        "dualTone": false
       },
       {
        "variant": "Creative Plus S Petrol",
-       "price": 1046990,
+       "price": 1051990,
        "trim": "Creative + S",
        "dualTone": false
       },
       {
        "variant": "Pure Plus S Diesel",
-       "price": 1051990,
+       "price": 1056990,
        "trim": "Pure + S",
        "dualTone": false
       },
       {
        "variant": "Pure Plus PS CNG",
-       "price": 1061990,
+       "price": 1066990,
+       "trim": "Pure + PS",
+       "dualTone": false
+      },
+      {
+       "variant": "Pure Plus PS Diesel",
+       "price": 1076990,
        "trim": "Pure + PS",
        "dualTone": false
       },
       {
        "variant": "Creative Plus S CAMO Petrol",
-       "price": 1071990,
+       "price": 1076990,
        "trim": "Creative + S",
        "dualTone": false
       },
       {
-       "variant": "Pure Plus PS Diesel",
-       "price": 1071990,
-       "trim": "Pure + PS",
-       "dualTone": false
-      },
-      {
-       "variant": "Creative Petrol AMT",
-       "price": 1086990,
-       "trim": "Creative",
-       "dualTone": false
-      },
-      {
        "variant": "Pure Plus Diesel AMT",
-       "price": 1086990,
+       "price": 1091990,
        "trim": "Pure +",
        "dualTone": false
       },
       {
-       "variant": "Creative Plus S Dark Petrol",
+       "variant": "Creative Petrol AMT",
        "price": 1091990,
+       "trim": "Creative",
+       "dualTone": false
+      },
+      {
+       "variant": "Creative Plus S Dark Petrol",
+       "price": 1096990,
        "trim": "Creative + S",
        "dualTone": false
       },
       {
        "variant": "Creative CAMO Petrol AMT",
-       "price": 1111990,
+       "price": 1116990,
        "trim": "Creative",
        "dualTone": false
       },
       {
        "variant": "Creative Plus S Petrol AMT",
-       "price": 1116990,
+       "price": 1121990,
        "trim": "Creative + S",
        "dualTone": false
       },
       {
        "variant": "Creative CNG",
-       "price": 1121990,
+       "price": 1126990,
        "trim": "Creative",
        "dualTone": false
       },
       {
        "variant": "Creative Diesel",
-       "price": 1136990,
+       "price": 1141990,
        "trim": "Creative",
        "dualTone": false
       },
       {
        "variant": "Pure Plus PS Diesel AMT",
-       "price": 1136990,
+       "price": 1141990,
        "trim": "Pure + PS",
        "dualTone": false
       },
       {
-       "variant": "Creative Plus PS DT Petrol",
-       "price": 1139990,
-       "trim": "Creative + PS",
-       "dualTone": true
-      },
-      {
        "variant": "Creative Petrol DCA",
-       "price": 1141990,
-       "trim": "Creative",
-       "dualTone": false
-      },
-      {
-       "variant": "Creative Plus S CAMO Petrol AMT",
-       "price": 1141990,
-       "trim": "Creative + S",
-       "dualTone": false
-      },
-      {
-       "variant": "Creative CAMO CNG",
        "price": 1146990,
        "trim": "Creative",
        "dualTone": false
       },
       {
-       "variant": "Creative Plus S CNG",
+       "variant": "Creative Plus S CAMO Petrol AMT",
+       "price": 1146990,
+       "trim": "Creative + S",
+       "dualTone": false
+      },
+      {
+       "variant": "Creative Plus PS DT Petrol",
        "price": 1151990,
+       "trim": "Creative + PS",
+       "dualTone": true
+      },
+      {
+       "variant": "Creative CAMO CNG",
+       "price": 1151990,
+       "trim": "Creative",
+       "dualTone": false
+      },
+      {
+       "variant": "Creative Plus S CNG",
+       "price": 1156990,
        "trim": "Creative + S",
        "dualTone": false
       },
       {
        "variant": "Creative Plus S Dark Petrol AMT",
-       "price": 1161990,
+       "price": 1166990,
        "trim": "Creative + S",
        "dualTone": false
       },
       {
        "variant": "Creative CAMO Petrol DCA",
-       "price": 1166990,
+       "price": 1171990,
        "trim": "Creative",
        "dualTone": false
       },
       {
        "variant": "Creative Plus PS CAMO Petrol",
-       "price": 1171990,
+       "price": 1176990,
        "trim": "Creative + PS",
        "dualTone": false
       },
       {
        "variant": "Creative Plus S CAMO CNG",
-       "price": 1176990,
+       "price": 1181990,
        "trim": "Creative + S",
        "dualTone": false
       },
       {
-       "variant": "Creative Plus PS Dark Petrol",
-       "price": 1186990,
-       "trim": "Creative + PS",
-       "dualTone": false
+       "variant": "Fearless Plus PS DT Petrol",
+       "price": 1246990,
+       "trim": "Fearless + PS",
+       "dualTone": true
       }
      ],
-     "from": 739990,
+     "from": 744990,
      "note": "CarDekho's Jaipur page lists more versions than we could read; the dearest versions may be missing here."
     }
    }
