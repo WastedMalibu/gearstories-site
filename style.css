@@ -62,7 +62,7 @@ h2{font-size:clamp(34px,5vw,56px)}
 }
 
 /* Hero (cream) */
-.hero{position:relative;isolation:isolate;overflow:hidden;text-align:center;--fb:clamp(180px,15vw,230px);padding:max(384px,21.5vw) 0 var(--fb);background:#fff;
+.hero{position:relative;isolation:isolate;overflow:hidden;text-align:center;--fb:clamp(180px,15vw,230px);padding:max(440px,24.6vw) 0 var(--fb);background:#fff;
   --ink:#F4EFE4;--muted:#E4DCCB;--acc:#C9A24B;--acc-ink:#10201A;--ghost-line:rgba(244,239,228,.6);--focus:#C9A24B}
 /* Studio photo: full width behind the hero, darkened under the words, melting into the white news section below */
 .hero-bg{position:absolute;inset:0;z-index:-1;pointer-events:none;overflow:hidden;
