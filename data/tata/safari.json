@@ -195,10 +195,10 @@
       },
       {
        "label": "Boot space",
-       "unit": "L",
+       "unit": "",
        "values": [
-        "420 (V211) / 680 (V215) with 3rd row folded; 827 (V212) / 1550 (V214) with 2nd and 3rd rows folded",
-        "420 (V211) / 680 (V215) with 3rd row folded; 827 (V212) / 1550 (V214) with 2nd and 3rd rows folded"
+        "420 L (V211) / 680 L (V215) with 3rd row folded; 827 L (V212) / 1550 L (V214) with 2nd and 3rd rows folded",
+        "420 L (V211) / 680 L (V215) with 3rd row folded; 827 L (V212) / 1550 L (V214) with 2nd and 3rd rows folded"
        ],
        "note": null,
        "page": 36

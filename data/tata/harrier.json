@@ -189,10 +189,10 @@
       },
       {
        "label": "Boot space",
-       "unit": "L",
+       "unit": "",
        "values": [
-        "445 (V210); 815 with rear seat folded (V212)",
-        "445 (V210); 815 with rear seat folded (V212)"
+        "445 L (V210); 815 L with rear seat folded (V212)",
+        "445 L (V210); 815 L with rear seat folded (V212)"
        ],
        "note": null,
        "page": 20

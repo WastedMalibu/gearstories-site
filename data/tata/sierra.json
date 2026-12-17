@@ -230,11 +230,11 @@
       },
       {
        "label": "Boot space",
-       "unit": "L",
+       "unit": "",
        "values": [
-        "622; 1257 with rear seat folded",
-        "622; 1257 with rear seat folded",
-        "622; 1257 with rear seat folded"
+        "622 L; 1257 L with rear seat folded",
+        "622 L; 1257 L with rear seat folded",
+        "622 L; 1257 L with rear seat folded"
        ],
        "note": "VDA method.",
        "page": 34
@@ -2998,11 +2998,11 @@
       },
       {
        "label": "Boot space",
-       "unit": "L",
+       "unit": "",
        "values": [
-        "622; 1257 with rear seat folded",
-        "622; 1257 with rear seat folded",
-        "622; 1257 with rear seat folded"
+        "622 L; 1257 L with rear seat folded",
+        "622 L; 1257 L with rear seat folded",
+        "622 L; 1257 L with rear seat folded"
        ],
        "note": "VDA method.",
        "page": 5
