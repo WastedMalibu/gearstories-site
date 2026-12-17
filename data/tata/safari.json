@@ -155,7 +155,7 @@
      "rows": [
       {
        "label": "Overall length",
-       "unit": "",
+       "unit": "mm",
        "values": [
         "4668",
         "4668"
@@ -165,7 +165,7 @@
       },
       {
        "label": "Overall width",
-       "unit": "",
+       "unit": "mm",
        "values": [
         "1922",
         "1922"
@@ -175,7 +175,7 @@
       },
       {
        "label": "Overall height",
-       "unit": "",
+       "unit": "mm",
        "values": [
         "1795",
         "1795"
@@ -185,7 +185,7 @@
       },
       {
        "label": "Wheelbase",
-       "unit": "",
+       "unit": "mm",
        "values": [
         "2741",
         "2741"

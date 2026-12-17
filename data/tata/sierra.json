@@ -175,7 +175,7 @@
      "rows": [
       {
        "label": "Overall length",
-       "unit": "",
+       "unit": "mm",
        "values": [
         "4340",
         "4340",
@@ -186,7 +186,7 @@
       },
       {
        "label": "Overall width",
-       "unit": "",
+       "unit": "mm",
        "values": [
         "1841",
         "1841",
@@ -197,7 +197,7 @@
       },
       {
        "label": "Overall height",
-       "unit": "",
+       "unit": "mm",
        "values": [
         "1715",
         "1715",
@@ -208,7 +208,7 @@
       },
       {
        "label": "Wheelbase",
-       "unit": "",
+       "unit": "mm",
        "values": [
         "2730",
         "2730",
@@ -2943,7 +2943,7 @@
      "rows": [
       {
        "label": "Overall length",
-       "unit": "",
+       "unit": "mm",
        "values": [
         "4340",
         "4340",
@@ -2954,7 +2954,7 @@
       },
       {
        "label": "Overall width",
-       "unit": "",
+       "unit": "mm",
        "values": [
         "1841",
         "1841",
@@ -2965,7 +2965,7 @@
       },
       {
        "label": "Overall height",
-       "unit": "",
+       "unit": "mm",
        "values": [
         "1715",
         "1715",
@@ -2976,7 +2976,7 @@
       },
       {
        "label": "Wheelbase",
-       "unit": "",
+       "unit": "mm",
        "values": [
         "2730",
         "2730",
@@ -4730,7 +4730,7 @@
      "rows": [
       {
        "label": "Overall length",
-       "unit": "",
+       "unit": "mm",
        "values": [
         "4340",
         "4340",
@@ -4741,7 +4741,7 @@
       },
       {
        "label": "Overall width",
-       "unit": "",
+       "unit": "mm",
        "values": [
         "1841",
         "1841",
@@ -4752,7 +4752,7 @@
       },
       {
        "label": "Overall height",
-       "unit": "",
+       "unit": "mm",
        "values": [
         "1750",
         "1750",
@@ -4763,7 +4763,7 @@
       },
       {
        "label": "Wheelbase",
-       "unit": "",
+       "unit": "mm",
        "values": [
         "2730",
         "2730",

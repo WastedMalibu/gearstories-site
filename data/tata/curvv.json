@@ -173,7 +173,7 @@
      "rows": [
       {
        "label": "Overall length",
-       "unit": "",
+       "unit": "mm",
        "values": [
         "4308",
         "4308",
@@ -184,7 +184,7 @@
       },
       {
        "label": "Overall width",
-       "unit": "",
+       "unit": "mm",
        "values": [
         "1810",
         "1810",
@@ -195,7 +195,7 @@
       },
       {
        "label": "Overall height",
-       "unit": "",
+       "unit": "mm",
        "values": [
         "1630",
         "1630",
@@ -206,7 +206,7 @@
       },
       {
        "label": "Wheelbase",
-       "unit": "",
+       "unit": "mm",
        "values": [
         "2560",
         "2560",
@@ -2286,7 +2286,7 @@
      "rows": [
       {
        "label": "Overall length",
-       "unit": "",
+       "unit": "mm",
        "values": [
         "4310"
        ],
@@ -2295,7 +2295,7 @@
       },
       {
        "label": "Overall width",
-       "unit": "",
+       "unit": "mm",
        "values": [
         "1810"
        ],
@@ -2304,7 +2304,7 @@
       },
       {
        "label": "Overall height",
-       "unit": "",
+       "unit": "mm",
        "values": [
         "1637"
        ],
@@ -2313,7 +2313,7 @@
       },
       {
        "label": "Wheelbase",
-       "unit": "",
+       "unit": "mm",
        "values": [
         "2560"
        ],
