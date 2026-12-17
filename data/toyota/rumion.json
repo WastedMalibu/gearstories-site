@@ -215,20 +215,20 @@
       },
       {
        "label": "Max kerb weight",
-       "unit": "kg",
+       "unit": "",
        "values": [
-        "1175 to 1200 (MT); 1215 to 1225 (AT)",
-        "1270"
+        "1175 to 1200 kg (MT); 1215 to 1225 kg (AT)",
+        "1270 kg"
        ],
        "note": null,
        "page": 6
       },
       {
        "label": "Gross weight",
-       "unit": "kg",
+       "unit": "",
        "values": [
-        "1760 (MT); 1785 (AT)",
-        "1820"
+        "1760 kg (MT); 1785 kg (AT)",
+        "1820 kg"
        ],
        "note": null,
        "page": 6

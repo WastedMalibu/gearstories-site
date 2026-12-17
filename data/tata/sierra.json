@@ -4692,11 +4692,11 @@
       },
       {
        "label": "DC fast charge, 20-80%",
-       "unit": "min",
+       "unit": "",
        "values": [
-        "~25 (110 kW+ charger)",
-        "~26 (120 kW+ charger)",
-        "~26 (120 kW+ charger)"
+        "~25 min (110 kW+ charger)",
+        "~26 min (120 kW+ charger)",
+        "~26 min (120 kW+ charger)"
        ],
        "note": null,
        "page": 43

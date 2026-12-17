@@ -118,9 +118,9 @@
       },
       {
        "label": "Gross vehicle weight",
-       "unit": "kg",
+       "unit": "",
        "values": [
-        "2650 (4x2) / 2750 (4x4)"
+        "2650 kg (4x2) / 2750 kg (4x4)"
        ],
        "note": null,
        "page": 27

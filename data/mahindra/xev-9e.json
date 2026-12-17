@@ -181,10 +181,10 @@
       },
       {
        "label": "Ground clearance",
-       "unit": "mm",
+       "unit": "",
        "values": [
-        "207 (218 at battery)",
-        "207 (218 at battery)"
+        "207 mm (218 mm at battery)",
+        "207 mm (218 mm at battery)"
        ],
        "note": "Unloaded",
        "page": 7

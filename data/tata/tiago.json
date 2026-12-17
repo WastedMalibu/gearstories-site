@@ -174,9 +174,9 @@
       },
       {
        "label": "Boot space",
-       "unit": "L",
+       "unit": "",
        "values": [
-        "242",
+        "242 L",
         "Not stated"
        ],
        "note": null,

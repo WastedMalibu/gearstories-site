@@ -246,10 +246,10 @@
      "rows": [
       {
        "label": "Kerb weight",
-       "unit": "kg",
+       "unit": "",
        "values": [
-        "1725",
-        "1785 (E2) / 1815 (E3)"
+        "1725 kg",
+        "1785 kg (E2) / 1815 kg (E3)"
        ],
        "note": null,
        "page": 19

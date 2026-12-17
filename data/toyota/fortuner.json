@@ -134,11 +134,11 @@
       },
       {
        "label": "Gross vehicle weight",
-       "unit": "kg",
+       "unit": "",
        "values": [
-        "2510 (2WD)",
-        "2610 (2WD) / 2735 (4WD)",
-        "2735 (4WD)"
+        "2510 kg (2WD)",
+        "2610 kg (2WD) / 2735 kg (4WD)",
+        "2735 kg (4WD)"
        ],
        "note": null,
        "page": 1
@@ -1320,11 +1320,11 @@
       },
       {
        "label": "Gross vehicle weight",
-       "unit": "kg",
+       "unit": "",
        "values": [
-        "2510 (2WD)",
-        "2735 (4WD)",
-        "2735 (4WD)"
+        "2510 kg (2WD)",
+        "2735 kg (4WD)",
+        "2735 kg (4WD)"
        ],
        "note": null,
        "page": 1

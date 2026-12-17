@@ -277,11 +277,11 @@
       },
       {
        "label": "Kerb weight",
-       "unit": "kg",
+       "unit": "",
        "values": [
-        "1055 to 1060",
-        "965 to 970 (MT), 975 (AMT)",
-        "1015 to 1030 (MT), 1055 to 1060 (AT)"
+        "1055 to 1060 kg",
+        "965 to 970 kg (MT), 975 kg (AMT)",
+        "1015 to 1030 kg (MT), 1055 to 1060 kg (AT)"
        ],
        "note": null,
        "page": 12

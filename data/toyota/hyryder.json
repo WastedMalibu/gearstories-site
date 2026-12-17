@@ -306,22 +306,22 @@
       },
       {
        "label": "Kerb weight",
-       "unit": "kg",
+       "unit": "",
        "values": [
-        "1245",
-        "2WD 5MT 1155 to 1185; 2WD 6AT 1190 to 1210",
-        "1265 to 1295"
+        "1245 kg",
+        "2WD 5MT 1155 to 1185 kg; 2WD 6AT 1190 to 1210 kg",
+        "1265 to 1295 kg"
        ],
        "note": null,
        "page": 14
       },
       {
        "label": "Gross vehicle weight",
-       "unit": "kg",
+       "unit": "",
        "values": [
-        "1705",
-        "2WD 5MT 1645; 2WD 6AT 1670",
-        "1755"
+        "1705 kg",
+        "2WD 5MT 1645 kg; 2WD 6AT 1670 kg",
+        "1755 kg"
        ],
        "note": null,
        "page": 14
