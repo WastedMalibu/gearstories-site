@@ -62,18 +62,21 @@ h2{font-size:clamp(34px,5vw,56px)}
 }
 
 /* Hero (cream) */
-.hero{position:relative;isolation:isolate;overflow:hidden;text-align:center;--fb:clamp(180px,15vw,230px);padding:clamp(110px,9vw,160px) 0 var(--fb);background:#fff;
+.hero{position:relative;isolation:isolate;overflow:hidden;text-align:center;--fb:clamp(180px,15vw,230px);padding:clamp(110px,9vw,160px) 0 var(--fb);background-color:#100e0a;
   --ink:#F4EFE4;--muted:#E4DCCB;--acc:#C9A24B;--acc-ink:#10201A;--ghost-line:rgba(244,239,228,.6);--focus:#C9A24B}
-/* Monogram cover: faint brass G emblems on a dark base, quieter behind the words, melting into the white news section below */
+/* Monogram cover: faint brass G emblems on a dark base, quieter behind the words, melting into the white news section below.
+   The dark base is a real background colour (not a gradient image) so phone dark-mode and colour-invert settings change the
+   base and the words together and the text always stays readable. */
 .hero-bg{position:absolute;inset:0;z-index:-1;pointer-events:none;overflow:hidden;
-  background:radial-gradient(ellipse 80% 70% at 50% 38%,#1b170f 0,#100e0a 55%,#0a0907 100%);
   -webkit-mask-image:linear-gradient(to bottom,#000 calc(100% - var(--fb)),rgba(0,0,0,.6) calc(100% - var(--fb)*.5),transparent);
   mask-image:linear-gradient(to bottom,#000 calc(100% - var(--fb)),rgba(0,0,0,.6) calc(100% - var(--fb)*.5),transparent)}
 .hero-bg .mono{position:absolute;inset:-12% 0 0;background:url(img/monogram.webp?v=m1) 0 0/160px 160px repeat;opacity:.09;will-change:transform;
   -webkit-mask-image:radial-gradient(ellipse 55% 45% at 50% 50%,rgba(0,0,0,.3),#000 85%);
   mask-image:radial-gradient(ellipse 55% 45% at 50% 50%,rgba(0,0,0,.3),#000 85%)}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:var(--fb);z-index:-1;pointer-events:none;background-color:#fff;
+  -webkit-mask-image:linear-gradient(to bottom,transparent,rgba(0,0,0,.4) 50%,#000);
+  mask-image:linear-gradient(to bottom,transparent,rgba(0,0,0,.4) 50%,#000)}
 .hero .wrap{position:relative}
-.hero h1,.hero p.lede,.hero .tagline span{text-shadow:0 2px 18px rgba(0,0,0,.45)}
 .tagline{display:flex;align-items:center;justify-content:center;gap:22px;margin:0}
 .tagline i{flex:0 1 64px;min-width:12px;height:1px;background:#7A5A12;opacity:.6}
 .hero .tagline i{background:#D8B665;opacity:.8}
