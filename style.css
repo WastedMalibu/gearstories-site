@@ -70,9 +70,11 @@ h2{font-size:clamp(34px,5vw,56px)}
 .hero-bg{position:absolute;inset:0;z-index:-1;pointer-events:none;overflow:hidden;
   -webkit-mask-image:linear-gradient(to bottom,#000 calc(100% - var(--fb)),rgba(0,0,0,.6) calc(100% - var(--fb)*.5),transparent);
   mask-image:linear-gradient(to bottom,#000 calc(100% - var(--fb)),rgba(0,0,0,.6) calc(100% - var(--fb)*.5),transparent)}
-.hero-bg .mono{position:absolute;inset:-12% 0 0;background:url(img/monogram.webp?v=m1) 0 0/160px 160px repeat;opacity:.09;will-change:transform;
-  -webkit-mask-image:radial-gradient(ellipse 55% 45% at 50% 50%,rgba(0,0,0,.3),#000 85%);
-  mask-image:radial-gradient(ellipse 55% 45% at 50% 50%,rgba(0,0,0,.3),#000 85%)}
+.hero-bg .mono{position:absolute;inset:-12% 0 0;background:url(img/cover-arch-1672.webp?v=a1) 62% 40%/cover no-repeat;will-change:transform}
+/* His arch studio cover (18 Dec): photo shows at the edges, a deep-green veil sits behind the words so the cream text always reads */
+.hero-bg::after{content:"";position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(ellipse 62% 58% at 50% 46%,rgba(10,24,19,.80),rgba(10,24,19,.58) 70%,rgba(10,24,19,.42)),linear-gradient(rgba(10,24,19,.18),rgba(10,24,19,.18))}
+@media(max-width:720px){.hero-bg .mono{background-image:url(img/cover-arch-960.webp?v=a1);background-position:60% 40%}.hero-bg::after{background:linear-gradient(rgba(10,24,19,.74),rgba(10,24,19,.66) 60%,rgba(10,24,19,.55))}}
 .hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:var(--fb);z-index:-1;pointer-events:none;background-color:#fff;
   -webkit-mask-image:linear-gradient(to bottom,transparent,rgba(0,0,0,.4) 50%,#000);
   mask-image:linear-gradient(to bottom,transparent,rgba(0,0,0,.4) 50%,#000)}
