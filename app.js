@@ -199,7 +199,7 @@
     list.forEach(function(r){r.val=r.u*(1-.15*r.p/top); r.cheap=r.u*(1-.4*r.p/top);});
     var picks=uniq(list.filter(function(r){return r.p>=band;}).sort(function(a,b){return b.val-a.val||a.p-b.p;})).slice(0,3);
     var lead=picks[0], used={}; picks.forEach(function(r){used[fkey(r)]=1;});
-    var less=uniq(list.filter(function(r){return r.p<band&&!used[fkey(r)];}).sort(function(a,b){return b.cheap-a.cheap||a.p-b.p;})).slice(0,3);
+    var less=uniq(list.filter(function(r){return r.p<band&&r.u>=lead.u*.75&&!used[fkey(r)];}).sort(function(a,b){return b.cheap-a.cheap||a.p-b.p;})).slice(0,3);
     less.forEach(function(r){used[fkey(r)]=1;});
     var cap=bud*STRETCH, str=uniq(ok.filter(function(r){return r.p>bud&&r.p<=cap&&r.u>=lead.u+3;}).sort(function(a,b){return b.u*(1-.15*b.p/cap)-a.u*(1-.15*a.p/cap)||a.p-b.p;})).slice(0,2);
     var big=list.filter(function(r){return !used[fkey(r)]&&r.c.own!=null&&lead.c.own!=null&&(r.len&&lead.len?(r.len>=lead.len+150||(OWNSEG[r.seg]>OWNSEG[lead.seg]&&r.len>=lead.len)):OWNSEG[r.seg]>OWNSEG[lead.seg])&&r.u>=lead.u-8;})
