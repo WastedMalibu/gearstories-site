@@ -1727,76 +1727,76 @@
     ],
     "noCity": false,
     "status": "checked",
-    "checked": "26 Sep 2026",
+    "checked": "18 Dec 2026",
     "source": "CarDekho Jaipur price page (www.cardekho.com/maruti/brezza/price-in-jaipur)",
     "brochure": null,
     "byTrim": {
      "LXi": {
-      "Jaipur": 739900
+      "Jaipur": 754900
      },
      "VXi": {
-      "Jaipur": 854900
+      "Jaipur": 869900
      },
      "ZXi": {
-      "Jaipur": 984900
+      "Jaipur": 998900
      },
      "ZXi+": {
-      "Jaipur": 1115900
+      "Jaipur": 1130900
      }
     },
     "jaipur": {
      "rows": [
       {
        "variant": "LXi Turbo",
-       "price": 739900,
+       "price": 754900,
        "trim": "LXi",
        "dualTone": false
       },
       {
        "variant": "LXi",
-       "price": 829900,
+       "price": 839900,
        "trim": "LXi",
        "dualTone": false
       },
       {
        "variant": "VXi Turbo",
-       "price": 854900,
+       "price": 869900,
        "trim": "VXi",
        "dualTone": false
       },
       {
        "variant": "VXi",
-       "price": 925900,
+       "price": 930900,
        "trim": "VXi",
        "dualTone": false
       },
       {
        "variant": "LXi CNG",
-       "price": 934900,
+       "price": 944900,
        "trim": "LXi",
        "dualTone": false
       },
       {
        "variant": "ZXi Turbo",
-       "price": 984900,
+       "price": 998900,
        "trim": "ZXi",
        "dualTone": false
       },
       {
        "variant": "ZXi Turbo DT",
-       "price": 999000,
+       "price": 1013000,
        "trim": "ZXi",
        "dualTone": true
       },
       {
        "variant": "VXi CNG",
-       "price": 999000,
+       "price": 1019000,
        "trim": "VXi",
        "dualTone": false
       },
       {
        "variant": "ZXi",
-       "price": 1049900,
+       "price": 1059900,
        "trim": "ZXi",
        "dualTone": false
       },
@@ -1808,61 +1808,61 @@
       },
       {
        "variant": "ZXi DT",
-       "price": 1065500,
+       "price": 1075500,
        "trim": "ZXi",
        "dualTone": true
       },
       {
        "variant": "ZXi Plus Turbo",
-       "price": 1115900,
+       "price": 1130900,
        "trim": "ZXi+",
        "dualTone": false
       },
       {
        "variant": "ZXi Plus Turbo DT",
-       "price": 1131500,
+       "price": 1146500,
        "trim": "ZXi+",
        "dualTone": true
       },
       {
        "variant": "ZXi CNG",
-       "price": 1154900,
+       "price": 1164900,
        "trim": "ZXi",
        "dualTone": false
       },
       {
        "variant": "ZXi CNG DT",
-       "price": 1170500,
+       "price": 1180500,
        "trim": "ZXi",
        "dualTone": true
       },
       {
        "variant": "ZXi AT",
-       "price": 1184900,
+       "price": 1189900,
        "trim": "ZXi",
        "dualTone": false
       },
       {
        "variant": "ZXi AT DT",
-       "price": 1200500,
+       "price": 1205500,
        "trim": "ZXi",
        "dualTone": true
       },
       {
        "variant": "ZXi Plus AT",
-       "price": 1354900,
+       "price": 1359900,
        "trim": "ZXi+",
        "dualTone": false
       },
       {
        "variant": "ZXi Plus AT DT",
-       "price": 1370500,
+       "price": 1375500,
        "trim": "ZXi+",
        "dualTone": true
       }
      ],
-     "from": 739900,
-     "note": "CarDekho served a stored copy of this page, dated 26 Sep 2026, so these prices may have changed since. Turbo, CNG, AT and Dual Tone versions are shown against their trim."
+     "from": 754900,
+     "note": "Turbo, CNG, AT and Dual Tone versions are shown against their trim."
     }
    }
   }

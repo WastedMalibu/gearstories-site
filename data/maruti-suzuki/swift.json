@@ -1749,7 +1749,7 @@
     ],
     "noCity": false,
     "status": "checked",
-    "checked": "3 Oct 2026",
+    "checked": "18 Dec 2026",
     "source": "CarDekho Jaipur price page (www.cardekho.com/maruti/swift/price-in-jaipur)",
     "brochure": null,
     "byTrim": {
@@ -1821,7 +1821,7 @@
       },
       {
        "variant": "VXi CNG AMT",
-       "price": 792400,
+       "price": 802400,
        "trim": "VXi",
        "dualTone": false
       },
@@ -1833,7 +1833,7 @@
       },
       {
        "variant": "VXi Opt CNG AMT",
-       "price": 818400,
+       "price": 828400,
        "trim": "VXi(O)",
        "dualTone": false
       },
@@ -1862,20 +1862,20 @@
        "dualTone": false
       },
       {
-       "variant": "ZXi CNG AMT",
-       "price": 886400,
-       "trim": "ZXi",
-       "dualTone": false
-      },
-      {
        "variant": "ZXi Plus AMT DT",
        "price": 888900,
        "trim": "ZXi+",
        "dualTone": true
+      },
+      {
+       "variant": "ZXi CNG AMT",
+       "price": 896400,
+       "trim": "ZXi",
+       "dualTone": false
       }
      ],
      "from": 583900,
-     "note": "CarDekho served a stored copy of this page, dated 3 Oct 2026, so these prices may have changed since. CNG, AMT and Dual Tone versions are shown against their trim."
+     "note": "CNG, AMT and Dual Tone versions are shown against their trim."
     }
    }
   }

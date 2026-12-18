@@ -2426,15 +2426,15 @@
     ],
     "noCity": false,
     "status": "checked",
-    "checked": "6 Oct 2026",
+    "checked": "18 Dec 2026",
     "source": "CarDekho Jaipur price page (www.cardekho.com/maruti/victoris/price-in-jaipur)",
     "brochure": null,
     "byTrim": {
      "Lxi": {
-      "Jaipur": 1049900
+      "Jaipur": 1059900
      },
      "Vxi": {
-      "Jaipur": 1184900
+      "Jaipur": 1179900
      },
      "Zxi / Zxi(O)": {
       "Jaipur": 1361900
@@ -2447,25 +2447,25 @@
      "rows": [
       {
        "variant": "LXI",
-       "price": 1049900,
+       "price": 1059900,
        "trim": "Lxi",
        "dualTone": false
       },
       {
        "variant": "LXI CNG",
-       "price": 1154900,
+       "price": 1164900,
        "trim": "Lxi",
        "dualTone": false
       },
       {
        "variant": "VXI",
-       "price": 1184900,
+       "price": 1179900,
        "trim": "Vxi",
        "dualTone": false
       },
       {
        "variant": "VXI CNG",
-       "price": 1289900,
+       "price": 1284900,
        "trim": "Vxi",
        "dualTone": false
       },
@@ -2542,16 +2542,16 @@
        "dualTone": true
       },
       {
-       "variant": "ZXI Plus DT",
-       "price": 1544300,
-       "trim": "Zxi+ / Zxi+(O)",
-       "dualTone": true
-      },
-      {
        "variant": "ZXI Plus(O)",
        "price": 1548000,
        "trim": "Zxi+ / Zxi+(O)",
        "dualTone": false
+      },
+      {
+       "variant": "ZXI Plus DT",
+       "price": 1554300,
+       "trim": "Zxi+ / Zxi+(O)",
+       "dualTone": true
       },
       {
        "variant": "ZXI Plus(O) DT",
@@ -2662,8 +2662,8 @@
        "dualTone": true
       }
      ],
-     "from": 1049900,
-     "note": "CarDekho served a stored copy of this page, dated 6 Oct 2026, so these prices may have changed since. (O), CNG, AT, AWD, Strong Hybrid and Dual Tone versions are shown against their trim. CarDekho lists the same price for the last two versions."
+     "from": 1059900,
+     "note": "(O), CNG, AT, AWD, Strong Hybrid and Dual Tone versions are shown against their trim. CarDekho lists the same price for the last two versions."
     }
    }
   }

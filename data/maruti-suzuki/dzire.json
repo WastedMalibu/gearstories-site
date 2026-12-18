@@ -1611,94 +1611,94 @@
     ],
     "noCity": false,
     "status": "checked",
-    "checked": "19 Sep 2026",
+    "checked": "18 Dec 2026",
     "source": "CarDekho Jaipur price page (www.cardekho.com/maruti/dzire/price-in-jaipur)",
     "brochure": null,
     "byTrim": {
      "LXi": {
-      "Jaipur": 630600
+      "Jaipur": 633600
      },
      "VXi": {
-      "Jaipur": 727100
+      "Jaipur": 730100
      },
      "ZXi": {
-      "Jaipur": 827700
+      "Jaipur": 830700
      },
      "ZXi+": {
-      "Jaipur": 896300
+      "Jaipur": 899300
      }
     },
     "jaipur": {
      "rows": [
       {
        "variant": "LXI",
-       "price": 630600,
+       "price": 633600,
        "trim": "LXi",
        "dualTone": false
       },
       {
        "variant": "VXI",
-       "price": 727100,
+       "price": 730100,
        "trim": "VXi",
        "dualTone": false
       },
       {
        "variant": "VXI AMT",
-       "price": 772100,
+       "price": 775100,
        "trim": "VXi",
        "dualTone": false
       },
       {
        "variant": "VXI CNG",
-       "price": 818100,
+       "price": 821100,
        "trim": "VXi",
        "dualTone": false
       },
       {
        "variant": "ZXI",
-       "price": 827700,
+       "price": 830700,
        "trim": "ZXi",
        "dualTone": false
       },
       {
        "variant": "VXI CNG AMT",
-       "price": 853100,
+       "price": 863100,
        "trim": "VXi",
        "dualTone": false
       },
       {
        "variant": "ZXI AMT",
-       "price": 872700,
+       "price": 875700,
        "trim": "ZXi",
        "dualTone": false
       },
       {
        "variant": "ZXI Plus",
-       "price": 896300,
+       "price": 899300,
        "trim": "ZXi+",
        "dualTone": false
       },
       {
        "variant": "ZXI CNG",
-       "price": 918700,
+       "price": 921700,
        "trim": "ZXi",
        "dualTone": false
       },
       {
        "variant": "ZXI Plus AMT",
-       "price": 941300,
+       "price": 944300,
        "trim": "ZXi+",
        "dualTone": false
       },
       {
        "variant": "ZXI CNG AMT",
-       "price": 953700,
+       "price": 963700,
        "trim": "ZXi",
        "dualTone": false
       }
      ],
-     "from": 630600,
-     "note": "CarDekho served a stored copy of this page, dated 19 Sep 2026, so these prices may have changed since. CNG and AMT versions are shown against their trim."
+     "from": 633600,
+     "note": "CNG and AMT versions are shown against their trim."
     }
    }
   },
