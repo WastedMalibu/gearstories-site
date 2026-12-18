@@ -25,7 +25,7 @@
   function init(){
     var sec=$('#showroom'); if(!sec) return;
     get('data/brands.json').then(function(b){
-      brands=b.brands||[]; if(!brands.length) return;
+      brands=(b.brands||[]).slice().sort(function(x,y){var a=norm(x.name),c=norm(y.name);return a<c?-1:a>c?1:0}); if(!brands.length) return;
       $('#srBrands').innerHTML=brands.map(function(x,i){return '<button class="sr-pill y" type="button" data-b="'+esc(x.id)+'" aria-pressed="false">'+esc(x.name)+' <span class="n">'+x.models+'</span></button>'}).join('');
       $('#srBrands').addEventListener('click',function(e){var t=e.target.closest('[data-b]'); if(!t)return; if(search.on){search.on=false; search.q=''; $('#srQ').value=''; $('#showroom').classList.remove('searching');} loadBrand(t.getAttribute('data-b'))});
       door();
@@ -45,17 +45,20 @@
   function loadBrand(id){
     var b=brands.filter(function(x){return x.id===id})[0]; curBrand=b;
     $$('#srBrands [data-b]').forEach(function(x){x.setAttribute('aria-pressed',x.getAttribute('data-b')===id)});
+    var bx=$('#srBrands'), ab=$('#srBrands [aria-pressed="true"]'); if(ab&&bx.scrollWidth>bx.clientWidth+4){try{bx.scrollTo({left:ab.offsetLeft-bx.offsetLeft-(bx.clientWidth-ab.offsetWidth)/2,behavior:'smooth'})}catch(e){bx.scrollLeft=ab.offsetLeft-bx.offsetLeft}}
     return get(b.file).then(function(ix){brandIdx=ix; var bodies=['All'].concat(ix.models.map(function(m){return m.body}).filter(function(v,i,a){return a.indexOf(v)===i})); if(bodies.indexOf('Electric')<0&&ix.models.some(isEV))bodies.push('Electric');
       $('#srBodies').innerHTML=bodies.map(function(x){return '<button class="sr-pill" type="button" data-body="'+esc(x)+'" aria-pressed="'+(x===body)+'">'+esc(x)+'</button>'}).join('');
       grid(); resetShow();});
   }
-  /* No brand chosen yet: a welcome with one door per brand */
+  /* A brand added in the last 21 days (brands.json "added", YYYY-MM-DD) gets a New tag on its door */
+  function isNew(b){if(!b.added)return false; var t=Date.parse(b.added+'T00:00:00+05:30'); return !isNaN(t)&&Date.now()-t<21*864e5}
+  /* No brand chosen yet: a welcome with one door per brand, A to Z. Past six brands the doors go compact so they keep fitting as brands are added */
   function door(){
     $$('#srBrands [data-b]').forEach(function(x){x.setAttribute('aria-pressed','false')});
     $('#srBodies').innerHTML=''; var tot=brands.reduce(function(n,b){return n+(b.models||0)},0);
     $('#srAsOf').textContent=tot+' models · '+brands.length+' brands';
     $('#srGrid').innerHTML='<div class="sr-door"><p class="sr-dk">Welcome in</p><h3>Tell me! <span>Which door are we going into?</span></h3><p class="sr-dp">Pick a brand to walk in, or search any car by name.</p>'+
-      '<div class="sr-doors">'+brands.map(function(b){return '<button type="button" class="sr-dr" data-door="'+esc(b.id)+'"><span class="dr-p" aria-hidden="true"><i></i></span><span class="dr-n">'+esc(b.name)+'</span><span class="dr-c">'+b.models+' models</span></button>'}).join('')+'</div></div>';
+      '<div class="sr-doors'+(brands.length>6?' many':'')+'">'+brands.map(function(b){var nw=isNew(b);return '<button type="button" class="sr-dr" data-door="'+esc(b.id)+'"'+(nw?' aria-label="'+esc(b.name)+', new, '+b.models+' models"':'')+'><span class="dr-p" aria-hidden="true"><i></i></span>'+(nw?'<span class="dr-new" aria-hidden="true">New</span>':'')+'<span class="dr-n">'+esc(b.name)+'</span><span class="dr-c">'+b.models+' models</span></button>'}).join('')+'</div></div>';
     resetShow();
   }
   function resetShow(){var r=$('#srReset'); if(r)r.hidden=!(curBrand||search.on);}
@@ -92,7 +95,7 @@
   // Search every brand at once (the brand indexes are small and load on the first search)
   var search={on:false,q:'',all:null};
   function allIdx(){ if(!search.all) search.all=Promise.all(brands.map(function(b){return get(b.file).then(function(ix){return {b:b,ix:ix}})})); return search.all; }
-  function norm(t){return String(t||'').toLowerCase().replace(/[^a-z0-9]+/g,'')}
+  function norm(t){t=String(t||''); if(t.normalize)t=t.normalize('NFD').replace(/[\u0300-\u036f]/g,''); return t.toLowerCase().replace(/[^a-z0-9]+/g,'')}
   function grid(now){
     if(!search.on&&!brandIdx)return door();
     if(search.on){

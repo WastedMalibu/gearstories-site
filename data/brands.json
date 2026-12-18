@@ -42,6 +42,14 @@
    "maker": "Škoda Auto Volkswagen India",
    "file": "data/volkswagen/index.json",
    "models": 4
+  },
+  {
+   "id": "skoda",
+   "name": "Škoda",
+   "maker": "Škoda Auto Volkswagen India",
+   "file": "data/skoda/index.json",
+   "models": 6,
+   "added": "2026-12-18"
   }
  ]
 }

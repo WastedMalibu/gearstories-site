@@ -21,7 +21,7 @@ for b in brands:
             for g in f['specs']:
                 for r in g['rows']:
                     if len(r['values']) != len(f['specCols']): errs.append(f"{tag}: spec '{r['label']}' value count")
-            if not f['colours']['groups']: errs.append(f"{tag}: no colours")
+            if not f['colours']['groups'] and not f['colours'].get('none'): errs.append(f"{tag}: no colours")
             if f['price']['status'] == 'checked' and not f['price'].get('checked'): errs.append(f"{tag}: checked price without a source")
             pr = f['price']
             if pr.get('cities') != ([] if pr.get('noCity') else ['Jaipur']): errs.append(f"{tag}: prices are Jaipur only, or marked as naming no city")

@@ -1,0 +1,2139 @@
+{
+ "schema": 1,
+ "brand": "skoda",
+ "id": "kushaq",
+ "name": "Kushaq",
+ "body": "SUV",
+ "asOf": "2026-12-18",
+ "families": [
+  {
+   "id": "kushaq",
+   "name": "Kushaq",
+   "kind": "base",
+   "source": {
+    "file": "Kushaq-Brochure-26-11-20.pdf",
+    "label": "Kushaq brochure (last updated 19 Nov 2026)"
+   },
+   "trims": [
+    "Classic+",
+    "Signature",
+    "Sportline",
+    "Prestige",
+    "Monte Carlo"
+   ],
+   "plan": [
+    {
+     "label": "1.0 TSI, 6-speed manual",
+     "cells": [
+      "Yes",
+      "Yes",
+      "Yes",
+      "Yes",
+      "-"
+     ]
+    },
+    {
+     "label": "1.0 TSI, 8-speed automatic",
+     "cells": [
+      "Yes",
+      "Yes",
+      "Yes",
+      "Yes",
+      "Yes"
+     ]
+    },
+    {
+     "label": "1.5 TSI, 7-speed DSG",
+     "cells": [
+      "-",
+      "-",
+      "Yes",
+      "Yes",
+      "Yes"
+     ]
+    }
+   ],
+   "specCols": [
+    "1.0 TSI MT",
+    "1.0 TSI AT",
+    "1.5 TSI DSG"
+   ],
+   "specPage": 23,
+   "specs": [
+    {
+     "group": "Engine",
+     "rows": [
+      {
+       "label": "Engine",
+       "unit": "",
+       "values": [
+        "1.0 TSI turbo petrol, direct injection, 3 cylinders",
+        "1.0 TSI turbo petrol, direct injection, 3 cylinders",
+        "1.5 TSI turbo petrol, direct injection, 4 cylinders with Active Cylinder Technology"
+       ],
+       "note": null,
+       "page": 23
+      },
+      {
+       "label": "Displacement",
+       "unit": "cc",
+       "values": [
+        "999",
+        "999",
+        "1498"
+       ],
+       "note": null,
+       "page": 23
+      },
+      {
+       "label": "Max power",
+       "unit": "",
+       "values": [
+        "115.6 PS (85 kW) @ 5000-5500 rpm",
+        "115.6 PS (85 kW) @ 5000-5500 rpm",
+        "149.6 PS (110 kW) @ 5000-6000 rpm"
+       ],
+       "note": null,
+       "page": 23
+      },
+      {
+       "label": "Max torque",
+       "unit": "",
+       "values": [
+        "178 Nm @ 1750-4000 rpm",
+        "178 Nm @ 1750-4000 rpm",
+        "250 Nm @ 1600-3500 rpm"
+       ],
+       "note": null,
+       "page": 23
+      },
+      {
+       "label": "Gearbox",
+       "unit": "",
+       "values": [
+        "6-speed manual",
+        "8-speed automatic (torque converter)",
+        "7-speed DSG (dry dual clutch)"
+       ],
+       "note": null,
+       "page": 23
+      },
+      {
+       "label": "Drive",
+       "unit": "",
+       "values": [
+        "Front-wheel drive",
+        "Front-wheel drive",
+        "Front-wheel drive"
+       ],
+       "note": null,
+       "page": 23
+      },
+      {
+       "label": "Fuel efficiency",
+       "unit": "",
+       "values": [
+        "19.66 kmpl",
+        "19.09 kmpl",
+        "18.72 kmpl"
+       ],
+       "note": "CMVR rule 115.",
+       "page": 23
+      }
+     ]
+    },
+    {
+     "group": "Dimensions & weight",
+     "rows": [
+      {
+       "label": "Overall length",
+       "unit": "mm",
+       "values": [
+        "4229",
+        "4229",
+        "4229"
+       ],
+       "note": null,
+       "page": 23
+      },
+      {
+       "label": "Overall width",
+       "unit": "mm",
+       "values": [
+        "1760",
+        "1760",
+        "1760"
+       ],
+       "note": null,
+       "page": 23
+      },
+      {
+       "label": "Overall height",
+       "unit": "mm",
+       "values": [
+        "1612",
+        "1612",
+        "1612"
+       ],
+       "note": null,
+       "page": 23
+      },
+      {
+       "label": "Wheelbase",
+       "unit": "mm",
+       "values": [
+        "2651",
+        "2651",
+        "2651"
+       ],
+       "note": null,
+       "page": 23
+      },
+      {
+       "label": "Ground clearance",
+       "unit": "",
+       "values": [
+        "155 mm (minimum, laden)",
+        "155 mm (minimum, laden)",
+        "155 mm (minimum, laden)"
+       ],
+       "note": null,
+       "page": 23
+      },
+      {
+       "label": "Seating capacity",
+       "unit": "",
+       "values": [
+        "5",
+        "5",
+        "5"
+       ],
+       "note": null,
+       "page": 23
+      },
+      {
+       "label": "Boot space",
+       "unit": "",
+       "values": [
+        "385 L (491 L, 1,405 L folded)",
+        "385 L (491 L, 1,405 L folded)",
+        "385 L (491 L, 1,405 L folded)"
+       ],
+       "note": "The brochure prints three figures, 385 / 491 / 1,405 litres.",
+       "page": 23
+      },
+      {
+       "label": "Fuel tank",
+       "unit": "",
+       "values": [
+        "50 L",
+        "50 L",
+        "50 L"
+       ],
+       "note": null,
+       "page": 23
+      },
+      {
+       "label": "Kerb weight",
+       "unit": "",
+       "values": [
+        "1232-1265 kg",
+        "1270-1300 kg",
+        "1302-1322 kg"
+       ],
+       "note": null,
+       "page": 23
+      },
+      {
+       "label": "Gross weight",
+       "unit": "kg",
+       "values": [
+        "1650",
+        "1680",
+        "1730"
+       ],
+       "note": null,
+       "page": 23
+      }
+     ]
+    },
+    {
+     "group": "Brakes, suspension & tyres",
+     "rows": [
+      {
+       "label": "Front suspension",
+       "unit": "",
+       "values": [
+        "McPherson with lower triangular links and stabiliser bar",
+        "McPherson with lower triangular links and stabiliser bar",
+        "McPherson with lower triangular links and stabiliser bar"
+       ],
+       "note": null,
+       "page": 23
+      },
+      {
+       "label": "Rear suspension",
+       "unit": "",
+       "values": [
+        "Twist beam axle",
+        "Twist beam axle",
+        "Twist beam axle"
+       ],
+       "note": null,
+       "page": 23
+      },
+      {
+       "label": "Front brakes",
+       "unit": "",
+       "values": [
+        "Disc",
+        "Disc",
+        "Disc"
+       ],
+       "note": null,
+       "page": 23
+      },
+      {
+       "label": "Rear brakes",
+       "unit": "",
+       "values": [
+        "Drum",
+        "Drum",
+        "Disc"
+       ],
+       "note": null,
+       "page": 23
+      },
+      {
+       "label": "Steering",
+       "unit": "",
+       "values": [
+        "Electro-mechanical, power assisted",
+        "Electro-mechanical, power assisted",
+        "Electro-mechanical, power assisted"
+       ],
+       "note": null,
+       "page": 23
+      },
+      {
+       "label": "Wheels",
+       "unit": "",
+       "values": [
+        "Alloy 6J x 16 (Classic+); alloy 6J x 17 (other trims)",
+        "Alloy 6J x 16 (Classic+); alloy 6J x 17 (other trims)",
+        "Alloy 6J x 16 (Classic+); alloy 6J x 17 (other trims)"
+       ],
+       "note": null,
+       "page": 23
+      },
+      {
+       "label": "Tyres",
+       "unit": "",
+       "values": [
+        "205/60 R16 (Classic+); 205/55 R17 (other trims)",
+        "205/60 R16 (Classic+); 205/55 R17 (other trims)",
+        "205/60 R16 (Classic+); 205/55 R17 (other trims)"
+       ],
+       "note": null,
+       "page": 23
+      }
+     ]
+    }
+   ],
+   "features": [
+    {
+     "section": "Engine & Transmission",
+     "page": 24,
+     "rows": [
+      {
+       "cat": null,
+       "label": "1.0 TSI, MT",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "-"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "1.0 TSI, AT",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "1.5 TSI, DSG",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      }
+     ]
+    },
+    {
+     "section": "Safety",
+     "page": 24,
+     "rows": [
+      {
+       "cat": null,
+       "label": "6 Airbags (2 front, 2 front side, 2 curtain)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "ESC (Electronic Stability Control), ABS (Anti-lock Braking System) and EBD",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "MKB (Multi Collision Braking)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "EDS (Electronic Differential Lock System), XDS and XDS+",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "TCS (Traction Control System), MSR (Motor Slip Regulation)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "BDW (Brake Disc Wiping)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "ROP (Roll Over Protection)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "HHC (Hill Hold Control)",
+       "cells": [
+        "AT only",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "TPMS (Tyre Pressure Monitoring System)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Three-point seatbelts for front and rear seats with reminder",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Isofix for rear seats with top tether",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Child-proof rear door and window locking",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Engine immobiliser",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "-",
+        "-"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Anti-theft alarm system",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Horn",
+       "cells": [
+        "Single-tone",
+        "Dual-tone",
+        "Dual-tone",
+        "Dual-tone",
+        "Dual-tone"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Rain sensing wipers",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Rear wiper and defogger",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Auto dimming inside rear view mirror",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Anti glare outside rear view mirror",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      }
+     ]
+    },
+    {
+     "section": "Wheels",
+     "page": 24,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Alloy wheels",
+       "cells": [
+        "R16 Grus",
+        "R17 Vega Silver",
+        "R17 Vega Black",
+        "R17 Radim",
+        "R17 Vega Dual Tone (1.0 TSI); R17 Sagittarius (1.5 TSI)"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Spare wheel, space saver",
+       "cells": [
+        "R15",
+        "R15",
+        "R15",
+        "R16",
+        "R16"
+       ],
+       "page": 24
+      }
+     ]
+    },
+    {
+     "section": "Lights",
+     "page": 25,
+     "rows": [
+      {
+       "cat": null,
+       "label": "LED headlamps",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 25
+      },
+      {
+       "cat": null,
+       "label": "Daytime running lights",
+       "cells": [
+        "Single bar design (MT), Multi bar design (AT)",
+        "Multi bar design",
+        "Multi bar design",
+        "Multi bar design",
+        "Multi bar design"
+       ],
+       "page": 25
+      },
+      {
+       "cat": null,
+       "label": "Fog lamps",
+       "cells": [
+        "AT only",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 25
+      },
+      {
+       "cat": null,
+       "label": "Grille light band",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 25
+      },
+      {
+       "cat": null,
+       "label": "Automatic headlamps",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 25
+      },
+      {
+       "cat": null,
+       "label": "LED turn indicators on outside mirrors",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 25
+      },
+      {
+       "cat": null,
+       "label": "LED tail lamps",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 25
+      },
+      {
+       "cat": null,
+       "label": "Sequential rear turn indicators",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 25
+      },
+      {
+       "cat": null,
+       "label": "Rear illuminated band",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 25
+      },
+      {
+       "cat": null,
+       "label": "Rear fog lamp",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 25
+      },
+      {
+       "cat": null,
+       "label": "Coming/leaving home lights",
+       "cells": [
+        "Manual",
+        "Automatic",
+        "Automatic",
+        "Automatic",
+        "Automatic"
+       ],
+       "page": 25
+      },
+      {
+       "cat": null,
+       "label": "Interior ambient lighting",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 25
+      },
+      {
+       "cat": null,
+       "label": "Footwell illumination",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 25
+      },
+      {
+       "cat": null,
+       "label": "Luggage lamp",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 25
+      }
+     ]
+    },
+    {
+     "section": "Exterior",
+     "page": 25,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Outside rear view mirrors",
+       "cells": [
+        "Body Colour",
+        "Body Colour",
+        "Body Colour",
+        "Body Colour",
+        "Body Colour / Glossy Black (Dual Tone only)"
+       ],
+       "page": 25
+      },
+      {
+       "cat": null,
+       "label": "Outside door handles",
+       "cells": [
+        "Body Colour",
+        "Body Colour",
+        "Body Colour with Dark Chrome Accent",
+        "Body Colour with Chrome Accent",
+        "Body Colour with Dark Chrome Accent"
+       ],
+       "page": 25
+      },
+      {
+       "cat": null,
+       "label": "B and C pillar cover",
+       "cells": [
+        "Matt Black",
+        "Matt Black",
+        "Glossy Black",
+        "Glossy Black",
+        "Glossy Black"
+       ],
+       "page": 25
+      },
+      {
+       "cat": null,
+       "label": "Window garnish",
+       "cells": [
+        "Black",
+        "Black",
+        "Black",
+        "Chrome",
+        "Black"
+       ],
+       "page": 25
+      },
+      {
+       "cat": null,
+       "label": "Roof rails (50 kg load)",
+       "cells": [
+        "Black",
+        "Silver",
+        "Black",
+        "Silver",
+        "Black"
+       ],
+       "page": 25
+      },
+      {
+       "cat": null,
+       "label": "Shark fin antenna",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 25
+      },
+      {
+       "cat": null,
+       "label": "Front and rear diffuser",
+       "cells": [
+        "Black Grained",
+        "Silver",
+        "Glossy Black",
+        "Silver",
+        "Glossy Black"
+       ],
+       "page": 25
+      },
+      {
+       "cat": null,
+       "label": "Side cladding",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 25
+      },
+      {
+       "cat": null,
+       "label": "Front grille decorative element",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "Chrome Ribs",
+        "Sporty Red Stripes and Badge"
+       ],
+       "page": 25
+      },
+      {
+       "cat": null,
+       "label": "Sporty red brake calipers",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "1.5 TSI only"
+       ],
+       "page": 25
+      },
+      {
+       "cat": null,
+       "label": "Badging on fender",
+       "cells": [
+        "'Škoda'",
+        "'Škoda'",
+        "'Škoda'",
+        "'Škoda'",
+        "'Monte Carlo'"
+       ],
+       "page": 25
+      },
+      {
+       "cat": null,
+       "label": "Exclusive badging at rear",
+       "cells": [
+        "-",
+        "-",
+        "'Sportline'",
+        "-",
+        "'Monte Carlo'"
+       ],
+       "page": 25
+      },
+      {
+       "cat": null,
+       "label": "Exclusive engine badging at rear",
+       "cells": [
+        "-",
+        "-",
+        "'TSI' / '1.5 TSI'",
+        "1.5 TSI only",
+        "1.5 TSI only"
+       ],
+       "page": 25
+      },
+      {
+       "cat": null,
+       "label": "Trunk garnish",
+       "cells": [
+        "-",
+        "-",
+        "Glossy Black",
+        "Chrome",
+        "Glossy Black"
+       ],
+       "page": 25
+      },
+      {
+       "cat": null,
+       "label": "Tailgate spoiler",
+       "cells": [
+        "Body Colour",
+        "Body Colour",
+        "Body Colour",
+        "Body Colour",
+        "Dual Tone"
+       ],
+       "page": 25
+      },
+      {
+       "cat": null,
+       "label": "Interior trim colour",
+       "cells": [
+        "Black",
+        "Black and Beige",
+        "Black",
+        "Black and Beige",
+        "Black"
+       ],
+       "page": 25
+      }
+     ]
+    },
+    {
+     "section": "Interior",
+     "page": 26,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Dashboard décor",
+       "cells": [
+        "Black Grained",
+        "Dark Silver Matt",
+        "Carbon Steel Matt",
+        "Dark Silver Matt",
+        "Nashik Red Matt"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Red stitching on steering wheel, seats and armrests",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Seat material",
+       "cells": [
+        "Fabric",
+        "Fabric",
+        "Fabric",
+        "Leatherette",
+        "Leatherette"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Seat trim colour",
+       "cells": [
+        "Combination Woven Pattern Black and Greige",
+        "Combination Stripped Pattern Black and Greige",
+        "Combination Stripped Pattern Black and Greige",
+        "Beige",
+        "Black"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Armrest material",
+       "cells": [
+        "Fabric",
+        "Fabric",
+        "Fabric",
+        "Leatherette",
+        "Leatherette"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Chrome steering wheel insert, side air vents and interior door handles",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Chrome dashboard line, gear knob frame and handbrake button",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Front scuff plates with inscription",
+       "cells": [
+        "'Kushaq'",
+        "'Kushaq'",
+        "'Kushaq'",
+        "'Kushaq'",
+        "'Monte Carlo'"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Leatherette steering wheel and gear shift knob",
+       "cells": [
+        "AT only",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Instrument cluster",
+       "cells": [
+        "Dials with 8.89 cm monochrome display",
+        "20.32 cm Virtual Cockpit",
+        "20.32 cm Virtual Cockpit",
+        "26.03 cm Virtual Cockpit",
+        "26.03 cm Virtual Cockpit with Red Theme"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Aluminium pedals",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "-",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Electric sunroof",
+       "cells": [
+        "Single-pane",
+        "Single-pane",
+        "Single-pane",
+        "Panoramic",
+        "Panoramic"
+       ],
+       "page": 26
+      }
+     ]
+    },
+    {
+     "section": "Comfort",
+     "page": 26,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Climatronic auto AC with Air Care function",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Adjustable dual rear AC vents",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "IR cut glass",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Front sun visors with vanity mirror",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Sliding front centre armrest",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Driver seat height adjustable",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "-",
+        "-"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Driver and co-driver seats with electric adjust",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Ventilated front seats",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Rear seat massager",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Rear centre armrest with cupholder",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Three height adjustable rear headrests",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Height and length adjustable steering wheel",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Front and rear power windows",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Driver side power window one-touch",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      },
+      {
+       "cat": null,
+       "label": "Outside mirrors electric adjustment",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 26
+      }
+     ]
+    },
+    {
+     "section": "Convenience",
+     "page": 27,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Start stop recuperation",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "2-spoke multi-function steering wheel",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Paddle shifters",
+       "cells": [
+        "AT only",
+        "AT only",
+        "AT only",
+        "AT/DSG only",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Cruise control",
+       "cells": [
+        "AT only",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Rear view camera",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Central door locking with speed sensor",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "KESSY (keyless locking/unlocking and engine start/stop)",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Rear seats foldable",
+       "cells": [
+        "100% without split",
+        "60:40 split",
+        "60:40 split",
+        "60:40 split",
+        "60:40 split"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Outside mirror folding",
+       "cells": [
+        "Manual",
+        "Electric",
+        "Electric",
+        "Electric",
+        "Electric"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Parking sensors",
+       "cells": [
+        "Rear",
+        "Park Pilot (front and rear)",
+        "Park Pilot (front and rear)",
+        "Park Pilot (front and rear)",
+        "Park Pilot (front and rear)"
+       ],
+       "page": 27
+      }
+     ]
+    },
+    {
+     "section": "Infotainment & Connectivity",
+     "page": 27,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Infotainment system",
+       "cells": [
+        "17.7 cm touchscreen",
+        "25.6 cm touchscreen with App Store",
+        "25.6 cm touchscreen with App Store",
+        "25.6 cm touchscreen with App Store",
+        "25.6 cm touchscreen with App Store and Red Theme"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "AI Assistant powered by Google Cloud",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Smartlink Apple CarPlay and Android Auto",
+       "cells": [
+        "Wired",
+        "Wired and Wireless",
+        "Wired and Wireless",
+        "Wired and Wireless",
+        "Wired and Wireless"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "6 speakers",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "-",
+        "-"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Škoda Sound System: 6 speakers, subwoofer and amplifier",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Wireless charging 15W",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "12V power socket in front",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "1x USB-A socket in infotainment system",
+       "cells": [
+        "S",
+        "-",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "2x USB-C socket in front",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "2x USB-C socket in rear",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Inbuilt connectivity via dongle",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 27
+      }
+     ]
+    },
+    {
+     "section": "Storage",
+     "page": 27,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Cooled glovebox",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Cupholders and storage in front centre console",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Storage box below front centre armrest",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Door bottle holders",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Front seat back pockets",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Rear parcel shelf",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      }
+     ]
+    },
+    {
+     "section": "Simply Clever",
+     "page": 27,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Smart clip ticket holder",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Utility recess on dashboard",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Smart grip mat in front cupholder",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Mobile pocket in front seat back pockets",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Coat hooks",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "2 bag hooks in boot",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Reflective tape on all doors",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      }
+     ]
+    }
+   ],
+   "footnotes": [
+    "\"AT only\" marks a feature fitted to the automatic version of that trim only (pages 24 to 27).",
+    "Some pages of this brochure carry older tables hidden under the printed ones; we read the tables as they appear on the page."
+   ],
+   "colours": {
+    "page": 22,
+    "note": "Dual tone colours are offered on Monte Carlo only; the brochure does not name the roof colour. Cappuccino Beige is for the Monte Carlo 1.5 TSI only.",
+    "groups": [
+     {
+      "name": "Classic+",
+      "page": 22,
+      "items": [
+       {
+        "name": "Carbon Steel",
+        "hex": "#4a4d52",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Lava Blue",
+        "hex": "#1d3a68",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Candy White",
+        "hex": "#f2f2ee",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Brilliant Silver",
+        "hex": "#b9bcbf",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Cherry Red",
+        "hex": "#8e1b25",
+        "matte": false,
+        "roof": null,
+        "new": false
+       }
+      ],
+      "interior": null
+     },
+     {
+      "name": "Signature",
+      "page": 22,
+      "items": [
+       {
+        "name": "Carbon Steel",
+        "hex": "#4a4d52",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Lava Blue",
+        "hex": "#1d3a68",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Deep Black",
+        "hex": "#141416",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Candy White",
+        "hex": "#f2f2ee",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Brilliant Silver",
+        "hex": "#b9bcbf",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Cherry Red",
+        "hex": "#8e1b25",
+        "matte": false,
+        "roof": null,
+        "new": false
+       }
+      ],
+      "interior": null
+     },
+     {
+      "name": "Sportline, Prestige",
+      "page": 22,
+      "items": [
+       {
+        "name": "Carbon Steel",
+        "hex": "#4a4d52",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Lava Blue",
+        "hex": "#1d3a68",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Deep Black",
+        "hex": "#141416",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Candy White",
+        "hex": "#f2f2ee",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Brilliant Silver",
+        "hex": "#b9bcbf",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Cherry Red",
+        "hex": "#8e1b25",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Shimla Green",
+        "hex": "#2f4a3c",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Steel Grey",
+        "hex": "#6b6f74",
+        "matte": false,
+        "roof": null,
+        "new": false
+       }
+      ],
+      "interior": null
+     },
+     {
+      "name": "Monte Carlo",
+      "page": 22,
+      "items": [
+       {
+        "name": "Lava Blue",
+        "hex": "#1d3a68",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Deep Black",
+        "hex": "#141416",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Candy White (dual tone)",
+        "hex": "#f2f2ee",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Brilliant Silver (dual tone)",
+        "hex": "#b9bcbf",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Cherry Red (dual tone)",
+        "hex": "#8e1b25",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Cappuccino Beige (dual tone)",
+        "hex": "#b9a88d",
+        "matte": false,
+        "roof": null,
+        "new": true
+       },
+       {
+        "name": "Shimla Green (dual tone)",
+        "hex": "#2f4a3c",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Steel Grey (dual tone)",
+        "hex": "#6b6f74",
+        "matte": false,
+        "roof": null,
+        "new": false
+       }
+      ],
+      "interior": null
+     }
+    ]
+   },
+   "warranty": {
+    "page": 28,
+    "items": [
+     {
+      "label": "Standard warranty (Škoda Super Care)",
+      "text": "4 years or 1,00,000 km, whichever comes first"
+     },
+     {
+      "label": "Free services",
+      "text": "4 free services at 1,000, 7,500, 15,000 and 30,000 km (labour only; parts, consumables and lubricants are paid)"
+     },
+     {
+      "label": "Roadside assistance",
+      "text": "4 years, within Škoda Assist coverage areas"
+     }
+    ]
+   },
+   "flags": [
+    "Power in PS is worked out from the brochure's kW figure (1 kW = 1.36 PS); the brochure's own kW figure is shown in brackets."
+   ],
+   "price": {
+    "cities": [
+     "Jaipur"
+    ],
+    "noCity": false,
+    "status": "checked",
+    "checked": "18 Dec 2026",
+    "source": "CarDekho Jaipur price page (www.cardekho.com/skoda/kushaq/price-in-jaipur)",
+    "brochure": null,
+    "byTrim": {
+     "Classic+": {
+      "Jaipur": 1069000
+     },
+     "Signature": {
+      "Jaipur": 1459000
+     },
+     "Sportline": {
+      "Jaipur": 1474000
+     },
+     "Prestige": {
+      "Jaipur": 1679000
+     },
+     "Monte Carlo": {
+      "Jaipur": 1789000
+     }
+    },
+    "jaipur": {
+     "rows": [
+      {
+       "variant": "1.0 Classic+",
+       "price": 1069000,
+       "trim": "Classic+",
+       "dualTone": false
+      },
+      {
+       "variant": "1.0 Classic+ AT",
+       "price": 1289000,
+       "trim": "Classic+",
+       "dualTone": false
+      },
+      {
+       "variant": "1.0 Signature",
+       "price": 1459000,
+       "trim": "Signature",
+       "dualTone": false
+      },
+      {
+       "variant": "1.0 Sportline",
+       "price": 1474000,
+       "trim": "Sportline",
+       "dualTone": false
+      },
+      {
+       "variant": "1.0 Signature AT",
+       "price": 1559000,
+       "trim": "Signature",
+       "dualTone": false
+      },
+      {
+       "variant": "1.0 Sportline AT",
+       "price": 1574000,
+       "trim": "Sportline",
+       "dualTone": false
+      },
+      {
+       "variant": "1.0 Prestige",
+       "price": 1679000,
+       "trim": "Prestige",
+       "dualTone": false
+      },
+      {
+       "variant": "1.0 Prestige AT",
+       "price": 1759000,
+       "trim": "Prestige",
+       "dualTone": false
+      },
+      {
+       "variant": "1.0 Monte Carlo AT",
+       "price": 1789000,
+       "trim": "Monte Carlo",
+       "dualTone": false
+      },
+      {
+       "variant": "1.5 Prestige DSG",
+       "price": 1879000,
+       "trim": "Prestige",
+       "dualTone": false
+      },
+      {
+       "variant": "1.5 Monte Carlo DSG",
+       "price": 1899000,
+       "trim": "Monte Carlo",
+       "dualTone": false
+      }
+     ],
+     "from": 1069000,
+     "note": "CarDekho shows the base price live; the other versions come from its Jaipur table, which says prices were updated in October 2026. Its live Jaipur on-road prices match them."
+    }
+   }
+  }
+ ]
+}

@@ -666,8 +666,8 @@
   },
   {
    "key": "kushaq",
-   "brand": "Skoda",
-   "n": "Skoda Kushaq",
+   "brand": "Škoda",
+   "n": "Škoda Kushaq",
    "k": "15,000 km or yearly",
    "y": [
     [
@@ -693,14 +693,16 @@
    ],
    "note": "Spinny's text states ₹33,215, but its yearly figures add up to this total.",
    "src": "Spinny's 5-year running cost guide for this car (updated November to December 2026)",
-   "match": [],
+   "match": [
+    "kushaq"
+   ],
    "total": 30318,
-   "inShowroom": false
+   "inShowroom": true
   },
   {
    "key": "slavia",
-   "brand": "Skoda",
-   "n": "Skoda Slavia",
+   "brand": "Škoda",
+   "n": "Škoda Slavia",
    "k": "15,000 km or yearly",
    "y": [
     [
@@ -726,9 +728,11 @@
    ],
    "note": "First routine service is free. Listed before GST.",
    "src": "Spinny's 5-year running cost guide for this car (updated November to December 2026)",
-   "match": [],
+   "match": [
+    "slavia"
+   ],
    "total": 33164,
-   "inShowroom": false
+   "inShowroom": true
   },
   {
    "key": "virtus",

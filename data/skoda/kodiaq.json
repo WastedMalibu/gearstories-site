@@ -1,0 +1,1571 @@
+{
+ "schema": 1,
+ "brand": "skoda",
+ "id": "kodiaq",
+ "name": "Kodiaq",
+ "body": "SUV",
+ "asOf": "2026-12-18",
+ "families": [
+  {
+   "id": "kodiaq",
+   "name": "Kodiaq",
+   "kind": "base",
+   "source": {
+    "file": "Kodiaq-NG-Brochure-070526.pdf",
+    "label": "Kodiaq brochure (May 2026)"
+   },
+   "trims": [
+    "Lounge",
+    "Sportline",
+    "Selection L&K"
+   ],
+   "plan": [
+    {
+     "label": "2.0 TSI, 7-speed DSG, 4x4",
+     "cells": [
+      "Yes",
+      "Yes",
+      "Yes"
+     ]
+    }
+   ],
+   "specCols": [
+    "2.0 TSI DSG 4x4"
+   ],
+   "specPage": 26,
+   "specs": [
+    {
+     "group": "Engine",
+     "rows": [
+      {
+       "label": "Engine",
+       "unit": "",
+       "values": [
+        "2.0 TSI turbo petrol, 4 cylinders"
+       ],
+       "note": null,
+       "page": 26
+      },
+      {
+       "label": "Displacement",
+       "unit": "cc",
+       "values": [
+        "1984"
+       ],
+       "note": null,
+       "page": 26
+      },
+      {
+       "label": "Max power",
+       "unit": "",
+       "values": [
+        "203.9 PS (150 kW) @ 4500-6000 rpm"
+       ],
+       "note": null,
+       "page": 26
+      },
+      {
+       "label": "Max torque",
+       "unit": "",
+       "values": [
+        "320 Nm @ 1500-4400 rpm"
+       ],
+       "note": null,
+       "page": 26
+      },
+      {
+       "label": "Gearbox",
+       "unit": "",
+       "values": [
+        "7-speed DSG automatic"
+       ],
+       "note": null,
+       "page": 26
+      },
+      {
+       "label": "Drive",
+       "unit": "",
+       "values": [
+        "Four-wheel drive (4x4)"
+       ],
+       "note": null,
+       "page": 26
+      },
+      {
+       "label": "Fuel efficiency",
+       "unit": "",
+       "values": [
+        "14.86 kmpl"
+       ],
+       "note": "CMVR rule 115.",
+       "page": 26
+      }
+     ]
+    },
+    {
+     "group": "Dimensions & weight",
+     "rows": [
+      {
+       "label": "Overall length",
+       "unit": "mm",
+       "values": [
+        "4758"
+       ],
+       "note": null,
+       "page": 26
+      },
+      {
+       "label": "Overall width",
+       "unit": "mm",
+       "values": [
+        "1864"
+       ],
+       "note": null,
+       "page": 26
+      },
+      {
+       "label": "Overall height",
+       "unit": "mm",
+       "values": [
+        "1679"
+       ],
+       "note": null,
+       "page": 26
+      },
+      {
+       "label": "Wheelbase",
+       "unit": "mm",
+       "values": [
+        "2791"
+       ],
+       "note": null,
+       "page": 26
+      },
+      {
+       "label": "Ground clearance",
+       "unit": "",
+       "values": [
+        "155 mm (laden)"
+       ],
+       "note": null,
+       "page": 26
+      },
+      {
+       "label": "Seating capacity",
+       "unit": "",
+       "values": [
+        "5 (Lounge); 7 (Sportline, Selection L&K)"
+       ],
+       "note": null,
+       "page": 26
+      },
+      {
+       "label": "Boot space",
+       "unit": "",
+       "values": [
+        "281 L (786 L, 1,976 L folded)"
+       ],
+       "note": "The brochure prints three figures, 281 / 786 / 1,976 litres.",
+       "page": 26
+      },
+      {
+       "label": "Fuel tank",
+       "unit": "",
+       "values": [
+        "62 L"
+       ],
+       "note": null,
+       "page": 26
+      },
+      {
+       "label": "Kerb weight",
+       "unit": "",
+       "values": [
+        "1765 kg (Lounge); 1820 kg (Sportline); 1825 kg (Selection L&K)"
+       ],
+       "note": null,
+       "page": 26
+      },
+      {
+       "label": "Gross weight",
+       "unit": "",
+       "values": [
+        "2390 kg (Lounge); 2420 kg (Sportline, Selection L&K)"
+       ],
+       "note": null,
+       "page": 26
+      }
+     ]
+    },
+    {
+     "group": "Brakes, suspension & tyres",
+     "rows": [
+      {
+       "label": "Front suspension",
+       "unit": "",
+       "values": [
+        "McPherson with lower triangular links and torsion stabiliser"
+       ],
+       "note": null,
+       "page": 26
+      },
+      {
+       "label": "Rear suspension",
+       "unit": "",
+       "values": [
+        "Multi-element axle with longitudinal and transverse links, torsion stabiliser"
+       ],
+       "note": null,
+       "page": 26
+      },
+      {
+       "label": "Front brakes",
+       "unit": "",
+       "values": [
+        "Disc"
+       ],
+       "note": null,
+       "page": 26
+      },
+      {
+       "label": "Rear brakes",
+       "unit": "",
+       "values": [
+        "Disc"
+       ],
+       "note": null,
+       "page": 26
+      },
+      {
+       "label": "Steering",
+       "unit": "",
+       "values": [
+        "Electric power assisted"
+       ],
+       "note": null,
+       "page": 26
+      },
+      {
+       "label": "Wheels",
+       "unit": "",
+       "values": [
+        "Alloy 7.5J x 18"
+       ],
+       "note": null,
+       "page": 26
+      },
+      {
+       "label": "Tyres",
+       "unit": "",
+       "values": [
+        "235/55 R18; spare 145/85 R18"
+       ],
+       "note": null,
+       "page": 26
+      }
+     ]
+    }
+   ],
+   "features": [
+    {
+     "section": "Safety",
+     "page": 27,
+     "rows": [
+      {
+       "cat": null,
+       "label": "9 Airbags (2 front + 1 centre + 2 front side + 2 rear side + 2 curtain)",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "ESC (electronic stabilising system)",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "ABS (anti-lock braking system)",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "EBD (electronic brakeforce distribution)",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "MSR (engine drag torque control)",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "ASR (traction control system)",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "EDL (electronic diﬀerential lock)",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "HBA (hydraulic brake assist)",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "DSR (driver steering recommendation)",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "RBS (rain brake support)",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "ESBS (electronic stability braking system)",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "MCB (multi-collision brake)",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "XDS+ (cross diﬀerential system)",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Isoﬁx and TopTether system on front-passenger seat and second row seats",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Dual-Tone Horn",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Advanced Driver Attention & Drowsiness Monitor",
+       "cells": [
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Pre Crash proactive passenger protection system",
+       "cells": [
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Hill Start Assist & Hill Descent Control",
+       "cells": [
+        "S",
+        "-",
+        "S"
+       ],
+       "page": 27
+      }
+     ]
+    },
+    {
+     "section": "Driver Assistance Systems",
+     "page": 27,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Adaptive Cruise Control",
+       "cells": [
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Front Assist with warning and braking reaction",
+       "cells": [
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Lane Assist - Lane keeping system",
+       "cells": [
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Side Assist - Blind spot detection & Lane change system",
+       "cells": [
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Rear Traﬃc Alert",
+       "cells": [
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Exit Warning System",
+       "cells": [
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 27
+      }
+     ]
+    },
+    {
+     "section": "Wheels",
+     "page": 27,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Alloy Wheels R(18), Soira",
+       "cells": [
+        "-",
+        "S",
+        "-"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Alloy Wheels R(18), Mazeno",
+       "cells": [
+        "S",
+        "-",
+        "-"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Alloy Wheels R(18), Mazeno with Aero trims",
+       "cells": [
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 27
+      },
+      {
+       "cat": null,
+       "label": "Spare Wheel R(18), steel space saver",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 27
+      }
+     ]
+    },
+    {
+     "section": "Lights",
+     "page": 28,
+     "rows": [
+      {
+       "cat": null,
+       "label": "LED Headlights with Welcome Eﬀect and Corner function",
+       "cells": [
+        "S",
+        "-",
+        "-"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "LED Matrix headlights with AFS (adaptive front light system), Welcome Eﬀect and Corner function",
+       "cells": [
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Front grill with horizontal Light Strip",
+       "cells": [
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "LED Rear Lights with Welcome Eﬀect and Dynamic Blinker",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Exterior Mirrors with boarding spots and Škoda logo projection",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Interior Ambient Mood Lighting in dashboard, footwell, front doors and rear doors",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 28
+      }
+     ]
+    },
+    {
+     "section": "Exterior",
+     "page": 28,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Exterior styling elements in Glossy Black",
+       "cells": [
+        "-",
+        "S",
+        "-"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Exterior styling elements in matte Unique Dark Chrome",
+       "cells": [
+        "S",
+        "-",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Roof rails",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Glossy black window framing",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Rear spoiler with ﬁnlets",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Red decorative strip between rear lights",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Sportline badge on front fenders",
+       "cells": [
+        "-",
+        "S",
+        "-"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "L&K badge on front fenders",
+       "cells": [
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Additional front underbody guard plus underbody stone guard",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 28
+      }
+     ]
+    },
+    {
+     "section": "Interior",
+     "page": 28,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Grey Suedia and Fabric Interiors",
+       "cells": [
+        "S",
+        "-",
+        "-"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Black Suedia Interiors",
+       "cells": [
+        "-",
+        "S",
+        "-"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Cognac Leather Interiors",
+       "cells": [
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Sliding Panoramic Sunroof",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "26.03 cm Virtual Cockpit with choice of diﬀerent layouts",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Sport three-spoke leather multifunction steering wheel with shift paddles",
+       "cells": [
+        "-",
+        "S",
+        "-"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Sportline badge on steering wheel",
+       "cells": [
+        "-",
+        "S",
+        "-"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Two-spoke leather multifunction steering wheel with shift paddles",
+       "cells": [
+        "S",
+        "-",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "L&K badge on steering wheel",
+       "cells": [
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Aluminium Pedals",
+       "cells": [
+        "-",
+        "S",
+        "-"
+       ],
+       "page": 28
+      },
+      {
+       "cat": null,
+       "label": "Scuﬀ plates in front door apertures",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 28
+      }
+     ]
+    },
+    {
+     "section": "Comfort",
+     "page": 29,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Acoustic side windows in front",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 29
+      },
+      {
+       "cat": null,
+       "label": "Additional acoustic insulation",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 29
+      },
+      {
+       "cat": null,
+       "label": "Climatronic AC 3-zone",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 29
+      },
+      {
+       "cat": null,
+       "label": "Front Driver Seat with Power Adjustment with Memory feature, Co-Driver Seat With Manual Adjustment, both seats with Heating and thigh support extender",
+       "cells": [
+        "S",
+        "-",
+        "-"
+       ],
+       "page": 29
+      },
+      {
+       "cat": null,
+       "label": "Front Sports Seats with Heating, Power Adjustment with Memory feature, thigh support extender",
+       "cells": [
+        "-",
+        "S",
+        "-"
+       ],
+       "page": 29
+      },
+      {
+       "cat": null,
+       "label": "Front Ergo Seats with Pneumatic Massage Function (8-programme), Ventilation, Heating, Power Adjustment with Memory feature, thigh support extender",
+       "cells": [
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 29
+      },
+      {
+       "cat": null,
+       "label": "Front and Rear Power Windows with Pinch Protection",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 29
+      },
+      {
+       "cat": null,
+       "label": "Rolling Sunblinds for Rear Side Windows",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 29
+      },
+      {
+       "cat": null,
+       "label": "Sliding and Reclining second row seats",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 29
+      },
+      {
+       "cat": null,
+       "label": "Three Headrests in second row seats",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 29
+      },
+      {
+       "cat": null,
+       "label": "Armrest with two cupholders in second row seats",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 29
+      },
+      {
+       "cat": null,
+       "label": "Third Row Seats",
+       "cells": [
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 29
+      }
+     ]
+    },
+    {
+     "section": "Convenience",
+     "page": 29,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Gear Selector on the steering column",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 29
+      },
+      {
+       "cat": null,
+       "label": "Smart Dials to control multiple functions with customizable centre dial",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 29
+      },
+      {
+       "cat": null,
+       "label": "Kessy Advanced keyless entry",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 29
+      },
+      {
+       "cat": null,
+       "label": "40:20:40 split-folding backrests in second row",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 29
+      },
+      {
+       "cat": null,
+       "label": "Remote folding pull handle in boot for second row",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 29
+      },
+      {
+       "cat": null,
+       "label": "Electric Tailgate",
+       "cells": [
+        "S",
+        "-",
+        "-"
+       ],
+       "page": 29
+      },
+      {
+       "cat": null,
+       "label": "Electric Tailgate with Virtual Pedal",
+       "cells": [
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 29
+      },
+      {
+       "cat": null,
+       "label": "Park Distance Control parking sensors front and rear with Manoeuvre Assist",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 29
+      },
+      {
+       "cat": null,
+       "label": "Rear View Camera",
+       "cells": [
+        "S",
+        "-",
+        "-"
+       ],
+       "page": 29
+      },
+      {
+       "cat": null,
+       "label": "360 Degree Area View Camera",
+       "cells": [
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 29
+      },
+      {
+       "cat": null,
+       "label": "Intelligent Park Assist",
+       "cells": [
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 29
+      },
+      {
+       "cat": null,
+       "label": "Exterior mirrors with memory feature, auto-dimming, power-folding/adjustable, heated",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 29
+      },
+      {
+       "cat": null,
+       "label": "Frameless interior rearview mirror with auto-dimming",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 29
+      },
+      {
+       "cat": null,
+       "label": "Cruise Control",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 29
+      },
+      {
+       "cat": null,
+       "label": "Drive Mode Select (Eco/Normal/Sport/Oﬀroad/Snow/Individual)",
+       "cells": [
+        "S",
+        "-",
+        "S"
+       ],
+       "page": 29
+      }
+     ]
+    },
+    {
+     "section": "Infotainment & Connectivity",
+     "page": 30,
+     "rows": [
+      {
+       "cat": null,
+       "label": "New Generation Infotainment System with 26.42 cm touchscreen",
+       "cells": [
+        "S",
+        "-",
+        "-"
+       ],
+       "page": 30
+      },
+      {
+       "cat": null,
+       "label": "New Generation Infotainment System with 32.77 cm touchscreen",
+       "cells": [
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 30
+      },
+      {
+       "cat": null,
+       "label": "Wireless Smartlink - Apple Carplay & Android Auto",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 30
+      },
+      {
+       "cat": null,
+       "label": "Sound System 100W 9 Speakers",
+       "cells": [
+        "S",
+        "-",
+        "-"
+       ],
+       "page": 30
+      },
+      {
+       "cat": null,
+       "label": "CANTON Sound System 725W 13 Speakers + Subwoofer",
+       "cells": [
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 30
+      },
+      {
+       "cat": null,
+       "label": "Wireless charging 15W for 2 Phones with ventilation",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 30
+      },
+      {
+       "cat": null,
+       "label": "MyŠkoda Plus App and Connectivity Dongle",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 30
+      },
+      {
+       "cat": null,
+       "label": "4x USB-C 45W sockets (2x front and 2x rear)",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 30
+      },
+      {
+       "cat": null,
+       "label": "1x USB-C 15W socket in rear mirror",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 30
+      }
+     ]
+    },
+    {
+     "section": "Storage",
+     "page": 30,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Upper and Lower Glovebox",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 30
+      },
+      {
+       "cat": null,
+       "label": "Compartment Jumbo Box with Middle Armrest in the Front including cupholder",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 30
+      },
+      {
+       "cat": null,
+       "label": "Front & Rear Door Storage Compartment including bottle holder for upto 1.5L bottle",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 30
+      },
+      {
+       "cat": null,
+       "label": "Storage pockets and mobile phone pockets on the backs of the front seats",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 30
+      },
+      {
+       "cat": null,
+       "label": "Storage compartment (removable) on the rear centre tunnel",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 30
+      }
+     ]
+    },
+    {
+     "section": "Simply Clever",
+     "page": 30,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Display Cleaner for infotainment screen",
+       "cells": [
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 30
+      },
+      {
+       "cat": null,
+       "label": "Parking ticket Clip",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 30
+      },
+      {
+       "cat": null,
+       "label": "Umbrella holder compartment in driver door",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 30
+      },
+      {
+       "cat": null,
+       "label": "Door-panel waste bins",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 30
+      },
+      {
+       "cat": null,
+       "label": "Door Edge Protectors for all doors",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 30
+      },
+      {
+       "cat": null,
+       "label": "Tablet Holders for rear passengers",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 30
+      },
+      {
+       "cat": null,
+       "label": "Bag Hooks in boot",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 30
+      },
+      {
+       "cat": null,
+       "label": "Double side carpet in boot",
+       "cells": [
+        "S",
+        "-",
+        "S"
+       ],
+       "page": 30
+      },
+      {
+       "cat": null,
+       "label": "Flexible cargo element in boot",
+       "cells": [
+        "S",
+        "-",
+        "S"
+       ],
+       "page": 30
+      },
+      {
+       "cat": null,
+       "label": "Net program in boot",
+       "cells": [
+        "S",
+        "-",
+        "S"
+       ],
+       "page": 30
+      }
+     ]
+    }
+   ],
+   "footnotes": [
+    "Lounge is the 5-seater; Sportline and Selection L&K have a third row (pages 26 and 29)."
+   ],
+   "colours": {
+    "page": 24,
+    "note": null,
+    "groups": [
+     {
+      "name": "Lounge",
+      "page": 24,
+      "items": [
+       {
+        "name": "Moon White",
+        "hex": "#ecebe6",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Magic Black",
+        "hex": "#121214",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Graphite Grey",
+        "hex": "#4f5357",
+        "matte": false,
+        "roof": null,
+        "new": false
+       }
+      ],
+      "interior": null
+     },
+     {
+      "name": "Sportline",
+      "page": 24,
+      "items": [
+       {
+        "name": "Moon White",
+        "hex": "#ecebe6",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Magic Black",
+        "hex": "#121214",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Graphite Grey",
+        "hex": "#4f5357",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Race Blue",
+        "hex": "#2a4f8f",
+        "matte": false,
+        "roof": null,
+        "new": false
+       }
+      ],
+      "interior": null
+     },
+     {
+      "name": "Selection L&K",
+      "page": 24,
+      "items": [
+       {
+        "name": "Moon White",
+        "hex": "#ecebe6",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Magic Black",
+        "hex": "#121214",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Graphite Grey",
+        "hex": "#4f5357",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Race Blue",
+        "hex": "#2a4f8f",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Bronx Gold",
+        "hex": "#8d7a55",
+        "matte": false,
+        "roof": null,
+        "new": false
+       }
+      ],
+      "interior": null
+     }
+    ]
+   },
+   "warranty": {
+    "page": 26,
+    "items": [
+     {
+      "label": "Standard warranty (Škoda Super Care)",
+      "text": "4 years or 1,00,000 km, whichever comes first",
+      "src": "Not from the Kodiaq brochure: Škoda Super Care terms as printed in the Slavia (October 2026), Kushaq (November 2026) and Octavia RS (August 2026) brochures, which say they apply to all new Škoda cars bought on or after 1 January 2026; noted 18 Dec 2026."
+     },
+     {
+      "label": "Free services",
+      "text": "4 free services at 1,000, 7,500, 15,000 and 30,000 km (labour only; parts, consumables and lubricants are paid)",
+      "src": "Not from the Kodiaq brochure: Škoda Super Care terms as printed in the Slavia (October 2026), Kushaq (November 2026) and Octavia RS (August 2026) brochures, which say they apply to all new Škoda cars bought on or after 1 January 2026; noted 18 Dec 2026."
+     },
+     {
+      "label": "Roadside assistance",
+      "text": "4 years, within Škoda Assist coverage areas",
+      "src": "Not from the Kodiaq brochure: Škoda Super Care terms as printed in the Slavia (October 2026), Kushaq (November 2026) and Octavia RS (August 2026) brochures, which say they apply to all new Škoda cars bought on or after 1 January 2026; noted 18 Dec 2026."
+     }
+    ]
+   },
+   "flags": [
+    "Power in PS is worked out from the brochure's kW figure (1 kW = 1.36 PS); the brochure's own kW figure is shown in brackets."
+   ],
+   "price": {
+    "cities": [
+     "Jaipur"
+    ],
+    "noCity": false,
+    "status": "checked",
+    "checked": "18 Dec 2026",
+    "source": "CarDekho Jaipur price page (www.cardekho.com/skoda/kodiaq/price-in-jaipur)",
+    "brochure": null,
+    "byTrim": {
+     "Lounge": {
+      "Jaipur": 3699000
+     },
+     "Sportline": {
+      "Jaipur": 4499000
+     },
+     "Selection L&K": {
+      "Jaipur": 4699000
+     }
+    },
+    "jaipur": {
+     "rows": [
+      {
+       "variant": "Lounge",
+       "price": 3699000,
+       "trim": "Lounge",
+       "dualTone": false
+      },
+      {
+       "variant": "Sportline",
+       "price": 4499000,
+       "trim": "Sportline",
+       "dualTone": false
+      },
+      {
+       "variant": "Selection L&K",
+       "price": 4699000,
+       "trim": "Selection L&K",
+       "dualTone": false
+      }
+     ],
+     "from": 3699000,
+     "note": "CarDekho shows the base price live; the other versions come from its Jaipur table, which says prices were updated in October 2026. Its live Jaipur on-road prices match them."
+    }
+   }
+  }
+ ]
+}

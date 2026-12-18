@@ -1,0 +1,153 @@
+{
+ "schema": 1,
+ "brand": "skoda",
+ "name": "Škoda",
+ "asOf": "2026-12-18",
+ "source": "Škoda Auto India brochures supplied to GearStories India",
+ "models": [
+  {
+   "id": "kylaq",
+   "name": "Kylaq",
+   "body": "SUV",
+   "file": "data/skoda/kylaq.json",
+   "families": [
+    {
+     "id": "kylaq",
+     "name": "Kylaq",
+     "kind": "base",
+     "trims": 7
+    }
+   ],
+   "trims": 7,
+   "psMin": 115.6,
+   "psMax": 115.6,
+   "fuels": [
+    "Petrol"
+   ],
+   "length": "3995",
+   "brochurePrice": null,
+   "fromJaipur": 759000,
+   "priceNoCity": false
+  },
+  {
+   "id": "kushaq",
+   "name": "Kushaq",
+   "body": "SUV",
+   "file": "data/skoda/kushaq.json",
+   "families": [
+    {
+     "id": "kushaq",
+     "name": "Kushaq",
+     "kind": "base",
+     "trims": 5
+    }
+   ],
+   "trims": 5,
+   "psMin": 115.6,
+   "psMax": 149.6,
+   "fuels": [
+    "Petrol"
+   ],
+   "length": "4229",
+   "brochurePrice": null,
+   "fromJaipur": 1069000,
+   "priceNoCity": false
+  },
+  {
+   "id": "slavia",
+   "name": "Slavia",
+   "body": "Sedan",
+   "file": "data/skoda/slavia.json",
+   "families": [
+    {
+     "id": "slavia",
+     "name": "Slavia",
+     "kind": "base",
+     "trims": 6
+    }
+   ],
+   "trims": 6,
+   "psMin": 115.6,
+   "psMax": 149.6,
+   "fuels": [
+    "Petrol"
+   ],
+   "length": "4552",
+   "brochurePrice": null,
+   "fromJaipur": 999900,
+   "priceNoCity": false
+  },
+  {
+   "id": "octavia-rs",
+   "name": "Octavia RS",
+   "body": "Sedan",
+   "file": "data/skoda/octavia-rs.json",
+   "families": [
+    {
+     "id": "octavia-rs",
+     "name": "Octavia RS",
+     "kind": "base",
+     "trims": 1
+    }
+   ],
+   "trims": 1,
+   "psMin": 265.1,
+   "psMax": 265.1,
+   "fuels": [
+    "Petrol"
+   ],
+   "length": "4709",
+   "brochurePrice": null,
+   "fromJaipur": 5669000,
+   "priceNoCity": false
+  },
+  {
+   "id": "kodiaq",
+   "name": "Kodiaq",
+   "body": "SUV",
+   "file": "data/skoda/kodiaq.json",
+   "families": [
+    {
+     "id": "kodiaq",
+     "name": "Kodiaq",
+     "kind": "base",
+     "trims": 3
+    }
+   ],
+   "trims": 3,
+   "psMin": 203.9,
+   "psMax": 203.9,
+   "fuels": [
+    "Petrol"
+   ],
+   "length": "4758",
+   "brochurePrice": null,
+   "fromJaipur": 3699000,
+   "priceNoCity": false
+  },
+  {
+   "id": "superb",
+   "name": "Superb (coming 2027)",
+   "body": "Sedan",
+   "file": "data/skoda/superb.json",
+   "families": [
+    {
+     "id": "superb",
+     "name": "Superb (coming 2027)",
+     "kind": "base",
+     "trims": 1
+    }
+   ],
+   "trims": 1,
+   "psMin": 149.6,
+   "psMax": 149.6,
+   "fuels": [
+    "Diesel"
+   ],
+   "length": "4912",
+   "brochurePrice": null,
+   "fromJaipur": null,
+   "priceNoCity": false
+  }
+ ]
+}

@@ -1,0 +1,284 @@
+{
+ "schema": 1,
+ "brand": "skoda",
+ "id": "superb",
+ "name": "Superb (coming 2027)",
+ "body": "Sedan",
+ "asOf": "2026-12-18",
+ "families": [
+  {
+   "id": "superb",
+   "name": "Superb (coming 2027)",
+   "kind": "base",
+   "source": {
+    "file": "Superb-Brochure-2026-08-18.pdf",
+    "label": "Superb one-page brochure (August 2026)"
+   },
+   "trims": [
+    "Superb"
+   ],
+   "plan": [
+    {
+     "label": "2.0 TDI diesel, 7-speed DSG, front-wheel drive",
+     "cells": [
+      "Yes"
+     ]
+    }
+   ],
+   "specCols": [
+    "2.0 TDI DSG"
+   ],
+   "specPage": 1,
+   "specs": [
+    {
+     "group": "Engine",
+     "rows": [
+      {
+       "label": "Engine",
+       "unit": "",
+       "values": [
+        "2.0 TDI diesel"
+       ],
+       "note": null,
+       "page": 1
+      },
+      {
+       "label": "Max power",
+       "unit": "",
+       "values": [
+        "149.6 PS (110 kW)"
+       ],
+       "note": null,
+       "page": 1
+      },
+      {
+       "label": "Max torque",
+       "unit": "Nm",
+       "values": [
+        "360"
+       ],
+       "note": null,
+       "page": 1
+      },
+      {
+       "label": "Gearbox",
+       "unit": "",
+       "values": [
+        "7-speed DSG automatic"
+       ],
+       "note": null,
+       "page": 1
+      },
+      {
+       "label": "Drive",
+       "unit": "",
+       "values": [
+        "Front-wheel drive"
+       ],
+       "note": null,
+       "page": 1
+      }
+     ]
+    },
+    {
+     "group": "Dimensions",
+     "rows": [
+      {
+       "label": "Overall length",
+       "unit": "mm",
+       "values": [
+        "4912"
+       ],
+       "note": null,
+       "page": 1
+      },
+      {
+       "label": "Overall width",
+       "unit": "mm",
+       "values": [
+        "1849"
+       ],
+       "note": null,
+       "page": 1
+      },
+      {
+       "label": "Overall height",
+       "unit": "mm",
+       "values": [
+        "1511"
+       ],
+       "note": null,
+       "page": 1
+      }
+     ]
+    }
+   ],
+   "features": [
+    {
+     "section": "Top features",
+     "page": 1,
+     "rows": [
+      {
+       "cat": null,
+       "label": "LED Matrix headlamps",
+       "cells": [
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "LED tail lamps with dynamic blinkers",
+       "cells": [
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "R18 alloy wheels",
+       "cells": [
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Chrome styling elements",
+       "cells": [
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Cognac leather interior trim",
+       "cells": [
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Front seats with massage, ventilation, heating and power adjustment with memory",
+       "cells": [
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Rear Sleep Package and sunblinds",
+       "cells": [
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "32.77 cm infotainment system",
+       "cells": [
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Canton sound system",
+       "cells": [
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "360 Area View camera",
+       "cells": [
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "10 airbags and driving stability systems",
+       "cells": [
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Progressive Dynamic Steering",
+       "cells": [
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Dynamic Chassis Control",
+       "cells": [
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "ADAS Level 2 functions",
+       "cells": [
+        "S"
+       ],
+       "page": 1
+      }
+     ]
+    }
+   ],
+   "footnotes": [
+    "The Superb brochure is a one-page list of top features. It does not print a trim-wise feature table, colours, fuel efficiency, boot space or warranty."
+   ],
+   "colours": {
+    "page": 1,
+    "note": "The one-page brochure does not list colours.",
+    "none": true,
+    "groups": []
+   },
+   "warranty": {
+    "page": 1,
+    "items": [
+     {
+      "label": "Standard warranty (Škoda Super Care)",
+      "text": "4 years or 1,00,000 km, whichever comes first",
+      "src": "Not from the Superb brochure: Škoda Super Care terms as printed in the Slavia (October 2026), Kushaq (November 2026) and Octavia RS (August 2026) brochures, which say they apply to all new Škoda cars bought on or after 1 January 2026; noted 18 Dec 2026."
+     },
+     {
+      "label": "Free services",
+      "text": "4 free services at 1,000, 7,500, 15,000 and 30,000 km (labour only; parts, consumables and lubricants are paid)",
+      "src": "Not from the Superb brochure: Škoda Super Care terms as printed in the Slavia (October 2026), Kushaq (November 2026) and Octavia RS (August 2026) brochures, which say they apply to all new Škoda cars bought on or after 1 January 2026; noted 18 Dec 2026."
+     },
+     {
+      "label": "Roadside assistance",
+      "text": "4 years, within Škoda Assist coverage areas",
+      "src": "Not from the Superb brochure: Škoda Super Care terms as printed in the Slavia (October 2026), Kushaq (November 2026) and Octavia RS (August 2026) brochures, which say they apply to all new Škoda cars bought on or after 1 January 2026; noted 18 Dec 2026."
+     }
+    ]
+   },
+   "flags": [
+    "Not from the brochure: Autocar India (12 Aug 2026) says the Superb diesel returns to India in the first half of 2027. It is not priced yet; CarDekho still lists the old petrol Superb as discontinued (checked 18 Dec 2026).",
+    "Power in PS is worked out from the brochure's kW figure (1 kW = 1.36 PS); the brochure's own kW figure is shown in brackets."
+   ],
+   "price": {
+    "cities": [
+     "Jaipur"
+    ],
+    "noCity": false,
+    "status": "pending",
+    "checked": null,
+    "source": null,
+    "brochure": null,
+    "byTrim": {},
+    "jaipur": null,
+    "note": "The diesel Superb has not been priced yet; launch expected in the first half of 2027 (Autocar India, 12 Aug 2026)"
+   }
+  }
+ ]
+}
