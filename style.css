@@ -549,7 +549,6 @@ footer.s-dark{background:linear-gradient(to bottom,#06110D calc(var(--blend-h)*0
 }
 @media(min-width:1024px) and (max-width:1279px){
   .hero h1{font-size:clamp(42px,4.3vw,50px)}
-  .hero p.lede{max-width:440px}
-  .hero .hfind{max-width:600px}
+  .hero p.lede{max-width:520px}
   .hero-bg::after{background:linear-gradient(90deg,rgba(10,24,19,.88) 0%,rgba(10,24,19,.82) 44%,rgba(10,24,19,.50) 58%,rgba(10,24,19,.18) 72%,rgba(10,24,19,.14) 100%)}
 }
