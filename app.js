@@ -525,10 +525,11 @@
     goHash('#variant?b='+$('hBud').value+'&body='+encodeURIComponent($('hBody').value)+'&fuel=any&tr=any&ppl='+$('hPpl').value);
   });
   /* Corrections log */
+  (function(){var b=$('qaMore'); if(!b)return; b.addEventListener('click',function(){var q=b.previousElementSibling, op=!q.classList.contains('all'); q.classList.toggle('all',op); b.setAttribute('aria-expanded',op); b.querySelector('span').textContent=op?'Show fewer':'Show 2 more questions'; if(!op)b.scrollIntoView({block:'nearest',behavior:reduce?'auto':'smooth'});});})();
   fetch('data/corrections.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(j){
     var it=(j&&j.items)||[], li=function(x){var d=new Date(x.d+'T00:00:00'); return '<li><time datetime="'+esc(x.d)+'">'+esc(isNaN(d)?x.d:d.toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'}))+'</time>'+esc(x.t)+'</li>';};
-    $('fixList').innerHTML=it.slice(0,4).map(li).join('')||'<li>No corrections yet.</li>';
-    if(it.length>4)$('fixList').insertAdjacentHTML('afterend','<details class="more"><summary>Show '+(it.length-4)+' earlier</summary><ol>'+it.slice(4).map(li).join('')+'</ol></details>');
+    $('fixList').innerHTML=it.slice(0,2).map(li).join('')||'<li>No corrections yet.</li>';
+    if(it.length>2)$('fixList').insertAdjacentHTML('afterend',moreWrap('<ol>'+it.slice(2).map(li).join('')+'</ol>',it.length-2,it.length-2===1?'change':'changes'));
   }).catch(function(){$('fixList').innerHTML='<li>The log couldn\'t load. Please refresh the page.</li>';});
   howDraw();
   Promise.all([
