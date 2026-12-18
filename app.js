@@ -391,7 +391,7 @@
   function altCard(a,r,tag){
     var d=diffs(a,r);
     return '<div class="ealt"><div><span class="etag">'+tag+'</span><h4>'+esc(famName(r))+'</h4><div class="v">'+esc(r.v)+' · '+priceTxt(r.p)+' · Score '+Math.round(r.u)+'</div>'+
-      (d.plus.length?'<p class="eplus">'+esc(d.plus.join('; '))+'</p>':'')+(d.minus.length?'<p class="eminus">'+esc(d.minus.join('; '))+'</p>':'')+'</div></div>';
+      (d.plus.length?'<p class="eplus">'+esc(said(d.plus).join('; '))+'</p>':'')+(d.minus.length?'<p class="eminus">'+esc(said(d.minus).join('; '))+'</p>':'')+'</div></div>';
   }
   function drawEye(){
     var i=$('eVer').value, a=F.rows[+i], el=$('eOut');
