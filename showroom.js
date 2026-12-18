@@ -26,13 +26,14 @@
     var sec=$('#showroom'); if(!sec) return;
     get('data/brands.json').then(function(b){
       brands=b.brands||[]; if(!brands.length) return;
-      $('#srBrands').innerHTML=brands.map(function(x,i){return '<button class="sr-pill y" type="button" data-b="'+esc(x.id)+'" aria-pressed="'+(i===0)+'">'+esc(x.name)+' <span class="n">'+x.models+'</span></button>'}).join('');
+      $('#srBrands').innerHTML=brands.map(function(x,i){return '<button class="sr-pill y" type="button" data-b="'+esc(x.id)+'" aria-pressed="false">'+esc(x.name)+' <span class="n">'+x.models+'</span></button>'}).join('');
       $('#srBrands').addEventListener('click',function(e){var t=e.target.closest('[data-b]'); if(!t)return; if(search.on){search.on=false; search.q=''; $('#srQ').value=''; $('#showroom').classList.remove('searching');} loadBrand(t.getAttribute('data-b'))});
-      return loadBrand(brands[0].id);
+      door();
     }).then(route).catch(function(){ $('#srGrid').innerHTML='<p class="sr-note">The showroom could not load just now. Please refresh the page.</p>'});
-    $('#srBodies').addEventListener('click',function(e){var t=e.target.closest('[data-body]'); if(!t)return; body=t.getAttribute('data-body'); $$('#srBodies [data-body]').forEach(function(x){x.setAttribute('aria-pressed',x===t)}); grid()});
-    $('#srGrid').addEventListener('click',function(e){var t=e.target.closest('[data-m]'); if(!t)return; var mid=t.getAttribute('data-m'), bid=t.getAttribute('data-b')||curBrand.id, mm=(bid===curBrand.id&&!search.on)?brandIdx.models.filter(function(x){return x.id===mid})[0]:null, ev=(body==='Electric'&&mm&&mm.body!=='Electric')?mm.families.filter(function(f){return f.kind==='ev'})[0]:null; location.hash='#car/'+bid+'/'+mid+(ev?'/'+ev.id:'')});
-    var qT=0; $('#srQ').addEventListener('input',function(){var v=this.value.trim(); clearTimeout(qT); qT=setTimeout(function(){var was=search.on; search.q=v; search.on=norm(v).length>0; $('#showroom').classList.toggle('searching',search.on); if((search.on||was)&&(search.on||brandIdx))grid();},160)});
+    $('#srBodies').addEventListener('click',function(e){var t=e.target.closest('[data-body]'); if(!t)return; body=t.getAttribute('data-body'); $$('#srBodies [data-body]').forEach(function(x){x.setAttribute('aria-pressed',x===t)}); grid(); resetShow()});
+    $('#srReset').addEventListener('click',function(){search.on=false; search.q=''; $('#srQ').value=''; $('#showroom').classList.remove('searching'); body='All'; curBrand=null; brandIdx=null; door(); $('#srBrands').scrollIntoView({block:'nearest',behavior:'smooth'}); toast('Showroom cleared. Pick a door.')});
+    $('#srGrid').addEventListener('click',function(e){var d=e.target.closest('[data-door]'); if(d){loadBrand(d.getAttribute('data-door')); $('#srBrands').scrollIntoView({block:'nearest',behavior:'smooth'}); return;} var t=e.target.closest('[data-m]'); if(!t)return; var mid=t.getAttribute('data-m'), bid=t.getAttribute('data-b')||curBrand.id, mm=(bid===curBrand.id&&!search.on)?brandIdx.models.filter(function(x){return x.id===mid})[0]:null, ev=(body==='Electric'&&mm&&mm.body!=='Electric')?mm.families.filter(function(f){return f.kind==='ev'})[0]:null; location.hash='#car/'+bid+'/'+mid+(ev?'/'+ev.id:'')});
+    var qT=0; $('#srQ').addEventListener('input',function(){var v=this.value.trim(); clearTimeout(qT); qT=setTimeout(function(){var was=search.on; search.q=v; search.on=norm(v).length>0; $('#showroom').classList.toggle('searching',search.on); if(search.on||was)grid(); resetShow();},160)});
     effLoad();
     window.addEventListener('hashchange',route);
     $('#srCmpBtn').addEventListener('click',function(){location.hash='#compare'});
@@ -46,8 +47,18 @@
     $$('#srBrands [data-b]').forEach(function(x){x.setAttribute('aria-pressed',x.getAttribute('data-b')===id)});
     return get(b.file).then(function(ix){brandIdx=ix; var bodies=['All'].concat(ix.models.map(function(m){return m.body}).filter(function(v,i,a){return a.indexOf(v)===i})); if(bodies.indexOf('Electric')<0&&ix.models.some(isEV))bodies.push('Electric');
       $('#srBodies').innerHTML=bodies.map(function(x){return '<button class="sr-pill" type="button" data-body="'+esc(x)+'" aria-pressed="'+(x===body)+'">'+esc(x)+'</button>'}).join('');
-      grid();});
+      grid(); resetShow();});
   }
+  /* No brand chosen yet: a welcome with one door per brand */
+  function door(){
+    $$('#srBrands [data-b]').forEach(function(x){x.setAttribute('aria-pressed','false')});
+    $('#srBodies').innerHTML=''; var tot=brands.reduce(function(n,b){return n+(b.models||0)},0);
+    $('#srAsOf').textContent=tot+' models · '+brands.length+' brands';
+    $('#srGrid').innerHTML='<div class="sr-door"><p class="sr-dk">Welcome in</p><h3>Tell me! <span>Which door are we going into?</span></h3><p class="sr-dp">Pick a brand to walk in, or search any car by name.</p>'+
+      '<div class="sr-doors">'+brands.map(function(b){return '<button type="button" class="sr-dr" data-door="'+esc(b.id)+'"><span class="dr-p" aria-hidden="true"><i></i></span><span class="dr-n">'+esc(b.name)+'</span><span class="dr-c">'+b.models+' models</span></button>'}).join('')+'</div></div>';
+    resetShow();
+  }
+  function resetShow(){var r=$('#srReset'); if(r)r.hidden=!(curBrand||search.on);}
   function trimTxt(m){var fl=(m.families||[]).filter(function(f){return f.kind==='fleet'}); if(!fl.length)return String(m.trims); var n=0; (m.families||[]).forEach(function(f){if(f.kind!=='fleet')n+=f.trims}); return n+' + '+(fl.every(function(f){return /^Tour\b/.test(f.name)})?'Tour':'fleet')}
   // Best brochure mileage per model, from the finder's data (fetch shared with app.js); a star marks an ARAI figure the brochure lacks
   var EFF=null;
@@ -83,6 +94,7 @@
   function allIdx(){ if(!search.all) search.all=Promise.all(brands.map(function(b){return get(b.file).then(function(ix){return {b:b,ix:ix}})})); return search.all; }
   function norm(t){return String(t||'').toLowerCase().replace(/[^a-z0-9]+/g,'')}
   function grid(now){
+    if(!search.on&&!brandIdx)return door();
     if(search.on){
       var q=norm(search.q);
       return allIdx().then(function(all){
@@ -113,7 +125,7 @@
     var h=decodeURIComponent(location.hash||'');
     if(h==='#compare') return openCompare();
     var m=h.match(/^#car\/([\w-]+)\/([\w-]+)(?:\/([\w-]+))?(?:\/(.+))?$/);
-    if(m) return openModel(m[1],m[2],m[3],m[4]);
+    if(m){ if(!curBrand&&!search.on&&brands.some(function(x){return x.id===m[1]}))loadBrand(m[1]); return openModel(m[1],m[2],m[3],m[4]); }
     if($('#srSheet').classList.contains('open')) close(true);
   }
   function close(fromRoute){

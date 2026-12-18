@@ -122,7 +122,7 @@
   }).catch(function(){$('newsGrid').innerHTML='<p class="note">Today\'s news couldn\'t load. Please refresh the page.</p>';});
 
   /* Variant finder: every Jaipur-priced version in the showroom (data/finder.json, built by scripts/build_finder.py) */
-  var F={rows:[],keys:[],steps:[],svc:{}}, fields=['vBody','vFuel','vTrans','vPeople','vPri'];
+  var F={rows:[],keys:[],steps:[],svc:{},ready:false,ans:[]}, fields=['vBody','vFuel','vTrans','vPeople','vPri'];
   var rng=$('vBudget'), cityR=$('vCity'), style='mixed';
   /* Weights are GearStories' judgement, shown in "How we score". Comfort and safety items are counted from each trim's brochure feature list. */
   var SAFE={airbags6:3,esc:3,adas:2,tpms:1,discs4:1,hillhold:.5};
@@ -296,10 +296,33 @@
     if(links.length)h+='<p class="vrev-l">'+(notes.length?'Read: ':'<b>Read the reviews</b> ')+links.map(function(x){return '<a href="'+esc(x.u)+'" target="_blank" rel="noopener">'+esc(x.p+' '+String(x.k||'review').toLowerCase()+(revDate(x.d)?', '+revDate(x.d):''))+'</a>';}).join(' · ')+'</p>';
     return h+'</div>';
   }
+  var CUP='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10v4.5a5 5 0 0 1-10 0z"/><path d="M7 6H4.5v1.2A3.3 3.3 0 0 0 7.6 10.5M17 6h2.5v1.2a3.3 3.3 0 0 1-3.1 3.3"/><path d="M12 13.5V17M8.5 20.5h7M9.5 17h5v3.5h-5z"/></svg>';
+  var MEDAL=[['gold','Gold','Best pick'],['silver','Silver','Runner-up'],['bronze','Bronze','Honourable mention']];
+  function medal(i){var m=MEDAL[i]; return '<span class="trophy t-'+m[0]+'"><i>'+CUP+'</i><span><b>'+m[1]+'</b> · '+m[2]+'</span></span>';}
+  /* Show more: keeps long lists short; the button opens the block right after it */
+  function moreWrap(html,n,what){return n?'<button class="vshowmore" type="button" data-more aria-expanded="false"><span>Show '+n+' more '+what+'</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="vmorebox" hidden>'+html+'</div>':'';}
+  document.addEventListener('click',function(e){var b=e.target.closest('[data-more]'); if(!b)return; var box=b.nextElementSibling, op=box.hidden; box.hidden=!op; b.setAttribute('aria-expanded',op); var s=b.querySelector('span'); if(!b.dataset.t)b.dataset.t=s.textContent; s.textContent=op?'Show fewer':b.dataset.t; if(!op)b.scrollIntoView({block:'nearest',behavior:reduce?'auto':'smooth'});});
   function vcard(r,cls,label,sub,body){
-    return '<div class="vcard'+(cls?' '+cls:'')+'"><div class="vmain">'+(label?'<span class="best">'+label+'</span>':'')+'<h4>'+esc(famName(r))+'</h4><div class="v">'+esc(r.v)+' · '+esc(r.fuel||'')+(r.gear?' '+esc(r.gear):'')+(r.ps?' · '+r.ps+' PS':'')+(r.seats?' · '+r.seats+' seats':'')+'</div>'+
+    return '<div class="vcard'+(cls?' '+cls:'')+'"><div class="vmain">'+(label?(/^<span class="trophy/.test(label)?label:'<span class="best">'+label+'</span>'):'')+'<h4>'+esc(famName(r))+'</h4><div class="v">'+esc(r.v)+' · '+esc(r.fuel||'')+(r.gear?' '+esc(r.gear):'')+(r.ps?' · '+r.ps+' PS':'')+(r.seats?' · '+r.seats+' seats':'')+'</div>'+
       '<div class="vtags"><span class="vsc" title="GearStories score out of 100">Score '+Math.round(r.u)+'</span>'+reasons(r).map(function(w){return '<span>'+esc(w)+'</span>';}).join('')+'</div>'+body+revHTML(r)+
       '</div><div class="price">'+priceTxt(r.p)+(sub?'<span class="psub">'+sub+'</span>':'')+'</div></div>';
+  }
+  /* Before the questions are done the list stays empty: a gauge fills as each answer is registered, and the results come at the end */
+  function waitDraw(){
+    var n=F.ans.filter(Boolean).length, t=GUIDE.length, el=$('vOut'), fr=n/t;
+    if(!el.querySelector('.vwait')){
+      el.innerHTML='<div class="vwait"><div class="vgauge" aria-hidden="true"><svg viewBox="0 0 200 120"><path class="g-tr" d="M20 110a80 80 0 0 1 160 0" pathLength="100"/><path class="g-on" d="M20 110a80 80 0 0 1 160 0" pathLength="100"/><g class="g-tk"></g><g class="g-nd"><path d="M100 110L100 42"/><circle cx="100" cy="110" r="7"/></g></svg><span class="g-n"></span></div>'+
+        '<p class="vw-kick">Variant finder</p><h3 class="vw-h">Secs away from your next long trip!</h3><p class="vw-p"></p><ul class="vw-ans" aria-live="polite"></ul><p class="vw-src"></p></div>';
+      var tk=''; for(var i=0;i<=10;i++){var ang=Math.PI*(1-i/10), x1=100+80*Math.cos(ang), y1=110-80*Math.sin(ang), x2=100+(i%5?70:64)*Math.cos(ang), y2=110-(i%5?70:64)*Math.sin(ang); tk+='<line x1="'+x1.toFixed(1)+'" y1="'+y1.toFixed(1)+'" x2="'+x2.toFixed(1)+'" y2="'+y2.toFixed(1)+'"/>';}
+      el.querySelector('.g-tk').innerHTML=tk;
+    }
+    var w=el.querySelector('.vwait');
+    w.querySelector('.g-on').style.strokeDashoffset=100-fr*100;
+    w.querySelector('.g-nd').style.transform='rotate('+(-90+fr*180)+'deg)';
+    w.querySelector('.g-n').innerHTML='<b>'+n+'</b>/'+t;
+    w.querySelector('.vw-p').textContent=n?(n<t?(t-n===1?'One more answer and your list is ready.':(t-n)+' more answers and your list is ready.'):'Lining up your picks…'):'Answer the questions on the left. Your gold, silver and bronze picks show up here the moment you finish.';
+    w.querySelector('.vw-ans').innerHTML=F.ans.map(function(x,i){return x?'<li style="animation-delay:'+(i===n-1?0:-1)+'s"><span>'+esc(GUIDE[i].k)+'</span>'+esc(x)+'</li>':'';}).join('');
+    w.querySelector('.vw-src').textContent=F.rows.length?'We score '+F.rows.length.toLocaleString('en-IN')+' versions with our latest prices and reviewer notes. '+$('pUpd').textContent+'.':'';
   }
   function pick(){
     showBudget();
@@ -307,22 +330,26 @@
     saveState();
     var W=weights(), bud=budget()*1e5, body=$('vBody').value, fuel=$('vFuel').value, tr=$('vTrans').value, ppl=+$('vPeople').value;
     var P=plan(W,bud,body,fuel,tr,ppl), el=$('vOut');
+    if(!F.ready){waitDraw(); drawEye(); return;}
+    var fresh=!!el.querySelector('.vwait');
     if(!P.picks){
       var anyF=['vBody','vFuel','vTrans'].some(function(id){return $(id).value!=='any';});
       var cheapest=P.ok.length?Math.min.apply(null,P.ok.map(function(r){return r.p;})):0;
       el.innerHTML='<div class="empty"><p class="note">Nothing in our showroom fits that yet.'+(cheapest?' The cheapest car that matches what you picked is '+priceTxt(cheapest)+'.':' Try fewer people or set a filter to Any.')+'</p>'+(anyF?'<button class="btn sm" type="button" data-reset>Reset filters</button>':'')+'</div>';
       drawEye(); return;
     }
-    var lead=P.picks[0], h=told(bud,body,ppl,P);
-    h+='<p class="vsplit first">Our pick for you</p>'+P.picks.map(function(r,i){return vcard(r,i===0?'top1':'',i===0?'Best fit':'',i>0&&r.p<lead.p?moneyTxt(lead.p-r.p)+' less':'',mentor(r,P,W,i===0));}).join('');
-    if(P.big){var d=diffs(lead,P.big);
-      h+='<p class="vsplit">Bigger car, simpler trim</p>'+vcard(P.big,'','',P.big.p<lead.p?moneyTxt(lead.p-P.big.p)+' less':(P.big.p>lead.p?moneyTxt(P.big.p-lead.p)+' more':''),
+    var lead=P.picks[0], h=told(bud,body,ppl,P), x='', xn=0;
+    h+='<p class="vsplit first">Your podium</p>'+P.picks.map(function(r,i){return vcard(r,'tr'+i+(i===0?' top1':''),medal(i),i>0&&r.p<lead.p?moneyTxt(lead.p-r.p)+' less':(i>0&&r.p>lead.p?moneyTxt(r.p-lead.p)+' more':''),mentor(r,P,W,i===0));}).join('');
+    if(P.big){var d=diffs(lead,P.big); xn++;
+      x+='<p class="vsplit">Bigger car, simpler trim</p>'+vcard(P.big,'','',P.big.p<lead.p?moneyTxt(lead.p-P.big.p)+' less':(P.big.p>lead.p?moneyTxt(P.big.p-lead.p)+' more':''),
         '<dl class="vmen"><dt>Next to '+esc(famName(lead))+'</dt><dd>'+esc((d.plus.length?'Gives you '+said(d.plus).join('; ')+'. ':'')+(d.minus.length?'But '+said(d.minus).join('; ')+'.':''))+'</dd></dl>');}
-    if(P.less.length)h+='<p class="vsplit">Spend less</p>'+P.less.map(function(r){var d=diffs(lead,r);
+    xn+=P.less.length+P.str.length;
+    if(P.less.length)x+='<p class="vsplit">Spend less</p>'+P.less.map(function(r){var d=diffs(lead,r);
       return vcard(r,'','','saves '+moneyTxt(lead.p-r.p),'<dl class="vmen"><dt>Next to our pick</dt><dd>'+esc('You save '+moneyTxt(lead.p-r.p)+(d.minus.length?', with '+said(d.minus.slice(0,2)).join('; '):'')+'.')+'</dd></dl>');}).join('');
-    if(P.str.length)h+='<p class="vsplit">Stretch a little</p>'+P.str.map(function(r){var d=diffs(lead,r);
+    if(P.str.length)x+='<p class="vsplit">Stretch a little</p>'+P.str.map(function(r){var d=diffs(lead,r);
       return vcard(r,'','',moneyTxt(r.p-bud)+' over budget','<dl class="vmen"><dt>Worth the wait?</dt><dd>'+esc('Save '+moneyTxt(r.p-bud)+' more and you get '+famName(r)+' '+r.v+(d.plus.length?': '+said(d.plus.slice(0,3)).join('; '):'')+'.'+(d.minus.length?' The catch: '+said(d.minus.slice(0,1)).join('')+'.':''))+'</dd></dl>');}).join('');
-    el.innerHTML=h;
+    el.innerHTML=h+moreWrap(x,xn,xn===1?'option':'options');
+    if(fresh){el.classList.remove('vin'); void el.offsetWidth; el.classList.add('vin');}
     sumDraw(); drawEye();
   }
   function saveState(){store.set('budgetL',budget()); store.set('city',cityR.value); store.set('style',style); fields.forEach(function(id){store.set(id,$(id).value);});}
@@ -350,12 +377,12 @@
   }
   /* Guided start: six tap answers fill the same filters; the full form stays under "More filters" */
   var GUIDE=[
-    {q:'What can you spend?',h:'Ex-showroom price. You can fine-tune it later.',o:[['Under ₹6 lakh',6],['₹6 to 10 lakh',10],['₹10 to 15 lakh',15],['₹15 to 25 lakh',25],['₹25 to 50 lakh',50],['Above ₹50 lakh',9999]],set:function(v){if(F.steps.length)setBudget(v); else F.want=v;}},
-    {q:'What kind of car?',o:[['Open to anything','any'],['Hatchback','Hatchback'],['Sedan','Sedan'],['SUV','suv'],['7-seater or van','MPV / van']],id:'vBody'},
-    {q:'Who usually rides with you?',o:[['Just me, or two of us','2'],['3 or 4 people','4'],['5 people','5'],['6 people','6'],['7 or more','7']],id:'vPeople'},
-    {q:'Where do you drive most?',o:[['Mostly in the city','80'],['A bit of both','50'],['Mostly on highways','20']],set:function(v){cityR.value=v;}},
-    {q:'How do you drive?',o:[['Sedated foot','calm','Easy on the pedal'],['Mixed','mixed','A bit of everything'],['Heavy foot','heavy','Quick overtakes'],['F1 driver','f1','Power and grip']],set:function(v){style=v; pressGroup('vStyle','data-s',v);}},
-    {q:'What matters most to you?',h:'Optional. Pick one, or carry on.',o:[['Nothing in particular','any'],['Mileage','mileage'],['Driving experience','drive'],['Family comfort','family'],['Safety','safety'],['Features and tech','tech'],['Low running cost','cost']],id:'vPri'}
+    {q:'What can you spend?',k:'Budget',h:'Ex-showroom price. You can fine-tune it later.',o:[['Under ₹6 lakh',6],['₹6 to 10 lakh',10],['₹10 to 15 lakh',15],['₹15 to 25 lakh',25],['₹25 to 50 lakh',50],['Above ₹50 lakh',9999]],set:function(v){if(F.steps.length)setBudget(v); else F.want=v;}},
+    {q:'What kind of car?',k:'Car type',o:[['Open to anything','any'],['Hatchback','Hatchback'],['Sedan','Sedan'],['SUV','suv'],['7-seater or van','MPV / van']],id:'vBody'},
+    {q:'Who usually rides with you?',k:'Who rides',o:[['Just me, or two of us','2'],['3 or 4 people','4'],['5 people','5'],['6 people','6'],['7 or more','7']],id:'vPeople'},
+    {q:'Where do you drive most?',k:'Roads',o:[['Mostly in the city','80'],['A bit of both','50'],['Mostly on highways','20']],set:function(v){cityR.value=v;}},
+    {q:'How do you drive?',k:'Style',o:[['Sedated foot','calm','Easy on the pedal'],['Mixed','mixed','A bit of everything'],['Heavy foot','heavy','Quick overtakes'],['F1 driver','f1','Power and grip']],set:function(v){style=v; pressGroup('vStyle','data-s',v);}},
+    {q:'What matters most to you?',k:'Priority',h:'Optional. Pick one, or carry on.',o:[['Nothing in particular','any'],['Mileage','mileage'],['Driving experience','drive'],['Family comfort','family'],['Safety','safety'],['Features and tech','tech'],['Low running cost','cost']],id:'vPri'}
   ], gi=0;
   function guideDraw(){
     var g=GUIDE[gi];
@@ -375,27 +402,27 @@
   }
   $('vGuide').addEventListener('click',function(e){
     var b=e.target.closest('button'); if(!b)return;
-    if(b.hasAttribute('data-back')){gi=Math.max(0,gi-1); guideDraw(); return;}
-    if(b.hasAttribute('data-skip')){store.set('guided','1'); guideShow(false); $('vMore').open=true; return;}
-    var g=GUIDE[gi], v=g.o[+b.getAttribute('data-i')][1];
+    if(b.hasAttribute('data-back')){gi=Math.max(0,gi-1); F.ans.length=gi; guideDraw(); pick(); return;}
+    if(b.hasAttribute('data-skip')){store.set('guided','1'); F.ready=true; guideShow(false); $('vMore').open=true; pick(); return;}
+    var g=GUIDE[gi], o=g.o[+b.getAttribute('data-i')], v=o[1]; F.ans[gi]=o[0]; F.ans.length=gi+1;
     if(g.id)$(g.id).value=v; else g.set(v);
     howDraw(); pick();
     if(++gi<GUIDE.length){guideDraw(); var h=$('vGuide').querySelector('button'); if(h)h.focus({preventScroll:true});}
-    else{store.set('guided','1'); guideShow(false); if(window.innerWidth<900)$('vOut').scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'});}
+    else{store.set('guided','1'); F.ready=true; guideShow(false); pick(); if(window.innerWidth<900)$('vOut').scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'});}
   });
-  $('vRedo').addEventListener('click',function(){guideShow(true); $('vMore').open=false; var h=$('vGuide').querySelector('button'); if(h)h.focus();});
+  $('vRedo').addEventListener('click',function(){F.ready=false; F.ans=[]; guideShow(true); pick(); $('vMore').open=false; var h=$('vGuide').querySelector('button'); if(h)h.focus();});
   /* Start over: every finder choice back to its default, saved choices forgotten, guided questions from the top */
   $('vReset').addEventListener('click',function(){
     ['budgetL','city','style','guided','eye','eyeV'].concat(fields).forEach(function(k){store.del(k);});
     ['vBody','vFuel','vTrans','vPri'].forEach(function(id){$(id).value='any';}); $('vPeople').value='5';
-    cityR.value=70; style='mixed'; pressGroup('vStyle','data-s',style); F.want=null; if(F.steps.length)setBudget(12);
+    cityR.value=70; style='mixed'; pressGroup('vStyle','data-s',style); F.want=null; if(F.steps.length)setBudget(12); F.ready=false; F.ans=[]; $('vOut').innerHTML='';
     $('eModel').value=''; $('eVer').innerHTML='<option value="">Choose a car first</option>'; $('eVer').disabled=true; $('eOut').innerHTML='';
     if(/^#variant\?/.test(location.hash)){try{history.replaceState(null,'','#variant');}catch(e){}}
     $('vMore').open=false; $('vHow').open=false;
     howDraw(); pick(); guideShow(true);
     var h=$('vGuide').querySelector('button'); if(h)h.focus({preventScroll:true});
     $('variant').scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'});
-    toast('Finder reset. Answer the questions again, or skip to the filters.');
+    toast('Finder cleared. Question 1 is ready when you are.');
   });
   /* Eyeing a car: same money or less elsewhere, trade-offs, and where to step up next */
   function drawEyeModels(){
@@ -435,10 +462,11 @@
     var across=best(F.rows.filter(function(r){return r.m!==a.m&&r.p<=a.p&&r.p>=a.p*.8&&r.u>=a.u+4&&(r.seats||5)>=Math.min(ppl,a.seats||5);})).slice(0,3);
     var ups=NEXT[a.seg]||[], up=best(F.rows.filter(function(r){return r.m!==a.m&&ups.indexOf(r.seg)>=0&&r.p>a.p*1.1&&r.p<=a.p*1.6&&r.u>a.u;})).slice(0,2);
     var same=best(F.rows.filter(function(r){return r.m===a.m&&r.f===a.f&&r.p<=a.p*1.08&&r.p>a.p&&r.u>=a.u+3;}));
+    var rest=across.slice(1).map(function(r){return altCard(a,r,r.seg);}).join('')+(up.length?'<h5>Where you could step up next</h5>'+up.map(function(r){return altCard(a,r,r.seg);}).join(''):''), rn=Math.max(0,across.length-1)+up.length;
     el.innerHTML='<p class="eme">'+esc(famName(a))+' '+esc(a.v)+' scores <b>'+Math.round(a.u)+'</b> at '+priceTxt(a.p)+' for the way you drive.</p>'+
       (same.length?altCard(a,same[0],'Same car, small stretch'):'')+
-      (across.length?'<h5>Same money or less, more car</h5>'+across.map(function(r){return altCard(a,r,r.seg);}).join(''):'<h5>Same money or less, more car</h5><p class="note">Nothing in our showroom beats it clearly at this price for the way you drive. Good pick.</p>')+
-      (up.length?'<h5>Where you could step up next</h5>'+up.map(function(r){return altCard(a,r,r.seg);}).join(''):'');
+      (across.length?'<h5>Same money or less, more car</h5>'+altCard(a,across[0],across[0].seg):'<h5>Same money or less, more car</h5><p class="note">Nothing in our showroom beats it clearly at this price for the way you drive. Good pick.</p>')+
+      moreWrap(rest,rn,rn===1?'car':'cars');
   }
   /* Share-link routes: #service/<car> and #variant?b=&body=&fuel=&tr=&ppl=&city=&st=&pr= (the showroom keeps #car/ and #compare) */
   function openShared(){
@@ -450,7 +478,7 @@
       [['vBody',ps.body],['vFuel',ps.fuel],['vTrans',ps.tr],['vPeople',ps.ppl],['vPri',ps.pr||'any']].forEach(function(x){var el=$(x[0]); if(x[1]&&[].some.call(el.options,function(o){return o.value===x[1];}))el.value=x[1];});
       if(ps.city&&!isNaN(+ps.city))cityR.value=ps.city;
       if(STY[ps.st]){style=ps.st; pressGroup('vStyle','data-s',style);}
-      if(!$('vGuide').hidden)guideShow(false);
+      F.ready=true; if(!$('vGuide').hidden)guideShow(false);
       howDraw();
       pick(); go('variant');
     }
@@ -477,7 +505,8 @@
     var c=store.get('city'); if(c&&!isNaN(+c))cityR.value=c;
     var st=store.get('style'); if(STY[st]){style=st; pressGroup('vStyle','data-s',style);}
   })();
-  guideShow(!store.get('guided')&&!/^#variant\?/.test(location.hash));
+  F.ready=!!store.get('guided')||/^#variant\?/.test(location.hash);
+  guideShow(!F.ready);
   /* Budget tiles: how many priced versions and cars sit in each range (grows as brands are added) */
   function tilesDraw(){
     [].forEach.call(document.querySelectorAll('#bTiles .tile'),function(t){

@@ -24,8 +24,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600&family=Inter:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,600&family=Exo+2:ital,wght@1,800&text=Content%2C%20without%20the%20confusion.GearStories%20The%20Daily&display=swap">
-<link rel="stylesheet" href="style.css?v=f9">
-<link rel="stylesheet" href="showroom.css?v=hc2">
+<link rel="stylesheet" href="style.css?v=f10">
+<link rel="stylesheet" href="showroom.css?v=hc3">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"WebSite","name":"GearStories","url":"https://gearstories.in/","description":"Honest, buyer-first car advice for India: daily auto news, 5-year service costs, variant finder and brochure-based spec sheets.","sameAs":["https://www.instagram.com/gearstories.in/"]}
 </script>
@@ -71,8 +71,8 @@
   <div class="hero-bg" aria-hidden="true"><div class="mono"></div></div>
   <div class="wrap">
     <p class="tagline"><i aria-hidden="true"></i><span>Content, without the confusion.</span><i aria-hidden="true"></i></p>
-    <h1>Buy smarter.<br><span>Drive happier.</span></h1>
-    <p class="lede">Honest, buyer-first car advice for India. Catch today's auto news, see what your car really costs to service over 5 years, and find the variant that gives you the most car for your budget.</p>
+    <h1>Buy smarter. <span>Drive happier.</span></h1>
+    <p class="lede"><b>Honest, buyer-first car advice for India.</b><span>Today's auto news, what your car really costs to service over 5 years, and the variant that gives you the most car for your budget.</span></p>
     <form class="hfind" id="hFind" aria-label="Quick variant finder">
       <div class="hf"><label for="hBud">Budget</label><select id="hBud"><option value="6">Under ₹6 lakh</option><option value="10">₹6 to 10 lakh</option><option value="15" selected>₹10 to 15 lakh</option><option value="25">₹15 to 25 lakh</option><option value="50">₹25 to 50 lakh</option><option value="9999">Above ₹50 lakh</option></select></div>
       <div class="hf"><label for="hBody">Car type</label><select id="hBody"><option value="any">Open to anything</option><option>Hatchback</option><option>Sedan</option><option value="suv">SUV</option><option value="MPV / van">7-seater or van</option></select></div>
@@ -202,7 +202,7 @@
         <p class="src" id="vSrc">Prices: ex-showroom, from the same price lists as our showroom, each dated on its car's page. Specs come from the brochures; where a brochure gives no mileage, we use the ARAI figure that Autocar India lists and say so on the card. Insurance, registration and other on-road costs are extra. Always confirm the final price with a dealer.</p>
       </div>
       <div>
-        <div class="vlist" id="vOut" aria-live="polite"><p class="sr">Loading prices…</p><div class="skel" aria-hidden="true"></div><div class="skel" aria-hidden="true"></div><div class="skel" aria-hidden="true"></div></div>
+        <div class="vlist" id="vOut" aria-live="polite" aria-atomic="false"><p class="sr">Loading prices…</p><div class="skel" aria-hidden="true"></div><div class="skel" aria-hidden="true"></div><div class="skel" aria-hidden="true"></div></div>
         <div class="card veye" id="vEye">
           <h3>Eyeing a car already?</h3>
           <p class="note">Pick it, and we'll show what the same money (or less) gets you elsewhere, the trade-offs in brochure facts, and where you could step up next.</p>
@@ -223,7 +223,7 @@
       <div><p class="sr-kicker">Showroom</p><h2>Every trim. Every spec.</h2><p>Spec sheets, features, colours and warranty for each car, taken line by line from the maker's own brochures. Pick a car, choose a trim, and compare up to four.</p></div>
       <div class="sr-brands" id="srBrands" role="group" aria-label="Brand"></div>
     </div>
-    <div class="sr-bar"><div class="sr-find"><label class="sr-only" for="srQ">Search every car in the showroom</label><input type="search" id="srQ" placeholder="Search any car, e.g. Creta" autocomplete="off" enterkeyhint="search"></div><div class="sr-chips" id="srBodies" role="group" aria-label="Body type"></div><span class="chip" id="srAsOf">Loading…</span></div>
+    <div class="sr-bar"><div class="sr-find"><label class="sr-only" for="srQ">Search every car in the showroom</label><input type="search" id="srQ" placeholder="Search any car, e.g. Creta" autocomplete="off" enterkeyhint="search"></div><div class="sr-chips" id="srBodies" role="group" aria-label="Body type"></div><span class="sr-end"><span class="chip" id="srAsOf">Loading…</span><button class="btn ghost sm vreset" type="button" id="srReset" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg>Start over</button></span></div>
     <div class="sr-grid" id="srGrid"><p class="sr">Loading the showroom…</p><div class="skel" aria-hidden="true"></div><div class="skel" aria-hidden="true"></div><div class="skel" aria-hidden="true"></div><div class="skel" aria-hidden="true"></div></div>
     <p class="sr-note" id="srStar" hidden>* Mileage marked with a star is the ARAI figure that Autocar India lists, because the brochure gives none.</p>
     <p class="sr-note">More brands are on the way. Prices are tentative ex-showroom figures: Jaipur from the maker's own Jaipur page where it has one, otherwise the maker's national price with no city named; Tata, Toyota, Maruti Suzuki and Volkswagen prices come from CarDekho's Jaipur price pages, each dated.</p>
@@ -337,7 +337,7 @@
   </div>
 </footer>
 
-<script src="app.js?v=f12"></script>
-<script src="showroom.js?v=vw2"></script>
+<script src="app.js?v=f13"></script>
+<script src="showroom.js?v=vw3"></script>
 </body>
 </html>
