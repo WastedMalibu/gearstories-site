@@ -149,7 +149,7 @@
         "172.7 PS (127 kW)",
         "199.9 PS (147 kW) system"
        ],
-       "note": "The brochure gives hp, not PS.",
+       "note": "The brochure gives kW and hp; PS is worked out from the kW figure.",
        "page": 14
       },
       {
