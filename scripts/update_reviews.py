@@ -70,6 +70,9 @@ ALIASES = {
     "mahindra|scorpio-n": ["Scorpio N", "Scorpio-N"],
     "volkswagen|golf-gti": ["Golf GTI", "Golf"],
 }
+# Stories about a newer car than the one we price: the facelifted Virtus (bookings open Dec 2026)
+# isn't in the finder yet, so its reviews would describe a different car.
+NOT_THIS_CAR = {"volkswagen|virtus": re.compile(r"facelift|new[- ]gen|next[- ]gen", re.I)}
 # Names too vague to match alone: these families need a more specific name.
 SKIP_PLAIN = {"hyundai|aura-prime-sd", "hyundai|nios-prime-hb", "tata|sierra-dark"}
 
@@ -139,6 +142,8 @@ def main():
                     if not kind:
                         continue
                     for key in match(title, pats):
+                        if key in NOT_THIS_CAR and NOT_THIS_CAR[key].search(title):
+                            continue
                         lst = cars.setdefault(key, [])
                         if any(x["u"] == link for x in lst):
                             continue
@@ -151,7 +156,7 @@ def main():
                 print(f"{publisher}: skipped {url} ({e})", file=sys.stderr)
     cut = (now - MAX_AGE).astimezone(IST).strftime("%Y-%m-%d")
     for key in list(cars):
-        lst = sorted((x for x in cars[key] if x["d"] >= cut), key=lambda x: x["d"], reverse=True)[:KEEP]
+        lst = sorted((x for x in cars[key] if x["d"] >= cut and not (key in NOT_THIS_CAR and NOT_THIS_CAR[key].search(x["t"]))), key=lambda x: x["d"], reverse=True)[:KEEP]
         if lst:
             cars[key] = lst
         else:
