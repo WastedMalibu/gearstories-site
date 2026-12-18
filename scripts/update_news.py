@@ -1,7 +1,7 @@
 """Refresh news.json for the GearStories India site.
 
 Reads the public RSS feeds of leading Indian auto publishers, keeps car stories
-from the last 48 hours, and writes up to 12 of them to news.json.
+from the last 48 hours, and writes up to 15 of them to news.json.
 Uses only the Python standard library, so it runs on GitHub Actions as is.
 If too few stories are found, the old news.json is left unchanged.
 """
@@ -15,13 +15,17 @@ from email.utils import parsedate_to_datetime
 from html import unescape
 from pathlib import Path
 
+# Each publisher lists one or more feed addresses; the first one that works is used,
+# so a moved feed (Autocar India's old /rss/news now answers 410 Gone) doesn't drop the publisher.
 FEEDS = [
-    ("Autocar India", "https://www.autocarindia.com/rss/news"),
-    ("Rushlane", "https://www.rushlane.com/feed"),
-    ("CarTOQ", "https://www.cartoq.com/feed/"),
-    # Add more publishers here as ("Name", "https://.../feed") if they offer a public RSS feed.
+    ("Autocar India", ["https://www.autocarindia.com/rss/all", "https://www.autocarindia.com/rss/car-news"]),
+    ("Rushlane", ["https://www.rushlane.com/feed"]),
+    ("CarTOQ", ["https://www.cartoq.com/feed/"]),
+    ("MotorBeam", ["https://www.motorbeam.com/category/cars/feed/", "https://www.motorbeam.com/feed/"]),
+    ("Team-BHP", ["https://www.team-bhp.com/rss-feed"]),
+    ("Evo India", ["https://www.evoindia.com/feed"]),
 ]
-MAX_ITEMS = 12
+MAX_ITEMS = 15  # 3 full rows of 5 on wide screens
 MIN_ITEMS = 6
 MAX_AGE = timedelta(hours=48)
 IST = timezone(timedelta(hours=5, minutes=30))
@@ -30,9 +34,12 @@ OUT = Path(__file__).resolve().parent.parent / "news.json"
 # Skip two-wheeler stories: the site is about cars.
 BIKE = re.compile(
     r"\b(motorcycles?|motorbikes?|bikes?|scooters?|two[- ]wheelers?|2w|royal enfield|bajaj|tvs|"
-    r"hero motocorp|ktm|yamaha|ather|ola electric|triumph|harley|himalayan|chetak|activa|helmets?|\d{2,4}\s?cc)\b",
+    r"hero motocorp|ktm|yamaha|ather|ola electric|triumph|harley|himalayan|chetak|activa|helmets?|\d{2,4}\s?cc|"
+    r"norton|kawasaki|ducati|aprilia|husqvarna|vespa|benelli|jawa|yezdi|honda shine|moto ?gp)\b",
     re.I,
 )
+# Skip story types by their address: bike sections, motorsport and photo galleries.
+SKIP_URL = re.compile(r"/(bike|bikes|two-wheeler|motorcycle|motor-sports?|motorsport|auto-images|gallery)[-/]", re.I)
 TAGS = [
     ("Price change", r"price hike|prices? (hike|cut|increase|drop)|hike prices|costlier|cheaper"),
     ("Launch", r"\blaunch(ed|es)?\b|unveil"),
@@ -96,7 +103,7 @@ def read_feed(publisher, url, now):
         when = parse_date(it.findtext("pubDate"))
         if not title or not link.startswith("https://") or not when:
             continue
-        if now - when > MAX_AGE or BIKE.search(title):
+        if now - when > MAX_AGE or BIKE.search(title) or SKIP_URL.search(link):
             continue
         items.append({
             "tag": tag_for(title),
@@ -114,12 +121,14 @@ def read_feed(publisher, url, now):
 def main():
     now = datetime.now(timezone.utc)
     per_feed = []
-    for publisher, url in FEEDS:
-        try:
-            per_feed.append(read_feed(publisher, url, now))
-            print(f"{publisher}: {len(per_feed[-1])} car stories")
-        except Exception as e:  # one broken feed should not stop the others
-            print(f"{publisher}: skipped ({e})", file=sys.stderr)
+    for publisher, urls in FEEDS:
+        for url in urls:
+            try:
+                per_feed.append(read_feed(publisher, url, now))
+                print(f"{publisher}: {len(per_feed[-1])} car stories ({url})")
+                break
+            except Exception as e:  # one broken feed should not stop the others
+                print(f"{publisher}: skipped {url} ({e})", file=sys.stderr)
     # Take stories in turn from each publisher so no single site fills the page.
     picked, seen = [], set()
     while len(picked) < MAX_ITEMS and any(per_feed):
