@@ -1,0 +1,1485 @@
+{
+ "schema": 1,
+ "brand": "maruti-suzuki",
+ "id": "celerio",
+ "name": "Celerio",
+ "body": "Hatchback",
+ "asOf": "2026-12-18",
+ "families": [
+  {
+   "id": "celerio",
+   "name": "Celerio",
+   "kind": "base",
+   "source": {
+    "file": "Arena-Celerio-Brochure.pdf",
+    "label": "Celerio brochure"
+   },
+   "trims": [
+    "LXi MT",
+    "VXi MT / CNG",
+    "ZXi MT",
+    "ZXi+ MT",
+    "VXi AGS",
+    "ZXi AGS",
+    "ZXi+ AGS"
+   ],
+   "plan": [
+    {
+     "label": "1.0L petrol, 5MT",
+     "cells": [
+      "Yes",
+      "Yes",
+      "Yes",
+      "Yes",
+      "-",
+      "-",
+      "-"
+     ]
+    },
+    {
+     "label": "1.0L petrol, AGS",
+     "cells": [
+      "-",
+      "-",
+      "-",
+      "-",
+      "Yes",
+      "Yes",
+      "Yes"
+     ]
+    },
+    {
+     "label": "1.0L S-CNG, 5MT",
+     "cells": [
+      "-",
+      "Yes",
+      "-",
+      "-",
+      "-",
+      "-",
+      "-"
+     ]
+    }
+   ],
+   "specCols": [
+    "Petrol",
+    "S-CNG (VXi)"
+   ],
+   "specPage": 15,
+   "specs": [
+    {
+     "group": "Engine",
+     "rows": [
+      {
+       "label": "Engine",
+       "unit": "",
+       "values": [
+        "K10C petrol, 3 cylinders",
+        "K10C S-CNG, 3 cylinders"
+       ],
+       "note": null,
+       "page": 15
+      },
+      {
+       "label": "Displacement",
+       "unit": "cc",
+       "values": [
+        "998",
+        "998"
+       ],
+       "note": null,
+       "page": 15
+      },
+      {
+       "label": "Max power",
+       "unit": "",
+       "values": [
+        "50.4 kW (68.5 PS) @ 5600 rpm",
+        "41.7 kW (56.6 PS) @ 5300 rpm (CNG mode); 49.8 kW (67.7 PS) @ 5600 rpm (petrol mode)"
+       ],
+       "note": null,
+       "page": 15
+      },
+      {
+       "label": "Max torque",
+       "unit": "",
+       "values": [
+        "91.1 Nm @ 3400 rpm",
+        "82.1 Nm @ 3400 rpm (CNG mode); 91.1 Nm @ 3400 rpm (petrol mode)"
+       ],
+       "note": null,
+       "page": 15
+      },
+      {
+       "label": "Fuel efficiency",
+       "unit": "",
+       "values": [
+        "25.24 km/l (LXi MT); 24.97 km/l (VXi, ZXi, ZXi+ MT); 26.00 km/l (AGS)",
+        "34.43 km/kg"
+       ],
+       "note": null,
+       "page": 15
+      },
+      {
+       "label": "Gearboxes",
+       "unit": "",
+       "values": [
+        "5MT / AGS",
+        "5MT"
+       ],
+       "note": null,
+       "page": 15
+      },
+      {
+       "label": "Emission norm",
+       "unit": "",
+       "values": [
+        "BS VI + OBD II",
+        "BS VI + OBD II"
+       ],
+       "note": null,
+       "page": 15
+      },
+      {
+       "label": "Fuel tank",
+       "unit": "",
+       "values": [
+        "32 L",
+        "32 L petrol + 60 L CNG (water equivalent)"
+       ],
+       "note": null,
+       "page": 15
+      }
+     ]
+    },
+    {
+     "group": "Dimensions & weight",
+     "rows": [
+      {
+       "label": "Overall length",
+       "unit": "mm",
+       "values": [
+        "3695",
+        "3695"
+       ],
+       "note": null,
+       "page": 15
+      },
+      {
+       "label": "Overall width",
+       "unit": "mm",
+       "values": [
+        "1655",
+        "1655"
+       ],
+       "note": null,
+       "page": 15
+      },
+      {
+       "label": "Overall height",
+       "unit": "mm",
+       "values": [
+        "1555",
+        "1555"
+       ],
+       "note": null,
+       "page": 15
+      },
+      {
+       "label": "Wheelbase",
+       "unit": "mm",
+       "values": [
+        "2435",
+        "2435"
+       ],
+       "note": null,
+       "page": 15
+      },
+      {
+       "label": "Tread",
+       "unit": "",
+       "values": [
+        "Front 1430 mm (R14) / 1440 mm (R15); rear 1440 mm (R14) / 1450 mm (R15)",
+        "Front 1430 mm (R14) / 1440 mm (R15); rear 1440 mm (R14) / 1450 mm (R15)"
+       ],
+       "note": null,
+       "page": 15
+      },
+      {
+       "label": "Seating",
+       "unit": "",
+       "values": [
+        "5",
+        "5"
+       ],
+       "note": null,
+       "page": 15
+      },
+      {
+       "label": "Boot space",
+       "unit": "",
+       "values": [
+        "292 L (VDA)",
+        "-"
+       ],
+       "note": null,
+       "page": 15
+      },
+      {
+       "label": "Kerb weight",
+       "unit": "",
+       "values": [
+        "810 kg (LXi MT); 820 kg (VXi, ZXi MT); 825 kg (VXi AGS); 830 kg (ZXi+ MT, ZXi AGS); 835 kg (ZXi+ AGS)",
+        "915 kg"
+       ],
+       "note": null,
+       "page": 15
+      },
+      {
+       "label": "Gross weight",
+       "unit": "kg",
+       "values": [
+        "1260",
+        "1320"
+       ],
+       "note": null,
+       "page": 15
+      }
+     ]
+    },
+    {
+     "group": "Chassis, brakes & tyres",
+     "rows": [
+      {
+       "label": "Steering",
+       "unit": "",
+       "values": [
+        "Electric power steering",
+        "Electric power steering"
+       ],
+       "note": null,
+       "page": 15
+      },
+      {
+       "label": "Front suspension",
+       "unit": "",
+       "values": [
+        "MacPherson strut with coil spring",
+        "MacPherson strut with coil spring"
+       ],
+       "note": null,
+       "page": 15
+      },
+      {
+       "label": "Rear suspension",
+       "unit": "",
+       "values": [
+        "Torsion beam with coil spring",
+        "Torsion beam with coil spring"
+       ],
+       "note": null,
+       "page": 15
+      },
+      {
+       "label": "Front brakes",
+       "unit": "",
+       "values": [
+        "Disc",
+        "Disc"
+       ],
+       "note": null,
+       "page": 15
+      },
+      {
+       "label": "Rear brakes",
+       "unit": "",
+       "values": [
+        "Drum",
+        "Drum"
+       ],
+       "note": null,
+       "page": 15
+      },
+      {
+       "label": "Tyres",
+       "unit": "",
+       "values": [
+        "175/60 R15 (ZXi+); 165/70 R14 (LXi, VXi, ZXi)",
+        "165/70 R14"
+       ],
+       "note": null,
+       "page": 15
+      }
+     ]
+    }
+   ],
+   "features": [
+    {
+     "section": "Exteriors",
+     "page": 14,
+     "rows": [
+      {
+       "cat": null,
+       "label": "ORVM with Turn Indicators",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Front Fog Lamps",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Body-Coloured Bumper",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Body-Coloured ORVMs",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Body-Coloured Outside Door Handles",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Chrome Accent on Front Grille",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "B Pillar Black Out Tape",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Full Wheel Covers",
+       "cells": [
+        "- (centre cap)",
+        "S",
+        "S",
+        "-",
+        "S",
+        "S",
+        "-"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Alloy Wheels R15 (38.02 cm)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 14
+      }
+     ]
+    },
+    {
+     "section": "Interiors",
+     "page": 14,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Co-Driver Vanity Mirror in Sun Visor",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Driver Side Sunvisor with Ticket Holder",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Day Night IRVM",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Front Cabin Lamp (3 Positions)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Bottle Holder",
+       "cells": [
+        "6",
+        "6",
+        "6",
+        "6",
+        "6",
+        "6",
+        "6"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Driver Seat Height Adjuster",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Front Seat Back Pockets (Passenger Side)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Rear Seat (60:40 Split)",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Front and Rear Headrest",
+       "cells": [
+        "Integrated",
+        "Integrated",
+        "Integrated",
+        "Integrated",
+        "Integrated",
+        "Integrated",
+        "Integrated"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Rear Parcel Shelf",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 14
+      }
+     ]
+    },
+    {
+     "section": "Safety and Security",
+     "page": 14,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Side and Curtain Airbags",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Dual Front Airbags (Driver and Co-driver)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Seat Belt Reminder with Buzzer (Front & Rear Seat)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Seat Belt Pre-Tensioner & Force Limiters (Driver + Co-driver)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "3-Point Seat Belts for All Seats",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Hill Hold Assist (AGS)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Impact-Sensing Auto Door Unlock",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Pedestrian Protection",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "ABS with EBD",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Electronic Stability Program (ESP)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Speed-Sensitive Auto Door Lock",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Headlight Leveling",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Rear Window Wiper & Washer",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Front Ventilated Disc",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Immobilizer",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Child-Proof Rear Door Locks",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Rear Defogger",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Speed Alert System",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Reverse Parking Assist Sensors",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 14
+      }
+     ]
+    },
+    {
+     "section": "Comfort and Convenience",
+     "page": 14,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Air Conditioner (Manual)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Pollen Filter",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Engine Push Start/Stop with Smart Key",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "SmartPlay Studio with Smartphone Navigation and Voice Command (Android Auto and Apple CarPlay)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "SmartPlay Dock - USB, FM, AUX, BT",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "-",
+        "-",
+        "S",
+        "-"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "No. of Speakers",
+       "cells": [
+        "-",
+        "-",
+        "4",
+        "4",
+        "-",
+        "4",
+        "4"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Remote Keyless Entry",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Security System",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Central Door Lock (5 Doors)",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Power Windows",
+       "cells": [
+        "-",
+        "Fr/Rr",
+        "Fr/Rr",
+        "Fr/Rr",
+        "Fr/Rr",
+        "Fr/Rr",
+        "Fr/Rr"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Power Windows - Auto Down (Driver Side)",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Outside Mirrors Type",
+       "cells": [
+        "Flap Type",
+        "Electrically Adjustable",
+        "Electrically Adjustable",
+        "Electrically Adjustable",
+        "Electrically Adjustable",
+        "Electrically Adjustable",
+        "Electrically Adjustable"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Electrically-Foldable ORVM",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Steering-Mounted Audio Controls",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Steering-Mounted Voice Control",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Power Steering",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Engine Idle Start Stop",
+       "cells": [
+        "S",
+        "S Petrol",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 14
+      }
+     ]
+    },
+    {
+     "section": "Central Console & Instrument Panel",
+     "page": 14,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Illumination Colour",
+       "cells": [
+        "Reddish Amber",
+        "Reddish Amber",
+        "Reddish Amber",
+        "Reddish Amber",
+        "Reddish Amber",
+        "Reddish Amber",
+        "Reddish Amber"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Tachometer",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Urethane Steering Wheel",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Tilt Steering",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Accessory Socket",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Dial-Type Climate Control",
+       "cells": [
+        "Black",
+        "Silver Painted",
+        "Silver Painted",
+        "Silver Painted",
+        "Silver Painted",
+        "Silver Painted",
+        "Silver Painted"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Fuel Consumption (Instantaneous and Avg.)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Distance to Empty",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Gear Position Indicator",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Gear Shift Indicator",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Door Ajar Warning Lamp",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Headlamp Warning",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Low Fuel Warning",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Key Off / Headlamp On Reminder",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 14
+      }
+     ]
+    }
+   ],
+   "footnotes": [
+    "Feature list is on page 14; specifications, fuel efficiency and warranty are on page 15."
+   ],
+   "colours": {
+    "page": 15,
+    "note": null,
+    "groups": [
+     {
+      "name": "Single tone (all trims)",
+      "page": 15,
+      "items": [
+       {
+        "name": "Metallic Speedy Blue",
+        "hex": "#2b5fa8",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Metallic Glistening Grey",
+        "hex": "#5f6266",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Pearl Arctic White",
+        "hex": "#f1f1ee",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Metallic Silky Silver",
+        "hex": "#b9bcbf",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Solid Fire Red",
+        "hex": "#a8202a",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Pearl Caffeine Brown",
+        "hex": "#4e3426",
+        "matte": false,
+        "roof": null,
+        "new": false
+       }
+      ],
+      "interior": null
+     },
+     {
+      "name": "Single tone (all except LXi MT)",
+      "page": 15,
+      "items": [
+       {
+        "name": "Pearl Bluish Black",
+        "hex": "#1c2230",
+        "matte": false,
+        "roof": null,
+        "new": false
+       }
+      ],
+      "interior": null
+     }
+    ]
+   },
+   "warranty": {
+    "page": 15,
+    "items": [
+     {
+      "label": "Standard",
+      "text": "3 years / 100,000 km, whichever is earlier; extendable up to 6 years / 1,60,000 km"
+     }
+    ]
+   },
+   "flags": [],
+   "price": {
+    "cities": [
+     "Jaipur"
+    ],
+    "noCity": false,
+    "status": "checked",
+    "checked": "18 Dec 2026",
+    "source": "CarDekho Jaipur price page (www.cardekho.com/maruti/celerio/price-in-jaipur)",
+    "brochure": null,
+    "byTrim": {
+     "LXi MT": {
+      "Jaipur": 469900
+     },
+     "VXi MT / CNG": {
+      "Jaipur": 518400
+     },
+     "VXi AGS": {
+      "Jaipur": 563400
+     },
+     "ZXi MT": {
+      "Jaipur": 573400
+     },
+     "ZXi AGS": {
+      "Jaipur": 618400
+     },
+     "ZXi+ MT": {
+      "Jaipur": 630400
+     },
+     "ZXi+ AGS": {
+      "Jaipur": 675400
+     }
+    },
+    "jaipur": {
+     "rows": [
+      {
+       "variant": "LXI",
+       "price": 469900,
+       "trim": "LXi MT",
+       "dualTone": false
+      },
+      {
+       "variant": "VXI",
+       "price": 518400,
+       "trim": "VXi MT / CNG",
+       "dualTone": false
+      },
+      {
+       "variant": "VXI AMT",
+       "price": 563400,
+       "trim": "VXi AGS",
+       "dualTone": false
+      },
+      {
+       "variant": "ZXI",
+       "price": 573400,
+       "trim": "ZXi MT",
+       "dualTone": false
+      },
+      {
+       "variant": "VXI CNG",
+       "price": 597900,
+       "trim": "VXi MT / CNG",
+       "dualTone": false
+      },
+      {
+       "variant": "ZXI AMT",
+       "price": 618400,
+       "trim": "ZXi AGS",
+       "dualTone": false
+      },
+      {
+       "variant": "ZXI Plus",
+       "price": 630400,
+       "trim": "ZXi+ MT",
+       "dualTone": false
+      },
+      {
+       "variant": "ZXI Plus AMT",
+       "price": 675400,
+       "trim": "ZXi+ AGS",
+       "dualTone": false
+      }
+     ],
+     "from": 469900,
+     "note": "VXi CNG is shown against VXi MT / CNG."
+    }
+   }
+  }
+ ]
+}

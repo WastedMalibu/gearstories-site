@@ -3,8 +3,319 @@
  "brand": "maruti-suzuki",
  "name": "Maruti Suzuki",
  "asOf": "2026-12-18",
- "source": "Maruti Suzuki NEXA brochures supplied to GearStories India",
+ "source": "Maruti Suzuki Arena and NEXA brochures supplied to GearStories India",
  "models": [
+  {
+   "id": "alto-k10",
+   "name": "Alto K10",
+   "body": "Hatchback",
+   "file": "data/maruti-suzuki/alto-k10.json",
+   "families": [
+    {
+     "id": "alto-k10",
+     "name": "Alto K10",
+     "kind": "base",
+     "trims": 4
+    },
+    {
+     "id": "tour-h1",
+     "name": "Tour H1",
+     "kind": "fleet",
+     "trims": 1
+    }
+   ],
+   "trims": 5,
+   "psMin": null,
+   "psMax": null,
+   "kwMin": 41.7,
+   "kwMax": 50.4,
+   "fuels": [
+    "CNG",
+    "Petrol"
+   ],
+   "length": "3530",
+   "brochurePrice": null,
+   "fromJaipur": 369900,
+   "priceNoCity": false,
+   "channel": "Arena"
+  },
+  {
+   "id": "s-presso",
+   "name": "S-Presso",
+   "body": "Hatchback",
+   "file": "data/maruti-suzuki/s-presso.json",
+   "families": [
+    {
+     "id": "s-presso",
+     "name": "S-Presso",
+     "kind": "base",
+     "trims": 4
+    }
+   ],
+   "trims": 4,
+   "psMin": null,
+   "psMax": null,
+   "kwMin": 41.7,
+   "kwMax": 50.4,
+   "fuels": [
+    "CNG",
+    "Petrol"
+   ],
+   "length": "3565",
+   "brochurePrice": null,
+   "fromJaipur": 349900,
+   "priceNoCity": false,
+   "channel": "Arena"
+  },
+  {
+   "id": "celerio",
+   "name": "Celerio",
+   "body": "Hatchback",
+   "file": "data/maruti-suzuki/celerio.json",
+   "families": [
+    {
+     "id": "celerio",
+     "name": "Celerio",
+     "kind": "base",
+     "trims": 7
+    }
+   ],
+   "trims": 7,
+   "psMin": null,
+   "psMax": null,
+   "kwMin": 41.7,
+   "kwMax": 50.4,
+   "fuels": [
+    "CNG",
+    "Petrol"
+   ],
+   "length": "3695",
+   "brochurePrice": null,
+   "fromJaipur": 469900,
+   "priceNoCity": false,
+   "channel": "Arena"
+  },
+  {
+   "id": "wagon-r",
+   "name": "WagonR",
+   "body": "Hatchback",
+   "file": "data/maruti-suzuki/wagon-r.json",
+   "families": [
+    {
+     "id": "wagon-r",
+     "name": "WagonR",
+     "kind": "base",
+     "trims": 4
+    },
+    {
+     "id": "tour-h3",
+     "name": "Tour H3",
+     "kind": "fleet",
+     "trims": 2
+    }
+   ],
+   "trims": 6,
+   "psMin": null,
+   "psMax": null,
+   "kwMin": 41.7,
+   "kwMax": 66.9,
+   "fuels": [
+    "CNG",
+    "Petrol"
+   ],
+   "length": "3655",
+   "brochurePrice": null,
+   "fromJaipur": 498900,
+   "priceNoCity": false,
+   "channel": "Arena"
+  },
+  {
+   "id": "swift",
+   "name": "Swift",
+   "body": "Hatchback",
+   "file": "data/maruti-suzuki/swift.json",
+   "families": [
+    {
+     "id": "swift",
+     "name": "Swift",
+     "kind": "base",
+     "trims": 5
+    }
+   ],
+   "trims": 5,
+   "psMin": null,
+   "psMax": null,
+   "kwMin": 51.3,
+   "kwMax": 61.0,
+   "fuels": [
+    "CNG",
+    "Petrol"
+   ],
+   "length": "3860",
+   "brochurePrice": null,
+   "fromJaipur": 583900,
+   "priceNoCity": false,
+   "channel": "Arena"
+  },
+  {
+   "id": "dzire",
+   "name": "Dzire",
+   "body": "Sedan",
+   "file": "data/maruti-suzuki/dzire.json",
+   "families": [
+    {
+     "id": "dzire",
+     "name": "Dzire",
+     "kind": "base",
+     "trims": 4
+    },
+    {
+     "id": "tour-s",
+     "name": "Tour S",
+     "kind": "fleet",
+     "trims": 1
+    }
+   ],
+   "trims": 5,
+   "psMin": null,
+   "psMax": null,
+   "kwMin": 51.3,
+   "kwMax": 61.0,
+   "fuels": [
+    "CNG",
+    "Petrol"
+   ],
+   "length": "3995",
+   "brochurePrice": null,
+   "fromJaipur": 630600,
+   "priceNoCity": false,
+   "channel": "Arena"
+  },
+  {
+   "id": "brezza",
+   "name": "Brezza",
+   "body": "SUV",
+   "file": "data/maruti-suzuki/brezza.json",
+   "families": [
+    {
+     "id": "brezza",
+     "name": "Brezza",
+     "kind": "base",
+     "trims": 4
+    }
+   ],
+   "trims": 4,
+   "psMin": null,
+   "psMax": null,
+   "kwMin": 64.6,
+   "kwMax": 81.0,
+   "fuels": [
+    "CNG",
+    "Petrol"
+   ],
+   "length": "3995",
+   "brochurePrice": null,
+   "fromJaipur": 739900,
+   "priceNoCity": false,
+   "channel": "Arena"
+  },
+  {
+   "id": "ertiga",
+   "name": "Ertiga",
+   "body": "MPV",
+   "file": "data/maruti-suzuki/ertiga.json",
+   "families": [
+    {
+     "id": "ertiga",
+     "name": "Ertiga",
+     "kind": "base",
+     "trims": 4
+    },
+    {
+     "id": "tour-m",
+     "name": "Tour M",
+     "kind": "fleet",
+     "trims": 2
+    }
+   ],
+   "trims": 6,
+   "psMin": null,
+   "psMax": null,
+   "kwMin": 64.6,
+   "kwMax": 75.8,
+   "fuels": [
+    "CNG",
+    "Petrol"
+   ],
+   "length": "4435",
+   "brochurePrice": null,
+   "fromJaipur": 895000,
+   "priceNoCity": false,
+   "channel": "Arena"
+  },
+  {
+   "id": "eeco",
+   "name": "Eeco",
+   "body": "Van",
+   "file": "data/maruti-suzuki/eeco.json",
+   "families": [
+    {
+     "id": "eeco",
+     "name": "Eeco",
+     "kind": "base",
+     "trims": 4
+    },
+    {
+     "id": "tour-v",
+     "name": "Tour V",
+     "kind": "fleet",
+     "trims": 4
+    }
+   ],
+   "trims": 8,
+   "psMin": null,
+   "psMax": null,
+   "kwMin": 52.7,
+   "kwMax": 60.5,
+   "fuels": [
+    "CNG",
+    "Petrol"
+   ],
+   "length": "3675",
+   "brochurePrice": null,
+   "fromJaipur": 530900,
+   "priceNoCity": false,
+   "channel": "Arena"
+  },
+  {
+   "id": "victoris",
+   "name": "Victoris",
+   "body": "SUV",
+   "file": "data/maruti-suzuki/victoris.json",
+   "families": [
+    {
+     "id": "victoris",
+     "name": "Victoris",
+     "kind": "base",
+     "trims": 4
+    }
+   ],
+   "trims": 4,
+   "psMin": null,
+   "psMax": null,
+   "kwMin": 64.6,
+   "kwMax": 75.8,
+   "fuels": [
+    "CNG",
+    "Hybrid",
+    "Petrol"
+   ],
+   "length": "4360",
+   "brochurePrice": null,
+   "fromJaipur": 1049900,
+   "priceNoCity": false,
+   "channel": "Arena"
+  },
   {
    "id": "baleno",
    "name": "Baleno",

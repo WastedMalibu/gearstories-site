@@ -1,0 +1,1688 @@
+{
+ "schema": 1,
+ "brand": "maruti-suzuki",
+ "id": "eeco",
+ "name": "Eeco",
+ "body": "Van",
+ "asOf": "2026-12-18",
+ "families": [
+  {
+   "id": "eeco",
+   "name": "Eeco",
+   "kind": "base",
+   "source": {
+    "file": "EECO-Passenger-Brochure-Arena.pdf",
+    "label": "Eeco brochure"
+   },
+   "trims": [
+    "5 Seater STD",
+    "5 Seater AC",
+    "5 Seater AC CNG",
+    "6 Seater STD"
+   ],
+   "plan": [
+    {
+     "label": "1.2L petrol, 5MT",
+     "cells": [
+      "Yes",
+      "Yes",
+      "-",
+      "Yes"
+     ]
+    },
+    {
+     "label": "1.2L S-CNG, 5MT",
+     "cells": [
+      "-",
+      "-",
+      "Yes",
+      "-"
+     ]
+    }
+   ],
+   "specCols": [
+    "Petrol",
+    "S-CNG"
+   ],
+   "specPage": 2,
+   "specs": [
+    {
+     "group": "Engine",
+     "rows": [
+      {
+       "label": "Engine",
+       "unit": "",
+       "values": [
+        "K12N petrol",
+        "K12N S-CNG"
+       ],
+       "note": null,
+       "page": 2
+      },
+      {
+       "label": "Displacement",
+       "unit": "cc",
+       "values": [
+        "1197",
+        "1197"
+       ],
+       "note": null,
+       "page": 2
+      },
+      {
+       "label": "Max power",
+       "unit": "",
+       "values": [
+        "60.5 kW @ 6000 rpm",
+        "52.7 kW @ 6000 rpm"
+       ],
+       "note": null,
+       "page": 2
+      },
+      {
+       "label": "Max torque",
+       "unit": "",
+       "values": [
+        "105.5 Nm @ 3000 rpm",
+        "95 Nm @ 3000 rpm"
+       ],
+       "note": null,
+       "page": 2
+      },
+      {
+       "label": "Fuel efficiency",
+       "unit": "",
+       "values": [
+        "19.71 km/l",
+        "26.78 km/kg"
+       ],
+       "note": null,
+       "page": 2
+      },
+      {
+       "label": "Gearboxes",
+       "unit": "",
+       "values": [
+        "5MT",
+        "5MT"
+       ],
+       "note": null,
+       "page": 2
+      },
+      {
+       "label": "Fuel tank",
+       "unit": "",
+       "values": [
+        "32 L",
+        "65 L CNG (water equivalent)"
+       ],
+       "note": null,
+       "page": 2
+      }
+     ]
+    },
+    {
+     "group": "Dimensions & weight",
+     "rows": [
+      {
+       "label": "Overall length",
+       "unit": "mm",
+       "values": [
+        "3675",
+        "3675"
+       ],
+       "note": null,
+       "page": 2
+      },
+      {
+       "label": "Overall width",
+       "unit": "mm",
+       "values": [
+        "1475",
+        "1475"
+       ],
+       "note": null,
+       "page": 2
+      },
+      {
+       "label": "Overall height",
+       "unit": "mm",
+       "values": [
+        "1825",
+        "1825"
+       ],
+       "note": null,
+       "page": 2
+      },
+      {
+       "label": "Wheelbase",
+       "unit": "mm",
+       "values": [
+        "2350",
+        "2350"
+       ],
+       "note": null,
+       "page": 2
+      },
+      {
+       "label": "Turning radius",
+       "unit": "m",
+       "values": [
+        "4.5",
+        "4.5"
+       ],
+       "note": null,
+       "page": 2
+      },
+      {
+       "label": "Tread (front / rear)",
+       "unit": "",
+       "values": [
+        "1280 mm / 1290 mm",
+        "1280 mm / 1290 mm"
+       ],
+       "note": null,
+       "page": 2
+      },
+      {
+       "label": "Seating",
+       "unit": "",
+       "values": [
+        "5 or 6",
+        "5"
+       ],
+       "note": null,
+       "page": 2
+      },
+      {
+       "label": "Kerb weight",
+       "unit": "kg",
+       "values": [
+        "970",
+        "1085"
+       ],
+       "note": null,
+       "page": 2
+      }
+     ]
+    },
+    {
+     "group": "Chassis, brakes & tyres",
+     "rows": [
+      {
+       "label": "Front suspension",
+       "unit": "",
+       "values": [
+        "MacPherson strut",
+        "MacPherson strut"
+       ],
+       "note": null,
+       "page": 2
+      },
+      {
+       "label": "Front brakes",
+       "unit": "",
+       "values": [
+        "Disc",
+        "Disc"
+       ],
+       "note": null,
+       "page": 2
+      },
+      {
+       "label": "Rear brakes",
+       "unit": "",
+       "values": [
+        "Drum",
+        "Drum"
+       ],
+       "note": null,
+       "page": 2
+      },
+      {
+       "label": "Tyres",
+       "unit": "",
+       "values": [
+        "155 R13 C 8PR tubeless",
+        "155 R13 C 8PR tubeless"
+       ],
+       "note": null,
+       "page": 2
+      }
+     ]
+    }
+   ],
+   "features": [
+    {
+     "section": "Comfort",
+     "page": 2,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Air Conditioner",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "-"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "Heater",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "Reclining Front Seats",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "Sliding Driver Seat",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "Headrests - Front Row",
+       "cells": [
+        "Integrated",
+        "Integrated",
+        "Integrated",
+        "Integrated"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "Headrests - Second Row",
+       "cells": [
+        "Fixed, Pillow",
+        "Fixed, Pillow",
+        "Fixed, Pillow",
+        "Fixed, Pillow"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "Headrests - Third Row",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "Fixed, Pillow"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "Seat Back Pocket (Co-Driver Seat)",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "-"
+       ],
+       "page": 2
+      }
+     ]
+    },
+    {
+     "section": "Instrument Panel and Console",
+     "page": 2,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Illuminated Hazard Switch",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "Digital Display in Instrument Cluster",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "12 Volt Accessory Socket",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "Multi Tripmeter",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "Digital Speedometer",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "Dome Lamp Battery Saver Function",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 2
+      }
+     ]
+    },
+    {
+     "section": "Interior",
+     "page": 2,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Cabin Air Filter",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "-"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "Both Side Sunvisor",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "Assist Grip (Co-Driver + Rear)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "Molded Roof Lining",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "Molded Floor Carpet",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "Dual Interior Color",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "Seat Matching Interior Color",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "Front Cabin Lamp",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "Rear Cabin Lamp",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "Steering Lock",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 2
+      }
+     ]
+    },
+    {
+     "section": "Exterior",
+     "page": 2,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Wheel Covers",
+       "cells": [
+        "Centre Cap",
+        "Centre Cap",
+        "Centre Cap",
+        "Centre Cap"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "Front Mud Flaps",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "Outside Rear View Mirror (Left & Right)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 2
+      }
+     ]
+    },
+    {
+     "section": "Safety & Security",
+     "page": 2,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Immobilizer",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "Headlamp Leveling",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "Side Impact Beams",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "Child Lock for Sliding Doors & Windows",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "Offset Crash Compliance (as per AIS 098)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "3 Point ELR Seat Belts for All Rear Seats",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "Seat Belt Reminder with Buzzer (Front & Rear Seat)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "High Mount Stop Lamp",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "Reverse Parking Sensor System",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "Speed Alert System",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "ABS with EBD",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "ESP",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "Dual Front Airbags (Driver and Co-Driver)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "Side and Curtain Airbags",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "Front Seat Belts with Pre-Tensioner & Force Limiter",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 2
+      }
+     ]
+    }
+   ],
+   "footnotes": [
+    "The brochure's spec table labels its middle column \"5 Seater AC\", but that column shows the CNG figures, so this page shows them under CNG (page 2).",
+    "Overall height is unladen (page 2)."
+   ],
+   "colours": {
+    "page": 2,
+    "note": null,
+    "groups": [
+     {
+      "name": "Single tone",
+      "page": 2,
+      "items": [
+       {
+        "name": "Bluish Black",
+        "hex": "#1c2230",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Metallic Glistening Grey",
+        "hex": "#5f6266",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Solid White",
+        "hex": "#f1f1ee",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Metallic Brisk Blue",
+        "hex": "#2e6ca8",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Metallic Silky Silver",
+        "hex": "#b9bcbf",
+        "matte": false,
+        "roof": null,
+        "new": false
+       }
+      ],
+      "interior": null
+     }
+    ]
+   },
+   "warranty": {
+    "page": 2,
+    "items": [
+     {
+      "label": "Standard",
+      "text": "3 years / 100,000 km, whichever is earlier; extendable up to 6 years"
+     }
+    ]
+   },
+   "flags": [],
+   "price": {
+    "cities": [
+     "Jaipur"
+    ],
+    "noCity": false,
+    "status": "checked",
+    "checked": "18 Dec 2026",
+    "source": "CarDekho Jaipur price page (www.cardekho.com/maruti/eeco/price-in-jaipur)",
+    "brochure": null,
+    "byTrim": {
+     "5 Seater STD": {
+      "Jaipur": 530900
+     },
+     "6 Seater STD": {
+      "Jaipur": 557400
+     },
+     "5 Seater AC": {
+      "Jaipur": 563800
+     },
+     "5 Seater AC CNG": {
+      "Jaipur": 648300
+     }
+    },
+    "jaipur": {
+     "rows": [
+      {
+       "variant": "5 Seater STD",
+       "price": 530900,
+       "trim": "5 Seater STD",
+       "dualTone": false
+      },
+      {
+       "variant": "6 Seater STD",
+       "price": 557400,
+       "trim": "6 Seater STD",
+       "dualTone": false
+      },
+      {
+       "variant": "5 Seater AC",
+       "price": 563800,
+       "trim": "5 Seater AC",
+       "dualTone": false
+      },
+      {
+       "variant": "5 Seater AC CNG",
+       "price": 648300,
+       "trim": "5 Seater AC CNG",
+       "dualTone": false
+      }
+     ],
+     "from": 530900,
+     "note": null
+    }
+   }
+  },
+  {
+   "id": "tour-v",
+   "name": "Tour V",
+   "kind": "fleet",
+   "source": {
+    "file": "EECO_TOUR_V_Arena.pdf",
+    "label": "Tour V leaflet"
+   },
+   "trims": [
+    "Tour V 5 Seater STD",
+    "Tour V 5 Seater AC",
+    "Tour V 5 Seater AC CNG",
+    "Tour V 6 Seater STD"
+   ],
+   "plan": [
+    {
+     "label": "1.2L petrol, 5MT",
+     "cells": [
+      "Yes",
+      "Yes",
+      "-",
+      "Yes"
+     ]
+    },
+    {
+     "label": "1.2L S-CNG, 5MT",
+     "cells": [
+      "-",
+      "-",
+      "Yes",
+      "-"
+     ]
+    }
+   ],
+   "specCols": [
+    "Petrol",
+    "S-CNG"
+   ],
+   "specPage": 2,
+   "specs": [
+    {
+     "group": "Engine",
+     "rows": [
+      {
+       "label": "Engine",
+       "unit": "",
+       "values": [
+        "K12N petrol",
+        "K12N S-CNG"
+       ],
+       "note": null,
+       "page": 2
+      },
+      {
+       "label": "Displacement",
+       "unit": "cc",
+       "values": [
+        "1197",
+        "1197"
+       ],
+       "note": null,
+       "page": 2
+      },
+      {
+       "label": "Max power",
+       "unit": "",
+       "values": [
+        "60.5 kW @ 6000 rpm",
+        "52.7 kW @ 6000 rpm"
+       ],
+       "note": null,
+       "page": 2
+      },
+      {
+       "label": "Max torque",
+       "unit": "",
+       "values": [
+        "105.5 Nm @ 3000 rpm",
+        "95 Nm @ 3000 rpm"
+       ],
+       "note": null,
+       "page": 2
+      },
+      {
+       "label": "Fuel efficiency",
+       "unit": "",
+       "values": [
+        "20.20 km/l",
+        "27.05 km/kg"
+       ],
+       "note": null,
+       "page": 2
+      },
+      {
+       "label": "Gearboxes",
+       "unit": "",
+       "values": [
+        "5MT",
+        "5MT"
+       ],
+       "note": null,
+       "page": 2
+      },
+      {
+       "label": "Fuel tank",
+       "unit": "",
+       "values": [
+        "32 L",
+        "65 L CNG (water equivalent)"
+       ],
+       "note": null,
+       "page": 2
+      }
+     ]
+    },
+    {
+     "group": "Dimensions & weight",
+     "rows": [
+      {
+       "label": "Overall length",
+       "unit": "mm",
+       "values": [
+        "3675",
+        "3675"
+       ],
+       "note": null,
+       "page": 2
+      },
+      {
+       "label": "Overall width",
+       "unit": "mm",
+       "values": [
+        "1475",
+        "1475"
+       ],
+       "note": null,
+       "page": 2
+      },
+      {
+       "label": "Overall height",
+       "unit": "mm",
+       "values": [
+        "1825",
+        "1825"
+       ],
+       "note": null,
+       "page": 2
+      },
+      {
+       "label": "Wheelbase",
+       "unit": "mm",
+       "values": [
+        "2350",
+        "2350"
+       ],
+       "note": null,
+       "page": 2
+      },
+      {
+       "label": "Turning radius",
+       "unit": "m",
+       "values": [
+        "4.5",
+        "4.5"
+       ],
+       "note": null,
+       "page": 2
+      },
+      {
+       "label": "Tread (front / rear)",
+       "unit": "",
+       "values": [
+        "1280 mm / 1290 mm",
+        "1280 mm / 1290 mm"
+       ],
+       "note": null,
+       "page": 2
+      },
+      {
+       "label": "Seating",
+       "unit": "",
+       "values": [
+        "5 or 6",
+        "5"
+       ],
+       "note": null,
+       "page": 2
+      },
+      {
+       "label": "Kerb weight",
+       "unit": "kg",
+       "values": [
+        "970",
+        "1085"
+       ],
+       "note": null,
+       "page": 2
+      }
+     ]
+    },
+    {
+     "group": "Chassis, brakes & tyres",
+     "rows": [
+      {
+       "label": "Steering",
+       "unit": "",
+       "values": [
+        "Rack and pinion, manual",
+        "Rack and pinion, manual"
+       ],
+       "note": null,
+       "page": 2
+      },
+      {
+       "label": "Front suspension",
+       "unit": "",
+       "values": [
+        "MacPherson strut",
+        "MacPherson strut"
+       ],
+       "note": null,
+       "page": 2
+      },
+      {
+       "label": "Rear suspension",
+       "unit": "",
+       "values": [
+        "3-link rigid axle",
+        "3-link rigid axle"
+       ],
+       "note": null,
+       "page": 2
+      },
+      {
+       "label": "Front brakes",
+       "unit": "",
+       "values": [
+        "Disc",
+        "Disc"
+       ],
+       "note": null,
+       "page": 2
+      },
+      {
+       "label": "Rear brakes",
+       "unit": "",
+       "values": [
+        "Drum",
+        "Drum"
+       ],
+       "note": null,
+       "page": 2
+      },
+      {
+       "label": "Tyres",
+       "unit": "",
+       "values": [
+        "155 R13 C 8PR tubeless",
+        "155 R13 C 8PR tubeless"
+       ],
+       "note": null,
+       "page": 2
+      }
+     ]
+    }
+   ],
+   "features": [
+    {
+     "section": "Comfort",
+     "page": 2,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Air Conditioner",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "-"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "Heater",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "Reclining Front Seat",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "Sliding Driver Seat",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "Headrests - Front Row",
+       "cells": [
+        "Integrated",
+        "Integrated",
+        "Integrated",
+        "Integrated"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "Headrests - Second Row",
+       "cells": [
+        "Fixed, Pillow",
+        "Fixed, Pillow",
+        "Fixed, Pillow",
+        "Fixed, Pillow"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "Headrests - Third Row",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "Fixed, Pillow"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "Seat Back Pocket (Co-Driver Seat)",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "-"
+       ],
+       "page": 2
+      }
+     ]
+    },
+    {
+     "section": "Instrument Panel and Console",
+     "page": 2,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Illuminated Hazard Switch",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "Digital Display in Instrument Cluster",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "12 Volt Accessory Socket",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "Multi Tripmeter",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "Digital Speedometer",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "Dome Lamp Battery Saver Function",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 2
+      }
+     ]
+    },
+    {
+     "section": "Interior",
+     "page": 2,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Cabin Air Filter",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "-"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "Both Side Sunvisor",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "Assist Grip (Co-Driver + Rear)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "Molded Roof Lining",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "Molded Floor Carpet",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "Interior Color",
+       "cells": [
+        "Dual Tone",
+        "Dual Tone",
+        "Dual Tone",
+        "Dual Tone"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "Seat Matching Interior Color",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "Front Cabin Lamp",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "Rear Cabin Lamp",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "Steering Lock",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 2
+      }
+     ]
+    },
+    {
+     "section": "Exterior",
+     "page": 2,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Wheel Covers",
+       "cells": [
+        "Centre Cap",
+        "Centre Cap",
+        "Centre Cap",
+        "Centre Cap"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "Front Mud Flaps",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "Outside Rear View Mirror (Left & Right)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 2
+      }
+     ]
+    },
+    {
+     "section": "Safety and Security",
+     "page": 2,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Immobilizer",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "Headlamp Leveling",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "Side Impact Beams",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "Offset Crash Compliance (as per AIS 098)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "High Mount Stop Lamp",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "Reverse Parking Sensor System",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "3 Point ELR Seat Belts for All Rear Seats",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "Seat Belt Reminder with Buzzer (Front & Rear Seat)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "Speed Limiting Device (Max Speed)",
+       "cells": [
+        "80 km/h",
+        "80 km/h",
+        "80 km/h",
+        "80 km/h"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "ABS with EBD",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "ESP",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "Dual Front Airbags (Driver and Co-Driver)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "Fire Extinguisher",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "-"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "Side and Curtain Airbags",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 2
+      },
+      {
+       "cat": null,
+       "label": "Front Seat Belts with Pre-Tensioner & Force Limiter",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 2
+      }
+     ]
+    }
+   ],
+   "footnotes": [
+    "Tour versions are for taxi use only, with a speed limiter set at 80 km/h (page 2).",
+    "The leaflet's spec table labels its middle column \"5 Seater AC\", but that column shows the CNG figures, so this page shows them under CNG (page 2)."
+   ],
+   "colours": {
+    "page": 2,
+    "note": null,
+    "groups": [
+     {
+      "name": "Single tone",
+      "page": 2,
+      "items": [
+       {
+        "name": "Solid White",
+        "hex": "#f1f1ee",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Metallic Silky Silver",
+        "hex": "#b9bcbf",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Bluish Black",
+        "hex": "#1c2230",
+        "matte": false,
+        "roof": null,
+        "new": false
+       }
+      ],
+      "interior": null
+     }
+    ]
+   },
+   "warranty": {
+    "page": 2,
+    "items": [
+     {
+      "label": "Standard",
+      "text": "3 years / 100,000 km, whichever is earlier; extendable up to 6 years"
+     }
+    ]
+   },
+   "flags": [],
+   "price": {
+    "cities": [
+     "Jaipur"
+    ],
+    "noCity": false,
+    "status": "pending",
+    "checked": null,
+    "source": null,
+    "brochure": null,
+    "byTrim": {},
+    "jaipur": null
+   }
+  }
+ ]
+}
