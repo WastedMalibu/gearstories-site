@@ -31,6 +31,10 @@ for b in brands:
                     if not isinstance(r.get('price'), int) or r['price'] < 100000: errs.append(f"{tag}: bad price for '{r.get('variant')}'")
                     if r.get('trim') is not None and r['trim'] not in f['trims']: errs.append(f"{tag}: price row '{r['variant']}' points to unknown trim '{r['trim']}'")
                 if pj.get('from') != min(r['price'] for r in pj['rows']): errs.append(f"{tag}: 'from' price is not the lowest row")
+# Every data file the page loads must be valid JSON (18 Dec)
+for f in ['news.json', 'data/brands.json', 'data/finder.json', 'data/service.json', 'data/corrections.json', 'data/reviews.json', 'data/review-notes.json']:
+    try: json.load(open(os.path.join(root, f), encoding='utf-8'))
+    except Exception as e: errs.append(f"{f} is not valid JSON: {e}")
 # Size alarm (18 Dec): warns before a new brand or brochure makes the site slow. Warnings don't stop a publish.
 KB = 1024
 LIMITS = [('data/finder.json', 400), ('data/service.json', 100), ('news.json', 60), ('index.html', 80),
