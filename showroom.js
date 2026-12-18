@@ -152,7 +152,7 @@
     html+='</section>';
     // notes
     html+='<section class="sr-sec wrap" id="sr-nt"><h3>Notes and sources</h3>'+(f.flags||[]).map(function(x){return '<div class="sr-flag">'+esc(x)+'</div>'}).join('')+
-      (f.footnotes.length?'<p class="lead" style="margin-top:22px">Symbols used in the feature tables:</p><ul class="sr-foot" style="padding-top:0;padding-bottom:0">'+f.footnotes.map(function(n){return '<li>'+esc(n)+'</li>'}).join('')+'</ul>':'')+
+      (f.footnotes.length?'<p class="lead" style="margin-top:22px">Footnotes and symbols from the brochure:</p><ul class="sr-foot" style="padding-top:0;padding-bottom:0">'+f.footnotes.map(function(n){return '<li>'+esc(n)+'</li>'}).join('')+'</ul>':'')+
       '<p class="sr-foot">Source: '+esc(src)+' ('+esc(b.maker||b.name)+'). Specifications can change without notice; confirm with your dealer before you buy. Feature names are kept as the brochure prints them.</p></section>';
     sheet(m.name,html);
     $('#srTopx').innerHTML='<div class="sr-trims" role="group" aria-label="Trim">'+f.trims.map(function(t,i){return '<button type="button" class="sr-trim" data-i="'+i+'" aria-pressed="'+(i===ti)+'">'+esc(t)+'</button>'}).join('')+'</div>';
