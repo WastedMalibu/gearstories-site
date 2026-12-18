@@ -1,0 +1,177 @@
+{
+ "note": "Facts the brochures don't give. Each one says where it comes from.",
+ "models": {
+  "grand-i10-nios": {
+   "seats": {
+    "n": 5,
+    "src": "Not from the brochure: the brochure doesn't print a seat count. GearStories note: every version of this car on sale is a 5-seater."
+   }
+  },
+  "i20": {
+   "seats": {
+    "n": 5,
+    "src": "Not from the brochure: the brochure doesn't print a seat count. GearStories note: every version of this car on sale is a 5-seater."
+   }
+  },
+  "aura": {
+   "seats": {
+    "n": 5,
+    "src": "Not from the brochure: the brochure doesn't print a seat count. GearStories note: every version of this car on sale is a 5-seater."
+   }
+  },
+  "verna": {
+   "seats": {
+    "n": 5,
+    "src": "Not from the brochure: the brochure doesn't print a seat count. GearStories note: every version of this car on sale is a 5-seater."
+   }
+  },
+  "exter": {
+   "seats": {
+    "n": 5,
+    "src": "Not from the brochure: the brochure doesn't print a seat count. GearStories note: every version of this car on sale is a 5-seater."
+   }
+  },
+  "venue": {
+   "seats": {
+    "n": 5,
+    "src": "Not from the brochure: the brochure doesn't print a seat count. GearStories note: every version of this car on sale is a 5-seater."
+   }
+  },
+  "bayon": {
+   "seats": {
+    "n": 5,
+    "src": "Not from the brochure: the brochure doesn't print a seat count. GearStories note: every version of this car on sale is a 5-seater."
+   }
+  },
+  "creta": {
+   "seats": {
+    "n": 5,
+    "src": "Not from the brochure: the brochure doesn't print a seat count. GearStories note: every version of this car on sale is a 5-seater."
+   }
+  },
+  "ioniq-5": {
+   "seats": {
+    "n": 5,
+    "src": "Not from the brochure: the brochure doesn't print a seat count. GearStories note: every version of this car on sale is a 5-seater."
+   }
+  },
+  "xuv-3xo": {
+   "seats": {
+    "n": 5,
+    "src": "Not from the brochure: the brochure doesn't print a seat count. GearStories note: every version of this car on sale is a 5-seater."
+   }
+  },
+  "be-6": {
+   "seats": {
+    "n": 5,
+    "src": "Not from the brochure: the brochure doesn't print a seat count. GearStories note: every version of this car on sale is a 5-seater."
+   }
+  },
+  "xev-9e": {
+   "seats": {
+    "n": 5,
+    "src": "Not from the brochure: the brochure doesn't print a seat count. GearStories note: every version of this car on sale is a 5-seater."
+   }
+  },
+  "tiago": {
+   "seats": {
+    "n": 5,
+    "src": "Not from the brochure: the brochure doesn't print a seat count. GearStories note: every version of this car on sale is a 5-seater."
+   }
+  },
+  "aeris": {
+   "seats": {
+    "n": 5,
+    "src": "Not from the brochure: the brochure doesn't print a seat count. GearStories note: every version of this car on sale is a 5-seater."
+   }
+  },
+  "punch": {
+   "seats": {
+    "n": 5,
+    "src": "Not from the brochure: the brochure doesn't print a seat count. GearStories note: every version of this car on sale is a 5-seater."
+   }
+  },
+  "nexon": {
+   "seats": {
+    "n": 5,
+    "src": "Not from the brochure: the brochure doesn't print a seat count. GearStories note: every version of this car on sale is a 5-seater."
+   }
+  },
+  "curvv": {
+   "seats": {
+    "n": 5,
+    "src": "Not from the brochure: the brochure doesn't print a seat count. GearStories note: every version of this car on sale is a 5-seater."
+   }
+  },
+  "sierra": {
+   "seats": {
+    "n": 5,
+    "src": "Not from the brochure: the brochure doesn't print a seat count. GearStories note: every version of this car on sale is a 5-seater."
+   }
+  },
+  "harrier": {
+   "seats": {
+    "n": 5,
+    "src": "Not from the brochure: the brochure doesn't print a seat count. GearStories note: every version of this car on sale is a 5-seater."
+   }
+  },
+  "tigor-ev": {
+   "seats": {
+    "n": 5,
+    "src": "Not from the brochure: the brochure doesn't print a seat count. GearStories note: every version of this car on sale is a 5-seater."
+   },
+   "body": "Sedan"
+  },
+  "fronx": {
+   "seats": {
+    "n": 5,
+    "src": "Not from the brochure: the brochure doesn't print a seat count. GearStories note: every version of this car on sale is a 5-seater."
+   }
+  },
+  "grand-vitara": {
+   "seats": {
+    "n": 5,
+    "src": "Not from the brochure: the brochure doesn't print a seat count. GearStories note: every version of this car on sale is a 5-seater."
+   }
+  },
+  "virtus": {
+   "seats": {
+    "n": 5,
+    "src": "Not from the brochure: the brochure doesn't print a seat count. GearStories note: every version of this car on sale is a 5-seater."
+   }
+  },
+  "taigun": {
+   "seats": {
+    "n": 5,
+    "src": "Not from the brochure: the brochure doesn't print a seat count. GearStories note: every version of this car on sale is a 5-seater."
+   }
+  },
+  "golf-gti": {
+   "seats": {
+    "n": 5,
+    "src": "Not from the brochure: the brochure doesn't print a seat count. GearStories note: every version of this car on sale is a 5-seater."
+   }
+  },
+  "xuv-7xo": {
+   "seats": {
+    "n": 7,
+    "src": "Not from the brochure: CarDekho's Jaipur price list (checked 16 Dec 2026) marks the 6-seat versions '6S'; the others are 7-seaters."
+   }
+  },
+  "scorpio": {
+   "seats": {
+    "n": 7,
+    "src": "Not from the brochure: CarDekho's Jaipur price list (checked 16 Dec 2026) marks the 6-seat versions '6S'; the others are 7-seaters."
+   }
+  },
+  "fortuner": {
+   "seats": {
+    "n": 7,
+    "src": "Not from the brochure: the GR-S page doesn't print a seat count. GearStories note: the GR-S is a 7-seater like every Fortuner."
+   }
+  },
+  "land-cruiser-300": {
+   "gearAll": "AT"
+  }
+ }
+}

@@ -128,51 +128,171 @@
     drawFilters(); drawNews();
   }).catch(function(){$('newsGrid').innerHTML='<p class="note">Today\'s news couldn\'t load. Please refresh the page.</p>';});
 
-  /* Variant finder */
-  var B={JX:"Ex-showroom, Jaipur",MX:"Ex-showroom, Mahindra website (no city named)",OR:"On-road, New Delhi",EX:"Ex-showroom, New Delhi",NS:"CarDekho list price (basis not stated)"};
-  var cars=[];
-  var rng=$('vBudget'),fields=['vBody','vFuel','vTrans'];
-  var sb=store.get('budget'); if(sb&&!isNaN(+sb))rng.value=sb;
-  fields.forEach(function(id){var v=store.get(id); if(v){var el=$(id); if([].some.call(el.options,function(o){return o.value===v;}))el.value=v;}});
-  function chipCls(k){return k==='OR'?'k-or':(k==='NS'?'k-ns':'k-ex');}
-  function showBudget(){$('vBudgetTxt').textContent='₹'+(+rng.value).toFixed(1)+' lakh';}
+  /* Variant finder: every Jaipur-priced version in the showroom (data/finder.json, built by scripts/build_finder.py) */
+  var F={rows:[],keys:[],steps:[],svc:{}}, fields=['vBody','vFuel','vTrans','vPeople'];
+  var rng=$('vBudget'), cityR=$('vCity'), style='mixed', sortBy='value';
+  /* Weights are GearStories' judgement, shown in "How we score". Comfort and safety items are counted from each trim's brochure feature list. */
+  var SAFE={airbags6:3,esc:3,adas:2,tpms:1,discs4:1,hillhold:.5};
+  var COMF={sunroof:1,wireless:1,autoac:1,rearac:1,cruise:1,vent:1,ledhead:.5,alloys:.5,connected:1,push:.5,touch:1,rearcam:1,rearsens:.5,cam360:.5,paddles:.25};
+  var STY={calm:{n:'Sedated foot',perf:.4,eff:2,run:1.5,drive:0},mixed:{n:'Mixed',perf:1,eff:1,run:1,drive:0},heavy:{n:'Heavy foot',perf:1.8,eff:.7,run:1,safe:1.2,drive:6},f1:{n:'F1 driver',perf:2.8,eff:.3,run:.6,drive:14}};
+  var SEG=['Hatchback','Sedan','Compact SUV','Mid-size SUV','Large SUV'];
+  var NEXT={'Hatchback':['Compact SUV','Sedan'],'Sedan':['Mid-size SUV'],'Compact SUV':['Mid-size SUV'],'Mid-size SUV':['Large SUV'],'Large SUV':['Large SUV'],'MPV / van':['Large SUV','MPV / van'],'Pickup':['Large SUV']};
+  function lakhTxt(l){return l>=100?'₹'+(l/100).toFixed(l>=1000?1:2).replace(/\.?0+$/,'')+' crore':'₹'+(Math.round(l*100)/100).toString()+' lakh';}
+  function priceTxt(p){var l=p/1e5; return l>=100?'₹'+(l/100).toFixed(2)+' Cr':'₹'+l.toFixed(2)+' L';}
+  function buildSteps(minP,maxP){
+    var lo=Math.floor(minP/5e4)*0.5, hi=Math.ceil(maxP/1e5), out=[], v=lo;
+    while(v<30&&v<hi){out.push(+v.toFixed(2)); v+=0.5;}
+    v=Math.max(v,30); while(v<100&&v<hi){out.push(v); v+=2.5;}
+    v=Math.max(v,100); while(v<hi){out.push(v); v+=10;}
+    out.push(hi); return out;
+  }
+  function budget(){return F.steps[+rng.value]||12;}
+  function setBudget(l){var i=0; for(var k=0;k<F.steps.length;k++){if(F.steps[k]<=l)i=k;} rng.value=i;}
+  function pctl(list,get){ /* percentile rank 0..1 for each row's value, nulls stay null */
+    var vals=list.map(get).filter(function(v){return v!=null&&isFinite(v);}).sort(function(a,b){return a-b;}), n=vals.length;
+    return function(v){ if(v==null||!n)return null; var lo=0,hi=n; while(lo<hi){var m=(lo+hi)>>1; if(vals[m]<v)lo=m+1; else hi=m;} var lo2=lo; hi=n; while(lo<hi){var m2=(lo+hi)>>1; if(vals[m2]<=v)lo=m2+1; else hi=m2;} return n<2?.5:((lo2+lo-1)/2)/(n-1); };
+  }
+  function pool(r){return r.fuel==='Electric'?'ev':(r.fuel==='CNG'?'cng':'liq');}
+  function prep(){
+    var R=F.rows, pPS=pctl(R,function(r){return r.ps;}), pPT=pctl(R,function(r){return r.kerb&&r.ps?r.ps/r.kerb*1000:null;});
+    var pEff={}; ['ev','cng','liq'].forEach(function(k){pEff[k]=pctl(R.filter(function(r){return pool(r)===k;}),function(r){return r.eff;});});
+    var pBoot=pctl(R,function(r){return r.boot;}), pGC=pctl(R,function(r){return r.gc;}), pRun=pctl(R,function(r){return r.svc?-r.svc:null;});
+    R.forEach(function(r){
+      var known=r.featKnown>0, f=r.fm;
+      function grp(W){var s=0,w=0; for(var k in W){if(k==='discs4'&&f.discs4==null)continue; if(!known&&k!=='discs4')continue; s+=W[k]*(f[k]||0); w+=W[k];} return w?s/w:null;}
+      r.c={safe:grp(SAFE),comf:known?grp(COMF):null,perf:r.ps==null?null:(r.kerb?(pPS(r.ps)+pPT(r.ps/r.kerb*1000))/2:pPS(r.ps)),
+        eff:pEff[pool(r)](r.eff),boot:pBoot(r.boot),gc:pGC(r.gc),
+        war:r.wy==null?null:(r.wy>=5?1:(r.wy>=3?(r.wkm===0?.75:.5):.2)),run:r.svc?pRun(-r.svc):null,
+        drive:((f.paddles||0)*.4+({DCT:.35,AT:.2,CVT:.1,MT:.25,AMT:0})[r.gear||'MT']+(f.discs4||0)*.25)};
+    });
+  }
+  function weights(){
+    var c=+cityR.value/100, st=STY[style], ppl=+$('vPeople').value;
+    return {comf:26*(1+.15*c),safe:(22+8*(1-c))*(st.safe||1),perf:(12+8*(1-c))*st.perf,eff:(12+8*c)*st.eff,boot:8*(ppl>=5?1.5:1),gc:5,war:4,run:6*st.run,drive:st.drive};
+  }
+  function score(r,W){var s=0,w=0; for(var k in W){var x=r.c[k]; if(x==null||!W[k])continue; s+=W[k]*x; w+=W[k];} return w?Math.round(s/w*1000)/10:0;}
+  function reasons(r){
+    var t=[], f=r.fm;
+    if(f.airbags6>=1)t.push('6+ airbags'); if(f.adas>=1)t.push('ADAS'); if(f.esc>=1&&t.length<1)t.push('ESC');
+    if(f.sunroof>=1)t.push('sunroof'); if(f.vent>=1)t.push('ventilated seats'); if(f.cam360>=1)t.push('360° camera');
+    if(r.c.eff!=null&&r.c.eff>.7)t.push(effTxt(r)); if(r.c.perf!=null&&r.c.perf>.75)t.push(r.ps+' PS');
+    if(r.c.boot!=null&&r.c.boot>.75)t.push(r.boot+' L boot');
+    return t.slice(0,4);
+  }
+  function effTxt(r){return r.eff==null?'':(r.effU==='km'?r.eff+' km range':r.eff+' '+r.effU);}
+  function famName(r){return !r.fn?r.mn:(r.fn.toLowerCase().indexOf(r.mn.toLowerCase())===0?r.fn:r.mn+' '+r.fn);}
+  function fits(r,body,fuel,tr,ppl){return (body==='any'||r.seg===body)&&(fuel==='any'||r.fuel===fuel)&&(tr==='any'||r.tr===tr)&&(r.seats||5)>=ppl;}
+  function showBudget(){$('vBudgetTxt').textContent=lakhTxt(budget()); var c=+cityR.value; $('vCityTxt').textContent=c+'% city · '+(100-c)+'% highway';}
   function pick(){
     showBudget();
-    var bud=+rng.value,body=$('vBody').value,fuel=$('vFuel').value,tr=$('vTrans').value;
-    store.set('budget',rng.value); fields.forEach(function(id){store.set(id,$(id).value);});
-    if(!cars.length)return;
-    var list=cars.filter(function(c){return c.p<=bud&&(body==='any'||c.b===body)&&(fuel==='any'||c.f===fuel)&&(tr==='any'||c.t===tr);});
-    list.sort(function(a,b){return b.p-a.p;});
+    if(!F.rows.length)return;
+    saveState();
+    var W=weights(), bud=budget()*1e5, body=$('vBody').value, fuel=$('vFuel').value, tr=$('vTrans').value, ppl=+$('vPeople').value;
+    F.rows.forEach(function(r){r.u=score(r,W); r.val=r.u/Math.sqrt(r.p/1e5);});
+    var list=F.rows.filter(function(r){return r.p<=bud&&fits(r,body,fuel,tr,ppl);});
+    var key=sortBy==='score'?function(r){return r.u;}:(sortBy==='price'?function(r){return -r.p;}:function(r){return r.val;});
+    list.sort(function(a,b){return key(b)-key(a)||a.p-b.p;});
     var seen={},out=[];
-    list.forEach(function(c){if(!seen[c.m]){seen[c.m]=1;out.push(c);}});
+    list.forEach(function(r){var k=r.m+'|'+r.f; if(!seen[k]){seen[k]=1;out.push(r);}});
     var el=$('vOut');
     if(!out.length){
-      var anyF=fields.some(function(id){return $(id).value!=='any';});
-      el.innerHTML='<div class="empty"><p class="note">Nothing matches yet. Try a higher budget or set a filter to Any.</p>'+(anyF?'<button class="btn sm" type="button" data-reset>Reset filters</button>':'')+'</div>';
-      return;
+      var anyF=fields.some(function(id){return $(id).value!=='any'&&id!=='vPeople';});
+      el.innerHTML='<div class="empty"><p class="note">Nothing in our showroom fits that yet. Try a higher budget, fewer people or set a filter to Any.</p>'+(anyF?'<button class="btn sm" type="button" data-reset>Reset filters</button>':'')+'</div>';
+      drawEye(); return;
     }
-    el.innerHTML=out.slice(0,8).map(function(c,i){
-      return '<div class="vcard'+(i===0?' top1':'')+'"><div>'+(i===0?'<span class="best">Most car for your budget</span>':'')+'<h4>'+esc(c.m)+'</h4><div class="v">'+esc(c.v)+' · '+esc(c.f)+' · '+esc(c.t)+'</div><span class="bchip '+chipCls(c.k)+'">'+esc(c.w)+'</span></div><div class="price">₹'+(+c.p).toFixed(2)+' L</div></div>';
+    var top=out.slice(0,8), bestVal=Math.max.apply(null,out.map(function(r){return r.val;}));
+    var lead={value:'Best value for your budget',score:'Most car for your budget',price:'Lowest price that fits'}[sortBy];
+    el.innerHTML='<p class="vcount">'+out.length+' car'+(out.length>1?'s':'')+' and '+list.length+' versions fit. Showing the best version of each.</p>'+top.map(function(r,i){
+      var vi=Math.round(r.val/bestVal*100), why=reasons(r), gaps=[];
+      if(r.eff==null)gaps.push('mileage'); if(r.featKnown===0)gaps.push('trim features');
+      return '<div class="vcard'+(i===0?' top1':'')+'"><div class="vmain">'+(i===0?'<span class="best">'+lead+'</span>':'')+'<h4>'+esc(famName(r))+'</h4><div class="v">'+esc(r.v)+' · '+esc(r.fuel||'')+(r.gear?' '+esc(r.gear):'')+(r.ps?' · '+r.ps+' PS':'')+(r.seats?' · '+r.seats+' seats':'')+'</div>'+
+        '<div class="vtags"><span class="vsc" title="GearStories score out of 100">Score '+Math.round(r.u)+'</span><span class="vvi" title="Score for the money, best in this list = 100">Value '+vi+'</span>'+why.map(function(w){return '<span>'+esc(w)+'</span>';}).join('')+'</div>'+
+        (gaps.length?'<div class="vgap">Not in the brochure: '+gaps.join(' and ')+', so not counted.</div>':'')+
+        (r.nc?'<div class="vgap">Price from the maker\'s site, which names no city.</div>':'')+
+        '</div><div class="price">'+priceTxt(r.p)+'</div></div>';
     }).join('');
+    drawEye();
   }
-  rng.addEventListener('input',pick);
+  function saveState(){store.set('budgetL',budget()); store.set('city',cityR.value); store.set('style',style); store.set('sort',sortBy); fields.forEach(function(id){store.set(id,$(id).value);});}
+  function pressGroup(id,attr,val){[].forEach.call($(id).querySelectorAll('button'),function(b){b.setAttribute('aria-pressed',b.getAttribute(attr)===val);});}
+  $('vStyle').addEventListener('click',function(e){var b=e.target.closest('button'); if(!b)return; style=b.getAttribute('data-s'); pressGroup('vStyle','data-s',style); howDraw(); pick();});
+  $('vSort').addEventListener('click',function(e){var b=e.target.closest('button'); if(!b)return; sortBy=b.getAttribute('data-o'); pressGroup('vSort','data-o',sortBy); pick();});
+  rng.addEventListener('input',pick); cityR.addEventListener('input',function(){howDraw(); pick();});
   $('vOut').addEventListener('click',function(e){
     if(!e.target.closest('[data-reset]'))return;
-    fields.forEach(function(id){$(id).value='any';}); pick(); $('vBody').focus();
+    ['vBody','vFuel','vTrans'].forEach(function(id){$(id).value='any';}); pick(); $('vBody').focus();
   });
   $('vShare').addEventListener('click',function(){
-    var q='b='+encodeURIComponent(rng.value)+'&body='+encodeURIComponent($('vBody').value)+'&fuel='+encodeURIComponent($('vFuel').value)+'&tr='+encodeURIComponent($('vTrans').value);
+    var q='b='+budget()+'&body='+encodeURIComponent($('vBody').value)+'&fuel='+encodeURIComponent($('vFuel').value)+'&tr='+encodeURIComponent($('vTrans').value)+'&ppl='+$('vPeople').value+'&city='+cityR.value+'&st='+style+'&o='+sortBy;
     shareLink('#variant?'+q,'GearStories variant finder');
   });
-
+  function howDraw(){
+    var W=weights(), tot=0, k; for(k in W)tot+=W[k];
+    var nm={comf:'Comfort and tech features',safe:'Safety kit',perf:'Performance (PS, and PS per tonne where the brochure gives kerb weight)',eff:'Mileage or EV range, against cars on the same fuel',boot:'Boot space',gc:'Ground clearance',war:'Standard warranty',run:'5-year service cost',drive:'Driver feel (paddles, gearbox, rear discs)'};
+    var rows=Object.keys(W).filter(function(k){return W[k]>0;}).sort(function(a,b){return W[b]-W[a];}).map(function(k){return '<li><span>'+nm[k]+'</span><b>'+Math.round(W[k]/tot*100)+'%</b></li>';}).join('');
+    $('vHowBody').innerHTML='<p>Each version gets a score out of 100. We rank each fact against every other priced version in our showroom, then weight it by how you drive. Right now, for '+STY[style].n.toLowerCase()+' and '+cityR.value+'% city driving:</p><ul class="vw">'+rows+'</ul>'+
+      '<p><b>Best value</b> divides the score by the square root of the price, so a car that costs twice as much has to score about 1.4 times higher to tie. <b>Most car</b> ranks on score alone.</p>'+
+      '<p>Features are read from each trim\'s brochure feature list: 6 or more airbags, ESC, ADAS, disc brakes all round, tyre pressure monitor and hill hold count as safety; sunroof, wireless phone mirroring, auto climate, rear AC vents, cruise, ventilated seats, LED headlamps, alloys, connected car tech, push start, an 8-inch or bigger touchscreen, rear camera and sensors, 360° camera and paddles count as comfort. An item fitted only on some versions of a trim counts as part.</p>'+
+      '<p>When a brochure leaves a fact out, that fact is skipped for that car rather than guessed, and the card says so. The weights are our judgement, not a maker or reviewer rating, and the percentages change as you move the sliders. Service cost counts only where Spinny or V3Cars publish a 5-year figure.</p>';
+  }
+  /* Eyeing a car: same money or less elsewhere, trade-offs, and where to step up next */
+  function drawEyeModels(){
+    var opts={}, order=[];
+    F.rows.forEach(function(r){var k=r.m+'|'+r.f; if(!opts[r.b]){opts[r.b]={n:r.bn,l:{}};order.push(r.b);} if(!opts[r.b].l[k])opts[r.b].l[k]=famName(r);});
+    $('eModel').innerHTML='<option value="">Choose a car</option>'+order.map(function(b){var l=opts[b].l; return '<optgroup label="'+esc(opts[b].n)+'">'+Object.keys(l).sort(function(x,y){return l[x].localeCompare(l[y]);}).map(function(k){return '<option value="'+esc(k)+'">'+esc(l[k])+'</option>';}).join('')+'</optgroup>';}).join('');
+  }
+  $('eModel').addEventListener('change',function(){
+    var k=this.value, vs=F.rows.filter(function(r){return r.m+'|'+r.f===k;}).sort(function(a,b){return a.p-b.p;});
+    $('eVer').disabled=!vs.length;
+    $('eVer').innerHTML=vs.length?vs.map(function(r){return '<option value="'+F.rows.indexOf(r)+'">'+esc(r.v)+' · '+priceTxt(r.p)+'</option>';}).join(''):'<option value="">Choose a car first</option>';
+    store.set('eye',k); drawEye();
+  });
+  $('eVer').addEventListener('change',function(){store.set('eyeV',this.value); drawEye();});
+  function diffs(a,b){ /* what b gives or takes compared with a, brochure facts only */
+    var plus=[],minus=[];
+    function cmp(x,y,unit,lab,better,tol){if(x==null||y==null)return; var d=y-x; if(Math.abs(d)<=tol)return; var t=(d>0?'+':'−')+Math.abs(Math.round(d*10)/10)+unit+' '+lab; ((better==='up')===(d>0)?plus:minus).push(t);}
+    cmp(a.ps,b.ps,' PS','power','up',2);
+    if(pool(a)===pool(b))cmp(a.eff,b.eff,' '+(a.effU||''),a.effU==='km'?'range':'mileage','up',.3);
+    cmp(a.gc,b.gc,' mm','ground clearance','up',4); cmp(a.boot,b.boot,' L','boot','up',10); cmp(a.seats,b.seats,'','seats','up',0);
+    if(a.featKnown&&b.featKnown){var ga=[],lo=[]; F.keys.forEach(function(k){var x=a.fm[k[0]]||0,y=b.fm[k[0]]||0; if(y>=1&&x<1)ga.push(k[1].toLowerCase()); if(x>=1&&y<1)lo.push(k[1].toLowerCase());});
+      if(ga.length)plus.push('adds '+ga.slice(0,4).join(', ')+(ga.length>4?' and '+(ga.length-4)+' more':''));
+      if(lo.length)minus.push('loses '+lo.slice(0,3).join(', ')+(lo.length>3?' and '+(lo.length-3)+' more':''));}
+    if(a.eff!=null&&b.eff==null&&pool(a)===pool(b))minus.push('mileage not in its brochure');
+    return {plus:plus,minus:minus};
+  }
+  function altCard(a,r,tag){
+    var d=diffs(a,r);
+    return '<div class="ealt"><div><span class="etag">'+tag+'</span><h4>'+esc(famName(r))+'</h4><div class="v">'+esc(r.v)+' · '+priceTxt(r.p)+' · Score '+Math.round(r.u)+'</div>'+
+      (d.plus.length?'<p class="eplus">'+esc(d.plus.join('; '))+'</p>':'')+(d.minus.length?'<p class="eminus">'+esc(d.minus.join('; '))+'</p>':'')+'</div></div>';
+  }
+  function drawEye(){
+    var i=$('eVer').value, a=F.rows[+i], el=$('eOut');
+    if(i===''||!a){el.innerHTML='';return;}
+    var ppl=+$('vPeople').value;
+    function best(list){var seen={},o=[]; list.sort(function(x,y){return y.u-x.u||x.p-y.p;}).forEach(function(r){var k=r.m+'|'+r.f; if(!seen[k]){seen[k]=1;o.push(r);}}); return o;}
+    var across=best(F.rows.filter(function(r){return r.m!==a.m&&r.p<=a.p&&r.p>=a.p*.8&&r.u>=a.u+4&&(r.seats||5)>=Math.min(ppl,a.seats||5);})).slice(0,3);
+    var ups=NEXT[a.seg]||[], up=best(F.rows.filter(function(r){return r.m!==a.m&&ups.indexOf(r.seg)>=0&&r.p>a.p*1.1&&r.p<=a.p*1.6&&r.u>a.u;})).slice(0,2);
+    var same=best(F.rows.filter(function(r){return r.m===a.m&&r.f===a.f&&r.p<=a.p*1.08&&r.p>a.p&&r.u>=a.u+3;}));
+    var rs=(F.resale||{})[a.m];
+    el.innerHTML='<p class="eme">'+esc(famName(a))+' '+esc(a.v)+' scores <b>'+Math.round(a.u)+'</b> at '+priceTxt(a.p)+' for the way you drive.</p>'+
+      (same.length?altCard(a,same[0],'Same car, small stretch'):'')+
+      (across.length?'<h5>Same money or less, more car</h5>'+across.map(function(r){return altCard(a,r,r.seg);}).join(''):'<h5>Same money or less, more car</h5><p class="note">Nothing in our showroom beats it clearly at this price for the way you drive. Good pick.</p>')+
+      (up.length?'<h5>Where you could step up next</h5>'+up.map(function(r){return altCard(a,r,r.seg);}).join(''):'')+
+      '<h5>Resale</h5><p class="note">'+(rs?esc(rs.text)+' <span class="esrc">'+esc(rs.src)+'</span>':'We haven\'t found a published resale figure for this car that we can cite, so we don\'t guess one.')+'</p>';
+  }
+  /* Share-link routes: #service/<car> and #variant?b=&body=&fuel=&tr=&ppl=&city=&st=&o= (the showroom keeps #car/ and #compare) */
   /* Share-link routes: #service/<car> and #variant?b=&body=&fuel=&tr= (the showroom keeps #car/ and #compare) */
   function openShared(){
     var h=location.hash||'', m;
     if((m=h.match(/^#service\/([\w-]+)$/))&&svc[m[1]]){sSel.value=m[1]; est(); go('service');}
     else if(/^#variant\?/.test(h)){
       var ps={}; h.slice(9).split('&').forEach(function(kv){var p=kv.split('=');if(p[0])ps[p[0]]=decodeURIComponent(p[1]||'');});
-      var b=parseFloat(ps.b); if(!isNaN(b))rng.value=Math.min(+rng.max,Math.max(+rng.min,b));
-      [['vBody',ps.body],['vFuel',ps.fuel],['vTrans',ps.tr]].forEach(function(x){var el=$(x[0]); if(x[1]&&[].some.call(el.options,function(o){return o.value===x[1];}))el.value=x[1];});
+      var b=parseFloat(ps.b); if(!isNaN(b)){F.want=b; if(F.steps.length)setBudget(b);}
+      [['vBody',ps.body],['vFuel',ps.fuel],['vTrans',ps.tr],['vPeople',ps.ppl]].forEach(function(x){var el=$(x[0]); if(x[1]&&[].some.call(el.options,function(o){return o.value===x[1];}))el.value=x[1];});
+      if(ps.city&&!isNaN(+ps.city))cityR.value=ps.city;
+      if(STY[ps.st]){style=ps.st; pressGroup('vStyle','data-s',style);}
+      if(/^(value|score|price)$/.test(ps.o||'')){sortBy=ps.o; pressGroup('vSort','data-o',sortBy);}
+      howDraw();
       pick(); go('variant');
     }
   }
@@ -191,12 +311,43 @@
   /* A plain section link (#news, #variant...) opened from outside: keep it in place while content loads above it */
   if(/^#(news|service|variant|showroom|about)$/.test(location.hash))go(location.hash.slice(1));
   fields.forEach(function(id){$(id).addEventListener('change',pick);});
-  showBudget();
-  fetch('prices.json',{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(j){
-    if(j&&j.basis_codes)for(var k in j.basis_codes)B[k]=j.basis_codes[k];
-    cars=((j&&j.cars)||[]).map(function(c){return {m:c.model,v:c.variant,p:+c.price_lakh,b:c.body,f:c.fuel,t:c.transmission,w:B[c.basis]||c.basis,k:c.basis};});
-    if($('statVar'))$('statVar').textContent=cars.length;
-    if(j.updated)$('pUpd').textContent='Prices checked '+j.updated;
-    pick();
+  (function(){ /* restore last choices */
+    fields.forEach(function(id){var v=store.get(id); if(v){var el=$(id); if([].some.call(el.options,function(o){return o.value===v;}))el.value=v;}});
+    var c=store.get('city'); if(c&&!isNaN(+c))cityR.value=c;
+    var st=store.get('style'); if(STY[st]){style=st; pressGroup('vStyle','data-s',style);}
+    var so=store.get('sort'); if(/^(value|score|price)$/.test(so||'')){sortBy=so; pressGroup('vSort','data-o',sortBy);}
+  })();
+  howDraw();
+  Promise.all([
+    fetch('data/finder.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.json();}),
+    fetch('data/service.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null;}).catch(function(){return null;}),
+    fetch('data/brands.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null;}).catch(function(){return null;})
+  ]).then(function(res){
+    var j=res[0], sv=res[1], br=res[2], bn={};
+    ((br&&br.brands)||[]).forEach(function(b){bn[b.id]=b.name;});
+    F.keys=j.keys; F.resale=(sv&&sv.resale)||{};
+    var svcBy={}; ((sv&&sv.cars)||[]).forEach(function(c){if(c.match)c.match.forEach(function(m){svcBy[m]=c;});});
+    F.rows=j.rows.map(function(a){
+      var r={}; j.rowFields.forEach(function(k,i){r[k]=a[i];});
+      var fm=j.fams[r.fi]; j.famFields.forEach(function(k,i){r[k]=fm[i];});
+      r.bn=bn[r.b]||r.b; r.fm={}; j.keys.forEach(function(k,i){var c=r.feat.charAt(i); r.fm[k[0]]=c==='1'?1:(c==='h'?.5:0);});
+      if(r.featKnown===0&&r.feat.charAt(j.keys.length-1)==='0')r.fm.discs4=null;
+      r.tr=r.gear?(r.gear==='MT'?'Manual':'Automatic'):null;
+      var sc=svcBy[r.m+'|'+r.f+'|'+r.fuel]||svcBy[r.m+'|'+r.fuel]||svcBy[r.m+'|'+r.f]||svcBy[r.m];
+      if(sc){r.svc=sc.total; r.svcN=sc.n;}
+      return r;
+    });
+    var ps=F.rows.map(function(r){return r.p;});
+    F.steps=buildSteps(Math.min.apply(null,ps),Math.max.apply(null,ps));
+    rng.min=0; rng.max=F.steps.length-1; rng.step=1;
+    $('vMin').textContent=lakhTxt(F.steps[0]); $('vMax').textContent=lakhTxt(F.steps[F.steps.length-1]);
+    var want=F.want||parseFloat(store.get('budgetL'))||12; setBudget(want);
+    var ds=F.rows.map(function(r){return r.pd;}).filter(Boolean), uniq=ds.filter(function(v,i){return ds.indexOf(v)===i;});
+    var dn=uniq.map(function(d){return new Date(d.replace(/(\d+) (\w+) (\d+)/,'$2 $1, $3'));}).sort(function(a,b){return a-b;});
+    if(dn.length){var f=function(d){return d.getDate()+' '+d.toLocaleString('en-GB',{month:'short'});}; $('pUpd').textContent='Prices checked '+(f(dn[0])===f(dn[dn.length-1])?f(dn[0]):f(dn[0])+' to '+f(dn[dn.length-1]))+' '+dn[dn.length-1].getFullYear();}
+    if($('statVar'))$('statVar').textContent=F.rows.length.toLocaleString('en-IN');
+    prep(); drawEyeModels();
+    var ek=store.get('eye'); if(ek&&[].some.call($('eModel').options,function(o){return o.value===ek;})){$('eModel').value=ek; $('eModel').dispatchEvent(new Event('change')); var ev=store.get('eyeV'); if(ev&&[].some.call($('eVer').options,function(o){return o.value===ev;}))$('eVer').value=ev;}
+    showBudget(); pick();
   }).catch(function(){$('vOut').innerHTML='<p class="note">Prices couldn\'t load. Please refresh the page.</p>';});
 }

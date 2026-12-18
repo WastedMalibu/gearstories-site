@@ -24,7 +24,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600&family=Inter:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,600&family=Exo+2:ital,wght@1,800&text=Content%2C%20without%20the%20confusion.GearStories&display=swap">
-<link rel="stylesheet" href="style.css?v=m2">
+<link rel="stylesheet" href="style.css?v=f1">
 <link rel="stylesheet" href="showroom.css?v=hc1">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"WebSite","name":"GearStories","url":"https://gearstories.in/","description":"Honest, buyer-first car advice for India: daily auto news, 5-year service costs, variant finder and brochure-based spec sheets.","sameAs":["https://www.instagram.com/gearstories.in/"]}
@@ -129,7 +129,7 @@
 <section class="band s-cream" id="variant">
   <div class="wrap">
     <div class="head">
-      <div><h2>Best value variant finder</h2><p>Set your budget and needs. For each model, we show the best-equipped variant that still fits your budget.</p></div>
+      <div><h2>Best value variant finder</h2><p>Every priced version in our showroom, scored on what it gives you for the money. Tell us how you drive and who rides with you, and the ranking changes with you.</p></div>
       <span class="chip" id="pUpd">Prices checked December 2026</span>
     </div>
     <div class="tool">
@@ -137,22 +137,60 @@
         <div class="form">
           <div>
             <label for="vBudget">Your budget</label>
-            <div class="budget" id="vBudgetTxt">₹12.0 lakh</div>
-            <input type="range" id="vBudget" min="7" max="50" step="0.5" value="12" aria-describedby="vBudgetTxt">
+            <div class="budget" id="vBudgetTxt">₹12 lakh</div>
+            <input type="range" id="vBudget" min="0" max="100" step="1" value="40" aria-describedby="vBudgetTxt">
+            <div class="vscale"><span id="vMin"></span><span id="vMax"></span></div>
           </div>
           <div class="form two">
             <div><label for="vBody">Body type</label>
-              <select id="vBody"><option value="any">Any</option><option>Hatchback</option><option>Sedan</option><option>Compact SUV</option><option>Mid-size SUV</option><option value="Large SUV">Large SUV / MPV</option></select></div>
+              <select id="vBody"><option value="any">Any</option><option>Hatchback</option><option>Sedan</option><option>Compact SUV</option><option>Mid-size SUV</option><option>Large SUV</option><option value="MPV / van">MPV / van</option><option>Pickup</option></select></div>
             <div><label for="vFuel">Fuel</label>
-              <select id="vFuel"><option value="any">Any</option><option>Petrol</option><option>Diesel</option><option>CNG</option></select></div>
+              <select id="vFuel"><option value="any">Any</option><option>Petrol</option><option>Diesel</option><option>CNG</option><option>Hybrid</option><option>Electric</option></select></div>
             <div><label for="vTrans">Gearbox</label>
               <select id="vTrans"><option value="any">Any</option><option>Manual</option><option>Automatic</option></select></div>
+            <div><label for="vPeople">Who usually rides</label>
+              <select id="vPeople"><option value="2">1 or 2 people</option><option value="4">3 or 4 people</option><option value="5" selected>5 people</option><option value="6">6 people</option><option value="7">7 or more</option></select></div>
+          </div>
+          <div>
+            <label for="vCity">Where you drive</label>
+            <div class="vmix" id="vCityTxt">70% city · 30% highway</div>
+            <input type="range" id="vCity" min="0" max="100" step="10" value="70" aria-describedby="vCityTxt">
+            <div class="vscale"><span>All highway</span><span>All city</span></div>
+          </div>
+          <div>
+            <span class="vlab" id="vStyleLab">Your driving style</span>
+            <div class="vstyles" id="vStyle" role="group" aria-labelledby="vStyleLab">
+              <button type="button" data-s="calm" aria-pressed="false"><b>Sedated foot</b><span>Easy on the pedal, mileage first</span></button>
+              <button type="button" data-s="mixed" aria-pressed="true"><b>Mixed</b><span>A bit of everything</span></button>
+              <button type="button" data-s="heavy" aria-pressed="false"><b>Heavy foot</b><span>Quick overtakes, strong brakes</span></button>
+              <button type="button" data-s="f1" aria-pressed="false"><b>F1 driver</b><span>Power, paddles and grip</span></button>
+            </div>
+          </div>
+          <div>
+            <span class="vlab" id="vSortLab">Rank by</span>
+            <div class="filters vsort" id="vSort" role="group" aria-labelledby="vSortLab">
+              <button type="button" data-o="value" aria-pressed="true">Best value</button>
+              <button type="button" data-o="score" aria-pressed="false">Most car</button>
+              <button type="button" data-o="price" aria-pressed="false">Lowest price</button>
+            </div>
           </div>
         </div>
         <button class="btn ghost sm share" type="button" id="vShare">Share this search</button>
-        <p class="src">Prices: ex-showroom in Jaipur, from CarDekho's Jaipur price pages, checked 17 December 2026. The XUV 3XO uses Mahindra's own website price, which names no city, and its card says so. Insurance, registration and other on-road costs are extra. The variants listed are a GearStories shortlist of sensible mid trims, not a brand or CarDekho rating. Always confirm the final price with a dealer.</p>
+        <details class="vhow" id="vHow"><summary>How we score</summary><div id="vHowBody"></div></details>
+        <p class="src" id="vSrc">Prices: ex-showroom, from the same price lists as our showroom, each dated on its car's page. Insurance, registration and other on-road costs are extra. Always confirm the final price with a dealer.</p>
       </div>
-      <div class="vlist" id="vOut" aria-live="polite"><p class="sr">Loading prices…</p><div class="skel" aria-hidden="true"></div><div class="skel" aria-hidden="true"></div><div class="skel" aria-hidden="true"></div></div>
+      <div>
+        <div class="vlist" id="vOut" aria-live="polite"><p class="sr">Loading prices…</p><div class="skel" aria-hidden="true"></div><div class="skel" aria-hidden="true"></div><div class="skel" aria-hidden="true"></div></div>
+        <div class="card veye" id="vEye">
+          <h3>Eyeing a car already?</h3>
+          <p class="note">Pick it, and we'll show what the same money (or less) gets you elsewhere, the trade-offs in brochure facts, and where you could step up next.</p>
+          <div class="form two">
+            <div><label for="eModel">Car</label><select id="eModel"><option value="">Choose a car</option></select></div>
+            <div><label for="eVer">Version</label><select id="eVer" disabled><option value="">Choose a car first</option></select></div>
+          </div>
+          <div id="eOut" aria-live="polite"></div>
+        </div>
+      </div>
     </div>
   </div>
 </section>
@@ -226,7 +264,7 @@
   </div>
 </footer>
 
-<script src="app.js?v=m1"></script>
+<script src="app.js?v=f1"></script>
 <script src="showroom.js?v=vw1"></script>
 </body>
 </html>
