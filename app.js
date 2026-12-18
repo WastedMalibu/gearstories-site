@@ -219,7 +219,7 @@
   function effTxt(r){return r.eff==null?'':(r.effU==='km'?r.eff+' km range':r.eff+' '+r.effU);}
   function famName(r){return !r.fn?r.mn:(r.fn.toLowerCase().indexOf(r.mn.toLowerCase())===0?r.fn:r.mn+' '+r.fn);}
   function showBudget(){$('vBudgetTxt').textContent=lakhTxt(budget()); var c=+cityR.value; $('vCityTxt').textContent=c+'% city · '+(100-c)+'% highway';}
-  function moneyTxt(n){return n>=1e5?'₹'+(Math.round(n/1e3)/100).toFixed(2).replace(/\.?0+$/,'')+' lakh':'₹'+(Math.round(n/1e3)*1e3).toLocaleString('en-IN');}
+  function moneyTxt(n){if(n>=1e7)return '₹'+(Math.round(n/1e5)/100).toFixed(2).replace(/\.?0+$/,'')+' crore'; return n>=1e5?'₹'+(Math.round(n/1e3)/100).toFixed(2).replace(/\.?0+$/,'')+' lakh':'₹'+(Math.round(n/1e3)*1e3).toLocaleString('en-IN');}
   var SEGN={'Hatchback':'hatchback','Sedan':'sedan','Compact SUV':'compact SUV','Mid-size SUV':'mid-size SUV','Large SUV':'large SUV','MPV / van':'people carrier','Pickup':'pickup'};
   function nice(t){return t.replace(/\badas\b/gi,'ADAS').replace(/\bled\b/gi,'LED').replace(/android auto \/ carplay/gi,'Android Auto / Apple CarPlay').replace(/\bac\b/gi,'AC').replace(/\besc\b/gi,'ESC').replace(/\bev\b/gi,'EV');}
   /* diffs() lines in plain words: "−145 PS power" reads "145 PS less power" */
