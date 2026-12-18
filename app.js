@@ -5,7 +5,7 @@
   var svc={}, svcOrder=[];
   var $=function(id){return document.getElementById(id);};
   var esc=function(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});};
-  var store={get:function(k){try{return localStorage.getItem('gs_'+k);}catch(e){return null;}},set:function(k,v){try{localStorage.setItem('gs_'+k,v);}catch(e){}}};
+  var store={get:function(k){try{return localStorage.getItem('gs_'+k);}catch(e){return null;}},set:function(k,v){try{localStorage.setItem('gs_'+k,v);}catch(e){}},del:function(k){try{localStorage.removeItem('gs_'+k);}catch(e){}}};
   var inr=function(n){return '₹'+Math.round(n).toLocaleString('en-IN');};
   var rng2=function(a,b){return a===b?inr(a):inr(a)+'–'+inr(b);};
   $('yr').textContent=new Date().getFullYear();
@@ -384,6 +384,19 @@
     else{store.set('guided','1'); guideShow(false); if(window.innerWidth<900)$('vOut').scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'});}
   });
   $('vRedo').addEventListener('click',function(){guideShow(true); $('vMore').open=false; var h=$('vGuide').querySelector('button'); if(h)h.focus();});
+  /* Start over: every finder choice back to its default, saved choices forgotten, guided questions from the top */
+  $('vReset').addEventListener('click',function(){
+    ['budgetL','city','style','guided','eye','eyeV'].concat(fields).forEach(function(k){store.del(k);});
+    ['vBody','vFuel','vTrans','vPri'].forEach(function(id){$(id).value='any';}); $('vPeople').value='5';
+    cityR.value=70; style='mixed'; pressGroup('vStyle','data-s',style); F.want=null; if(F.steps.length)setBudget(12);
+    $('eModel').value=''; $('eVer').innerHTML='<option value="">Choose a car first</option>'; $('eVer').disabled=true; $('eOut').innerHTML='';
+    if(/^#variant\?/.test(location.hash)){try{history.replaceState(null,'','#variant');}catch(e){}}
+    $('vMore').open=false; $('vHow').open=false;
+    howDraw(); pick(); guideShow(true);
+    var h=$('vGuide').querySelector('button'); if(h)h.focus({preventScroll:true});
+    $('variant').scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'});
+    toast('Finder reset. Answer the questions again, or skip to the filters.');
+  });
   /* Eyeing a car: same money or less elsewhere, trade-offs, and where to step up next */
   function drawEyeModels(){
     var opts={}, order=[];
