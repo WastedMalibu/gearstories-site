@@ -91,9 +91,10 @@
   var news=[],tag='All',firstNews=true;
   function drawNews(){
     var list=tag==='All'?news:news.filter(function(i){return i.tag===tag;});
+    if(tag==='All'&&list.length>=10)list=list.slice(0,Math.floor(list.length/5)*5); /* full rows of 5 on wide screens */
     $('newsGrid').innerHTML=list.map(function(i){
       var u=/^https:\/\//.test(i.url)?i.url:'#';
-      return '<article class="news"><span class="tag">'+esc(i.tag)+'</span><h3><a href="'+esc(u)+'" target="_blank" rel="noopener">'+esc(i.title)+'</a></h3>'+(i.summary?'<p>'+esc(i.summary)+'</p>':'')+'<span class="meta">'+esc(i.publisher)+' · '+esc(i.date)+'</span></article>';
+      return '<article class="news" data-tag="'+esc(String(i.tag||'News').toLowerCase().replace(/[^a-z0-9]+/g,'-'))+'"><span class="tag">'+esc(i.tag)+'</span><h3><a href="'+esc(u)+'" target="_blank" rel="noopener">'+esc(i.title)+'</a></h3>'+(i.summary?'<p>'+esc(i.summary)+'</p>':'')+'<span class="meta">'+esc(i.publisher)+' · '+esc(i.date)+'</span></article>';
     }).join('')||'<p class="note">No stories in this topic today.</p>';
     if(firstNews){firstNews=false; reveal($('newsGrid').querySelectorAll('.news'),true);}
   }
@@ -275,9 +276,22 @@
     var more=P.top<bud*.9?' The dearest car that fits is '+priceTxt(P.top)+', so we start there.':'';
     return '<div class="vtop"><p>'+esc(t)+esc(more)+'</p><p class="vsub">So here is the most car you can own for that money, a cheaper choice if you would rather save, and what a little more gets you. '+P.list.length+' versions of '+uniq(P.list).length+' cars fit.</p></div>';
   }
+  /* Reviewers say: short points in our own words (data/review-notes.json, kept by the daily review run) and links to the reviews themselves (data/reviews.json). Never changes the score. */
+  var MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  function revDate(d){var m=/^(\d{4})-(\d{2})/.exec(d||''); return m?MON[+m[2]-1]+' '+m[1]:'';}
+  function revHTML(r){
+    var key=r.b+'|'+r.f, notes=(F.notes&&F.notes[key])||[], links=((F.rev&&F.rev[key])||[]).filter(function(x){return /^https:\/\//.test(x.u);}).slice(0,2);
+    notes=notes.filter(function(x){return x&&x.t;}).slice(0,2);
+    if(!notes.length&&!links.length)return '';
+    var src=[]; notes.forEach(function(x){if(x.src&&src.indexOf(x.src)<0)src.push(x.src);});
+    var h='<div class="vrev">';
+    if(notes.length)h+='<p><b>Reviewers say</b> '+esc(notes.map(function(x){return x.t;}).join(' '))+(src.length?' <span class="vrev-s">('+esc(src.join(', '))+'. Not from the brochure.)</span>':'')+'</p>';
+    if(links.length)h+='<p class="vrev-l">'+(notes.length?'Read: ':'<b>Read the reviews</b> ')+links.map(function(x){return '<a href="'+esc(x.u)+'" target="_blank" rel="noopener">'+esc(x.p+' '+String(x.k||'review').toLowerCase()+(revDate(x.d)?', '+revDate(x.d):''))+'</a>';}).join(' · ')+'</p>';
+    return h+'</div>';
+  }
   function vcard(r,cls,label,sub,body){
     return '<div class="vcard'+(cls?' '+cls:'')+'"><div class="vmain">'+(label?'<span class="best">'+label+'</span>':'')+'<h4>'+esc(famName(r))+'</h4><div class="v">'+esc(r.v)+' · '+esc(r.fuel||'')+(r.gear?' '+esc(r.gear):'')+(r.ps?' · '+r.ps+' PS':'')+(r.seats?' · '+r.seats+' seats':'')+'</div>'+
-      '<div class="vtags"><span class="vsc" title="GearStories score out of 100">Score '+Math.round(r.u)+'</span>'+reasons(r).map(function(w){return '<span>'+esc(w)+'</span>';}).join('')+'</div>'+body+
+      '<div class="vtags"><span class="vsc" title="GearStories score out of 100">Score '+Math.round(r.u)+'</span>'+reasons(r).map(function(w){return '<span>'+esc(w)+'</span>';}).join('')+'</div>'+body+revHTML(r)+
       '</div><div class="price">'+priceTxt(r.p)+(sub?'<span class="psub">'+sub+'</span>':'')+'</div></div>';
   }
   function pick(){
@@ -448,9 +462,12 @@
   Promise.all([
     fetch('data/finder.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.json();}),
     svcReady,
-    fetch('data/brands.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null;}).catch(function(){return null;})
+    fetch('data/brands.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null;}).catch(function(){return null;}),
+    fetch('data/reviews.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null;}).catch(function(){return null;}),
+    fetch('data/review-notes.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null;}).catch(function(){return null;})
   ]).then(function(res){
     var j=res[0], sv=res[1], br=res[2], bn={};
+    F.rev=(res[3]&&res[3].cars)||{}; F.notes=(res[4]&&res[4].cars)||{};
     ((br&&br.brands)||[]).forEach(function(b){bn[b.id]=b.name;});
     F.keys=j.keys;
     var svcBy={}; ((sv&&sv.cars)||[]).forEach(function(c){if(c.match)c.match.forEach(function(m){svcBy[m]=c;});});
