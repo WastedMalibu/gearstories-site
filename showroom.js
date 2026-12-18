@@ -101,7 +101,7 @@
     var uniq=function(a){return a.filter(function(v,i){return a.indexOf(v)===i})};
     var kp=[
       [ps.length?uniq(ps).join(' / ')+' '+pwu:'—','Max power'+(f.specCols.length>1?' by powertrain':'')],
-      rng?[uniq(rng.values).join(' / ')+' km','Claimed range']:[ (tq&&tq.values[0]&&!/Not stated/.test(tq.values[0]))?uniq([].concat.apply([],tq.values.map(function(v){return (v.match(/[\d.]+ ?Nm/g)||[]).map(function(x){return x.replace(/ ?Nm/,'')})}))).join(' / ')+' Nm':'—','Max torque'],
+      rng?[uniq(rng.values).join(' / ')+' km','Claimed range']:[ (tq&&tq.values[0]&&!/Not stated/.test(tq.values[0]))?uniq([].concat.apply([],tq.values.map(function(v){if(tq.unit==='Nm'&&/^[\d.]+$/.test(v))v=v+' Nm';return (v.match(/[\d.]+ ?Nm/g)||[]).map(function(x){return x.replace(/ ?Nm/,'')})}))).join(' / ')+' Nm':'—','Max torque'],
       [len?len.values[0]+' mm':'—','Length'],
       [wb?wb.values[0]+' mm':'—','Wheelbase']];
     var famPills=m.families.length>1?'<div class="sr-fams">'+m.families.map(function(x){return '<a class="sr-pill" aria-pressed="'+(x===f)+'" href="#car/'+b.id+'/'+m.id+'/'+x.id+'">'+esc(x.name)+(x.kind==='fleet'?' · fleet/taxi':'')+'</a>'}).join('')+'</div>':'';
