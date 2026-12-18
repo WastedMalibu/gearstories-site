@@ -1,0 +1,1054 @@
+{
+ "schema": 1,
+ "brand": "maruti-suzuki",
+ "id": "jimny",
+ "name": "Jimny",
+ "body": "SUV",
+ "asOf": "2026-12-18",
+ "families": [
+  {
+   "id": "jimny",
+   "name": "Jimny",
+   "kind": "base",
+   "source": {
+    "file": "NEXA-Jimny-Brochure.pdf",
+    "label": "Jimny brochure"
+   },
+   "trims": [
+    "Zeta",
+    "Alpha"
+   ],
+   "plan": [
+    {
+     "label": "1.5L petrol, 5MT",
+     "cells": [
+      "Yes",
+      "Yes"
+     ]
+    },
+    {
+     "label": "1.5L petrol, 4AT",
+     "cells": [
+      "Yes",
+      "Yes"
+     ]
+    }
+   ],
+   "specCols": [
+    "1.5L petrol"
+   ],
+   "specPage": 10,
+   "specs": [
+    {
+     "group": "Engine",
+     "rows": [
+      {
+       "label": "Engine",
+       "unit": "",
+       "values": [
+        "K15B petrol"
+       ],
+       "note": null,
+       "page": 10
+      },
+      {
+       "label": "Displacement",
+       "unit": "cc",
+       "values": [
+        "1462"
+       ],
+       "note": null,
+       "page": 10
+      },
+      {
+       "label": "Bore x stroke",
+       "unit": "mm",
+       "values": [
+        "74.0 x 85.0"
+       ],
+       "note": null,
+       "page": 10
+      },
+      {
+       "label": "Max power",
+       "unit": "",
+       "values": [
+        "77.1 kW @ 6000 rpm (104.8 PS)"
+       ],
+       "note": null,
+       "page": 10
+      },
+      {
+       "label": "Max torque",
+       "unit": "",
+       "values": [
+        "134.2 Nm @ 4000 rpm"
+       ],
+       "note": null,
+       "page": 10
+      },
+      {
+       "label": "Fuel efficiency",
+       "unit": "",
+       "values": [
+        "MT 16.94 km/l; AT 16.39 km/l"
+       ],
+       "note": null,
+       "page": 10
+      },
+      {
+       "label": "Gearboxes",
+       "unit": "",
+       "values": [
+        "5MT / 4AT"
+       ],
+       "note": null,
+       "page": 10
+      },
+      {
+       "label": "Four-wheel drive",
+       "unit": "",
+       "values": [
+        "ALLGRIP PRO with low range transfer gear"
+       ],
+       "note": null,
+       "page": 10
+      },
+      {
+       "label": "Fuel tank",
+       "unit": "L",
+       "values": [
+        "40"
+       ],
+       "note": null,
+       "page": 10
+      }
+     ]
+    },
+    {
+     "group": "Dimensions & weight",
+     "rows": [
+      {
+       "label": "Overall length",
+       "unit": "mm",
+       "values": [
+        "3985"
+       ],
+       "note": null,
+       "page": 10
+      },
+      {
+       "label": "Overall width",
+       "unit": "mm",
+       "values": [
+        "1645"
+       ],
+       "note": null,
+       "page": 10
+      },
+      {
+       "label": "Overall height",
+       "unit": "mm",
+       "values": [
+        "1720"
+       ],
+       "note": null,
+       "page": 10
+      },
+      {
+       "label": "Wheelbase",
+       "unit": "mm",
+       "values": [
+        "2590"
+       ],
+       "note": null,
+       "page": 10
+      },
+      {
+       "label": "Tread (front / rear)",
+       "unit": "",
+       "values": [
+        "1395 mm / 1405 mm"
+       ],
+       "note": null,
+       "page": 10
+      },
+      {
+       "label": "Ground clearance",
+       "unit": "mm",
+       "values": [
+        "210"
+       ],
+       "note": null,
+       "page": 10
+      },
+      {
+       "label": "Seating",
+       "unit": "",
+       "values": [
+        "4"
+       ],
+       "note": null,
+       "page": 10
+      },
+      {
+       "label": "Boot space",
+       "unit": "",
+       "values": [
+        "211 L; 219 L; 332 L with rear seat folded"
+       ],
+       "note": null,
+       "page": 10
+      },
+      {
+       "label": "Turning radius",
+       "unit": "m",
+       "values": [
+        "5.7"
+       ],
+       "note": null,
+       "page": 10
+      },
+      {
+       "label": "Approach / departure / breakover angle",
+       "unit": "",
+       "values": [
+        "36° / 46° / 24°"
+       ],
+       "note": null,
+       "page": 10
+      },
+      {
+       "label": "Kerb weight",
+       "unit": "",
+       "values": [
+        "1195 kg (Alpha MT); 1200 kg (Zeta MT); 1205 kg (Alpha AT); 1210 kg (Zeta AT)"
+       ],
+       "note": null,
+       "page": 10
+      },
+      {
+       "label": "Gross weight",
+       "unit": "kg",
+       "values": [
+        "1545"
+       ],
+       "note": null,
+       "page": 10
+      }
+     ]
+    },
+    {
+     "group": "Chassis, brakes & tyres",
+     "rows": [
+      {
+       "label": "Frame",
+       "unit": "",
+       "values": [
+        "Ladder frame"
+       ],
+       "note": null,
+       "page": 10
+      },
+      {
+       "label": "Front suspension",
+       "unit": "",
+       "values": [
+        "3-link rigid axle with coil spring"
+       ],
+       "note": null,
+       "page": 10
+      },
+      {
+       "label": "Rear suspension",
+       "unit": "",
+       "values": [
+        "3-link rigid axle with coil spring"
+       ],
+       "note": null,
+       "page": 10
+      },
+      {
+       "label": "Front brakes",
+       "unit": "",
+       "values": [
+        "Disc"
+       ],
+       "note": null,
+       "page": 10
+      },
+      {
+       "label": "Rear brakes",
+       "unit": "",
+       "values": [
+        "Drum"
+       ],
+       "note": null,
+       "page": 10
+      },
+      {
+       "label": "Tyres",
+       "unit": "",
+       "values": [
+        "195/80 R15"
+       ],
+       "note": null,
+       "page": 10
+      }
+     ]
+    }
+   ],
+   "features": [
+    {
+     "section": "Exterior",
+     "page": 10,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Body Coloured Outside Door Handles",
+       "cells": [
+        "-",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Wheels",
+       "cells": [
+        "Steel",
+        "Alloy"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Hard Top",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Gunmetal Grey Grille with Chrome Plating",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Drip Rails",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Trapezoidal Wheel Arch Extensions",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Clamshell Bonnet",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Lumber Black Scratch-resistant Bumpers",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Tailgate Mounted Spare Wheel",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 10
+      }
+     ]
+    },
+    {
+     "section": "Visibility",
+     "page": 10,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Auto Headlamp",
+       "cells": [
+        "-",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Headlamp Washer",
+       "cells": [
+        "-",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "LED Headlamp",
+       "cells": [
+        "-",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Fog Lamps",
+       "cells": [
+        "-",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Dark Green Glass (Window)",
+       "cells": [
+        "-",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Electric ORVM",
+       "cells": [
+        "Adjustable",
+        "Adjustable + Retractable"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Front & Rear Wiper + Washer",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Back Door Defogger",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Manual Day/Night IRVM",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Front Cabin Light (3 positions)",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Rear Cabin Light (3 positions)",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 10
+      }
+     ]
+    },
+    {
+     "section": "Safety",
+     "page": 10,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Side & Curtain Airbags",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Dual Front Airbags",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Brake Limited Slip Differential",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "ABS",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "EBD",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "ESP",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Hill Hold Control",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Hill Descent Control",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Brake Assist Function",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Rear View Camera",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Side Impact Door Beams",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Seatbelt Pre-tensioner/Force Limiter (Front)",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "ISOFIX Child Seat Anchorages",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "3-point Emergency Locking Retractor Seatbelts",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Engine Immobilizer",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 10
+      }
+     ]
+    },
+    {
+     "section": "Comfort & Convenience",
+     "page": 10,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Push Start/Stop",
+       "cells": [
+        "-",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Cruise Control",
+       "cells": [
+        "-",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Leather Wrapped Steering Wheel",
+       "cells": [
+        "-",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Climate Control",
+       "cells": [
+        "Manual",
+        "Auto"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Driver Side Power Window Auto Up/Down with Pinch Guard",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Near Flat Reclinable Front Seats",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Scratch-resistant & Stain Removable IP Finish",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Ride-in Assist Grip Passenger Side",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Ride-in Assist Grip Rear x 2",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Tilt Power Steering",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "All Power Windows",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Rear Accessory Socket",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Utility Screw Holes (for Accessory)",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Luggage Hook Screw Holes (for Accessory)",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Central Door Locking (including Back Door)",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Digital Clock",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Steering Mounted Controls",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Tachometer",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Center Console Tray",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Floor Console Tray",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "MID (TFT Monotone Display)",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Front & Rear Seat Adjustable Headrest",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Hairline Finished Meter Cluster",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Front & Rear Tow Hooks",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 10
+      }
+     ]
+    },
+    {
+     "section": "Audio & Entertainment",
+     "page": 10,
+     "rows": [
+      {
+       "cat": null,
+       "label": "SmartPlay Pro+",
+       "cells": [
+        "-",
+        "22.86 cm Touchscreen"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Surround Sense Powered by ARKAMYS",
+       "cells": [
+        "-",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "SmartPlay Pro",
+       "cells": [
+        "17.78 cm Touchscreen",
+        "-"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Android Auto & Apple CarPlay (Wireless)",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Speakers",
+       "cells": [
+        "4",
+        "4"
+       ],
+       "page": 10
+      }
+     ]
+    }
+   ],
+   "footnotes": [
+    "Overall length 3985 mm is with the spare wheel and steel bumper (page 10).",
+    "Boot space figures as printed: 211 L, 219 L and 332 L with the rear seat folded (page 10)."
+   ],
+   "colours": {
+    "page": 10,
+    "note": "Sizzling Red single tone is offered on Zeta only (page 10).",
+    "groups": [
+     {
+      "name": "Single tone",
+      "page": 10,
+      "items": [
+       {
+        "name": "NEXA Blue",
+        "hex": "#1d3e8a",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Bluish Black",
+        "hex": "#1c2230",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Sizzling Red",
+        "hex": "#b51d23",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Granite Gray",
+        "hex": "#63666a",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Pearl Arctic White",
+        "hex": "#f1f1ee",
+        "matte": false,
+        "roof": null,
+        "new": false
+       }
+      ],
+      "interior": null
+     },
+     {
+      "name": "Dual tone (Alpha)",
+      "page": 10,
+      "items": [
+       {
+        "name": "Kinetic Yellow with Bluish Black roof",
+        "hex": "#e3c21c",
+        "matte": false,
+        "roof": "Bluish Black",
+        "new": false
+       },
+       {
+        "name": "Sizzling Red with Bluish Black roof",
+        "hex": "#b51d23",
+        "matte": false,
+        "roof": "Bluish Black",
+        "new": false
+       }
+      ],
+      "interior": null
+     }
+    ]
+   },
+   "warranty": {
+    "page": 10,
+    "items": [
+     {
+      "label": "Standard",
+      "text": "Not stated in brochure"
+     }
+    ]
+   },
+   "flags": [],
+   "price": {
+    "cities": [
+     "Jaipur"
+    ],
+    "noCity": false,
+    "status": "checked",
+    "checked": "18 Dec 2026",
+    "source": "CarDekho Jaipur price page (www.cardekho.com/maruti/jimny/price-in-jaipur)",
+    "brochure": null,
+    "byTrim": {
+     "Zeta": {
+      "Jaipur": 1269000
+     },
+     "Alpha": {
+      "Jaipur": 1355700
+     }
+    },
+    "jaipur": {
+     "rows": [
+      {
+       "variant": "Zeta",
+       "price": 1269000,
+       "trim": "Zeta",
+       "dualTone": false
+      },
+      {
+       "variant": "Alpha",
+       "price": 1355700,
+       "trim": "Alpha",
+       "dualTone": false
+      },
+      {
+       "variant": "Alpha Dual Tone",
+       "price": 1371100,
+       "trim": "Alpha",
+       "dualTone": true
+      },
+      {
+       "variant": "Zeta AT",
+       "price": 1375000,
+       "trim": "Zeta",
+       "dualTone": false
+      },
+      {
+       "variant": "Alpha AT",
+       "price": 1461700,
+       "trim": "Alpha",
+       "dualTone": false
+      },
+      {
+       "variant": "Alpha Dual Tone AT",
+       "price": 1477100,
+       "trim": "Alpha",
+       "dualTone": true
+      }
+     ],
+     "from": 1269000,
+     "note": "Dual Tone versions are shown against Alpha."
+    }
+   }
+  }
+ ]
+}

@@ -51,7 +51,7 @@
     $('#srGrid').innerHTML=ms.map(function(m){
       var fam=m.families.filter(function(f){return f.kind!=='base'}).map(function(f){return f.name}).join(' · ');
       var pu=m.psMin?'PS':(m.kwMin?'kW':'PS'), lo=m.psMin||m.kwMin, hi=m.psMin?m.psMax:m.kwMax; var ps=lo?(lo===hi?lo:lo+'–'+hi):'—';
-      return '<button type="button" class="sr-card" data-m="'+esc(m.id)+'"><span class="body">'+esc(m.body)+' · '+esc(m.fuels.join(', '))+'</span><h3>'+esc(m.name)+'</h3><span class="fams">'+(fam?'Also: '+esc(fam):'&nbsp;')+'</span>'+(m.fromJaipur?'<span class="from">From <b>'+lakh(m.fromJaipur)+'</b> · ex-showroom '+(m.priceNoCity?'(no city named)':'Jaipur')+'</span>':'')+
+      return '<button type="button" class="sr-card" data-m="'+esc(m.id)+'"><span class="body">'+(m.channel?esc(m.channel)+' · ':'')+esc(m.body)+' · '+esc(m.fuels.join(', '))+'</span><h3>'+esc(m.name)+'</h3><span class="fams">'+(fam?'Also: '+esc(fam):'&nbsp;')+'</span>'+(m.fromJaipur?'<span class="from">From <b>'+lakh(m.fromJaipur)+'</b> · ex-showroom '+(m.priceNoCity?'(no city named)':'Jaipur')+'</span>':'')+
         '<span class="rows"><span class="row"><span>Trims</span><b>'+esc(m.trims)+'</b></span><span class="row"><span>Power</span><b>'+(ps==='—'?'—':esc(String(ps).replace('.0',''))+' '+pu)+'</b></span><span class="row"><span>Length</span><b>'+(m.length?esc(m.length)+' mm':'—')+'</b></span></span></button>';
     }).join('');
     var cards=$$('#srGrid .sr-card');
@@ -92,6 +92,7 @@
     var f=m.families.filter(function(x){return x.id===fid})[0]||m.families[0];
     var ti=Math.max(0,f.trims.indexOf(trim)); trim=f.trims[ti];
     cur={b:b,m:m,f:f,ti:ti};
+    var chan=((ix.models||[]).filter(function(x){return x.id===m.id})[0]||{}).channel;
     var src=f.source.label;
     var kpi=function(label){for(var g=0;g<f.specs.length;g++)for(var r=0;r<f.specs[g].rows.length;r++){var row=f.specs[g].rows[r]; if(row.label===label) return row}};
     var pw=kpi('Max power'), tq=kpi('Max torque'), len=kpi('Overall length'), wb=kpi('Wheelbase'), rng=kpi('Range (MIDC P1+P2, ARAI)')||kpi('Range*')||kpi('Range (MIDC P1+P2)')||kpi('Range (ARAI)');
@@ -106,7 +107,7 @@
     var famPills=m.families.length>1?'<div class="sr-fams">'+m.families.map(function(x){return '<a class="sr-pill" aria-pressed="'+(x===f)+'" href="#car/'+b.id+'/'+m.id+'/'+x.id+'">'+esc(x.name)+(x.kind==='fleet'?' · fleet/taxi':'')+'</a>'}).join('')+'</div>':'';
     var inCmp=cmp.some(function(c){return c.m===m.id&&c.f===f.id&&c.t===trim});
     var html='<div class="wrap">'+
-      '<div class="sr-hero"><div class="k">'+esc(b.name)+' · '+esc(m.body)+(f.kind==='nline'?' · N Line':f.kind==='fleet'?' · Fleet / taxi':f.kind==='ev'?' · Electric':'')+'</div><h2>'+esc(f.name)+'</h2><div class="sub">'+esc(f.trims.length)+' trim'+(f.trims.length>1?'s':'')+' · '+esc(f.specCols.join(' · '))+'</div>'+famPills+
+      '<div class="sr-hero"><div class="k">'+esc(b.name)+(chan?' · '+esc(chan):'')+' · '+esc(m.body)+(f.kind==='nline'?' · N Line':f.kind==='fleet'?' · Fleet / taxi':f.kind==='ev'?' · Electric':'')+'</div><h2>'+esc(f.name)+'</h2><div class="sub">'+esc(f.trims.length)+' trim'+(f.trims.length>1?'s':'')+' · '+esc(f.specCols.join(' · '))+'</div>'+famPills+
       '<div class="sr-kpis">'+kp.map(function(k){return '<div class="sr-kpi"><b>'+esc(k[0]).split(' / ').map(function(v,i,a){return '<span class="nw">'+v+(i<a.length-1?' /':'')+'</span>'}).join(' ')+'</b><span>'+esc(k[1])+'</span></div>'}).join('')+'</div>'+
       '<p class="sr-note">Every figure below is taken from the '+esc(src)+' unless a note beside it names another source. The small page tag next to each section shows where to find it.</p></div>'+
       '<nav class="sr-nav" aria-label="Sections">'+[['ov','Trims'],['sp','Specifications'],['fe','Features'],['co','Colours'],['wa','Warranty'],['pr','Price'],['nt','Notes']].map(function(x,i){return '<a href="#" data-to="sr-'+x[0]+'"'+(i?'':' class="on"')+'>'+x[1]+'</a>'}).join('')+'</nav></div>';

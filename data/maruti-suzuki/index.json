@@ -1,0 +1,202 @@
+{
+ "schema": 1,
+ "brand": "maruti-suzuki",
+ "name": "Maruti Suzuki",
+ "asOf": "2026-12-18",
+ "source": "Maruti Suzuki NEXA brochures supplied to GearStories India",
+ "models": [
+  {
+   "id": "baleno",
+   "name": "Baleno",
+   "body": "Hatchback",
+   "file": "data/maruti-suzuki/baleno.json",
+   "families": [
+    {
+     "id": "baleno",
+     "name": "Baleno",
+     "kind": "base",
+     "trims": 5
+    }
+   ],
+   "trims": 5,
+   "psMin": null,
+   "psMax": null,
+   "kwMin": 51.3,
+   "kwMax": 61.0,
+   "fuels": [
+    "CNG",
+    "Petrol"
+   ],
+   "length": "3990",
+   "brochurePrice": null,
+   "fromJaipur": 609900,
+   "priceNoCity": false,
+   "channel": "Nexa"
+  },
+  {
+   "id": "fronx",
+   "name": "Fronx",
+   "body": "SUV",
+   "file": "data/maruti-suzuki/fronx.json",
+   "families": [
+    {
+     "id": "fronx",
+     "name": "Fronx",
+     "kind": "base",
+     "trims": 5
+    }
+   ],
+   "trims": 5,
+   "psMin": null,
+   "psMax": null,
+   "kwMin": 57.0,
+   "kwMax": 73.6,
+   "fuels": [
+    "CNG",
+    "Petrol"
+   ],
+   "length": "3995",
+   "brochurePrice": null,
+   "fromJaipur": 694900,
+   "priceNoCity": false,
+   "channel": "Nexa"
+  },
+  {
+   "id": "grand-vitara",
+   "name": "Grand Vitara",
+   "body": "SUV",
+   "file": "data/maruti-suzuki/grand-vitara.json",
+   "families": [
+    {
+     "id": "grand-vitara",
+     "name": "Grand Vitara",
+     "kind": "base",
+     "trims": 7
+    }
+   ],
+   "trims": 7,
+   "psMin": null,
+   "psMax": null,
+   "kwMin": 75.8,
+   "kwMax": 85.0,
+   "fuels": [
+    "Hybrid",
+    "Petrol"
+   ],
+   "length": "4345",
+   "brochurePrice": null,
+   "fromJaipur": 1076500,
+   "priceNoCity": false,
+   "channel": "Nexa"
+  },
+  {
+   "id": "jimny",
+   "name": "Jimny",
+   "body": "SUV",
+   "file": "data/maruti-suzuki/jimny.json",
+   "families": [
+    {
+     "id": "jimny",
+     "name": "Jimny",
+     "kind": "base",
+     "trims": 2
+    }
+   ],
+   "trims": 2,
+   "psMin": null,
+   "psMax": null,
+   "kwMin": 77.1,
+   "kwMax": 77.1,
+   "fuels": [
+    "Petrol"
+   ],
+   "length": "3985",
+   "brochurePrice": null,
+   "fromJaipur": 1269000,
+   "priceNoCity": false,
+   "channel": "Nexa"
+  },
+  {
+   "id": "xl6",
+   "name": "XL6",
+   "body": "MPV",
+   "file": "data/maruti-suzuki/xl6.json",
+   "families": [
+    {
+     "id": "xl6",
+     "name": "XL6",
+     "kind": "base",
+     "trims": 3
+    }
+   ],
+   "trims": 3,
+   "psMin": null,
+   "psMax": null,
+   "kwMin": 64.6,
+   "kwMax": 75.8,
+   "fuels": [
+    "CNG",
+    "Petrol"
+   ],
+   "length": "4485",
+   "brochurePrice": null,
+   "fromJaipur": 1167300,
+   "priceNoCity": false,
+   "channel": "Nexa"
+  },
+  {
+   "id": "invicto",
+   "name": "Invicto",
+   "body": "MPV",
+   "file": "data/maruti-suzuki/invicto.json",
+   "families": [
+    {
+     "id": "invicto",
+     "name": "Invicto",
+     "kind": "base",
+     "trims": 2
+    }
+   ],
+   "trims": 2,
+   "psMin": null,
+   "psMax": null,
+   "kwMin": 139.0,
+   "kwMax": 139.0,
+   "fuels": [
+    "Hybrid"
+   ],
+   "length": "4755",
+   "brochurePrice": null,
+   "fromJaipur": 2527400,
+   "priceNoCity": false,
+   "channel": "Nexa"
+  },
+  {
+   "id": "e-vitara",
+   "name": "e Vitara",
+   "body": "Electric",
+   "file": "data/maruti-suzuki/e-vitara.json",
+   "families": [
+    {
+     "id": "e-vitara",
+     "name": "e Vitara",
+     "kind": "base",
+     "trims": 3
+    }
+   ],
+   "trims": 3,
+   "psMin": null,
+   "psMax": null,
+   "kwMin": 105.8,
+   "kwMax": 128.0,
+   "fuels": [
+    "Electric"
+   ],
+   "length": "4275",
+   "brochurePrice": null,
+   "fromJaipur": 1619000,
+   "priceNoCity": false,
+   "channel": "Nexa"
+  }
+ ]
+}

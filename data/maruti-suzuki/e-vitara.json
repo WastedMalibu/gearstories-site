@@ -1,0 +1,2563 @@
+{
+ "schema": 1,
+ "brand": "maruti-suzuki",
+ "id": "e-vitara",
+ "name": "e Vitara",
+ "body": "Electric",
+ "asOf": "2026-12-18",
+ "families": [
+  {
+   "id": "e-vitara",
+   "name": "e Vitara",
+   "kind": "base",
+   "source": {
+    "file": "e_VITARA_Web_Brochure_Sep_26.pdf",
+    "label": "e Vitara brochure"
+   },
+   "trims": [
+    "Delta",
+    "Zeta",
+    "Alpha"
+   ],
+   "plan": [
+    {
+     "label": "49 kWh, single-speed, 2WD",
+     "cells": [
+      "Yes",
+      "-",
+      "-"
+     ]
+    },
+    {
+     "label": "61 kWh, single-speed, 2WD",
+     "cells": [
+      "-",
+      "Yes",
+      "Yes"
+     ]
+    }
+   ],
+   "specCols": [
+    "Delta (49 kWh)",
+    "Zeta (61 kWh)",
+    "Alpha (61 kWh)"
+   ],
+   "specPage": 23,
+   "specs": [
+    {
+     "group": "Battery & charging",
+     "rows": [
+      {
+       "label": "Battery",
+       "unit": "",
+       "values": [
+        "Lithium iron phosphate (LFP)",
+        "Lithium iron phosphate (LFP)",
+        "Lithium iron phosphate (LFP)"
+       ],
+       "note": null,
+       "page": 23
+      },
+      {
+       "label": "Battery capacity",
+       "unit": "kWh",
+       "values": [
+        "49",
+        "61",
+        "61"
+       ],
+       "note": null,
+       "page": 23
+      },
+      {
+       "label": "Claimed range",
+       "unit": "km",
+       "values": [
+        "440",
+        "543",
+        "543"
+       ],
+       "note": null,
+       "page": 23
+      },
+      {
+       "label": "AC charging, 7.4 kW (10-100%)",
+       "unit": "",
+       "values": [
+        "About 6.5 h",
+        "About 9.0 h",
+        "About 9.0 h"
+       ],
+       "note": null,
+       "page": 23
+      },
+      {
+       "label": "DC rapid charging (10-80%)",
+       "unit": "",
+       "values": [
+        "45 min",
+        "45 min",
+        "45 min"
+       ],
+       "note": null,
+       "page": 23
+      }
+     ]
+    },
+    {
+     "group": "Motor",
+     "rows": [
+      {
+       "label": "Motor",
+       "unit": "",
+       "values": [
+        "3-phase AC permanent magnet synchronous",
+        "3-phase AC permanent magnet synchronous",
+        "3-phase AC permanent magnet synchronous"
+       ],
+       "note": null,
+       "page": 23
+      },
+      {
+       "label": "Max power",
+       "unit": "",
+       "values": [
+        "105.8 kW",
+        "128 kW",
+        "128 kW"
+       ],
+       "note": null,
+       "page": 23
+      },
+      {
+       "label": "Max torque",
+       "unit": "Nm",
+       "values": [
+        "193",
+        "193",
+        "193"
+       ],
+       "note": null,
+       "page": 23
+      },
+      {
+       "label": "Transmission",
+       "unit": "",
+       "values": [
+        "Single-speed, 2WD",
+        "Single-speed, 2WD",
+        "Single-speed, 2WD"
+       ],
+       "note": null,
+       "page": 23
+      }
+     ]
+    },
+    {
+     "group": "Dimensions & weight",
+     "rows": [
+      {
+       "label": "Overall length",
+       "unit": "mm",
+       "values": [
+        "4275",
+        "4275",
+        "4275"
+       ],
+       "note": null,
+       "page": 23
+      },
+      {
+       "label": "Overall width",
+       "unit": "mm",
+       "values": [
+        "1800",
+        "1800",
+        "1800"
+       ],
+       "note": null,
+       "page": 23
+      },
+      {
+       "label": "Overall height",
+       "unit": "mm",
+       "values": [
+        "1640",
+        "1640",
+        "1640"
+       ],
+       "note": null,
+       "page": 23
+      },
+      {
+       "label": "Wheelbase",
+       "unit": "mm",
+       "values": [
+        "2700",
+        "2700",
+        "2700"
+       ],
+       "note": null,
+       "page": 23
+      },
+      {
+       "label": "Turning radius",
+       "unit": "m",
+       "values": [
+        "5.2",
+        "5.2",
+        "5.2"
+       ],
+       "note": null,
+       "page": 23
+      },
+      {
+       "label": "Seating",
+       "unit": "",
+       "values": [
+        "5",
+        "5",
+        "5"
+       ],
+       "note": null,
+       "page": 23
+      },
+      {
+       "label": "Kerb weight",
+       "unit": "kg",
+       "values": [
+        "1730",
+        "1790",
+        "1820"
+       ],
+       "note": null,
+       "page": 23
+      },
+      {
+       "label": "Gross weight",
+       "unit": "kg",
+       "values": [
+        "2180",
+        "2250",
+        "2250"
+       ],
+       "note": null,
+       "page": 23
+      }
+     ]
+    },
+    {
+     "group": "Brakes, suspension & tyres",
+     "rows": [
+      {
+       "label": "Front suspension",
+       "unit": "",
+       "values": [
+        "MacPherson strut",
+        "MacPherson strut",
+        "MacPherson strut"
+       ],
+       "note": null,
+       "page": 23
+      },
+      {
+       "label": "Rear suspension",
+       "unit": "",
+       "values": [
+        "Multi-link",
+        "Multi-link",
+        "Multi-link"
+       ],
+       "note": null,
+       "page": 23
+      },
+      {
+       "label": "Front brakes",
+       "unit": "",
+       "values": [
+        "Disc",
+        "Disc",
+        "Disc"
+       ],
+       "note": null,
+       "page": 23
+      },
+      {
+       "label": "Rear brakes",
+       "unit": "",
+       "values": [
+        "Disc",
+        "Disc",
+        "Disc"
+       ],
+       "note": null,
+       "page": 23
+      },
+      {
+       "label": "Parking brake",
+       "unit": "",
+       "values": [
+        "Electronic",
+        "Electronic",
+        "Electronic"
+       ],
+       "note": null,
+       "page": 23
+      },
+      {
+       "label": "Tyres",
+       "unit": "",
+       "values": [
+        "225/55 R18 alloy wheels with aero garnish",
+        "225/55 R18 alloy wheels with aero garnish",
+        "225/55 R18 alloy wheels with aero garnish"
+       ],
+       "note": null,
+       "page": 23
+      }
+     ]
+    }
+   ],
+   "features": [
+    {
+     "section": "Exterior",
+     "page": 23,
+     "rows": [
+      {
+       "cat": null,
+       "label": "NEXTre' 3-Point Matrix LED DRLs",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "LED Projector Headlamps",
+       "cells": [
+        "S",
+        "S",
+        "S with AHS"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Auto Headlamps",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Manual Headlamp Levelling",
+       "cells": [
+        "S",
+        "S",
+        "-"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Auto Headlamp Levelling",
+       "cells": [
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Follow-me Home Headlamps",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "LED Fog Lamps",
+       "cells": [
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "NEXTre' 3-Point Matrix Rear Lamps",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "225/55 R18 Alloy Wheels with Aero Garnish",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Dual Tone Appearance",
+       "cells": [
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Front Grille Garnish",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Smart Grille with Adaptive Shutters",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Black Wheel Arch Extensions",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Black Side Mouldings",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Acoustic & IR Cut Windshield",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Front Door : Green Glass",
+       "cells": [
+        "S",
+        "S",
+        "-"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Front Door : Dark Green Glass",
+       "cells": [
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Rear Door : Green Glass",
+       "cells": [
+        "S",
+        "S",
+        "-"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Rear Door : Dark Green Glass",
+       "cells": [
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Back Door : Green Glass",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Roof End & Quarter Spoiler",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Shark Fin Antenna",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Body Coloured Outside Door Handles",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Body Coloured ORVM",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "ORVM with Turn Indicator",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Design Blade - Windscreen Wiper",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Front Variable Intermittent Wipers",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Auto Rain Sensing Wipers [Fr]",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Rear Wiper & Washer",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Rear Variable Intermittent Wipers",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Auto Rear Wiper Operation [R Mode]",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Electric demister [Rr]",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      }
+     ]
+    },
+    {
+     "section": "Interior",
+     "page": 23,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Soft Touch Dual-Tone Interior",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Integrated Display System: 25.65 cm (10.1\") Infotainment System with Wireless Connectivity + 26.04 cm (10.25\") Multi Information Display",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Front Armrest (with Storage)",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Glove Box Light [LED]",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Front and Rear Door Storage Pockets",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "2 x Cup Holders (Front) Center Console",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Rear Center Armrest with Cup Holder",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "2 x Front Door and 2 x Rear Door Bottle Holders",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Luggage Area Parcel Shelf",
+       "cells": [
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Luggage Board (for Flat Floor)",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Luggage box (for Charger + Tools)",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "1 x Shopping Bag Hook",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Customizable Speedometer Multi Information Display Layout",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Twin Deck Center Console with Storage (Piano Black Finish)",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Front Door trim with 3D pattern",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Front Seats",
+       "cells": [
+        "Fabric",
+        "Fabric",
+        "Syn Leather + Fabric"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Soft Touch Door Trim Insert (Front)",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Quadruple Vertical AC Vents",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Plush Door Armrest",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "2-Spoke Polygonal Steering Wheel, Covered with Synthetic Leather",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Spot Map Lamp (Roof front) [LED]",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Front Footwell Light [LED]",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Trunk Lamp [LED]",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Reading Lamp [LED]",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      }
+     ]
+    },
+    {
+     "section": "Comfort & Convenience",
+     "page": 23,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Automatic Air Conditioning",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "PM2.5 Air Conditioner Filter",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Rear AC Vents",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Ventilated Seats (Driver + Co-Driver)",
+       "cells": [
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "10-Way Power Adjustable Driver Seat",
+       "cells": [
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "10-step Reclining Rear Seats (60:40 Configuration)",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "10-step sliding rear seats (60:40 Configuration)",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Separately Folding Rear Seat Backs (40:20:40 Configuration)",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Adjustable Headrests - All Seats",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Seat Back Pocket (Passenger)",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Wireless Charger",
+       "cells": [
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Front Seat USB Connectors (1 x Type A, 1 x Type C)",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Rear Seat USB Connectors (1 x Type A, 1 x Type C)",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Accessory Socket (Center Console)",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Sunroof with Fixed Glass",
+       "cells": [
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Adjustable Tilt & Telescopic Power Steering",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Keyless Entry",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Push Start/Stop Button",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Passenger's Side Assist Grips",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "2 x Rear Assist Grips with Coat Hooks",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Foot Rest (Driver's Side)",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Satin Plated - Rotary Shift Dial",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Power Windows (Auto Up/Down) all Doors",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Auto Folding ORVMs",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Electrically Foldable ORVMs",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Electrically Adjustable ORVMs",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Vanity Mirror (Driver + Co-Driver)",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Sun Visor Ticket Holder (Driver + Co-Driver)",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Onboard Voice Assistant (Hi Suzuki with Barge In Feature)",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Premium Sound Experience from ‘Infinity by Harman' with Subwoofer",
+       "cells": [
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Door Speakers",
+       "cells": [
+        "4",
+        "4",
+        "4"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Instrument Panel Speaker integrated with the Tweeter",
+       "cells": [
+        "-",
+        "-",
+        "4"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Wireless Android Auto, Apple CarPlay",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Connected Services Powered by New Gen Suzuki Connect",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Integrated Digital Display App [Remote Control App]",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "AC Temperature Control (through SmartPlay Screen / Physical button)",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Steering Mounted Controls",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      },
+      {
+       "cat": null,
+       "label": "Rotary Volume Control Knob with Press & Mute Option",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 23
+      }
+     ]
+    },
+    {
+     "section": "Safety & Security",
+     "page": 24,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Rear Seat Reminder",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Advanced Emergency Braking (AEB) / Forward Collision Warning (FCW): Car to Car (preceding, stationary)",
+       "cells": [
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Advanced Emergency Braking (AEB) / Forward Collision Warning (FCW): Car to Motorcycle (preceding, stationary)",
+       "cells": [
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Advanced Emergency Braking (AEB) / Forward Collision Warning (FCW): Car to Pedestrian (preceding, crossing)",
+       "cells": [
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Advanced Emergency Braking (AEB) / Forward Collision Warning (FCW): Car to Bicycle (preceding, crossing)",
+       "cells": [
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Lane Keep Assist (LKA)",
+       "cells": [
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Lane Departure Prevention (LDP)",
+       "cells": [
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Lane Departure Warning (LDW)",
+       "cells": [
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Vehicle Sway Warning",
+       "cells": [
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Adaptive Cruise Control (ACC) (All Speed Following & Stop Keeping, Curve Speed Reduction)",
+       "cells": [
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Adaptive High-Beam System (AHS)",
+       "cells": [
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Blind Spot Monitor (BSM) (Lane Change Alert) (LCA)",
+       "cells": [
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Rear Cross Traffic Alert",
+       "cells": [
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "7 Airbags",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Front Seat Belt Pre-Tensioner with Force Limiters",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Front Seat Belt Height Adjuster",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "All Seats Belts (3-Point ELR)",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Seat Belt Reminders (All Occupant) - Lamp + Buzzer",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "ISOFIX Child Seat Anchorages",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Childproof Rear Door Locks",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Impact sensing Door Unlock System",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Active Cornering Control",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Emergency Stop Signal [LED]",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "360 View Camera",
+       "cells": [
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Front Parking Sensors",
+       "cells": [
+        "S",
+        "S",
+        "S with camera assist"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Rear Parking Sensors / Reverse Parking Camera",
+       "cells": [
+        "Sensor",
+        "Sensor + Camera",
+        "Sensor + Camera"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Tyre-Pressure Monitoring System (Highline)",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Electronic Stability Program (ESP®)",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "ABS with EBD and Brake Assist",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Electronic Parking Brake",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Hill Hold Control",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "High Mounted Stop Lamp",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "225/55 R18 Spare Alloy Wheel",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Day & Night Adjustable IRVM (Auto)",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Speed Warning Buzzer",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Acoustic Vehicle Alert System (AVAS)",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Emergency Call with SOS Button",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Immobilizer",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Multi Collision Braking",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      }
+     ]
+    },
+    {
+     "section": "Charger Details",
+     "page": 24,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Type-2 AC Charging Inlet",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "CCS2 DC Charging Inlet",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "3 kW Portable Charging Cable",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Battery Thermal Management Preconditioning (Via in-Vehicle Controls)",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Immediate Charging Switch",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Charging Port Lid Lamp and Charging Indicator Lamp",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      }
+     ]
+    },
+    {
+     "section": "Drive Technology",
+     "page": 24,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Drive Mode Switch (Eco- Normal-Sport)",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Snow Mode Switch",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Regeneration Boost - Multi Level Regenerative Braking (Low-Medium-High)",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      }
+     ]
+    },
+    {
+     "section": "Suzuki Connect: Safety & Security",
+     "page": 24,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Emergency Alerts",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Emergency Calling",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Breakdown Notification",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Stolen Vehicle Notification and Tracking",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Tow - Away and Tracking",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Geo - Fence",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Time Fence",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Valet Alert",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      }
+     ]
+    },
+    {
+     "section": "Suzuki Connect: Trips & Driving Behaviour",
+     "page": 24,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Trip Planning",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Trip Summary",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Driving Behaviour (Score, Ranking, Comparison, Suggestions)",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Share Trip History",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Area Guidance",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Charging Station & Details",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      }
+     ]
+    },
+    {
+     "section": "Suzuki Connect: Alerts & Notifications",
+     "page": 24,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Overspeeding",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Seatbelt",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "AC Idling",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Trip (Start &End)",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Low Range",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Dashboard View",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Parking Brake Status",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Real-time Charging Status",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Low Battery",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      }
+     ]
+    },
+    {
+     "section": "Suzuki Connect: Remote Functions",
+     "page": 24,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Remote Charging",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Schedule Charging",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Door Lock/Cancel Lock",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Hazard Light ON/OFF",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Headlight OFF",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "AC ON/OFF",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Schedule AC",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Seat Ventilation",
+       "cells": [
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Alarm",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Immobilizer Request",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Vehicle Health",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      }
+     ]
+    },
+    {
+     "section": "Suzuki Connect: Connected Infotainment Linkage",
+     "page": 24,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Connected Service - Start/Stop (Via infotainment)",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Recall Notification",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Periodic Maintenance Notification",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Infotainment Wallpaper Update",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Smartwatch Connectivity",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Alexa Skill Connectivity",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      }
+     ]
+    },
+    {
+     "section": "Suzuki Navigation App (via Android Auto / CarPlay)",
+     "page": 24,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Charging Station Search",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Spider Range",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Smart Trip Planning (Auto add Charge Station along the Route)",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Trip Sync with Suzuki Connect",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Navigation, 2D/3D Map View",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "POI Search",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Voice Guidance",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Lane Guidance",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Junction View",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Alerts During Navigation (Speed Limit, Monitoring Camera, Potholes, etc)",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Toll Amount Calculation",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Periodic Map Updates",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      }
+     ]
+    },
+    {
+     "section": "Integrated Digital Display App",
+     "page": 24,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Audio Settings",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "AM Control",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "FM Control",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "Bluetooth Audio Control",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "USB Audio Control",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      },
+      {
+       "cat": null,
+       "label": "IPOD Audio Control",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 24
+      }
+     ]
+    }
+   ],
+   "footnotes": [
+    "Charging times vary with charger, temperature and battery condition; a 61 kWh battery needs at least a 70 kW DC charger for the 10-80% time (page 24).",
+    "Range as certified under Rule 124 of the Central Motor Vehicles Rules; real range depends on driving (page 24).",
+    "Suzuki Connect is subscription based (page 24)."
+   ],
+   "colours": {
+    "page": 22,
+    "note": null,
+    "groups": [
+     {
+      "name": "Single tone",
+      "page": 22,
+      "items": [
+       {
+        "name": "NEXA Blue",
+        "hex": "#1d3e8a",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Splendid Silver",
+        "hex": "#b9bcbf",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Arctic White",
+        "hex": "#f2f2ef",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Grandeur Grey",
+        "hex": "#5a5d61",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Bluish Black",
+        "hex": "#1c2230",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Opulent Red",
+        "hex": "#8e1b24",
+        "matte": false,
+        "roof": null,
+        "new": false
+       }
+      ],
+      "interior": null
+     },
+     {
+      "name": "Dual tone (Alpha)",
+      "page": 22,
+      "items": [
+       {
+        "name": "Arctic White with Bluish Black roof",
+        "hex": "#f2f2ef",
+        "matte": false,
+        "roof": "Bluish Black",
+        "new": false
+       },
+       {
+        "name": "Land Breeze Green with Bluish Black roof",
+        "hex": "#6f8a6e",
+        "matte": false,
+        "roof": "Bluish Black",
+        "new": false
+       },
+       {
+        "name": "Splendid Silver with Bluish Black roof",
+        "hex": "#b9bcbf",
+        "matte": false,
+        "roof": "Bluish Black",
+        "new": false
+       },
+       {
+        "name": "Opulent Red with Bluish Black roof",
+        "hex": "#8e1b24",
+        "matte": false,
+        "roof": "Bluish Black",
+        "new": false
+       }
+      ],
+      "interior": null
+     }
+    ]
+   },
+   "warranty": {
+    "page": 23,
+    "items": [
+     {
+      "label": "LFP battery",
+      "text": "8 years or 1,60,000 km"
+     },
+     {
+      "label": "Vehicle",
+      "text": "Not stated in brochure"
+     }
+    ]
+   },
+   "flags": [],
+   "price": {
+    "cities": [
+     "Jaipur"
+    ],
+    "noCity": false,
+    "status": "checked",
+    "checked": "18 Dec 2026",
+    "source": "CarDekho Jaipur price page (www.cardekho.com/maruti/e-vitara/price-in-jaipur)",
+    "brochure": null,
+    "byTrim": {
+     "Delta": {
+      "Jaipur": 1619000
+     },
+     "Zeta": {
+      "Jaipur": 1794000
+     },
+     "Alpha": {
+      "Jaipur": 1999000
+     }
+    },
+    "jaipur": {
+     "rows": [
+      {
+       "variant": "Delta",
+       "price": 1619000,
+       "trim": "Delta",
+       "dualTone": false
+      },
+      {
+       "variant": "Zeta",
+       "price": 1794000,
+       "trim": "Zeta",
+       "dualTone": false
+      },
+      {
+       "variant": "Alpha",
+       "price": 1999000,
+       "trim": "Alpha",
+       "dualTone": false
+      },
+      {
+       "variant": "Alpha Dual Tone",
+       "price": 2021000,
+       "trim": "Alpha",
+       "dualTone": true
+      }
+     ],
+     "from": 1619000,
+     "note": "Prices include the battery. Alpha Dual Tone is shown against Alpha."
+    }
+   }
+  }
+ ]
+}

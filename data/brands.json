@@ -28,6 +28,13 @@
    "maker": "Toyota Kirloskar Motor",
    "file": "data/toyota/index.json",
    "models": 12
+  },
+  {
+   "id": "maruti-suzuki",
+   "name": "Maruti Suzuki",
+   "maker": "Maruti Suzuki India Limited",
+   "file": "data/maruti-suzuki/index.json",
+   "models": 7
   }
  ]
 }
