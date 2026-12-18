@@ -317,7 +317,7 @@
       var fm=j.fams[r.fi]; j.famFields.forEach(function(k,i){r[k]=fm[i];});
       r.bn=bn[r.b]||r.b; r.fm={}; j.keys.forEach(function(k,i){var c=r.feat.charAt(i); r.fm[k[0]]=c==='1'?1:(c==='h'?.5:0);});
       if(r.featKnown===0&&r.feat.charAt(j.keys.length-1)==='0')r.fm.discs4=null;
-      r.tr=r.gear?(r.gear==='MT'?'Manual':'Automatic'):null; r.effA=r.effX!=null&&r.effX>=0;
+      r.tr=r.gear?(r.gear==='MT'?'Manual':'Automatic'):null; r.effA=r.effX!=null&&r.effX>=0; if(r.ps!=null)r.ps=Math.round(r.ps*10)/10;
       var sc=svcBy[r.m+'|'+r.f+'|'+r.fuel]||svcBy[r.m+'|'+r.fuel]||svcBy[r.m+'|'+r.f]||svcBy[r.m];
       if(sc){r.svc=sc.total; r.svcN=sc.n;}
       return r;
