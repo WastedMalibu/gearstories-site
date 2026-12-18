@@ -249,7 +249,7 @@
       comf:function(){return 'Fewer comfort features than others at this price.';},
       safe:function(){return 'Safety kit is basic for the money.';},
       perf:function(){return 'Modest power ('+r.ps+' PS)'+(hard||city<50?', so plan highway overtakes.':'.');},
-      eff:function(){return r.eff==null?'No published mileage figure.':'Mileage is on the low side ('+effTxt(r)+').';},
+      eff:function(){return r.eff==null?null:'Mileage is on the low side ('+effTxt(r)+').';},
       boot:function(){return r.boot?'Small boot ('+r.boot+' litres).':null;},
       gc:function(){return r.gc?'Lowish ground clearance ('+r.gc+' mm), so take speed breakers slowly.':null;},
       war:function(){return 'Shorter standard warranty than most.';},
