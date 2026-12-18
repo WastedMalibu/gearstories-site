@@ -24,7 +24,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600&family=Inter:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,600&family=Exo+2:ital,wght@1,800&text=Content%2C%20without%20the%20confusion.GearStories&display=swap">
-<link rel="stylesheet" href="style.css?v=f3">
+<link rel="stylesheet" href="style.css?v=f4">
 <link rel="stylesheet" href="showroom.css?v=hc1">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"WebSite","name":"GearStories","url":"https://gearstories.in/","description":"Honest, buyer-first car advice for India: daily auto news, 5-year service costs, variant finder and brochure-based spec sheets.","sameAs":["https://www.instagram.com/gearstories.in/"]}
@@ -120,11 +120,14 @@
 <section class="band s-cream" id="variant">
   <div class="wrap">
     <div class="head">
-      <div><h2>Best value variant finder</h2><p>Every priced version in our showroom, scored on what it gives you for the money. Tell us how you drive and who rides with you, and the ranking changes with you.</p></div>
+      <div><h2>Best value variant finder</h2><p>Every priced version in our showroom, scored on what it gives you for the money. Answer a few quick questions and we'll show the most car your money gets, a cheaper choice and what a little more buys, in plain words.</p></div>
       <span class="chip" id="pUpd">Prices checked December 2026</span>
     </div>
     <div class="tool">
       <div class="card">
+        <div class="vguide" id="vGuide" hidden aria-live="polite"></div>
+        <div class="vsum" id="vSum" hidden><span class="vlab">Your answers</span><p id="vSumTxt"></p><button class="btn ghost sm" type="button" id="vRedo">Change answers</button></div>
+        <details class="vmore" id="vMore"><summary>More filters</summary>
         <div class="form">
           <div>
             <label for="vBudget">Your budget</label>
@@ -134,7 +137,7 @@
           </div>
           <div class="form two">
             <div><label for="vBody">Body type</label>
-              <select id="vBody"><option value="any">Any</option><option>Hatchback</option><option>Sedan</option><option>Compact SUV</option><option>Mid-size SUV</option><option>Large SUV</option><option value="MPV / van">MPV / van</option><option>Pickup</option></select></div>
+              <select id="vBody"><option value="any">Any</option><option>Hatchback</option><option>Sedan</option><option>Compact SUV</option><option>Mid-size SUV</option><option>Large SUV</option><option value="suv">Any SUV</option><option value="MPV / van">MPV / van</option><option>Pickup</option></select></div>
             <div><label for="vFuel">Fuel</label>
               <select id="vFuel"><option value="any">Any</option><option>Petrol</option><option>Diesel</option><option>CNG</option><option>Hybrid</option><option>Electric</option></select></div>
             <div><label for="vTrans">Gearbox</label>
@@ -161,15 +164,8 @@
             <label for="vPri">Your #1 priority <span class="optl">(optional)</span></label>
             <select id="vPri"><option value="any">No preference</option><option value="mileage">Mileage</option><option value="drive">Driving experience</option><option value="family">Family comfort</option><option value="safety">Safety</option><option value="tech">Features and tech</option><option value="cost">Low running cost</option></select>
           </div>
-          <div>
-            <span class="vlab" id="vSortLab">Rank by</span>
-            <div class="filters vsort" id="vSort" role="group" aria-labelledby="vSortLab">
-              <button type="button" data-o="value" aria-pressed="true">Best value</button>
-              <button type="button" data-o="score" aria-pressed="false">Most car</button>
-              <button type="button" data-o="price" aria-pressed="false">Lowest price</button>
-            </div>
-          </div>
         </div>
+        </details>
         <button class="btn ghost sm share" type="button" id="vShare">Share this search</button>
         <details class="vhow" id="vHow"><summary>How we score</summary><div id="vHowBody"></div></details>
         <p class="src" id="vSrc">Prices: ex-showroom, from the same price lists as our showroom, each dated on its car's page. Specs come from the brochures; where a brochure gives no mileage, we use the ARAI figure that Autocar India lists and say so on the card. Insurance, registration and other on-road costs are extra. Always confirm the final price with a dealer.</p>
@@ -259,7 +255,7 @@
   </div>
 </footer>
 
-<script src="app.js?v=f6"></script>
+<script src="app.js?v=f7"></script>
 <script src="showroom.js?v=vw1"></script>
 </body>
 </html>
