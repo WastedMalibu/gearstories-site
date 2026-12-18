@@ -137,6 +137,7 @@ section.band{padding:var(--pad-y) 0}
 .form{display:grid;gap:18px}
 .form.two{grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr))}
 label{display:block;font-size:14px;font-weight:600;margin-bottom:8px;color:var(--ink)}
+.optl{font-weight:400;color:var(--muted)}
 select{appearance:none;-webkit-appearance:none;width:100%;min-height:48px;padding:0 44px 0 20px;border:1px solid var(--field-line);border-radius:999px;background:var(--field) var(--arrow) no-repeat right 20px center;color:var(--ink);font:500 16px var(--body);cursor:pointer}
 select option,select optgroup{color:#17201C;background:#fff}
 input[type=range]{width:100%;min-height:44px;margin:0;accent-color:var(--acc);background:transparent;cursor:pointer}
@@ -207,6 +208,7 @@ input[type=range]{width:100%;min-height:44px;margin:0;accent-color:var(--acc);ba
 .vhow .vw li{display:flex;justify-content:space-between;gap:12px;border-bottom:1px dashed var(--line);padding-bottom:4px}
 .vhow .vw b{color:var(--ink);font-variant-numeric:tabular-nums}
 .vcount{margin:0;padding:16px 32px 0;font-size:13px;color:var(--muted)}
+.vsplit{margin:0;padding:18px 32px 6px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);border-top:1px solid var(--line)}
 .vmain{min-width:0}
 .vtags{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
 .vtags span{font:500 12px/1.35 var(--body);padding:4px 10px;border-radius:999px;background:#F4EFE4;color:var(--ink)}
@@ -229,6 +231,7 @@ input[type=range]{width:100%;min-height:44px;margin:0;accent-color:var(--acc);ba
 .esrc{display:block;font-size:12px;margin-top:4px}
 @media(max-width:720px){
   .vcount{padding:14px 20px 0}
+  .vsplit{padding:16px 20px 6px}
   .vstyles button{min-height:60px;padding:10px 12px}
 }
 
