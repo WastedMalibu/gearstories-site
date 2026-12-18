@@ -320,9 +320,9 @@
     w.querySelector('.g-on').style.strokeDashoffset=100-fr*100;
     w.querySelector('.g-nd').style.transform='rotate('+(-90+fr*180)+'deg)';
     w.querySelector('.g-n').innerHTML='<b>'+n+'</b>/'+t;
-    w.querySelector('.vw-p').textContent=n?(n<t?(t-n===1?'One more answer and your list is ready.':(t-n)+' more answers and your list is ready.'):'Lining up your picks…'):'Answer the questions on the left. Your gold, silver and bronze picks show up here the moment you finish.';
+    w.querySelector('.vw-p').textContent=n?(n<t?(t-n===1?'One more answer and your list is ready.':(t-n)+' more answers and your list is ready.'):'Lining up your picks…'):'Answer six quick questions. Your gold, silver and bronze picks show up here the moment you finish.';
     w.querySelector('.vw-ans').innerHTML=F.ans.map(function(x,i){return x?'<li style="animation-delay:'+(i===n-1?0:-1)+'s"><span>'+esc(GUIDE[i].k)+'</span>'+esc(x)+'</li>':'';}).join('');
-    w.querySelector('.vw-src').textContent=F.rows.length?'We score '+F.rows.length.toLocaleString('en-IN')+' versions with our latest prices and reviewer notes. '+$('pUpd').textContent+'.':'';
+    w.querySelector('.vw-src').textContent=F.rows.length?'We score '+F.rows.length.toLocaleString('en-IN')+' versions on brochure specs and our latest prices, with reviewers\' notes beside the picks. '+$('pUpd').textContent+'.':'';
   }
   function pick(){
     showBudget();
