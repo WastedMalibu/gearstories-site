@@ -1,0 +1,111 @@
+{
+ "schema": 1,
+ "brand": "volkswagen",
+ "name": "Volkswagen",
+ "asOf": "2026-12-18",
+ "source": "Volkswagen India brochures supplied to GearStories India",
+ "models": [
+  {
+   "id": "virtus",
+   "name": "Virtus",
+   "body": "Sedan",
+   "file": "data/volkswagen/virtus.json",
+   "families": [
+    {
+     "id": "virtus",
+     "name": "Virtus",
+     "kind": "base",
+     "trims": 7
+    },
+    {
+     "id": "new-virtus",
+     "name": "New Virtus (bookings open)",
+     "kind": "new",
+     "trims": 10
+    }
+   ],
+   "trims": 7,
+   "psMin": 115,
+   "psMax": 150,
+   "fuels": [
+    "Petrol"
+   ],
+   "length": "4561",
+   "brochurePrice": null,
+   "fromJaipur": 1070900,
+   "priceNoCity": false
+  },
+  {
+   "id": "taigun",
+   "name": "Taigun",
+   "body": "SUV",
+   "file": "data/volkswagen/taigun.json",
+   "families": [
+    {
+     "id": "taigun",
+     "name": "Taigun",
+     "kind": "base",
+     "trims": 7
+    }
+   ],
+   "trims": 7,
+   "psMin": 115,
+   "psMax": 150,
+   "fuels": [
+    "Petrol"
+   ],
+   "length": "4221",
+   "brochurePrice": null,
+   "fromJaipur": 1099900,
+   "priceNoCity": false
+  },
+  {
+   "id": "tayron",
+   "name": "Tayron",
+   "body": "SUV",
+   "file": "data/volkswagen/tayron.json",
+   "families": [
+    {
+     "id": "tayron",
+     "name": "Tayron",
+     "kind": "base",
+     "trims": 2
+    }
+   ],
+   "trims": 2,
+   "psMin": 204,
+   "psMax": 204,
+   "fuels": [
+    "Petrol"
+   ],
+   "length": "4792",
+   "brochurePrice": null,
+   "fromJaipur": 4199000,
+   "priceNoCity": false
+  },
+  {
+   "id": "golf-gti",
+   "name": "Golf GTI",
+   "body": "Hatchback",
+   "file": "data/volkswagen/golf-gti.json",
+   "families": [
+    {
+     "id": "golf-gti",
+     "name": "Golf GTI",
+     "kind": "base",
+     "trims": 1
+    }
+   ],
+   "trims": 1,
+   "psMin": 265,
+   "psMax": 265,
+   "fuels": [
+    "Petrol"
+   ],
+   "length": "4289",
+   "brochurePrice": null,
+   "fromJaipur": 5090900,
+   "priceNoCity": false
+  }
+ ]
+}

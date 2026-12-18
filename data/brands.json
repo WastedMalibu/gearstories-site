@@ -35,6 +35,13 @@
    "maker": "Maruti Suzuki India Limited",
    "file": "data/maruti-suzuki/index.json",
    "models": 17
+  },
+  {
+   "id": "volkswagen",
+   "name": "Volkswagen",
+   "maker": "Škoda Auto Volkswagen India",
+   "file": "data/volkswagen/index.json",
+   "models": 4
   }
  ]
 }

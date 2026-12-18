@@ -1,0 +1,1171 @@
+{
+ "schema": 1,
+ "brand": "volkswagen",
+ "id": "golf-gti",
+ "name": "Golf GTI",
+ "body": "Hatchback",
+ "asOf": "2026-12-18",
+ "families": [
+  {
+   "id": "golf-gti",
+   "name": "Golf GTI",
+   "kind": "base",
+   "source": {
+    "file": "golf-gti-brochure.pdf",
+    "label": "Golf GTI brochure (May 2025)"
+   },
+   "trims": [
+    "GTI"
+   ],
+   "plan": [
+    {
+     "label": "2.0 TSI, 7-speed DSG",
+     "cells": [
+      "Yes"
+     ]
+    }
+   ],
+   "specCols": [
+    "2.0 TSI DSG"
+   ],
+   "specPage": 16,
+   "specs": [
+    {
+     "group": "Engine",
+     "rows": [
+      {
+       "label": "Engine",
+       "unit": "",
+       "values": [
+        "2.0L TSI turbo petrol"
+       ],
+       "note": null,
+       "page": 16
+      },
+      {
+       "label": "Displacement",
+       "unit": "cc",
+       "values": [
+        "1984"
+       ],
+       "note": null,
+       "page": 16
+      },
+      {
+       "label": "Gearbox",
+       "unit": "",
+       "values": [
+        "7-speed DSG"
+       ],
+       "note": null,
+       "page": 16
+      },
+      {
+       "label": "Max power",
+       "unit": "",
+       "values": [
+        "265 PS (195 kW) @ 5250-6500 rpm"
+       ],
+       "note": null,
+       "page": 16
+      },
+      {
+       "label": "Max torque",
+       "unit": "",
+       "values": [
+        "370 Nm @ 1600-4500 rpm"
+       ],
+       "note": null,
+       "page": 16
+      }
+     ]
+    },
+    {
+     "group": "Dimensions & weight",
+     "rows": [
+      {
+       "label": "Overall length",
+       "unit": "mm",
+       "values": [
+        "4289"
+       ],
+       "note": null,
+       "page": 16
+      },
+      {
+       "label": "Overall width",
+       "unit": "mm",
+       "values": [
+        "1789"
+       ],
+       "note": null,
+       "page": 16
+      },
+      {
+       "label": "Overall height",
+       "unit": "mm",
+       "values": [
+        "1471"
+       ],
+       "note": null,
+       "page": 16
+      },
+      {
+       "label": "Wheelbase",
+       "unit": "mm",
+       "values": [
+        "2627"
+       ],
+       "note": null,
+       "page": 16
+      },
+      {
+       "label": "Ground clearance",
+       "unit": "mm",
+       "values": [
+        "136"
+       ],
+       "note": null,
+       "page": 16
+      },
+      {
+       "label": "Turning radius",
+       "unit": "m",
+       "values": [
+        "5.45"
+       ],
+       "note": null,
+       "page": 16
+      },
+      {
+       "label": "Boot space",
+       "unit": "",
+       "values": [
+        "380 L (1,237 L expanded)"
+       ],
+       "note": null,
+       "page": 16
+      },
+      {
+       "label": "Fuel tank",
+       "unit": "",
+       "values": [
+        "45 L"
+       ],
+       "note": null,
+       "page": 16
+      },
+      {
+       "label": "Kerb weight",
+       "unit": "kg",
+       "values": [
+        "1454"
+       ],
+       "note": null,
+       "page": 16
+      },
+      {
+       "label": "Gross weight",
+       "unit": "kg",
+       "values": [
+        "1950"
+       ],
+       "note": null,
+       "page": 16
+      }
+     ]
+    },
+    {
+     "group": "Brakes, suspension & tyres",
+     "rows": [
+      {
+       "label": "Steering",
+       "unit": "",
+       "values": [
+        "Progressive steering"
+       ],
+       "note": null,
+       "page": 16
+      },
+      {
+       "label": "Front suspension",
+       "unit": "",
+       "values": [
+        "Independent, McPherson strut"
+       ],
+       "note": null,
+       "page": 16
+      },
+      {
+       "label": "Rear suspension",
+       "unit": "",
+       "values": [
+        "Independent, four-link axle"
+       ],
+       "note": null,
+       "page": 16
+      },
+      {
+       "label": "Front brakes",
+       "unit": "",
+       "values": [
+        "Disc"
+       ],
+       "note": null,
+       "page": 16
+      },
+      {
+       "label": "Rear brakes",
+       "unit": "",
+       "values": [
+        "Disc"
+       ],
+       "note": null,
+       "page": 16
+      },
+      {
+       "label": "Tyres",
+       "unit": "",
+       "values": [
+        "225/40 R18; tyre mobility kit (12-volt compressor and sealant), no spare listed"
+       ],
+       "note": null,
+       "page": 16
+      }
+     ]
+    }
+   ],
+   "features": [
+    {
+     "section": "Exterior",
+     "page": 17,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Illuminated Volkswagen logo in front",
+       "cells": [
+        "S"
+       ],
+       "page": 17
+      },
+      {
+       "cat": null,
+       "label": "Illuminated molding between headlamps & rear combination lamps",
+       "cells": [
+        "S"
+       ],
+       "page": 17
+      },
+      {
+       "cat": null,
+       "label": "Illuminated lighting animation with wake up and goodbye effect",
+       "cells": [
+        "S"
+       ],
+       "page": 17
+      },
+      {
+       "cat": null,
+       "label": "Surround Ambient lighting with GTI logo projection",
+       "cells": [
+        "S"
+       ],
+       "page": 17
+      },
+      {
+       "cat": null,
+       "label": "Signature \"Red\" Styling line in front grille design",
+       "cells": [
+        "S"
+       ],
+       "page": 17
+      },
+      {
+       "cat": null,
+       "label": "Signature \"GTI\" badge in Red color - front grill, front doors & trunk lid",
+       "cells": [
+        "S"
+       ],
+       "page": 17
+      },
+      {
+       "cat": null,
+       "label": "Red brake calipers",
+       "cells": [
+        "S"
+       ],
+       "page": 17
+      },
+      {
+       "cat": null,
+       "label": "IQ.LIGHT LED matrix headlights with automatic headlight control, poor weather light and entry lighting",
+       "cells": [
+        "S"
+       ],
+       "page": 17
+      },
+      {
+       "cat": null,
+       "label": "X shaped honeycomb design fog lights - Five LEDs",
+       "cells": [
+        "S"
+       ],
+       "page": 17
+      },
+      {
+       "cat": null,
+       "label": "Body-coloured bumpers with air intake in honeycomb structure",
+       "cells": [
+        "S"
+       ],
+       "page": 17
+      },
+      {
+       "cat": null,
+       "label": "Body-coloured air deflectors (wings)",
+       "cells": [
+        "S"
+       ],
+       "page": 17
+      },
+      {
+       "cat": null,
+       "label": "Body-coloured front spoiler (between the wings)",
+       "cells": [
+        "S"
+       ],
+       "page": 17
+      },
+      {
+       "cat": null,
+       "label": "Illuminated door handle recesses",
+       "cells": [
+        "S"
+       ],
+       "page": 17
+      },
+      {
+       "cat": null,
+       "label": "Body-coloured exterior mirror housings and door handles",
+       "cells": [
+        "S"
+       ],
+       "page": 17
+      },
+      {
+       "cat": null,
+       "label": "ORVM with LED turn signal",
+       "cells": [
+        "S"
+       ],
+       "page": 17
+      },
+      {
+       "cat": null,
+       "label": "R18 \"Richmond\" diamond-turned surface wheels",
+       "cells": [
+        "S"
+       ],
+       "page": 17
+      },
+      {
+       "cat": null,
+       "label": "3D LED rear combination lamps with special signature pattern and dynamic turn signals",
+       "cells": [
+        "S"
+       ],
+       "page": 17
+      },
+      {
+       "cat": null,
+       "label": "Rear fog light on one side, reversing light on both sides",
+       "cells": [
+        "S"
+       ],
+       "page": 17
+      },
+      {
+       "cat": null,
+       "label": "Black glossy side spoiler fins on boot lid",
+       "cells": [
+        "S"
+       ],
+       "page": 17
+      },
+      {
+       "cat": null,
+       "label": "Sound and heat insulated laminated safety glass windscreen and door window glass",
+       "cells": [
+        "S"
+       ],
+       "page": 17
+      },
+      {
+       "cat": null,
+       "label": "Twin chrome exhaust tailpipes",
+       "cells": [
+        "S"
+       ],
+       "page": 17
+      },
+      {
+       "cat": null,
+       "label": "Dual tone signature horn",
+       "cells": [
+        "S"
+       ],
+       "page": 17
+      }
+     ]
+    },
+    {
+     "section": "Interior",
+     "page": 17,
+     "rows": [
+      {
+       "cat": null,
+       "label": "\"GTI\" theme sports seats with front integrated head restraints",
+       "cells": [
+        "S"
+       ],
+       "page": 17
+      },
+      {
+       "cat": null,
+       "label": "\"GTI\" theme Scalepaper Plaid Fabric with red elements",
+       "cells": [
+        "S"
+       ],
+       "page": 17
+      },
+      {
+       "cat": null,
+       "label": "Tilting and sliding panoramic sunroof",
+       "cells": [
+        "S"
+       ],
+       "page": 17
+      },
+      {
+       "cat": null,
+       "label": "Interior ambient lighting in dashboard and doors with 30 colour options",
+       "cells": [
+        "S"
+       ],
+       "page": 17
+      },
+      {
+       "cat": null,
+       "label": "\"Mesh\" Decorative inserts for dashboard and front door trim panels",
+       "cells": [
+        "S"
+       ],
+       "page": 17
+      },
+      {
+       "cat": null,
+       "label": "Sun visors with illuminated vanity mirrors",
+       "cells": [
+        "S"
+       ],
+       "page": 17
+      },
+      {
+       "cat": null,
+       "label": "Leather-wrapped, heated, multi-function sports steering wheel in Red Stitching with \"GTI\" Clasp and Red accents",
+       "cells": [
+        "S"
+       ],
+       "page": 17
+      },
+      {
+       "cat": null,
+       "label": "Centre console with storage compartment and cup holders",
+       "cells": [
+        "S"
+       ],
+       "page": 17
+      },
+      {
+       "cat": null,
+       "label": "Chrome elements on mirror & power window switches, pull-type interior door handles in matte chrome",
+       "cells": [
+        "S"
+       ],
+       "page": 17
+      },
+      {
+       "cat": null,
+       "label": "12-V outlet in centre console and in luggage compartment",
+       "cells": [
+        "S"
+       ],
+       "page": 17
+      },
+      {
+       "cat": null,
+       "label": "Carpet mats for front and rear",
+       "cells": [
+        "S"
+       ],
+       "page": 17
+      },
+      {
+       "cat": null,
+       "label": "Pedals in brushed stainless steel",
+       "cells": [
+        "S"
+       ],
+       "page": 17
+      }
+     ]
+    },
+    {
+     "section": "Performance & Technology",
+     "page": 18,
+     "rows": [
+      {
+       "cat": null,
+       "label": "XDS - Electronic differential lock system",
+       "cells": [
+        "S"
+       ],
+       "page": 18
+      },
+      {
+       "cat": null,
+       "label": "Driver profile selection - Choice of four settings: Eco, Normal, Sport & Individual driving modes",
+       "cells": [
+        "S"
+       ],
+       "page": 18
+      },
+      {
+       "cat": null,
+       "label": "Progressive steering",
+       "cells": [
+        "S"
+       ],
+       "page": 18
+      },
+      {
+       "cat": null,
+       "label": "Paddle Shifts",
+       "cells": [
+        "S"
+       ],
+       "page": 18
+      },
+      {
+       "cat": null,
+       "label": "\"Discover\" infotainment with 32.8 cm LCD touchscreen display",
+       "cells": [
+        "S"
+       ],
+       "page": 18
+      },
+      {
+       "cat": null,
+       "label": "\"Digital Cockpit Pro\" - 26.04 cm hi-res TFT display screen with customisable menus and information",
+       "cells": [
+        "S"
+       ],
+       "page": 18
+      },
+      {
+       "cat": null,
+       "label": "Immersive sound experience with seven speakers",
+       "cells": [
+        "S"
+       ],
+       "page": 18
+      },
+      {
+       "cat": null,
+       "label": "Electronic engine sound",
+       "cells": [
+        "S"
+       ],
+       "page": 18
+      },
+      {
+       "cat": null,
+       "label": "Mobile phone interface with wireless charging",
+       "cells": [
+        "S"
+       ],
+       "page": 18
+      },
+      {
+       "cat": null,
+       "label": "Two USB-C ports in front, two USB-C charging sockets on rear centre console",
+       "cells": [
+        "S"
+       ],
+       "page": 18
+      },
+      {
+       "cat": null,
+       "label": "Digital radio reception (DAB)",
+       "cells": [
+        "S"
+       ],
+       "page": 18
+      },
+      {
+       "cat": null,
+       "label": "Shark fin antenna",
+       "cells": [
+        "S"
+       ],
+       "page": 18
+      },
+      {
+       "cat": null,
+       "label": "IDA Voice control and Voice enhancer",
+       "cells": [
+        "S"
+       ],
+       "page": 18
+      },
+      {
+       "cat": null,
+       "label": "Wired and Wireless App-Connect for Apple CarPlay and Android Auto",
+       "cells": [
+        "S"
+       ],
+       "page": 18
+      },
+      {
+       "cat": null,
+       "label": "Start-stop system with battery regeneration (energy recovery during braking)",
+       "cells": [
+        "S"
+       ],
+       "page": 18
+      }
+     ]
+    },
+    {
+     "section": "Comfort",
+     "page": 18,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Three-zone AirCare Climatronic system with rear air conditioning control panel with allergen filter & enhanced air filter",
+       "cells": [
+        "S"
+       ],
+       "page": 18
+      },
+      {
+       "cat": null,
+       "label": "Rear AC vents with temperature settings",
+       "cells": [
+        "S"
+       ],
+       "page": 18
+      },
+      {
+       "cat": null,
+       "label": "Keyless start with SAFELOCK",
+       "cells": [
+        "S"
+       ],
+       "page": 18
+      },
+      {
+       "cat": null,
+       "label": "Front seats with manual adjustment of seat travel, height and backrest angle",
+       "cells": [
+        "S"
+       ],
+       "page": 18
+      },
+      {
+       "cat": null,
+       "label": "Height and reach adjustable steering wheel",
+       "cells": [
+        "S"
+       ],
+       "page": 18
+      },
+      {
+       "cat": null,
+       "label": "Exterior mirrors, power-adjustable, folding with surround lighting",
+       "cells": [
+        "S"
+       ],
+       "page": 18
+      },
+      {
+       "cat": null,
+       "label": "Auto-dimming interior rear-view mirror",
+       "cells": [
+        "S"
+       ],
+       "page": 18
+      },
+      {
+       "cat": null,
+       "label": "Rain sensor",
+       "cells": [
+        "S"
+       ],
+       "page": 18
+      },
+      {
+       "cat": null,
+       "label": "Front centre adjustable armrest",
+       "cells": [
+        "S"
+       ],
+       "page": 18
+      },
+      {
+       "cat": null,
+       "label": "Rear seat bench unsplit, backrest split folding with centre armrest, cupholder and load-through function",
+       "cells": [
+        "S"
+       ],
+       "page": 18
+      }
+     ]
+    },
+    {
+     "section": "20 Level 2 ADAS features",
+     "page": 19,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Adaptive Cruise Control ACC stop & go",
+       "cells": [
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Speed limiter",
+       "cells": [
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Auto. Emergency Braking",
+       "cells": [
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Front Assist with Pedestrian",
+       "cells": [
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Cyclist Monitoring",
+       "cells": [
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Oncoming vehicle braking when turning and swerve support",
+       "cells": [
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Travel Assist",
+       "cells": [
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Lane Assist",
+       "cells": [
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Emergency Assist",
+       "cells": [
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Lane change system Side Assist",
+       "cells": [
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Rear Traffic Alert",
+       "cells": [
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Exit warning system",
+       "cells": [
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Park Distance Control - warning signals for obstacles in the front and rear",
+       "cells": [
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Advanced high-beam control Dynamic Light Assist",
+       "cells": [
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Dynamic headlight range control",
+       "cells": [
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Dynamic cornering light",
+       "cells": [
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Multifunction camera",
+       "cells": [
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Advanced driver attention",
+       "cells": [
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Drowsiness monitor",
+       "cells": [
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Hill start assist",
+       "cells": [
+        "S"
+       ],
+       "page": 19
+      }
+     ]
+    },
+    {
+     "section": "Safety",
+     "page": 20,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Automatic headlight control with coming and leaving home feature",
+       "cells": [
+        "S"
+       ],
+       "page": 20
+      },
+      {
+       "cat": null,
+       "label": "Multi-function front-facing camera for distance control",
+       "cells": [
+        "S"
+       ],
+       "page": 20
+      },
+      {
+       "cat": null,
+       "label": "Rear-view camera system",
+       "cells": [
+        "S"
+       ],
+       "page": 20
+      },
+      {
+       "cat": null,
+       "label": "Electronic parking brake with auto-hold function",
+       "cells": [
+        "S"
+       ],
+       "page": 20
+      },
+      {
+       "cat": null,
+       "label": "Driver and front passenger airbags with front passenger airbag deactivation",
+       "cells": [
+        "S"
+       ],
+       "page": 20
+      },
+      {
+       "cat": null,
+       "label": "Curtain airbags system for front and rear passengers",
+       "cells": [
+        "S"
+       ],
+       "page": 20
+      },
+      {
+       "cat": null,
+       "label": "Side airbags in front seats",
+       "cells": [
+        "S"
+       ],
+       "page": 20
+      },
+      {
+       "cat": null,
+       "label": "Center airbag",
+       "cells": [
+        "S"
+       ],
+       "page": 20
+      },
+      {
+       "cat": null,
+       "label": "Electronic Stability Control and electromechanical brake booster",
+       "cells": [
+        "S"
+       ],
+       "page": 20
+      },
+      {
+       "cat": null,
+       "label": "Proactive passenger protection system",
+       "cells": [
+        "S"
+       ],
+       "page": 20
+      },
+      {
+       "cat": null,
+       "label": "Extended pedestrian protection measures",
+       "cells": [
+        "S"
+       ],
+       "page": 20
+      },
+      {
+       "cat": null,
+       "label": "ISOFIX anchors for child seat on outer rear seats and front passenger seat - compatible with i-Size child seats",
+       "cells": [
+        "S"
+       ],
+       "page": 20
+      },
+      {
+       "cat": null,
+       "label": "Three-point seat belts in front with height adjustment and seat belt pretensioners",
+       "cells": [
+        "S"
+       ],
+       "page": 20
+      },
+      {
+       "cat": null,
+       "label": "Three-point seat belts with seat belt pretensioners for the outer rear seats",
+       "cells": [
+        "S"
+       ],
+       "page": 20
+      },
+      {
+       "cat": null,
+       "label": "Three-point seatbelt for centre rear seat",
+       "cells": [
+        "S"
+       ],
+       "page": 20
+      },
+      {
+       "cat": null,
+       "label": "3 adjustable head restraints in rear",
+       "cells": [
+        "S"
+       ],
+       "page": 20
+      },
+      {
+       "cat": null,
+       "label": "Warning signal and warning light for front and rear seat belts not fastened",
+       "cells": [
+        "S"
+       ],
+       "page": 20
+      },
+      {
+       "cat": null,
+       "label": "Anti-theft alarm system with interior monitoring, backup horn and towing protection",
+       "cells": [
+        "S"
+       ],
+       "page": 20
+      },
+      {
+       "cat": null,
+       "label": "Disc brakes - front and rear",
+       "cells": [
+        "S"
+       ],
+       "page": 20
+      },
+      {
+       "cat": null,
+       "label": "Tire Pressure Monitoring System",
+       "cells": [
+        "S"
+       ],
+       "page": 20
+      },
+      {
+       "cat": null,
+       "label": "Anti-theft wheel bolts",
+       "cells": [
+        "S"
+       ],
+       "page": 20
+      }
+     ]
+    }
+   ],
+   "footnotes": [
+    "The Golf GTI is sold in one version, so every listed feature is standard.",
+    "The brochure does not print fuel efficiency.",
+    "The ADAS page is headed \"20 Level 2 ADAS features\" and lists them line by line as printed (page 19)."
+   ],
+   "colours": {
+    "page": 15,
+    "note": null,
+    "groups": [
+     {
+      "name": "Colours",
+      "page": 15,
+      "items": [
+       {
+        "name": "Kings Red Metallic",
+        "hex": "#b3121c",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Oryx White Mother of Pearl Effect",
+        "hex": "#ece9e0",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Grenadilla Black Metallic",
+        "hex": "#18181a",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Moonstone Grey",
+        "hex": "#8b8f92",
+        "matte": false,
+        "roof": null,
+        "new": false
+       }
+      ],
+      "interior": null
+     }
+    ]
+   },
+   "warranty": {
+    "page": 16,
+    "items": [
+     {
+      "label": "Standard warranty (4EVER Care)",
+      "text": "4 years or 1,00,000 km, extendable up to 7 years or 1,50,000 km",
+      "src": "Not from the Golf GTI brochure: Volkswagen's 4EVER Care page in the December 2026 Virtus brochure (page 11) says it is standard on every Volkswagen car; noted 18 Dec 2026."
+     },
+     {
+      "label": "Roadside assistance",
+      "text": "4 years, extendable up to 10 years",
+      "src": "Not from the Golf GTI brochure: Volkswagen's 4EVER Care page in the December 2026 Virtus brochure (page 11) says it is standard on every Volkswagen car; noted 18 Dec 2026."
+     },
+     {
+      "label": "Free services",
+      "text": "3 free services, at 1,000 km, 7,500 km and 15,000 km",
+      "src": "Not from the Golf GTI brochure: Volkswagen's 4EVER Care page in the December 2026 Virtus brochure (page 11) says it is standard on every Volkswagen car; noted 18 Dec 2026."
+     }
+    ]
+   },
+   "flags": [],
+   "price": {
+    "cities": [
+     "Jaipur"
+    ],
+    "noCity": false,
+    "status": "checked",
+    "checked": "18 Dec 2026",
+    "source": "CarDekho Jaipur price page (www.cardekho.com/volkswagen/golf-gti/price-in-jaipur)",
+    "brochure": null,
+    "byTrim": {
+     "GTI": {
+      "Jaipur": 5090900
+     }
+    },
+    "jaipur": {
+     "rows": [
+      {
+       "variant": "2.0 TSI",
+       "price": 5090900,
+       "trim": "GTI",
+       "dualTone": false
+      }
+     ],
+     "from": 5090900
+    }
+   }
+  }
+ ]
+}

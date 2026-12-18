@@ -1,0 +1,2960 @@
+{
+ "schema": 1,
+ "brand": "volkswagen",
+ "id": "taigun",
+ "name": "Taigun",
+ "body": "SUV",
+ "asOf": "2026-12-18",
+ "families": [
+  {
+   "id": "taigun",
+   "name": "Taigun",
+   "kind": "base",
+   "source": {
+    "file": "the-new-taigun-brochure.pdf",
+    "label": "Taigun brochure (April 2026)"
+   },
+   "trims": [
+    "Comfortline",
+    "Highline",
+    "Highline Plus",
+    "Topline",
+    "GT Plus Chrome",
+    "GT Line",
+    "GT Plus Sport"
+   ],
+   "plan": [
+    {
+     "label": "1.0 TSI, 6-speed manual",
+     "cells": [
+      "Yes",
+      "Yes",
+      "Yes",
+      "Yes",
+      "-",
+      "Yes",
+      "-"
+     ]
+    },
+    {
+     "label": "1.0 TSI, 8-speed automatic",
+     "cells": [
+      "-",
+      "Yes",
+      "Yes",
+      "Yes",
+      "-",
+      "Yes",
+      "-"
+     ]
+    },
+    {
+     "label": "1.5 TSI, 7-speed DSG",
+     "cells": [
+      "-",
+      "-",
+      "-",
+      "-",
+      "Yes",
+      "-",
+      "Yes"
+     ]
+    }
+   ],
+   "specCols": [
+    "1.0 TSI MT",
+    "1.0 TSI AT",
+    "1.5 TSI DSG"
+   ],
+   "specPage": 9,
+   "specs": [
+    {
+     "group": "Engine",
+     "rows": [
+      {
+       "label": "Engine",
+       "unit": "",
+       "values": [
+        "1.0L TSI turbo petrol",
+        "1.0L TSI turbo petrol",
+        "1.5L TSI Evo with Active Cylinder Technology, turbo petrol"
+       ],
+       "note": null,
+       "page": 9
+      },
+      {
+       "label": "Displacement",
+       "unit": "cc",
+       "values": [
+        "999",
+        "999",
+        "1498"
+       ],
+       "note": null,
+       "page": 9
+      },
+      {
+       "label": "Gearbox",
+       "unit": "",
+       "values": [
+        "6-speed manual",
+        "8-speed automatic",
+        "7-speed DSG"
+       ],
+       "note": null,
+       "page": 9
+      },
+      {
+       "label": "Max power",
+       "unit": "",
+       "values": [
+        "115 PS (85 kW) @ 5000-5500 rpm",
+        "115 PS (85 kW) @ 5000-5500 rpm",
+        "150 PS (110 kW) @ 5000-6000 rpm"
+       ],
+       "note": null,
+       "page": 9
+      },
+      {
+       "label": "Max torque",
+       "unit": "",
+       "values": [
+        "178 Nm @ 1850-4000 rpm",
+        "178 Nm @ 1850-4000 rpm",
+        "250 Nm @ 1600-3500 rpm"
+       ],
+       "note": null,
+       "page": 9
+      },
+      {
+       "label": "Fuel efficiency",
+       "unit": "",
+       "values": [
+        "19.98 kmpl",
+        "19.54 kmpl",
+        "18.85 kmpl"
+       ],
+       "note": "Certified by the test agency under Rule 115 of CMVR 1989 (brochure footnote).",
+       "page": 9
+      }
+     ]
+    },
+    {
+     "group": "Dimensions & weight",
+     "rows": [
+      {
+       "label": "Overall length",
+       "unit": "mm",
+       "values": [
+        "4221",
+        "4221",
+        "4221"
+       ],
+       "note": null,
+       "page": 9
+      },
+      {
+       "label": "Overall width",
+       "unit": "mm",
+       "values": [
+        "1760",
+        "1760",
+        "1760"
+       ],
+       "note": null,
+       "page": 9
+      },
+      {
+       "label": "Overall height",
+       "unit": "mm",
+       "values": [
+        "1612",
+        "1612",
+        "1612"
+       ],
+       "note": null,
+       "page": 9
+      },
+      {
+       "label": "Wheelbase",
+       "unit": "mm",
+       "values": [
+        "2651",
+        "2651",
+        "2651"
+       ],
+       "note": null,
+       "page": 9
+      },
+      {
+       "label": "Front / rear track",
+       "unit": "",
+       "values": [
+        "1531 / 1516 mm",
+        "1531 / 1516 mm",
+        "1531 / 1516 mm"
+       ],
+       "note": null,
+       "page": 9
+      },
+      {
+       "label": "Turning radius",
+       "unit": "m",
+       "values": [
+        "5.05",
+        "5.05",
+        "5.05"
+       ],
+       "note": null,
+       "page": 9
+      },
+      {
+       "label": "Boot space",
+       "unit": "",
+       "values": [
+        "385 L (1,405 L expanded)",
+        "385 L (1,405 L expanded)",
+        "385 L (1,405 L expanded)"
+       ],
+       "note": null,
+       "page": 9
+      },
+      {
+       "label": "Fuel tank",
+       "unit": "",
+       "values": [
+        "50 L",
+        "50 L",
+        "50 L"
+       ],
+       "note": null,
+       "page": 9
+      },
+      {
+       "label": "Kerb weight",
+       "unit": "",
+       "values": [
+        "Comfortline 1213 kg; Highline 1233 kg; Highline Plus 1238 kg; Topline 1262 kg; GT Line 1241 kg",
+        "Highline 1275 kg; Highline Plus 1279 kg; Topline 1304 kg; GT Line 1283 kg",
+        "GT Plus Chrome 1317 kg; GT Plus Sport 1320 kg"
+       ],
+       "note": null,
+       "page": 9
+      },
+      {
+       "label": "Gross weight",
+       "unit": "kg",
+       "values": [
+        "1643",
+        "1680",
+        "1695"
+       ],
+       "note": null,
+       "page": 9
+      }
+     ]
+    },
+    {
+     "group": "Brakes, suspension & tyres",
+     "rows": [
+      {
+       "label": "Steering",
+       "unit": "",
+       "values": [
+        "Electromechanical, power assisted",
+        "Electromechanical, power assisted",
+        "Electromechanical, power assisted"
+       ],
+       "note": null,
+       "page": 9
+      },
+      {
+       "label": "Front suspension",
+       "unit": "",
+       "values": [
+        "McPherson with stabiliser bar",
+        "McPherson with stabiliser bar",
+        "McPherson with stabiliser bar"
+       ],
+       "note": null,
+       "page": 9
+      },
+      {
+       "label": "Rear suspension",
+       "unit": "",
+       "values": [
+        "Twist beam axle",
+        "Twist beam axle",
+        "Twist beam axle"
+       ],
+       "note": null,
+       "page": 9
+      },
+      {
+       "label": "Front brakes",
+       "unit": "",
+       "values": [
+        "Disc",
+        "Disc",
+        "Disc"
+       ],
+       "note": null,
+       "page": 9
+      },
+      {
+       "label": "Rear brakes",
+       "unit": "",
+       "values": [
+        "Drum",
+        "Drum",
+        "Disc"
+       ],
+       "note": null,
+       "page": 9
+      },
+      {
+       "label": "Tyres",
+       "unit": "",
+       "values": [
+        "Comfortline, Highline, Highline Plus 205/60 R16; Topline, GT Line 205/55 R17",
+        "Comfortline, Highline, Highline Plus 205/60 R16; Topline, GT Line 205/55 R17",
+        "205/55 R17"
+       ],
+       "note": null,
+       "page": 9
+      }
+     ]
+    }
+   ],
+   "features": [
+    {
+     "section": "Performance",
+     "page": 10,
+     "rows": [
+      {
+       "cat": null,
+       "label": "1.0 TSI 115 PS, 6-Speed Manual",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "-",
+        "S",
+        "-"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "1.0 TSI 115 PS, 8-Speed Automatic",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "-",
+        "S",
+        "-"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "1.5 TSI 150 PS, 7-Speed DSG Automatic",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "-",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Active Cylinder Technology",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "-",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Engine idle Start/ stop",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Paddle Shifter",
+       "cells": [
+        "-",
+        "S (AT only)",
+        "S (AT only)",
+        "S (AT only)",
+        "S",
+        "S (AT only)",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Cruise control",
+       "cells": [
+        "-",
+        "S (AT only)",
+        "S (AT only)",
+        "S",
+        "S",
+        "S (AT only)",
+        "S"
+       ],
+       "page": 10
+      }
+     ]
+    },
+    {
+     "section": "GT Elements",
+     "page": 10,
+     "rows": [
+      {
+       "cat": null,
+       "label": "GT branding at front grill in Red",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "-",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "GT branding on tailgate in Red",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "-",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "GT branding on doors in Red",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "-",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "GT Clasp on Steering wheel without Red accent",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "-",
+        "-"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "GT Clasp on Steering wheel with Red Accent",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Soul fabric seats with London Grey stitching",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "-"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Storm Grey/Soul - Dual tone leatherette seat upholstery with piping and stitching in Flash Red",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "-",
+        "-"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Black leatherette seat upholstery with piping and stitching in Flash Red",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Embroidered GT logo in Red color in back rest front seats",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "-",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Center armrest in Leatherette, front",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "-",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Laser red ambient lighting",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "GT welcome message on infotainment",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Alu pedals",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Red painted brake calliper in front & rear",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "-",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Black coloured door mirrors housing",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Dual tone exterior with roof painted in Deep Black (in certain exterior colours)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "-",
+        "S"
+       ],
+       "page": 10
+      }
+     ]
+    },
+    {
+     "section": "Design Exteriors",
+     "page": 10,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Chrome strip on front lower bumper",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "-",
+        "-"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Glossy Black Strip on front lower bumper",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Front diffuser in Silver",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "-",
+        "-"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Front diffuser in Black",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Muscular elevated bonnet with chiseled lines",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Full LED Headlamps with LED DRL",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "All weather lights with static cornering light",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Auto Levelling Headlight",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Front light band",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "-",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Front Illuminated VW Logo",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "-",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Sharp dual shoulder lines",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Functional roof rails, black",
+       "cells": [
+        "S",
+        "S",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Functional roof rails, silver",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "-",
+        "-"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Side cladding, grained",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Body coloured door mirrors housing with LED indicators",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "-",
+        "-"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Black coloured door mirrors housing with LED indicators",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Body coloured door handles",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Chrome applique on door handles",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "-",
+        "-"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Dark Chrome applique on door handles",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Chrome garnish on window bottom line",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "-",
+        "-"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "GT Line badge on front doors and tailgate",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "-"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "40.6 cm R16 Steel wheels with Sportz full cover",
+       "cells": [
+        "S",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "40.6 cm R16 'Nottingham' Alloy wheels (set of 4)",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "-",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "43.2 cm R17 'Plus' Alloy wheels, dual tone diamond cut (set of 4)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "-",
+        "-"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "43.2 cm R17 Black Painted 'Plus' Alloy wheels (set of 4)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Rear tail lamps with sequential turn indicators",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Infinity LED tail lamps",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Rear Illuminated VW Logo",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "-",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Welcome and Goodbye Animation in tail lamps",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "TAIGUN lettering on tailgate in Chrome",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "-",
+        "-"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "TAIGUN lettering on tailgate in Black",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Rear diffuser in Silver",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "-",
+        "-"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Rear diffuser in Black",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Chrome strip on rear bumper",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "-",
+        "-"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Black painted strip on rear bumper",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 11
+      }
+     ]
+    },
+    {
+     "section": "Design Interiors",
+     "page": 11,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Premium dual tone interiors",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "-",
+        "-"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Premium Black interiors",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "High quality scratch-resistant dashboard",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "3D décor section on dashboard",
+       "cells": [
+        "S",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Amur Grey Satin décor with Cross Lines inserts",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "-",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Sanguine Pearl décor with Sienna inserts",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Amur Grey Glossy décor with Edgy Opulence inserts",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "-",
+        "-"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Black Glossy décor with Edgy Opulence inserts",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Headliner in Storm Grey",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "-",
+        "-"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Headliner in Black",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Chrome accent on air vents slider",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Chrome accent on air vents frame",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Fabric seat upholstery - Soul Black",
+       "cells": [
+        "S",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Fabric seats in Anthracite with CNC stitching in silver grey",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "-",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Leatherette seat upholstery - Storm Grey with black piping",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Driver side foot rest",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Driver side sunvisor with ticket holder",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Passenger side sunvisor with vanity mirror",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Foldable roof grab handles, front passenger side",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Foldable roof grab handles with hooks, rear",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Rear AC vents",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Rear bench 100% foldable",
+       "cells": [
+        "S",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Rear seat bench split 60:40 foldable",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Front center armrest, sliding, with storage box",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Rear center armrest with cup holders",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Ambient light pack: LEDs for door panel switches, front and rear reading lamps",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "White ambient lights in dashboard",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Footwell Illumination",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "-",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Luggage compartment: Light and utility hooks",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Front Scuff Plate",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Rear parcel tray",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      }
+     ]
+    },
+    {
+     "section": "Safety",
+     "page": 11,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Electronic Stability Control (ESC), Anti-lock Braking System (ABS) and Electronic Brakeforce Distribution (EBD)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Multi-collison brakes (MCB)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Brake disc wiping",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "BA - Brake assist (BA)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Anti-slip regulation (ASR)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Electronic differential lock system",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Front Dual Airbags",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Front Side Airbags",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Curtain Airbags",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Hill start assist",
+       "cells": [
+        "-",
+        "S (AT only)",
+        "S (AT only)",
+        "S",
+        "S",
+        "S (AT only)",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Tire Pressure Deflation Warning",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "All seats with 3-point seat belts",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Seat belt reminder (Driver & Co-dr)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Rear seat belt indicator",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "5 headrest (for all passengers)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Reflector stickers inside door",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Engine immobiliser with floating code system",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Speed alert system",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Parking Sensor in rear",
+       "cells": [
+        "S",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Front & Rear Parking sensors",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Reversing camera with static guidelines",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Height adjustable driver seat",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "ISOFIX child seat anchorage, rear 2x",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Remote central locking",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Driver side window one touch up/down with pinch guard and summer function",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Manual dimming interior rearview mirror",
+       "cells": [
+        "S",
+        "S",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Auto-dimming interior rearview mirror",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Rear fog lamp",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Rear defogger",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Rear wiper and washer",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Rain sensor",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Light sensor / Dusk Sensor",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Auto coming/ leaving home lights",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Manual coming/ leaving home lights",
+       "cells": [
+        "S",
+        "S",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 12
+      }
+     ]
+    },
+    {
+     "section": "Technology",
+     "page": 12,
+     "rows": [
+      {
+       "cat": null,
+       "label": "17.78 cm Touchscreen infotainment",
+       "cells": [
+        "S",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "25.65 cm VW Play Touchscreen infotainment",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Hello Volkswagen Voice Command - online/offline",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "6 Speakers",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Digital sound package with amplifier and subwoofer",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "-",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Bluetooth, FM/AM, USB",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Wired App-Connect with Android Auto, Apple CarPlay",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Wireless App-Connect with Android Auto, Apple CarPlay",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Wireless mobile charging",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "USB tethering for internet connection",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Sharkfin antenna",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Valet mode",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "15 inbuilt apps: YouTube, Amazon Music, 2048 Automotive, Audials, CarInfo, BBC News, Cric Rocket, Headlyne, Indian Express, myTuner, nexGTv, Spotify, TuneIn Radio, Velvet, Vivaldi Browser",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "20.32 cm Digital cockpit (instrument cluster)",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "-",
+        "-",
+        "S",
+        "-"
+       ],
+       "page": 13
+      },
+      {
+       "cat": null,
+       "label": "26.03 cm configurable Digital cockpit (instrument cluster) with Active info display",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "-",
+        "S"
+       ],
+       "page": 13
+      },
+      {
+       "cat": null,
+       "label": "12V Plug front",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 13
+      },
+      {
+       "cat": null,
+       "label": "Front 2x USB-C sockets (data+charging)",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 13
+      },
+      {
+       "cat": null,
+       "label": "Rear 2x USB-C socket module (charging only)",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 13
+      },
+      {
+       "cat": null,
+       "label": "MyVolkswagen Connect Plus: Live tracking",
+       "cells": [
+        "-",
+        "Optional",
+        "Optional",
+        "S",
+        "S",
+        "Optional",
+        "S"
+       ],
+       "page": 13
+      },
+      {
+       "cat": null,
+       "label": "MyVolkswagen Connect Plus: Geo fence",
+       "cells": [
+        "-",
+        "Optional",
+        "Optional",
+        "S",
+        "S",
+        "Optional",
+        "S"
+       ],
+       "page": 13
+      },
+      {
+       "cat": null,
+       "label": "MyVolkswagen Connect Plus: Time fence",
+       "cells": [
+        "-",
+        "Optional",
+        "Optional",
+        "S",
+        "S",
+        "Optional",
+        "S"
+       ],
+       "page": 13
+      },
+      {
+       "cat": null,
+       "label": "MyVolkswagen Connect Plus: Driving behaviour",
+       "cells": [
+        "-",
+        "Optional",
+        "Optional",
+        "S",
+        "S",
+        "Optional",
+        "S"
+       ],
+       "page": 13
+      },
+      {
+       "cat": null,
+       "label": "MyVolkswagen Connect Plus: SOS emergency call",
+       "cells": [
+        "-",
+        "Optional",
+        "Optional",
+        "S",
+        "S",
+        "Optional",
+        "S"
+       ],
+       "page": 13
+      },
+      {
+       "cat": null,
+       "label": "MyVolkswagen Connect Plus: Safety alerts",
+       "cells": [
+        "-",
+        "Optional",
+        "Optional",
+        "S",
+        "S",
+        "Optional",
+        "S"
+       ],
+       "page": 13
+      },
+      {
+       "cat": null,
+       "label": "MyVolkswagen Connect Plus: Trip analysis",
+       "cells": [
+        "-",
+        "Optional",
+        "Optional",
+        "S",
+        "S",
+        "Optional",
+        "S"
+       ],
+       "page": 13
+      },
+      {
+       "cat": null,
+       "label": "MyVolkswagen Connect Plus: Documents due date reminder",
+       "cells": [
+        "-",
+        "Optional",
+        "Optional",
+        "S",
+        "S",
+        "Optional",
+        "S"
+       ],
+       "page": 13
+      }
+     ]
+    },
+    {
+     "section": "Convenience",
+     "page": 13,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Electric Front Seats (Driver + Co-driver)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "-",
+        "S"
+       ],
+       "page": 13
+      },
+      {
+       "cat": null,
+       "label": "Ventilated front seats",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "-",
+        "S"
+       ],
+       "page": 13
+      },
+      {
+       "cat": null,
+       "label": "Electric sunroof",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "-",
+        "-",
+        "S",
+        "-"
+       ],
+       "page": 13
+      },
+      {
+       "cat": null,
+       "label": "Panoramic sunroof with summer function",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "-",
+        "S"
+       ],
+       "page": 13
+      },
+      {
+       "cat": null,
+       "label": "KESSY - Push button start stop",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 13
+      },
+      {
+       "cat": null,
+       "label": "Smart touch climatronic AC",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 13
+      },
+      {
+       "cat": null,
+       "label": "IR Cut Glass",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 13
+      },
+      {
+       "cat": null,
+       "label": "Multi-Function Steering wheel with audio & call control",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 13
+      },
+      {
+       "cat": null,
+       "label": "Cooled glove box",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 13
+      },
+      {
+       "cat": null,
+       "label": "Electrically adjustable door mirrors",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 13
+      },
+      {
+       "cat": null,
+       "label": "Electrically folding door mirrors",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 13
+      },
+      {
+       "cat": null,
+       "label": "Auto Headlights",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 13
+      },
+      {
+       "cat": null,
+       "label": "Rain sensing wipers",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 13
+      },
+      {
+       "cat": null,
+       "label": "Auto dimming IRVM",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 13
+      },
+      {
+       "cat": null,
+       "label": "Adjustable dual rear AC Vents",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 13
+      },
+      {
+       "cat": null,
+       "label": "Height adjustable head restraints",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 13
+      },
+      {
+       "cat": null,
+       "label": "Front seats back pocket (both sides)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 13
+      },
+      {
+       "cat": null,
+       "label": "Bottle Holders in front doors",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 13
+      },
+      {
+       "cat": null,
+       "label": "Bottle Holders in rear doors",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 13
+      },
+      {
+       "cat": null,
+       "label": "Smart storage - bottle holder with easy open mat",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 13
+      },
+      {
+       "cat": null,
+       "label": "Cup Holder in rear center armrest",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 13
+      }
+     ]
+    }
+   ],
+   "footnotes": [
+    "\"AT only\" marks a feature fitted to the automatic version of that trim only (pages 10 to 12).",
+    "\"Optional\" marks MyVolkswagen Connect Plus as an option on Highline, Highline Plus and GT Line (page 12).",
+    "The variants page (page 7) groups Comfortline, Highline, Highline Plus and Topline as the Chrome line, and GT Line and GT Plus as the Sport line; the feature table also lists GT Plus Chrome.",
+    "Footnote marks 1) and 2) on the wireless and inbuilt apps rows are not explained in the brochure; we leave them out.",
+    "The brochure does not print ground clearance."
+   ],
+   "colours": {
+    "page": 8,
+    "note": "The brochure does not say which colours go with which trim.",
+    "groups": [
+     {
+      "name": "Colours",
+      "page": 8,
+      "items": [
+       {
+        "name": "Avocado Pearl",
+        "hex": "#68733c",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Wild Cherry Red",
+        "hex": "#8c1a24",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Candy White",
+        "hex": "#f2f2ee",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Deep Black Pearl",
+        "hex": "#141416",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Steel Grey",
+        "hex": "#6b6f74",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Lava Blue",
+        "hex": "#1d3a68",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Reflex Silver",
+        "hex": "#b8bcc0",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Carbon Steel",
+        "hex": "#4a4d52",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Carbon Steel Matte",
+        "hex": "#4a4d52",
+        "matte": true,
+        "roof": null,
+        "new": false
+       }
+      ],
+      "interior": null
+     }
+    ]
+   },
+   "warranty": {
+    "page": 14,
+    "items": [
+     {
+      "label": "Standard warranty (4EVER Care)",
+      "text": "4 years or 1,00,000 km, extendable up to 7 years or 1,50,000 km"
+     },
+     {
+      "label": "Roadside assistance",
+      "text": "4 years, extendable up to 10 years"
+     },
+     {
+      "label": "Free services",
+      "text": "3 free services, at 1,000 km, 7,500 km and 15,000 km"
+     }
+    ]
+   },
+   "flags": [],
+   "price": {
+    "cities": [
+     "Jaipur"
+    ],
+    "noCity": false,
+    "status": "checked",
+    "checked": "18 Dec 2026",
+    "source": "CarDekho Jaipur price page (www.cardekho.com/volkswagen/taigun/price-in-jaipur)",
+    "brochure": null,
+    "byTrim": {
+     "Comfortline": {
+      "Jaipur": 1099900
+     },
+     "Highline": {
+      "Jaipur": 1299900
+     },
+     "Highline Plus": {
+      "Jaipur": 1441900
+     },
+     "GT Line": {
+      "Jaipur": 1471900
+     },
+     "Topline": {
+      "Jaipur": 1621900
+     },
+     "GT Plus Chrome": {
+      "Jaipur": 1916900
+     },
+     "GT Plus Sport": {
+      "Jaipur": 1946900
+     }
+    },
+    "jaipur": {
+     "rows": [
+      {
+       "variant": "Comfortline",
+       "price": 1099900,
+       "trim": "Comfortline",
+       "dualTone": false
+      },
+      {
+       "variant": "Highline",
+       "price": 1299900,
+       "trim": "Highline",
+       "dualTone": false
+      },
+      {
+       "variant": "Highline AT",
+       "price": 1409900,
+       "trim": "Highline",
+       "dualTone": false
+      },
+      {
+       "variant": "Highline Plus",
+       "price": 1441900,
+       "trim": "Highline Plus",
+       "dualTone": false
+      },
+      {
+       "variant": "GT Line",
+       "price": 1471900,
+       "trim": "GT Line",
+       "dualTone": false
+      },
+      {
+       "variant": "Highline Plus AT",
+       "price": 1556900,
+       "trim": "Highline Plus",
+       "dualTone": false
+      },
+      {
+       "variant": "GT Line AT",
+       "price": 1586900,
+       "trim": "GT Line",
+       "dualTone": false
+      },
+      {
+       "variant": "Topline",
+       "price": 1621900,
+       "trim": "Topline",
+       "dualTone": false
+      },
+      {
+       "variant": "Topline AT",
+       "price": 1737900,
+       "trim": "Topline",
+       "dualTone": false
+      },
+      {
+       "variant": "GT Plus Chrome DSG",
+       "price": 1916900,
+       "trim": "GT Plus Chrome",
+       "dualTone": false
+      },
+      {
+       "variant": "GT Plus Sport DSG",
+       "price": 1946900,
+       "trim": "GT Plus Sport",
+       "dualTone": false
+      }
+     ],
+     "from": 1099900
+    }
+   }
+  }
+ ]
+}

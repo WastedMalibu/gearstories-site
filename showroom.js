@@ -126,8 +126,8 @@
         return '<tr><th>'+esc(r.label)+(r.note?'<div style="color:var(--muted);font-size:12px;margin-top:4px">'+esc(r.note)+'</div>':'')+'</th>'+tds+'</tr>'}).join('')}).join('')+'</tbody></table></div>'+
       (f.accessories?'<p class="sr-note">Dealer-fit accessory options listed in the leaflet: '+esc(f.accessories.items.join('; '))+'.'+cite(f.accessories.page,src)+'</p>':'')+'</section>';
     // features
-    var total=0,std=0; f.features.forEach(function(s){s.rows.forEach(function(r){total++; if(/^S|Yes/.test(r.cells[ti]||''))std++})});
-    html+='<section class="sr-sec wrap" id="sr-fe"><h3>Features</h3><p class="lead"><b style="color:#fff">'+std+'</b> of '+total+' listed features are fitted to the '+esc(trim)+'. Switch to all trims to see the full matrix.</p>'+
+    var total=0,std=0,known=0; f.features.forEach(function(s){s.rows.forEach(function(r){total++; if((r.cells[ti]||'')!=='')known++; if(/^S|Yes/.test(r.cells[ti]||''))std++})});
+    html+='<section class="sr-sec wrap" id="sr-fe"><h3>Features</h3><p class="lead">'+(known?'<b style="color:#fff">'+std+'</b> of '+total+' listed features are fitted to the '+esc(trim)+'. Switch to all trims to see the full matrix.':'The brochure lists these '+total+' features without saying which trims get them, so each one shows as not stated.')+'</p>'+
       '<div class="sr-tools"><input class="sr-search" id="srQ" type="search" placeholder="Search features, for example sunroof or ADAS" aria-label="Search features"><button class="sr-pill" type="button" id="srOnly" aria-pressed="false">Fitted only</button><button class="sr-pill" type="button" id="srMx" aria-pressed="false">All trims</button></div><div id="srFeat"></div></section>';
     // colours
     html+='<section class="sr-sec wrap" id="sr-co"><h3>Colours</h3><p class="lead">Names as listed in the brochure. Swatches are an approximate guide to the tone; '+(f.colours.note?esc(f.colours.note):'see the brochure for exact availability by trim.')+'</p>'+
