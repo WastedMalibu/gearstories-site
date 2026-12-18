@@ -1,6 +1,6 @@
 """Refresh news.json for the GearStories India site.
 
-Reads the public RSS feeds of leading Indian auto publishers, keeps car stories
+Reads the public RSS feeds (or Google News sitemaps) of leading Indian auto publishers, keeps car stories
 from the last 48 hours, and writes up to 15 of them to news.json.
 Uses only the Python standard library, so it runs on GitHub Actions as is.
 If too few stories are found, the old news.json is left unchanged.
@@ -16,13 +16,14 @@ from html import unescape
 from pathlib import Path
 
 # Each publisher lists one or more feed addresses; the first one that works is used,
-# so a moved feed (Autocar India's old /rss/news now answers 410 Gone) doesn't drop the publisher.
+# so a moved feed doesn't drop the publisher. Autocar India's RSS feeds answer 410 Gone
+# (Dec 2026), so it is read from its Google News sitemap, which lists the same stories.
+# Team-BHP refuses automated readers (403), so it is left out rather than worked around.
 FEEDS = [
-    ("Autocar India", ["https://www.autocarindia.com/rss/all", "https://www.autocarindia.com/rss/car-news"]),
+    ("Autocar India", ["https://www.autocarindia.com/news-sitemap.xml", "https://www.autocarindia.com/rss/all"]),
     ("Rushlane", ["https://www.rushlane.com/feed"]),
     ("CarTOQ", ["https://www.cartoq.com/feed/"]),
     ("MotorBeam", ["https://www.motorbeam.com/category/cars/feed/", "https://www.motorbeam.com/feed/"]),
-    ("Team-BHP", ["https://www.team-bhp.com/rss-feed"]),
     ("Evo India", ["https://www.evoindia.com/feed"]),
 ]
 MAX_ITEMS = 15  # 3 full rows of 5 on wide screens
@@ -94,13 +95,29 @@ def tag_for(title):
     return "News"
 
 
+SM = "{http://www.sitemaps.org/schemas/sitemap/0.9}"
+GN = "{http://www.google.com/schemas/sitemap-news/0.9}"
+
+
+def entries(xml_bytes):
+    """Yield (title, link, date, description) from an RSS feed or a Google News sitemap."""
+    root = ET.fromstring(xml_bytes)
+    if root.tag == SM + "urlset":
+        for u in root.iter(SM + "url"):
+            n = u.find(GN + "news")
+            if n is None:
+                continue
+            yield (unescape((n.findtext(GN + "title") or "").strip()), (u.findtext(SM + "loc") or "").strip(),
+                   parse_date(n.findtext(GN + "publication_date")), "")
+        return
+    for it in root.iter("item"):
+        yield (unescape((it.findtext("title") or "").strip()), (it.findtext("link") or "").strip(),
+               parse_date(it.findtext("pubDate")), it.findtext("description"))
+
+
 def read_feed(publisher, url, now):
     items = []
-    root = ET.fromstring(fetch(url))
-    for it in root.iter("item"):
-        title = unescape((it.findtext("title") or "").strip())
-        link = (it.findtext("link") or "").strip()
-        when = parse_date(it.findtext("pubDate"))
+    for title, link, when, desc in entries(fetch(url)):
         if not title or not link.startswith("https://") or not when:
             continue
         if now - when > MAX_AGE or BIKE.search(title) or SKIP_URL.search(link):
@@ -108,7 +125,7 @@ def read_feed(publisher, url, now):
         items.append({
             "tag": tag_for(title),
             "title": title,
-            "summary": clean(it.findtext("description"), title),
+            "summary": clean(desc, title),
             "publisher": publisher,
             "date": when.astimezone(IST).strftime("%-d %b %Y"),
             "url": link,

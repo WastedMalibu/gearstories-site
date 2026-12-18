@@ -16,9 +16,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from update_news import fetch, parse_date, IST, BIKE, SKIP_URL  # noqa: E402
-from html import unescape  # noqa: E402
-import xml.etree.ElementTree as ET  # noqa: E402
+from update_news import fetch, entries, IST, BIKE, SKIP_URL  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "data" / "reviews.json"
@@ -27,11 +25,7 @@ KEEP = 6
 MAX_AGE = timedelta(days=730)
 
 FEEDS = [
-    ("Autocar India", ["https://www.autocarindia.com/rss/car-reviews"]),
-    ("Autocar India", ["https://www.autocarindia.com/rss/car-first-drives"]),
-    ("Autocar India", ["https://www.autocarindia.com/rss/car-long-termers"]),
-    ("Autocar India", ["https://www.autocarindia.com/rss/features"]),
-    ("Team-BHP", ["https://www.team-bhp.com/rss-feed"]),
+    ("Autocar India", ["https://www.autocarindia.com/news-sitemap.xml", "https://www.autocarindia.com/rss/car-reviews"]),
     ("MotorBeam", ["https://www.motorbeam.com/category/cars/feed/", "https://www.motorbeam.com/feed/"]),
     ("Evo India", ["https://www.evoindia.com/feed"]),
     ("Rushlane", ["https://www.rushlane.com/feed"]),
@@ -118,11 +112,7 @@ def match(title, pats):
 
 
 def read(url):
-    root = ET.fromstring(fetch(url))
-    for it in root.iter("item"):
-        title = unescape((it.findtext("title") or "").strip())
-        link = (it.findtext("link") or "").strip()
-        when = parse_date(it.findtext("pubDate"))
+    for title, link, when, _ in entries(fetch(url)):
         if title and link.startswith("https://") and when:
             yield title, link, when
 
