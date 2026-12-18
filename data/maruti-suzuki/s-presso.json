@@ -82,8 +82,8 @@
        "label": "Max power",
        "unit": "",
        "values": [
-        "50.4 kW (68.524 PS) @ 5600 rpm",
-        "41.7 kW (56.696 PS) @ 5300 rpm (CNG mode); 49.8 kW (67.709 PS) @ 5600 rpm (petrol mode)"
+        "68.524 PS (50.4 kW) @ 5600 rpm",
+        "56.696 PS (41.7 kW) @ 5300 rpm (CNG mode); 67.709 PS (49.8 kW) @ 5600 rpm (petrol mode)"
        ],
        "note": null,
        "page": 5
@@ -102,7 +102,7 @@
        "label": "Fuel efficiency",
        "unit": "",
        "values": [
-        "24.12 km/l (Std, LXi MT); 24.76 km/l (VXi, VXi+ MT); 25.30 km/l (AGS)",
+        "24.12 kmpl (Std, LXi MT); 24.76 kmpl (VXi, VXi+ MT); 25.30 kmpl (AGS)",
         "32.73 km/kg"
        ],
        "note": null,

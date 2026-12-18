@@ -146,8 +146,8 @@
        "label": "Max power",
        "unit": "",
        "values": [
-        "127 kW (170.31 hp)",
-        "147 kW (197.13 hp) system"
+        "172.7 PS (127 kW)",
+        "199.9 PS (147 kW) system"
        ],
        "note": "The brochure gives hp, not PS.",
        "page": 14
@@ -1300,7 +1300,9 @@
      }
     ]
    },
-   "flags": [],
+   "flags": [
+    "Power in PS is worked out from the brochure's kW figure (1 kW = 1.36 PS); the brochure's own kW figure is shown in brackets."
+   ],
    "price": {
     "cities": [
      "Jaipur"

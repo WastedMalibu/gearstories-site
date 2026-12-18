@@ -4579,9 +4579,9 @@
        "label": "Max power",
        "unit": "",
        "values": [
-        "175 kW (238 PS)",
-        "154 kW (209 PS)",
-        "Rear 154 kW (209 PS) + front 103 kW (140 PS)"
+        "238 PS (175 kW)",
+        "209 PS (154 kW)",
+        "Rear 209 PS (154 kW) + front 140 PS (103 kW)"
        ],
        "note": null,
        "page": 43

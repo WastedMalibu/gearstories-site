@@ -25,10 +25,8 @@
     }
    ],
    "trims": 10,
-   "psMin": 75.5,
-   "psMax": 86.0,
-   "kwMin": null,
-   "kwMax": null,
+   "psMin": 61.2,
+   "psMax": 86,
    "fuels": [
     "CNG",
     "Electric",
@@ -54,9 +52,7 @@
    ],
    "trims": 7,
    "psMin": 73.5,
-   "psMax": 90.0,
-   "kwMin": null,
-   "kwMax": null,
+   "psMax": 90,
    "fuels": [
     "CNG",
     "Diesel",
@@ -82,9 +78,7 @@
    ],
    "trims": 5,
    "psMin": 75.5,
-   "psMax": 86.0,
-   "kwMin": null,
-   "kwMax": null,
+   "psMax": 86,
    "fuels": [
     "CNG",
     "Petrol"
@@ -115,9 +109,7 @@
    ],
    "trims": 14,
    "psMin": 73.4,
-   "psMax": 120.0,
-   "kwMin": null,
-   "kwMax": null,
+   "psMax": 129.2,
    "fuels": [
     "CNG",
     "Electric",
@@ -148,10 +140,8 @@
     }
    ],
    "trims": 16,
-   "psMin": null,
-   "psMax": null,
-   "kwMin": 73.52,
-   "kwMax": 106.0,
+   "psMin": 100,
+   "psMax": 144.1,
    "fuels": [
     "CNG",
     "Diesel",
@@ -183,10 +173,8 @@
     }
    ],
    "trims": 8,
-   "psMin": null,
-   "psMax": null,
-   "kwMin": 86.7,
-   "kwMax": 123.0,
+   "psMin": 117.9,
+   "psMax": 167,
    "fuels": [
     "Diesel",
     "Electric",
@@ -223,10 +211,8 @@
     }
    ],
    "trims": 24,
-   "psMin": 106.0,
-   "psMax": 238.0,
-   "kwMin": null,
-   "kwMax": null,
+   "psMin": 106,
+   "psMax": 238,
    "fuels": [
     "Diesel",
     "Electric",
@@ -257,10 +243,8 @@
     }
    ],
    "trims": 14,
-   "psMin": 170.0,
-   "psMax": 238.0,
-   "kwMin": null,
-   "kwMax": null,
+   "psMin": 170,
+   "psMax": 238,
    "fuels": [
     "Diesel",
     "Electric",
@@ -285,10 +269,8 @@
     }
    ],
    "trims": 6,
-   "psMin": 170.0,
-   "psMax": 170.0,
-   "kwMin": null,
-   "kwMax": null,
+   "psMin": 170,
+   "psMax": 170,
    "fuels": [
     "Diesel",
     "Petrol"
@@ -314,8 +296,6 @@
    "trims": 4,
    "psMin": 74.7,
    "psMax": 74.7,
-   "kwMin": null,
-   "kwMax": null,
    "fuels": [
     "Electric"
    ],

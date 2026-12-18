@@ -63,7 +63,7 @@
        "label": "Max power",
        "unit": "",
        "values": [
-        "73.5 kW @ 3750 rpm"
+        "99.9 PS (73.5 kW) @ 3750 rpm"
        ],
        "note": null,
        "page": 11
@@ -980,7 +980,8 @@
    },
    "flags": [
     "The brochure does not state the gearbox. Mahindra's Bolero Neo N11 page (auto.mahindra.com) lists a manual gearbox without the number of gears (checked 16 Dec 2026).",
-    "Dual tone swatches show a black roof as a guide; the brochure names the colour as dual tone without naming the roof colour."
+    "Dual tone swatches show a black roof as a guide; the brochure names the colour as dual tone without naming the roof colour.",
+    "Power in PS is worked out from the brochure's kW figure (1 kW = 1.36 PS); the brochure's own kW figure is shown in brackets."
    ],
    "price": {
     "cities": [],
@@ -1094,7 +1095,7 @@
        "label": "Max power",
        "unit": "",
        "values": [
-        "88.26 kW @ 4000 r/min"
+        "120 PS (88.26 kW) @ 4000 r/min"
        ],
        "note": null,
        "page": 2
@@ -1828,7 +1829,9 @@
      }
     ]
    },
-   "flags": [],
+   "flags": [
+    "Power in PS is worked out from the brochure's kW figure (1 kW = 1.36 PS); the brochure's own kW figure is shown in brackets."
+   ],
    "price": {
     "cities": [],
     "noCity": true,

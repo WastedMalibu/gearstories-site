@@ -61,7 +61,7 @@
        "label": "Max power",
        "unit": "",
        "values": [
-        "55.9 kW @ 3600 rpm"
+        "76 PS (55.9 kW) @ 3600 rpm"
        ],
        "note": null,
        "page": 11
@@ -684,7 +684,8 @@
     ]
    },
    "flags": [
-    "The brochure does not state the gearbox. Mahindra's Bolero B8 page (auto.mahindra.com) lists a manual gearbox without the number of gears (checked 16 Dec 2026)."
+    "The brochure does not state the gearbox. Mahindra's Bolero B8 page (auto.mahindra.com) lists a manual gearbox without the number of gears (checked 16 Dec 2026).",
+    "Power in PS is worked out from the brochure's kW figure (1 kW = 1.36 PS); the brochure's own kW figure is shown in brackets."
    ],
    "price": {
     "cities": [],

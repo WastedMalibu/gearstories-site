@@ -109,9 +109,9 @@
        "label": "Max power",
        "unit": "",
        "values": [
-        "66 kW @ 6000 rpm (89.73 PS)",
-        "CNG mode 57 kW (77.5 PS)",
-        "73.6 kW @ 5500 rpm (100.06 PS)"
+        "89.73 PS (66 kW) @ 6000 rpm",
+        "CNG mode 77.5 PS (57 kW)",
+        "100.06 PS (73.6 kW) @ 5500 rpm"
        ],
        "note": null,
        "page": 19
@@ -131,9 +131,9 @@
        "label": "Fuel efficiency",
        "unit": "",
        "values": [
-        "MT 21.79 km/l; AMT 22.89 km/l",
+        "MT 21.79 kmpl; AMT 22.89 kmpl",
         "28.51 km/kg",
-        "MT 21.5 km/l; AT 20.01 km/l"
+        "MT 21.5 kmpl; AT 20.01 kmpl"
        ],
        "note": null,
        "page": 19

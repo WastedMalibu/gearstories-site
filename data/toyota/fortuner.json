@@ -207,9 +207,9 @@
        "label": "Max power",
        "unit": "",
        "values": [
-        "122 kW (166 PS) @ 5220 rpm",
-        "150 kW (204 PS) @ 3420 rpm (MT); @ 3000 to 3420 rpm (AT)",
-        "150 kW (204 PS) @ 3000 to 3420 rpm"
+        "166 PS (122 kW) @ 5220 rpm",
+        "204 PS (150 kW) @ 3420 rpm (MT); @ 3000 to 3420 rpm (AT)",
+        "204 PS (150 kW) @ 3000 to 3420 rpm"
        ],
        "note": "Brochure gives engine speed in s-1 (87, 57, 50 to 57); we show rpm.",
        "page": 1
@@ -231,7 +231,7 @@
        "values": [
         "-",
         "-",
-        "8.5 kW"
+        "11.6 PS (8.5 kW)"
        ],
        "note": null,
        "page": 1
@@ -1121,7 +1121,9 @@
      }
     ]
    },
-   "flags": [],
+   "flags": [
+    "Power in PS is worked out from the brochure's kW figure (1 kW = 1.36 PS); the brochure's own kW figure is shown in brackets."
+   ],
    "price": {
     "cities": [
      "Jaipur"
@@ -1393,9 +1395,9 @@
        "label": "Max power",
        "unit": "",
        "values": [
-        "150 kW (204 PS) @ 3000 to 3420 rpm",
-        "150 kW (204 PS) @ 3420 rpm",
-        "150 kW (204 PS) @ 3000 to 3420 rpm"
+        "204 PS (150 kW) @ 3000 to 3420 rpm",
+        "204 PS (150 kW) @ 3420 rpm",
+        "204 PS (150 kW) @ 3000 to 3420 rpm"
        ],
        "note": "Brochure gives s-1 (50 to 57; 57); we show rpm.",
        "page": 1
@@ -1417,7 +1419,7 @@
        "values": [
         "-",
         "-",
-        "8.5 kW"
+        "11.6 PS (8.5 kW)"
        ],
        "note": null,
        "page": 1
@@ -2328,7 +2330,9 @@
      }
     ]
    },
-   "flags": [],
+   "flags": [
+    "Power in PS is worked out from the brochure's kW figure (1 kW = 1.36 PS); the brochure's own kW figure is shown in brackets."
+   ],
    "price": {
     "cities": [
      "Jaipur"
@@ -2430,7 +2434,7 @@
        "label": "Max power",
        "unit": "",
        "values": [
-        "150 kW (204 PS) @ 3000 to 3400 rpm"
+        "204 PS (150 kW) @ 3000 to 3400 rpm"
        ],
        "note": null,
        "page": 8

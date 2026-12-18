@@ -2043,8 +2043,8 @@
        "label": "Max power",
        "unit": "",
        "values": [
-        "65 kW",
-        "95 kW"
+        "88.4 PS (65 kW)",
+        "129.2 PS (95 kW)"
        ],
        "note": null,
        "page": 24
@@ -3570,7 +3570,8 @@
     ]
    },
    "flags": [
-    "The brochure lists the 3.3 kW AC wall box as the charger included with the car (page 24)."
+    "The brochure lists the 3.3 kW AC wall box as the charger included with the car (page 24).",
+    "Power in PS is worked out from the brochure's kW figure (1 kW = 1.36 PS); the brochure's own kW figure is shown in brackets."
    ],
    "price": {
     "cities": [

@@ -116,11 +116,11 @@
        "label": "Max power",
        "unit": "",
        "values": [
-        "87.2 kW @ 3500 r/min",
-        "111.9 kW @ 3750 r/min",
-        "111.9 kW @ 3750 r/min",
-        "119kW @ 5000 r/min",
-        "119kW @ 5000 r/min"
+        "118.6 PS (87.2 kW) @ 3500 r/min",
+        "152.1 PS (111.9 kW) @ 3750 r/min",
+        "152.1 PS (111.9 kW) @ 3750 r/min",
+        "161.8 PS (119 kW) @ 5000 r/min",
+        "161.8 PS (119 kW) @ 5000 r/min"
        ],
        "note": null,
        "page": 18
@@ -1404,7 +1404,8 @@
     ]
    },
    "flags": [
-    "Rear brakes, damping, wheels and spare differ by trim; they are in the features table."
+    "Rear brakes, damping, wheels and spare differ by trim; they are in the features table.",
+    "Power in PS is worked out from the brochure's kW figure (1 kW = 1.36 PS); the brochure's own kW figure is shown in brackets."
    ],
    "price": {
     "cities": [],
@@ -1618,11 +1619,11 @@
        "label": "Max power",
        "unit": "",
        "values": [
-        "119 kW @ 5000 r/min",
-        "130 kW @ 5000 r/min",
-        "111.9 kW @ 3750 r/min",
-        "111.9 kW @ 3750 r/min",
-        "128.6 kW @ 3500 r/min"
+        "161.8 PS (119 kW) @ 5000 r/min",
+        "176.8 PS (130 kW) @ 5000 r/min",
+        "152.1 PS (111.9 kW) @ 3750 r/min",
+        "152.1 PS (111.9 kW) @ 3750 r/min",
+        "174.8 PS (128.6 kW) @ 3500 r/min"
        ],
        "note": null,
        "page": 25
@@ -4109,7 +4110,9 @@
      }
     ]
    },
-   "flags": [],
+   "flags": [
+    "Power in PS is worked out from the brochure's kW figure (1 kW = 1.36 PS); the brochure's own kW figure is shown in brackets."
+   ],
    "price": {
     "cities": [],
     "noCity": true,

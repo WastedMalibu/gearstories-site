@@ -122,8 +122,8 @@
        "label": "Max power",
        "unit": "",
        "values": [
-        "125 kW (170 PS) @ 5000 rpm",
-        "125 kW (170 PS) @ 3750 rpm"
+        "170 PS (125 kW) @ 5000 rpm",
+        "170 PS (125 kW) @ 3750 rpm"
        ],
        "note": null,
        "page": 36

@@ -116,8 +116,8 @@
        "label": "Max power",
        "unit": "",
        "values": [
-        "125 kW (170 PS) @ 5000 rpm",
-        "125 kW (170 PS) @ 3750 rpm"
+        "170 PS (125 kW) @ 5000 rpm",
+        "170 PS (125 kW) @ 3750 rpm"
        ],
        "note": null,
        "page": 20
@@ -2750,9 +2750,9 @@
        "label": "Max power",
        "unit": "",
        "values": [
-        "175 kW (238 PS)",
-        "175 kW (238 PS)",
-        "Rear 175 kW (238 PS) + front 116 kW (158 PS)"
+        "238 PS (175 kW)",
+        "238 PS (175 kW)",
+        "Rear 238 PS (175 kW) + front 158 PS (116 kW)"
        ],
        "note": null,
        "page": 41

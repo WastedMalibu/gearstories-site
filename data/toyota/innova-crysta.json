@@ -110,7 +110,7 @@
        "label": "Max power",
        "unit": "",
        "values": [
-        "110 kW (150 PS) @ 3400 rpm"
+        "150 PS (110 kW) @ 3400 rpm"
        ],
        "note": "Brochure gives 56.66 s-1, which is 3400 rpm.",
        "page": 6

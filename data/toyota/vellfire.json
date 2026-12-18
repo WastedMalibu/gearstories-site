@@ -75,7 +75,7 @@
        "label": "Max power",
        "unit": "",
        "values": [
-        "142 kW (193 PS) @ 6000 rpm"
+        "193 PS (142 kW) @ 6000 rpm"
        ],
        "note": "Brochure gives 100 s-1; we show rpm.",
        "page": 11

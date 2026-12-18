@@ -83,9 +83,9 @@
        "label": "Max power",
        "unit": "",
        "values": [
-        "170 kW",
-        "180 kW",
-        "210 kW"
+        "231.1 PS (170 kW)",
+        "244.7 PS (180 kW)",
+        "285.5 PS (210 kW)"
        ],
        "note": null,
        "page": 21
@@ -2000,7 +2000,8 @@
     ]
    },
    "flags": [
-    "Range by pack: Pack One Above 521 km (59 kWh) or 679 km (79 kWh); Pack Two Above 600 km (70 kWh) or 679 km (79 kWh); Pack Three and Pack Three Above 679 km."
+    "Range by pack: Pack One Above 521 km (59 kWh) or 679 km (79 kWh); Pack Two Above 600 km (70 kWh) or 679 km (79 kWh); Pack Three and Pack Three Above 679 km.",
+    "Power in PS is worked out from the brochure's kW figure (1 kW = 1.36 PS); the brochure's own kW figure is shown in brackets."
    ],
    "price": {
     "cities": [],

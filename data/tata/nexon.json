@@ -169,9 +169,9 @@
        "label": "Max power",
        "unit": "",
        "values": [
-        "88.2 kW @ 5500 rpm",
-        "84.5 kW @ 3750 rpm",
-        "CNG mode 73.52 kW @ 5000 rpm; petrol mode 88.52 kW @ 5000 rpm"
+        "119.9 PS (88.2 kW) @ 5500 rpm",
+        "114.9 PS (84.5 kW) @ 3750 rpm",
+        "CNG mode 100 PS (73.52 kW) @ 5000 rpm; petrol mode 120.4 PS (88.52 kW) @ 5000 rpm"
        ],
        "note": null,
        "page": 40
@@ -2254,7 +2254,8 @@
    },
    "flags": [
     "For the Nexon iCNG feature list the brochure refers to a separate Nexon iCNG brochure, which was not supplied.",
-    "#Dark and Red #Dark are themed editions of the top trims, not separate trims."
+    "#Dark and Red #Dark are themed editions of the top trims, not separate trims.",
+    "Power in PS is worked out from the brochure's kW figure (1 kW = 1.36 PS); the brochure's own kW figure is shown in brackets."
    ],
    "price": {
     "cities": [
@@ -2626,8 +2627,8 @@
        "label": "Max power",
        "unit": "",
        "values": [
-        "106 kW",
-        "95 kW"
+        "144.1 PS (106 kW)",
+        "129.2 PS (95 kW)"
        ],
        "note": null,
        "page": 38
@@ -4196,7 +4197,8 @@
     ]
    },
    "flags": [
-    "The brochure's specification table prints the medium range battery as 30 kWh with a 95 kW motor; both are shown as printed."
+    "The brochure's specification table prints the medium range battery as 30 kWh with a 95 kW motor; both are shown as printed.",
+    "Power in PS is worked out from the brochure's kW figure (1 kW = 1.36 PS); the brochure's own kW figure is shown in brackets."
    ],
    "price": {
     "cities": [

@@ -63,8 +63,8 @@
        "label": "Max power",
        "unit": "",
        "values": [
-        "180 kW",
-        "210 kW"
+        "244.7 PS (180 kW)",
+        "285.5 PS (210 kW)"
        ],
        "note": null,
        "page": 7
@@ -1870,7 +1870,8 @@
    },
    "flags": [
     "This brochure is printed as pictures with no text layer, so every figure was read from the page images.",
-    "Satin is shown with the matte swatch style."
+    "Satin is shown with the matte swatch style.",
+    "Power in PS is worked out from the brochure's kW figure (1 kW = 1.36 PS); the brochure's own kW figure is shown in brackets."
    ],
    "price": {
     "cities": [],

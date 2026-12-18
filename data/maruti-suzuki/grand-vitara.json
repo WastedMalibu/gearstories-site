@@ -106,8 +106,8 @@
        "label": "Max power",
        "unit": "",
        "values": [
-        "75.8 kW @ 6000 rpm (103.06 PS)",
-        "System 85 kW (115.56 PS)"
+        "103.06 PS (75.8 kW) @ 6000 rpm",
+        "System 115.56 PS (85 kW)"
        ],
        "note": null,
        "page": 15
@@ -117,7 +117,7 @@
        "unit": "",
        "values": [
         "-",
-        "68 kW @ 5500 rpm (92.45 PS)"
+        "92.45 PS (68 kW) @ 5500 rpm"
        ],
        "note": null,
        "page": 15
@@ -137,7 +137,7 @@
        "unit": "",
        "values": [
         "-",
-        "59 kW, 141 Nm"
+        "80.2 PS (59 kW), 141 Nm"
        ],
        "note": null,
        "page": 15
@@ -176,8 +176,8 @@
        "label": "Fuel efficiency",
        "unit": "",
        "values": [
-        "MT 21.11 km/l; AT 20.58 km/l; ALLGRIP AT 19.20 km/l",
-        "27.97 km/l (e-CVT)"
+        "MT 21.11 kmpl; AT 20.58 kmpl; ALLGRIP AT 19.20 kmpl",
+        "27.97 kmpl (e-CVT)"
        ],
        "note": null,
        "page": 15
@@ -2293,7 +2293,9 @@
      }
     ]
    },
-   "flags": [],
+   "flags": [
+    "Power in PS is worked out from the brochure's kW figure (1 kW = 1.36 PS); the brochure's own kW figure is shown in brackets."
+   ],
    "price": {
     "cities": [
      "Jaipur"

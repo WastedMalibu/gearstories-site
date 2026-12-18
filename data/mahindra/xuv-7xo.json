@@ -100,8 +100,8 @@
        "label": "Max power",
        "unit": "",
        "values": [
-        "149.2kW @5000 r/min",
-        "136kW @3500 r/min"
+        "202.9 PS (149.2 kW) @5000 r/min",
+        "184.9 PS (136 kW) @3500 r/min"
        ],
        "note": null,
        "page": 30
@@ -1724,7 +1724,8 @@
    },
    "flags": [
     "Seats and drive by version (page 30): AX7 Tech 6-seater comes as petrol AT, diesel MT or diesel AT; AX7 Luxury 6-seater comes as petrol AT or diesel AT; AWD AT is only on the 7-seat AX7 Tech and AX7 Luxury diesels.",
-    "This brochure is printed as pictures with no text layer, so every figure was read from the page images."
+    "This brochure is printed as pictures with no text layer, so every figure was read from the page images.",
+    "Power in PS is worked out from the brochure's kW figure (1 kW = 1.36 PS); the brochure's own kW figure is shown in brackets."
    ],
    "price": {
     "cities": [],

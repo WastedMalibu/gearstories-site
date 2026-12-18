@@ -91,8 +91,8 @@
        "label": "Max power",
        "unit": "",
        "values": [
-        "61 kW (82.93 PS) @ 5700 rpm",
-        "51.3 kW (69.75 PS) @ 5700 rpm"
+        "82.93 PS (61 kW) @ 5700 rpm",
+        "69.75 PS (51.3 kW) @ 5700 rpm"
        ],
        "note": null,
        "page": 5
@@ -111,7 +111,7 @@
        "label": "Fuel efficiency",
        "unit": "",
        "values": [
-        "25.15 km/l (MT); 26.13 km/l (AMT)",
+        "25.15 kmpl (MT); 26.13 kmpl (AMT)",
         "35.63 km/kg (MT); 36.47 km/kg (AMT)"
        ],
        "note": null,
@@ -1760,8 +1760,8 @@
        "label": "Max power",
        "unit": "",
        "values": [
-        "60 kW (81.58 PS) @ 5700 rpm",
-        "51.3 kW (69.75 PS) @ 5700 rpm"
+        "81.58 PS (60 kW) @ 5700 rpm",
+        "69.75 PS (51.3 kW) @ 5700 rpm"
        ],
        "note": null,
        "page": 2
@@ -1780,7 +1780,7 @@
        "label": "Fuel efficiency",
        "unit": "",
        "values": [
-        "26.06 km/l",
+        "26.06 kmpl",
         "34.30 km/kg"
        ],
        "note": null,

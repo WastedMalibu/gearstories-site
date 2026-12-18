@@ -73,7 +73,7 @@
        "label": "Max power",
        "unit": "",
        "values": [
-        "77.1 kW @ 6000 rpm (104.8 PS)"
+        "104.8 PS (77.1 kW) @ 6000 rpm"
        ],
        "note": null,
        "page": 10
@@ -91,7 +91,7 @@
        "label": "Fuel efficiency",
        "unit": "",
        "values": [
-        "MT 16.94 km/l; AT 16.39 km/l"
+        "MT 16.94 kmpl; AT 16.39 kmpl"
        ],
        "note": null,
        "page": 10

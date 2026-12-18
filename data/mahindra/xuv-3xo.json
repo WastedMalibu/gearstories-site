@@ -117,9 +117,9 @@
        "label": "Max power",
        "unit": "",
        "values": [
-        "82 kW @ 5000 r/min",
-        "96 kW @ 5000 r/min",
-        "85.8 kW @ 3750 r/min"
+        "111.5 PS (82 kW) @ 5000 r/min",
+        "130.5 PS (96 kW) @ 5000 r/min",
+        "116.7 PS (85.8 kW) @ 3750 r/min"
        ],
        "note": null,
        "page": 28
@@ -2169,7 +2169,8 @@
     ]
    },
    "flags": [
-    "MX Edge is sold only as the CNG manual (1.2 l TCMPFi, 82 kW, 200 Nm), per Mahindra's MX Edge CNG page (checked 16 Dec 2026). Its powertrain and price are under the XUV 3XO CNG version."
+    "MX Edge is sold only as the CNG manual (1.2 l TCMPFi, 82 kW, 200 Nm), per Mahindra's MX Edge CNG page (checked 16 Dec 2026). Its powertrain and price are under the XUV 3XO CNG version.",
+    "Power in PS is worked out from the brochure's kW figure (1 kW = 1.36 PS); the brochure's own kW figure is shown in brackets."
    ],
    "price": {
     "cities": [],
@@ -2437,7 +2438,7 @@
        "label": "Max power",
        "unit": "",
        "values": [
-        "82 kW @ 5000 r/min"
+        "111.5 PS (82 kW) @ 5000 r/min"
        ],
        "note": "Same in petrol and CNG mode",
        "page": 20
@@ -3435,7 +3436,9 @@
      }
     ]
    },
-   "flags": [],
+   "flags": [
+    "Power in PS is worked out from the brochure's kW figure (1 kW = 1.36 PS); the brochure's own kW figure is shown in brackets."
+   ],
    "price": {
     "cities": [],
     "noCity": true,
@@ -3530,7 +3533,7 @@
        "label": "Max power",
        "unit": "",
        "values": [
-        "110 kW | 150 PS"
+        "150 PS (110 kW)"
        ],
        "note": null,
        "page": 5

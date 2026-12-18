@@ -67,8 +67,8 @@
        "label": "Electric motor",
        "unit": "",
        "values": [
-        "AC synchronous, 83.73 kW @ 4000 rpm, 206 Nm",
-        "AC synchronous, 83.73 kW @ 4000 rpm, 206 Nm"
+        "AC synchronous, 113.8 PS (83.73 kW) @ 4000 rpm, 206 Nm",
+        "AC synchronous, 113.8 PS (83.73 kW) @ 4000 rpm, 206 Nm"
        ],
        "note": null,
        "page": 15
@@ -107,15 +107,15 @@
        "label": "Max power",
        "unit": "",
        "values": [
-        "System 139 kW (188.9 PS)",
-        "System 139 kW (188.9 PS)"
+        "System 188.9 PS (139 kW)",
+        "System 188.9 PS (139 kW)"
        ],
        "note": null,
        "page": 15
       },
       {
        "label": "Fuel efficiency",
-       "unit": "km/l",
+       "unit": "kmpl",
        "values": [
         "22.16",
         "22.16"
@@ -1826,7 +1826,9 @@
      }
     ]
    },
-   "flags": [],
+   "flags": [
+    "Power in PS is worked out from the brochure's kW figure (1 kW = 1.36 PS); the brochure's own kW figure is shown in brackets."
+   ],
    "price": {
     "cities": [
      "Jaipur"

@@ -161,7 +161,7 @@
        "label": "Max power",
        "unit": "",
        "values": [
-        "150 kW"
+        "203.9 PS (150 kW)"
        ],
        "note": null,
        "page": 27
@@ -1112,7 +1112,9 @@
      }
     ]
    },
-   "flags": [],
+   "flags": [
+    "Power in PS is worked out from the brochure's kW figure (1 kW = 1.36 PS); the brochure's own kW figure is shown in brackets."
+   ],
    "price": {
     "cities": [
      "Jaipur"

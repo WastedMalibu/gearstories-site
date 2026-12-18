@@ -92,8 +92,8 @@
        "label": "Max power",
        "unit": "",
        "values": [
-        "75.8 kW (103.06 PS) @ 6000 rpm",
-        "74.0 kW (100.6 PS) @ 6000 rpm (petrol mode); 64.6 kW (87.8 PS) @ 5500 rpm (CNG mode)"
+        "103.06 PS (75.8 kW) @ 6000 rpm",
+        "100.6 PS (74.0 kW) @ 6000 rpm (petrol mode); 87.8 PS (64.6 kW) @ 5500 rpm (CNG mode)"
        ],
        "note": null,
        "page": 7
@@ -112,7 +112,7 @@
        "label": "Fuel efficiency",
        "unit": "",
        "values": [
-        "20.51 km/l (MT); 20.30 km/l (AT)",
+        "20.51 kmpl (MT); 20.30 kmpl (AT)",
         "26.11 km/kg"
        ],
        "note": null,
@@ -1781,8 +1781,8 @@
        "label": "Max power",
        "unit": "",
        "values": [
-        "75.8 kW (103.06 PS) @ 6000 rpm",
-        "74.0 kW (100.6 PS) @ 6000 rpm (petrol mode); 64.6 kW (87.8 PS) @ 5500 rpm (CNG mode)"
+        "103.06 PS (75.8 kW) @ 6000 rpm",
+        "100.6 PS (74.0 kW) @ 6000 rpm (petrol mode); 87.8 PS (64.6 kW) @ 5500 rpm (CNG mode)"
        ],
        "note": null,
        "page": 2
@@ -1801,7 +1801,7 @@
        "label": "Fuel efficiency",
        "unit": "",
        "values": [
-        "21.10 km/l",
+        "21.10 kmpl",
         "26.54 km/kg"
        ],
        "note": null,

@@ -100,8 +100,8 @@
        "label": "Max power",
        "unit": "",
        "values": [
-        "50.4 kW (68.5 PS) @ 5600 rpm; CNG 41.7 kW (56.6 PS) @ 5300 rpm in CNG mode, 49.8 kW (67.7 PS) @ 5600 rpm in petrol mode",
-        "66.9 kW (90.9 PS) @ 6000 rpm"
+        "68.5 PS (50.4 kW) @ 5600 rpm; CNG 56.6 PS (41.7 kW) @ 5300 rpm in CNG mode, 67.7 PS (49.8 kW) @ 5600 rpm in petrol mode",
+        "90.9 PS (66.9 kW) @ 6000 rpm"
        ],
        "note": null,
        "page": 5
@@ -120,8 +120,8 @@
        "label": "Fuel efficiency",
        "unit": "",
        "values": [
-        "24.35 km/l (MT); 25.19 km/l (AGS); CNG 33.47 km/kg",
-        "23.56 km/l (MT); 24.43 km/l (AGS)"
+        "24.35 kmpl (MT); 25.19 kmpl (AGS); CNG 33.47 km/kg",
+        "23.56 kmpl (MT); 24.43 kmpl (AGS)"
        ],
        "note": null,
        "page": 5
@@ -1282,8 +1282,8 @@
        "label": "Max power",
        "unit": "",
        "values": [
-        "50.4 kW @ 5600 rpm",
-        "41.7 kW @ 5300 rpm (CNG mode); 49.8 kW @ 5600 rpm (petrol mode)"
+        "68.5 PS (50.4 kW) @ 5600 rpm",
+        "56.7 PS (41.7 kW) @ 5300 rpm (CNG mode); 67.7 PS (49.8 kW) @ 5600 rpm (petrol mode)"
        ],
        "note": null,
        "page": 2
@@ -1302,7 +1302,7 @@
        "label": "Fuel efficiency",
        "unit": "",
        "values": [
-        "25.22 km/l",
+        "25.22 kmpl",
         "34.41 km/kg"
        ],
        "note": null,
@@ -1902,7 +1902,9 @@
      }
     ]
    },
-   "flags": [],
+   "flags": [
+    "Power in PS is worked out from the brochure's kW figure (1 kW = 1.36 PS); the brochure's own kW figure is shown in brackets."
+   ],
    "price": {
     "cities": [
      "Jaipur"

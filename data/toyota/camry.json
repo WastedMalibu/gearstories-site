@@ -64,7 +64,7 @@
        "label": "Engine power",
        "unit": "",
        "values": [
-        "137 kW (187 PS) @ 6000 rpm"
+        "187 PS (137 kW) @ 6000 rpm"
        ],
        "note": null,
        "page": 13
@@ -87,7 +87,7 @@
        "label": "Max power",
        "unit": "",
        "values": [
-        "169 kW (230 PS) system"
+        "230 PS (169 kW) system"
        ],
        "note": null,
        "page": 13
@@ -114,7 +114,7 @@
        "label": "Motor",
        "unit": "",
        "values": [
-        "Permanent magnet synchronous; 100 kW (136 PS), 208 Nm"
+        "Permanent magnet synchronous; 136 PS (100 kW), 208 Nm"
        ],
        "note": null,
        "page": 13

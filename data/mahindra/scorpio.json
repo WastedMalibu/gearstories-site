@@ -106,8 +106,8 @@
        "label": "Max power",
        "unit": "",
        "values": [
-        "149.14 kW @ 5000 r/min",
-        "128.6 kW @ 3500 r/min"
+        "202.8 PS (149.14 kW) @ 5000 r/min",
+        "174.8 PS (128.6 kW) @ 3500 r/min"
        ],
        "note": "Z2 and Z4 Diesel 2WD MT: 97 kW @ 3750 r/min",
        "page": 23
@@ -1533,7 +1533,8 @@
     ]
    },
    "flags": [
-    "Z8L 6-seater (page 23) comes as petrol MT or AT and diesel 2WD MT or AT; 4WD is only with 7 seats."
+    "Z8L 6-seater (page 23) comes as petrol MT or AT and diesel 2WD MT or AT; 4WD is only with 7 seats.",
+    "Power in PS is worked out from the brochure's kW figure (1 kW = 1.36 PS); the brochure's own kW figure is shown in brackets."
    ],
    "price": {
     "cities": [],
@@ -1818,7 +1819,7 @@
        "label": "Max power",
        "unit": "",
        "values": [
-        "97 kW @ 3750 r/min"
+        "131.9 PS (97 kW) @ 3750 r/min"
        ],
        "note": "Max gross power",
        "page": 11
@@ -2549,7 +2550,9 @@
      }
     ]
    },
-   "flags": [],
+   "flags": [
+    "Power in PS is worked out from the brochure's kW figure (1 kW = 1.36 PS); the brochure's own kW figure is shown in brackets."
+   ],
    "price": {
     "cities": [],
     "noCity": true,

@@ -127,9 +127,9 @@
        "label": "Max power",
        "unit": "",
        "values": [
-        "74 kW (100.6 PS) @ 6000 rpm (petrol mode); 64.6 kW (87.8 PS) @ 5500 rpm (CNG mode)",
-        "75.8 kW (103.06 PS) @ 6000 rpm",
-        "68 kW (92.45 PS) @ 5500 rpm (engine)"
+        "100.6 PS (74 kW) @ 6000 rpm (petrol mode); 87.8 PS (64.6 kW) @ 5500 rpm (CNG mode)",
+        "103.06 PS (75.8 kW) @ 6000 rpm",
+        "92.45 PS (68 kW) @ 5500 rpm (engine)"
        ],
        "note": null,
        "page": 14
@@ -151,7 +151,7 @@
        "values": [
         "-",
         "-",
-        "85 kW (115.56 PS)"
+        "115.56 PS (85 kW)"
        ],
        "note": null,
        "page": 14
@@ -173,7 +173,7 @@
        "values": [
         "-",
         "-",
-        "AC synchronous motor, 59 kW (80.2 PS) @ 3995 rpm, 141 Nm @ 0 to 3995 rpm"
+        "AC synchronous motor, 80.2 PS (59 kW) @ 3995 rpm, 141 Nm @ 0 to 3995 rpm"
        ],
        "note": null,
        "page": 14
@@ -216,8 +216,8 @@
        "unit": "",
        "values": [
         "26.6 km/kg (CNG mode)",
-        "2WD 5MT 21.12 km/l; 2WD 6AT 20.58 km/l",
-        "27.97 km/l"
+        "2WD 5MT 21.12 kmpl; 2WD 6AT 20.58 kmpl",
+        "27.97 kmpl"
        ],
        "note": "Marked *6 in the brochure; page 11 says certification under Rule 115 of CMVR 1989.",
        "page": 14

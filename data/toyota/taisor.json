@@ -109,9 +109,9 @@
        "label": "Max power",
        "unit": "",
        "values": [
-        "66 kW (89.73 PS) @ 100 s-1 (6,000 rpm) on petrol; 57 kW (77.5 PS) @ 100 s-1 (6,000 rpm) on CNG",
-        "66 kW (89.73 PS) @ 100 s-1 (6,000 rpm)",
-        "73.6 kW (100.06 PS) @ 91.6 s-1 (5,496 rpm)"
+        "89.73 PS (66 kW) @ 100 s-1 (6,000 rpm) on petrol; 77.5 PS (57 kW) @ 100 s-1 (6,000 rpm) on CNG",
+        "89.73 PS (66 kW) @ 100 s-1 (6,000 rpm)",
+        "100.06 PS (73.6 kW) @ 91.6 s-1 (5,496 rpm)"
        ],
        "note": null,
        "page": 12
@@ -143,8 +143,8 @@
        "unit": "",
        "values": [
         "28.51 km/kg",
-        "5AMT 22.79 km/l; 5MT 21.71 km/l",
-        "6AT 19.86 km/l; 5MT 21.18 km/l"
+        "5AMT 22.79 kmpl; 5MT 21.71 kmpl",
+        "6AT 19.86 kmpl; 5MT 21.18 kmpl"
        ],
        "note": "As certified under rule 115 of CMVR, per the brochure.",
        "page": 12

@@ -73,8 +73,8 @@
        "label": "Max power",
        "unit": "",
        "values": [
-        "60.5 kW @ 6000 rpm",
-        "52.7 kW @ 6000 rpm"
+        "82.3 PS (60.5 kW) @ 6000 rpm",
+        "71.7 PS (52.7 kW) @ 6000 rpm"
        ],
        "note": null,
        "page": 2
@@ -93,7 +93,7 @@
        "label": "Fuel efficiency",
        "unit": "",
        "values": [
-        "19.71 km/l",
+        "19.71 kmpl",
         "26.78 km/kg"
        ],
        "note": null,
@@ -807,7 +807,9 @@
      }
     ]
    },
-   "flags": [],
+   "flags": [
+    "Power in PS is worked out from the brochure's kW figure (1 kW = 1.36 PS); the brochure's own kW figure is shown in brackets."
+   ],
    "price": {
     "cities": [
      "Jaipur"
@@ -930,8 +932,8 @@
        "label": "Max power",
        "unit": "",
        "values": [
-        "60.5 kW @ 6000 rpm",
-        "52.7 kW @ 6000 rpm"
+        "82.3 PS (60.5 kW) @ 6000 rpm",
+        "71.7 PS (52.7 kW) @ 6000 rpm"
        ],
        "note": null,
        "page": 2
@@ -950,7 +952,7 @@
        "label": "Fuel efficiency",
        "unit": "",
        "values": [
-        "20.20 km/l",
+        "20.20 kmpl",
         "27.05 km/kg"
        ],
        "note": null,
@@ -1670,7 +1672,9 @@
      }
     ]
    },
-   "flags": [],
+   "flags": [
+    "Power in PS is worked out from the brochure's kW figure (1 kW = 1.36 PS); the brochure's own kW figure is shown in brackets."
+   ],
    "price": {
     "cities": [
      "Jaipur"

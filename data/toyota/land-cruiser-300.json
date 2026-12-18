@@ -70,8 +70,8 @@
        "label": "Max power",
        "unit": "",
        "values": [
-        "227 kW @ 4000 rpm",
-        "227 kW @ 4000 rpm"
+        "308.6 PS (227 kW) @ 4000 rpm",
+        "308.6 PS (227 kW) @ 4000 rpm"
        ],
        "note": null,
        "page": 23
@@ -968,7 +968,9 @@
      }
     ]
    },
-   "flags": [],
+   "flags": [
+    "Power in PS is worked out from the brochure's kW figure (1 kW = 1.36 PS); the brochure's own kW figure is shown in brackets."
+   ],
    "price": {
     "cities": [
      "Jaipur"

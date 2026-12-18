@@ -19,10 +19,8 @@
     }
    ],
    "trims": 7,
-   "psMin": null,
-   "psMax": null,
-   "kwMin": 61.0,
-   "kwMax": 61.0,
+   "psMin": 69.7,
+   "psMax": 82.9,
    "fuels": [
     "CNG",
     "Petrol"
@@ -46,10 +44,8 @@
     }
    ],
    "trims": 5,
-   "psMin": null,
-   "psMax": null,
-   "kwMin": 66.0,
-   "kwMax": 73.6,
+   "psMin": 77.5,
+   "psMax": 100.1,
    "fuels": [
     "CNG",
     "Petrol"
@@ -73,10 +69,8 @@
     }
    ],
    "trims": 4,
-   "psMin": null,
-   "psMax": null,
-   "kwMin": 74.0,
-   "kwMax": 75.8,
+   "psMin": 87.8,
+   "psMax": 103.1,
    "fuels": [
     "CNG",
     "Petrol"
@@ -100,10 +94,8 @@
     }
    ],
    "trims": 8,
-   "psMin": null,
-   "psMax": null,
-   "kwMin": 68.0,
-   "kwMax": 75.8,
+   "psMin": 87.8,
+   "psMax": 103.1,
    "fuels": [
     "CNG",
     "Hybrid",
@@ -128,10 +120,8 @@
     }
    ],
    "trims": 5,
-   "psMin": null,
-   "psMax": null,
-   "kwMin": 110.0,
-   "kwMax": 110.0,
+   "psMin": 150,
+   "psMax": 150,
    "fuels": [
     "Diesel"
    ],
@@ -154,10 +144,8 @@
     }
    ],
    "trims": 5,
-   "psMin": null,
-   "psMax": null,
-   "kwMin": 127.0,
-   "kwMax": 147.0,
+   "psMin": 172.7,
+   "psMax": 199.9,
    "fuels": [
     "Hybrid",
     "Petrol"
@@ -193,10 +181,8 @@
     }
    ],
    "trims": 7,
-   "psMin": null,
-   "psMax": null,
-   "kwMin": 122.0,
-   "kwMax": 150.0,
+   "psMin": 166,
+   "psMax": 204,
    "fuels": [
     "Diesel",
     "Petrol"
@@ -220,10 +206,8 @@
     }
    ],
    "trims": 3,
-   "psMin": null,
-   "psMax": null,
-   "kwMin": 150.0,
-   "kwMax": 150.0,
+   "psMin": 203.9,
+   "psMax": 203.9,
    "fuels": [
     "Diesel"
    ],
@@ -246,10 +230,8 @@
     }
    ],
    "trims": 1,
-   "psMin": null,
-   "psMax": null,
-   "kwMin": 169.0,
-   "kwMax": 169.0,
+   "psMin": 230,
+   "psMax": 230,
    "fuels": [
     "Hybrid"
    ],
@@ -272,10 +254,8 @@
     }
    ],
    "trims": 3,
-   "psMin": null,
-   "psMax": null,
-   "kwMin": 106.0,
-   "kwMax": 128.0,
+   "psMin": 144.1,
+   "psMax": 174,
    "fuels": [
     "Electric"
    ],
@@ -298,10 +278,8 @@
     }
    ],
    "trims": 2,
-   "psMin": null,
-   "psMax": null,
-   "kwMin": 142.0,
-   "kwMax": 142.0,
+   "psMin": 193,
+   "psMax": 193,
    "fuels": [
     "Hybrid"
    ],
@@ -324,10 +302,8 @@
     }
    ],
    "trims": 2,
-   "psMin": null,
-   "psMax": null,
-   "kwMin": 227.0,
-   "kwMax": 227.0,
+   "psMin": 308.6,
+   "psMax": 308.6,
    "fuels": [
     "Diesel"
    ],
