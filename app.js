@@ -220,7 +220,10 @@
   function showBudget(){$('vBudgetTxt').textContent=lakhTxt(budget()); var c=+cityR.value; $('vCityTxt').textContent=c+'% city · '+(100-c)+'% highway';}
   function moneyTxt(n){return n>=1e5?'₹'+(Math.round(n/1e3)/100).toFixed(2).replace(/\.?0+$/,'')+' lakh':'₹'+(Math.round(n/1e3)*1e3).toLocaleString('en-IN');}
   var SEGN={'Hatchback':'hatchback','Sedan':'sedan','Compact SUV':'compact SUV','Mid-size SUV':'mid-size SUV','Large SUV':'large SUV','MPV / van':'people carrier','Pickup':'pickup'};
-  function featList(r,W,n){var o=[]; for(var k in W){if((r.fm[k]||0)>=1)o.push(k);} o.sort(function(a,b){return W[b]-W[a];}); return o.slice(0,n).map(function(k){for(var i=0;i<F.keys.length;i++)if(F.keys[i][0]===k)return F.keys[i][1].toLowerCase(); return k;});}
+  function nice(t){return t.replace(/\badas\b/gi,'ADAS').replace(/\bled\b/gi,'LED').replace(/android auto \/ carplay/gi,'Android Auto / Apple CarPlay').replace(/\bac\b/gi,'AC').replace(/\besc\b/gi,'ESC').replace(/\bev\b/gi,'EV');}
+  /* diffs() lines in plain words: "−145 PS power" reads "145 PS less power" */
+  function said(l){return l.map(function(t){return nice(t.replace(/^([+−])([\d.]+) (\S*) ?(.*)$/,function(m,sg,n,u,lab){var w=sg==='+'?' more ':(lab?' less ':' fewer '); return lab?n+' '+u+w+lab:n+w+u;}));});}
+  function featList(r,W,n){var o=[]; for(var k in W){if((r.fm[k]||0)>=1)o.push(k);} o.sort(function(a,b){return W[b]-W[a];}); return o.slice(0,n).map(function(k){for(var i=0;i<F.keys.length;i++)if(F.keys[i][0]===k)return nice(F.keys[i][1].toLowerCase()); return k;});}
   /* Plain-words notes, judged against the other cars that fit your budget and filters (not the whole showroom) */
   function mentor(r,P,W,full){
     var tot=0,k; for(k in W)tot+=W[k];
@@ -258,7 +261,7 @@
     var know=[];
     if(r.effA)know.push('Mileage is the ARAI figure Autocar India lists, as the brochure gives none.');
     else if(r.eff==null&&pool(r)!=='ev')know.push('No published mileage figure, so we count it a little below average.');
-    if(r.typ&&r.typ.length)know.push('The brochure doesn\'t list '+r.typ.slice(0,3).join(', ')+(r.typ.length>3?' and more':'')+'. Most cars at this price have '+(r.typ.length>1?'them':'it')+', so we count '+(r.typ.length>1?'them':'it')+' as likely, not confirmed.');
+    if(r.typ&&r.typ.length)know.push('The brochure doesn\'t list '+nice(r.typ.slice(0,3).join(', '))+(r.typ.length>3?' and more':'')+'. Most cars at this price have '+(r.typ.length>1?'them':'it')+', so we count '+(r.typ.length>1?'them':'it')+' as likely, not confirmed.');
     if(r.featKnown===0)know.push('Its brochure has no trim-wise feature list, so features aren\'t counted.');
     if(r.nc)know.push('Price is from the maker\'s site, which names no city.');
     return '<dl class="vmen">'+(why.length?'<dt>Why this suits you</dt><dd>'+esc(why.join(' '))+'</dd>':'')+
@@ -293,11 +296,11 @@
     h+='<p class="vsplit first">Our pick for you</p>'+P.picks.map(function(r,i){return vcard(r,i===0?'top1':'',i===0?'Best fit':'',i>0&&r.p<lead.p?moneyTxt(lead.p-r.p)+' less':'',mentor(r,P,W,i===0));}).join('');
     if(P.big){var d=diffs(lead,P.big);
       h+='<p class="vsplit">Bigger car, simpler trim</p>'+vcard(P.big,'','',P.big.p<lead.p?moneyTxt(lead.p-P.big.p)+' less':(P.big.p>lead.p?moneyTxt(P.big.p-lead.p)+' more':''),
-        '<dl class="vmen"><dt>Next to '+esc(famName(lead))+'</dt><dd>'+esc((d.plus.length?'Gives you '+d.plus.join('; ')+'. ':'')+(d.minus.length?'But '+d.minus.join('; ')+'.':''))+'</dd></dl>');}
+        '<dl class="vmen"><dt>Next to '+esc(famName(lead))+'</dt><dd>'+esc((d.plus.length?'Gives you '+said(d.plus).join('; ')+'. ':'')+(d.minus.length?'But '+said(d.minus).join('; ')+'.':''))+'</dd></dl>');}
     if(P.less.length)h+='<p class="vsplit">Spend less</p>'+P.less.map(function(r){var d=diffs(lead,r);
-      return vcard(r,'','','saves '+moneyTxt(lead.p-r.p),'<dl class="vmen"><dt>Next to our pick</dt><dd>'+esc('You save '+moneyTxt(lead.p-r.p)+(d.minus.length?' but give up '+d.minus.slice(0,2).join('; '):'')+'.')+'</dd></dl>');}).join('');
+      return vcard(r,'','','saves '+moneyTxt(lead.p-r.p),'<dl class="vmen"><dt>Next to our pick</dt><dd>'+esc('You save '+moneyTxt(lead.p-r.p)+(d.minus.length?', with '+said(d.minus.slice(0,2)).join('; '):'')+'.')+'</dd></dl>');}).join('');
     if(P.str.length)h+='<p class="vsplit">Stretch a little</p>'+P.str.map(function(r){var d=diffs(lead,r);
-      return vcard(r,'','',moneyTxt(r.p-bud)+' over budget','<dl class="vmen"><dt>Worth the wait?</dt><dd>'+esc('Save '+moneyTxt(r.p-bud)+' more and you get '+famName(r)+' '+r.v+(d.plus.length?': '+d.plus.slice(0,3).join('; '):'')+'.'+(d.minus.length?' It does '+d.minus.slice(0,1).join('')+'.':''))+'</dd></dl>');}).join('');
+      return vcard(r,'','',moneyTxt(r.p-bud)+' over budget','<dl class="vmen"><dt>Worth the wait?</dt><dd>'+esc('Save '+moneyTxt(r.p-bud)+' more and you get '+famName(r)+' '+r.v+(d.plus.length?': '+said(d.plus.slice(0,3)).join('; '):'')+'.'+(d.minus.length?' The catch: '+said(d.minus.slice(0,1)).join('')+'.':''))+'</dd></dl>');}).join('');
     el.innerHTML=h;
     sumDraw(); drawEye();
   }
