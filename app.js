@@ -146,7 +146,7 @@
       var known=r.featKnown>0, f=r.fm;
       function grp(W){var s=0,w=0; for(var k in W){if(k==='discs4'&&f.discs4==null)continue; if(!known&&k!=='discs4')continue; s+=W[k]*(f[k]||0); w+=W[k];} return w?s/w:null;}
       r.c={safe:grp(SAFE),comf:known?grp(COMF):null,perf:r.ps==null?null:(r.kerb?(pPS(r.ps)+pPT(r.ps/r.kerb*1000))/2:pPS(r.ps)),
-        eff:pEff[pool(r)](r.eff),boot:pBoot(r.boot),gc:pGC(r.gc),
+        eff:r.eff==null?(pool(r)==='ev'?null:.4):pEff[pool(r)](r.eff),boot:pBoot(r.boot),gc:pGC(r.gc),
         war:r.wy==null?null:(r.wy>=5?1:(r.wy>=3?(r.wkm===0?.75:.5):.2)),run:r.svc?pRun(-r.svc):null,
         drive:((f.paddles||0)*.4+({DCT:.35,AT:.2,CVT:.1,MT:.25,AMT:0})[r.gear||'MT']+(f.discs4||0)*.25)};
     });
@@ -192,7 +192,7 @@
       if(r.featKnown===0)gaps.push('trim features');
       return '<div class="vcard'+(i===0?' top1':'')+'"><div class="vmain">'+(i===0?'<span class="best">'+lead+'</span>':'')+'<h4>'+esc(famName(r))+'</h4><div class="v">'+esc(r.v)+' · '+esc(r.fuel||'')+(r.gear?' '+esc(r.gear):'')+(r.ps?' · '+r.ps+' PS':'')+(r.seats?' · '+r.seats+' seats':'')+'</div>'+
         '<div class="vtags"><span class="vsc" title="GearStories score out of 100">Score '+Math.round(r.u)+'</span><span class="vvi" title="Score for the money, best in this list = 100">Value '+vi+'</span>'+why.map(function(w){return '<span>'+esc(w)+'</span>';}).join('')+'</div>'+
-        (r.eff==null?'<div class="vgap">No published mileage figure, so mileage is not counted.</div>':(r.effA?'<div class="vgap">Mileage: the ARAI figure listed by Autocar India, as the brochure gives none.</div>':''))+
+        (r.eff==null?'<div class="vgap">No published mileage figure, so we count mileage a little below average for its fuel.</div>':(r.effA?'<div class="vgap">Mileage: the ARAI figure listed by Autocar India, as the brochure gives none.</div>':''))+
         (gaps.length?'<div class="vgap">Not in the brochure: '+gaps.join(' and ')+', so not counted.</div>':'')+
         (r.nc?'<div class="vgap">Price from the maker\'s site, which names no city.</div>':'')+
         '</div><div class="price">'+priceTxt(r.p)+'</div></div>';
@@ -219,7 +219,7 @@
     $('vHowBody').innerHTML='<p>Each version gets a score out of 100. We rank each fact against every other priced version in our showroom, then weight it by how you drive. Right now, for '+STY[style].n.toLowerCase()+' and '+cityR.value+'% city driving:</p><ul class="vw">'+rows+'</ul>'+
       '<p><b>Best value</b> divides the score by the square root of the price, so a car that costs twice as much has to score about 1.4 times higher to tie. <b>Most car</b> ranks on score alone.</p>'+
       '<p>Features are read from each trim\'s brochure feature list: 6 or more airbags, ESC, ADAS, disc brakes all round, tyre pressure monitor and hill hold count as safety; sunroof, wireless phone mirroring, auto climate, rear AC vents, cruise, ventilated seats, LED headlamps, alloys, connected car tech, push start, an 8-inch or bigger touchscreen, rear camera and sensors, 360° camera and paddles count as comfort. An item fitted only on some versions of a trim counts as part.</p>'+
-      '<p>When a brochure leaves a fact out, that fact is skipped for that car rather than guessed, and the card says so. The weights are our judgement, not a maker or reviewer rating, and the percentages change as you move the sliders. Mileage comes from the brochure; where the brochure gives none, we use the ARAI figure listed by Autocar India and the card says so. Service cost counts only where Spinny or V3Cars publish a 5-year figure for that car and engine.</p>';
+      '<p>When a brochure leaves a fact out, that fact is skipped for that car rather than guessed, and the card says so. The weights are our judgement, not a maker or reviewer rating, and the percentages change as you move the sliders. Mileage comes from the brochure; where the brochure gives none, we use the ARAI figure listed by Autocar India, and where nobody publishes one we count it a little below average, so a missing figure never helps a car. The card says which. Service cost counts only where Spinny or V3Cars publish a 5-year figure for that car and engine.</p>';
   }
   /* Eyeing a car: same money or less elsewhere, trade-offs, and where to step up next */
   function drawEyeModels(){
@@ -296,7 +296,8 @@
   /* A plain section link (#news, #variant...) opened from outside: keep it in place while content loads above it */
   if(/^#(news|service|variant|showroom|about)$/.test(location.hash))go(location.hash.slice(1));
   fields.forEach(function(id){$(id).addEventListener('change',pick);});
-  (function(){ /* restore last choices */
+  (function(){ /* restore last choices, unless a shared link already set them */
+    if(/^#variant\?/.test(location.hash))return;
     fields.forEach(function(id){var v=store.get(id); if(v){var el=$(id); if([].some.call(el.options,function(o){return o.value===v;}))el.value=v;}});
     var c=store.get('city'); if(c&&!isNaN(+c))cityR.value=c;
     var st=store.get('style'); if(STY[st]){style=st; pressGroup('vStyle','data-s',style);}
