@@ -182,3 +182,8 @@ body.sr-lock{overflow:hidden}
 @media(max-width:640px){.sr-brands{flex-wrap:nowrap;overflow-x:auto;scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch;scrollbar-width:none;margin-right:-20px;padding-right:20px;padding-bottom:4px;mask-image:linear-gradient(90deg,#000 88%,transparent)}.sr-brands::-webkit-scrollbar{display:none}.sr-brands .sr-pill{flex:none;scroll-snap-align:start}}
 @media(hover:none){.sr-dr:active .dr-p{transform:rotateY(-62deg)}}
 @media(prefers-reduced-motion:reduce){.sr-dr,.sr-dr .dr-p{transition:none}}
+
+/* Phone hardening (18 Dec): sideways strips scroll sideways only */
+.sr-trims,.sr-nav,.sr-scroll{overflow-y:hidden;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch}
+@media(max-width:640px){.sr-brands{overflow-y:hidden;overscroll-behavior-x:contain;-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent)}}
+@media(hover:none){.sr-card:hover{transform:none}}
