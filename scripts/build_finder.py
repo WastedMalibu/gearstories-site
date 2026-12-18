@@ -321,24 +321,35 @@ def main():
                     if ex.get('eff') and not e:
                         k2 = ex['eff'].get(v) or ex['eff'].get(fuel + '/' + str(gear)) or ex['eff'].get(fuel)
                         if k2: row['eff'], row['effU'], row['effSrc'] = k2['v'], k2['u'], 'extra'
+                    if row['eff'] is None and ex.get('effRules'):
+                        for rule in ex['effRules']:
+                            if rule.get('fam') and rule['fam'] != fam['id']: continue
+                            if rule['fuel'] != fuel or gear not in rule['gear']: continue
+                            if rule.get('ps') is not None and (ps is None or abs(ps - rule['ps']) > 0.6): continue
+                            row['eff'], row['effU'], row['effSrc'] = rule['v'], rule['u'], rule['src']; break
                     out.append(row)
                     for k in ('fuel', 'gear', 'ps'):
                         if row[k] is None: warn.append((m['id'], v, k))
     keys = [k for k, _, _ in KEY] + ['discs4']
-    fams = []; fidx = {}; rows = []
+    fams = []; fidx = {}; rows = []; esrc = []
     FAMF = ['b', 'm', 'mn', 'f', 'fn', 'seg', 'len', 'ch', 'pd', 'nc', 'wy', 'wkm']
-    ROWF = ['fi', 'v', 't', 'p', 'fuel', 'gear', 'ps', 'eff', 'effU', 'seats', 'seatsSrc', 'boot', 'gc', 'kerb', 'feat', 'featKnown']
+    ROWF = ['fi', 'v', 't', 'p', 'fuel', 'gear', 'ps', 'eff', 'effU', 'seats', 'seatsSrc', 'boot', 'gc', 'kerb', 'feat', 'featKnown', 'effX']
     for r in out:
         fk = tuple(r[k] for k in FAMF)
         if fk not in fidx: fidx[fk] = len(fams); fams.append(list(fk))
         fs = ''.join('1' if r['feat'].get(k, 0) >= 1 else ('h' if r['feat'].get(k, 0) > 0 else '0') for k in keys)
         rr = dict(r); rr['fi'] = fidx[fk]; rr['feat'] = fs
+        es = r.get('effSrc')
+        if es and es != 'extra':
+            if es not in esrc: esrc.append(es)
+            rr['effX'] = esrc.index(es)
+        else: rr['effX'] = -1
         for k in ('ps', 'eff', 'boot', 'gc', 'kerb'):
             if isinstance(rr[k], float) and rr[k].is_integer(): rr[k] = int(rr[k])
         rows.append([rr[k] for k in ROWF])
     json.dump({'schema': 2, 'built': datetime.date.today().isoformat(),
                'keys': [[k, l] for k, l, _ in KEY] + [['discs4', 'Disc brakes on all four wheels']],
-               'famFields': FAMF, 'fams': fams, 'rowFields': ROWF, 'rows': rows,
+               'famFields': FAMF, 'fams': fams, 'rowFields': ROWF, 'rows': rows, 'effSources': esrc,
                'seatNotes': {k: v['seats']['src'] for k, v in EXTRA.get('models', {}).items() if v.get('seats')}},
               open('data/finder.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     print('rows', len(out), 'warnings', len(warn))

@@ -24,7 +24,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600&family=Inter:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,600&family=Exo+2:ital,wght@1,800&text=Content%2C%20without%20the%20confusion.GearStories&display=swap">
-<link rel="stylesheet" href="style.css?v=f1">
+<link rel="stylesheet" href="style.css?v=f2">
 <link rel="stylesheet" href="showroom.css?v=hc1">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"WebSite","name":"GearStories","url":"https://gearstories.in/","description":"Honest, buyer-first car advice for India: daily auto news, 5-year service costs, variant finder and brochure-based spec sheets.","sameAs":["https://www.instagram.com/gearstories.in/"]}
@@ -92,7 +92,7 @@
   <div class="wrap">
     <div class="head">
       <div><h2>Service cost estimator</h2><p>Pick your car to see what scheduled servicing at an authorised workshop costs, year by year, over the first 5 years.</p></div>
-      <span class="chip" id="svcChip">22 cars · 10 brands</span>
+      <span class="chip" id="svcChip">36 cars · 10 brands</span>
     </div>
     <div class="tool">
       <div class="card">
@@ -100,22 +100,13 @@
           <div>
             <label for="sModel">Your car</label>
             <select id="sModel">
-              <optgroup label="Maruti Suzuki"><option value="swift">Swift (petrol)</option><option value="dzire">Dzire (petrol)</option><option value="brezza">Brezza (petrol)</option><option value="gv">Grand Vitara (petrol)</option></optgroup>
-              <optgroup label="Hyundai"><option value="i20">i20</option><option value="venue">Venue (petrol)</option><option value="creta" selected>Creta (petrol)</option></optgroup>
-              <optgroup label="Tata Motors"><option value="punch">Punch</option><option value="nexon">Nexon</option></optgroup>
-              <optgroup label="Mahindra"><option value="xuv3xo">XUV 3XO</option><option value="xuv7xop">XUV 7XO (petrol manual)</option><option value="xuv7xod">XUV 7XO (diesel manual)</option><option value="scorpion">Scorpio N (petrol manual)</option></optgroup>
-              <optgroup label="Kia"><option value="seltos">Seltos</option></optgroup>
-              <optgroup label="Honda"><option value="amaze">Amaze (petrol)</option></optgroup>
-              <optgroup label="MG"><option value="hector">Hector</option></optgroup>
-              <optgroup label="Toyota"><option value="hyryder">Urban Cruiser Hyryder</option><option value="hycross">Innova Hycross (hybrid)</option><option value="fortuner">Fortuner</option></optgroup>
-              <optgroup label="Skoda"><option value="kushaq">Kushaq</option><option value="slavia">Slavia</option></optgroup>
-              <optgroup label="Volkswagen"><option value="virtus">Virtus</option><option value="taigun">Taigun</option></optgroup>
+              <option>Loading cars…</option>
             </select>
           </div>
         </div>
         <p class="note" id="sNote"></p>
         <button class="btn ghost sm share" type="button" id="sShare">Share this estimate</button>
-        <p class="src">Source: Spinny's 5-year running cost guides for each model, updated November to December 2026. For the XUV 7XO, Spinny gives only a 5-year total, so the yearly figures come from V3Cars. These are third-party estimates, not brand price lists. They leave out tyres, accident repairs and extended warranty, and actual bills vary by city and dealer.</p>
+        <p class="src">Source: Spinny's 5-year running cost guides, one per car, each dated in the note above. For the XUV 7XO, Spinny gives only a 5-year total, so the yearly figures come from V3Cars. These are third-party estimates, not brand price lists. They leave out tyres, accident repairs and extended warranty, and actual bills vary by city and dealer.</p>
       </div>
       <div class="card out">
         <div class="label">Estimated scheduled service cost over 5 years</div>
@@ -177,7 +168,7 @@
         </div>
         <button class="btn ghost sm share" type="button" id="vShare">Share this search</button>
         <details class="vhow" id="vHow"><summary>How we score</summary><div id="vHowBody"></div></details>
-        <p class="src" id="vSrc">Prices: ex-showroom, from the same price lists as our showroom, each dated on its car's page. Insurance, registration and other on-road costs are extra. Always confirm the final price with a dealer.</p>
+        <p class="src" id="vSrc">Prices: ex-showroom, from the same price lists as our showroom, each dated on its car's page. Specs come from the brochures; where a brochure gives no mileage, we use the ARAI figure that Autocar India lists and say so on the card. Insurance, registration and other on-road costs are extra. Always confirm the final price with a dealer.</p>
       </div>
       <div>
         <div class="vlist" id="vOut" aria-live="polite"><p class="sr">Loading prices…</p><div class="skel" aria-hidden="true"></div><div class="skel" aria-hidden="true"></div><div class="skel" aria-hidden="true"></div></div>
@@ -260,11 +251,11 @@
         <ul><li><a href="https://www.instagram.com/gearstories.in/" target="_blank" rel="noopener">Instagram: @gearstories.in</a></li></ul>
       </div>
     </div>
-    <p class="legal">© <span id="yr">2026</span> GearStories. News headlines belong to their publishers. Service costs are Spinny estimates (V3Cars for the XUV 7XO), variant finder prices are CarDekho Jaipur ex-showroom listings (the XUV 3XO uses Mahindra's own website, which names no city) and showroom prices come from each maker's own website (Hyundai's Jaipur page; Mahindra's site names no city) or, for Tata, Toyota, Maruti Suzuki and Volkswagen, CarDekho's Jaipur price pages, all shown for guidance only; confirm with your dealer before you buy.</p>
+    <p class="legal">© <span id="yr">2026</span> GearStories. News headlines belong to their publishers. Service costs are Spinny estimates (V3Cars for the XUV 7XO), each dated. The variant finder uses the showroom's own prices and brochure specs, with mileage the brochure leaves out taken from the ARAI figures that Autocar India lists. Showroom prices come from each maker's own website (Hyundai's Jaipur page; Mahindra's site names no city) or, for Tata, Toyota, Maruti Suzuki and Volkswagen, CarDekho's Jaipur price pages, all shown for guidance only; confirm with your dealer before you buy.</p>
   </div>
 </footer>
 
-<script src="app.js?v=f1"></script>
+<script src="app.js?v=f2"></script>
 <script src="showroom.js?v=vw1"></script>
 </body>
 </html>

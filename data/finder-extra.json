@@ -5,49 +5,320 @@
    "seats": {
     "n": 5,
     "src": "Not from the brochure: the brochure doesn't print a seat count. GearStories note: every version of this car on sale is a 5-seater."
-   }
+   },
+   "effRules": [
+    {
+     "fuel": "Petrol",
+     "gear": [
+      "MT"
+     ],
+     "v": 18,
+     "u": "kmpl",
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Hyundai Grand i10 Nios mileage page (page updated 6 Dec 2026), checked 18 Dec 2026."
+    },
+    {
+     "fuel": "Petrol",
+     "gear": [
+      "AMT"
+     ],
+     "v": 16,
+     "u": "kmpl",
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Hyundai Grand i10 Nios mileage page (page updated 6 Dec 2026), checked 18 Dec 2026."
+    }
+   ]
   },
   "i20": {
    "seats": {
     "n": 5,
     "src": "Not from the brochure: the brochure doesn't print a seat count. GearStories note: every version of this car on sale is a 5-seater."
-   }
+   },
+   "effRules": [
+    {
+     "fuel": "Petrol",
+     "gear": [
+      "MT"
+     ],
+     "ps": 83,
+     "v": 16,
+     "u": "kmpl",
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Hyundai i20 mileage page (page updated 18 Dec 2026), checked 18 Dec 2026."
+    },
+    {
+     "fuel": "Petrol",
+     "gear": [
+      "CVT"
+     ],
+     "v": 20,
+     "u": "kmpl",
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Hyundai i20 mileage page (page updated 18 Dec 2026), checked 18 Dec 2026."
+    },
+    {
+     "fuel": "Petrol",
+     "gear": [
+      "MT"
+     ],
+     "ps": 120,
+     "v": 16,
+     "u": "kmpl",
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Hyundai i20 mileage page (page updated 18 Dec 2026), checked 18 Dec 2026."
+    },
+    {
+     "fuel": "Petrol",
+     "gear": [
+      "DCT"
+     ],
+     "v": 20,
+     "u": "kmpl",
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Hyundai i20 mileage page (page updated 18 Dec 2026), checked 18 Dec 2026."
+    }
+   ]
   },
   "aura": {
    "seats": {
     "n": 5,
     "src": "Not from the brochure: the brochure doesn't print a seat count. GearStories note: every version of this car on sale is a 5-seater."
-   }
+   },
+   "effRules": [
+    {
+     "fuel": "Petrol",
+     "gear": [
+      "MT"
+     ],
+     "v": 17,
+     "u": "kmpl",
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Hyundai Aura mileage page (page updated 6 Dec 2026), checked 18 Dec 2026."
+    },
+    {
+     "fuel": "Petrol",
+     "gear": [
+      "AMT"
+     ],
+     "v": 17,
+     "u": "kmpl",
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Hyundai Aura mileage page (page updated 6 Dec 2026), checked 18 Dec 2026."
+    },
+    {
+     "fuel": "CNG",
+     "gear": [
+      "MT"
+     ],
+     "v": 28.4,
+     "u": "km/kg",
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Hyundai Aura mileage page (page updated 6 Dec 2026), checked 18 Dec 2026."
+    }
+   ]
   },
   "verna": {
    "seats": {
     "n": 5,
     "src": "Not from the brochure: the brochure doesn't print a seat count. GearStories note: every version of this car on sale is a 5-seater."
-   }
+   },
+   "effRules": [
+    {
+     "fuel": "Petrol",
+     "gear": [
+      "MT"
+     ],
+     "ps": 115,
+     "v": 18.6,
+     "u": "kmpl",
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Hyundai Verna mileage page (page updated 18 Dec 2026), checked 18 Dec 2026."
+    },
+    {
+     "fuel": "Petrol",
+     "gear": [
+      "CVT"
+     ],
+     "v": 19.6,
+     "u": "kmpl",
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Hyundai Verna mileage page (page updated 18 Dec 2026), checked 18 Dec 2026."
+    },
+    {
+     "fuel": "Petrol",
+     "gear": [
+      "MT"
+     ],
+     "ps": 160,
+     "v": 20,
+     "u": "kmpl",
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Hyundai Verna mileage page (page updated 18 Dec 2026), checked 18 Dec 2026."
+    },
+    {
+     "fuel": "Petrol",
+     "gear": [
+      "DCT"
+     ],
+     "v": 20.6,
+     "u": "kmpl",
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Hyundai Verna mileage page (page updated 18 Dec 2026), checked 18 Dec 2026."
+    }
+   ]
   },
   "exter": {
    "seats": {
     "n": 5,
     "src": "Not from the brochure: the brochure doesn't print a seat count. GearStories note: every version of this car on sale is a 5-seater."
-   }
+   },
+   "effRules": [
+    {
+     "fuel": "Petrol",
+     "gear": [
+      "MT"
+     ],
+     "v": 19.4,
+     "u": "kmpl",
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Hyundai Exter mileage page (page updated 15 Dec 2026), checked 18 Dec 2026."
+    },
+    {
+     "fuel": "CNG",
+     "gear": [
+      "MT"
+     ],
+     "v": 27.1,
+     "u": "km/kg",
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Hyundai Exter mileage page (page updated 15 Dec 2026), checked 18 Dec 2026."
+    }
+   ]
   },
   "venue": {
    "seats": {
     "n": 5,
     "src": "Not from the brochure: the brochure doesn't print a seat count. GearStories note: every version of this car on sale is a 5-seater."
-   }
+   },
+   "effRules": [
+    {
+     "fam": "venue",
+     "fuel": "Petrol",
+     "gear": [
+      "MT"
+     ],
+     "ps": 83,
+     "v": 18.05,
+     "u": "kmpl",
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Hyundai Venue mileage page (page updated 17 Dec 2026), checked 18 Dec 2026."
+    },
+    {
+     "fuel": "Petrol",
+     "gear": [
+      "MT"
+     ],
+     "ps": 120,
+     "v": 18.74,
+     "u": "kmpl",
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Hyundai Venue mileage page (page updated 17 Dec 2026), checked 18 Dec 2026."
+    },
+    {
+     "fuel": "Petrol",
+     "gear": [
+      "DCT"
+     ],
+     "ps": 120,
+     "v": 20,
+     "u": "kmpl",
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Hyundai Venue mileage page (page updated 17 Dec 2026), checked 18 Dec 2026."
+    },
+    {
+     "fuel": "Diesel",
+     "gear": [
+      "MT"
+     ],
+     "v": 20.99,
+     "u": "kmpl",
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Hyundai Venue mileage page (page updated 17 Dec 2026), checked 18 Dec 2026."
+    },
+    {
+     "fuel": "Diesel",
+     "gear": [
+      "AT"
+     ],
+     "v": 17.9,
+     "u": "kmpl",
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Hyundai Venue mileage page (page updated 17 Dec 2026), checked 18 Dec 2026."
+    }
+   ]
   },
   "bayon": {
    "seats": {
     "n": 5,
     "src": "Not from the brochure: the brochure doesn't print a seat count. GearStories note: every version of this car on sale is a 5-seater."
-   }
+   },
+   "effRules": [
+    {
+     "fuel": "Petrol",
+     "gear": [
+      "CVT"
+     ],
+     "v": 18.6,
+     "u": "kmpl",
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Hyundai Bayon mileage page (page updated 17 Dec 2026), checked 18 Dec 2026."
+    }
+   ]
   },
   "creta": {
    "seats": {
     "n": 5,
     "src": "Not from the brochure: the brochure doesn't print a seat count. GearStories note: every version of this car on sale is a 5-seater."
-   }
+   },
+   "effRules": [
+    {
+     "fuel": "Petrol",
+     "gear": [
+      "MT"
+     ],
+     "ps": 115,
+     "v": 17.4,
+     "u": "kmpl",
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Hyundai Creta mileage page (page updated 17 Dec 2026), checked 18 Dec 2026."
+    },
+    {
+     "fuel": "Petrol",
+     "gear": [
+      "CVT"
+     ],
+     "ps": 115,
+     "v": 17.7,
+     "u": "kmpl",
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Hyundai Creta mileage page (page updated 17 Dec 2026), checked 18 Dec 2026."
+    },
+    {
+     "fuel": "Petrol",
+     "gear": [
+      "MT"
+     ],
+     "ps": 160,
+     "v": 18,
+     "u": "kmpl",
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Hyundai Creta mileage page (page updated 17 Dec 2026), checked 18 Dec 2026."
+    },
+    {
+     "fuel": "Petrol",
+     "gear": [
+      "DCT"
+     ],
+     "ps": 160,
+     "v": 18.4,
+     "u": "kmpl",
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Hyundai Creta mileage page (page updated 17 Dec 2026), checked 18 Dec 2026."
+    },
+    {
+     "fuel": "Diesel",
+     "gear": [
+      "MT"
+     ],
+     "v": 21.8,
+     "u": "kmpl",
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Hyundai Creta mileage page (page updated 17 Dec 2026), checked 18 Dec 2026."
+    },
+    {
+     "fuel": "Diesel",
+     "gear": [
+      "AT"
+     ],
+     "v": 19.1,
+     "u": "kmpl",
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Hyundai Creta mileage page (page updated 17 Dec 2026), checked 18 Dec 2026."
+    }
+   ]
   },
   "ioniq-5": {
    "seats": {
@@ -59,7 +330,76 @@
    "seats": {
     "n": 5,
     "src": "Not from the brochure: the brochure doesn't print a seat count. GearStories note: every version of this car on sale is a 5-seater."
-   }
+   },
+   "effRules": [
+    {
+     "fuel": "Petrol",
+     "gear": [
+      "MT"
+     ],
+     "ps": 111.5,
+     "v": 18.89,
+     "u": "kmpl",
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Mahindra XUV 3XO mileage page (page updated 15 Dec 2026), checked 18 Dec 2026."
+    },
+    {
+     "fuel": "Petrol",
+     "gear": [
+      "AT"
+     ],
+     "ps": 111.5,
+     "v": 17.96,
+     "u": "kmpl",
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Mahindra XUV 3XO mileage page (page updated 15 Dec 2026), checked 18 Dec 2026."
+    },
+    {
+     "fuel": "Petrol",
+     "gear": [
+      "MT"
+     ],
+     "ps": 130.5,
+     "v": 20.1,
+     "u": "kmpl",
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Mahindra XUV 3XO mileage page (page updated 15 Dec 2026), checked 18 Dec 2026."
+    },
+    {
+     "fuel": "Petrol",
+     "gear": [
+      "AT"
+     ],
+     "ps": 130.5,
+     "v": 18.2,
+     "u": "kmpl",
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Mahindra XUV 3XO mileage page (page updated 15 Dec 2026), checked 18 Dec 2026."
+    },
+    {
+     "fuel": "CNG",
+     "gear": [
+      "MT"
+     ],
+     "v": 24.7,
+     "u": "km/kg",
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Mahindra XUV 3XO mileage page (page updated 15 Dec 2026), checked 18 Dec 2026."
+    },
+    {
+     "fuel": "Diesel",
+     "gear": [
+      "MT"
+     ],
+     "v": 20.6,
+     "u": "kmpl",
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Mahindra XUV 3XO mileage page (page updated 15 Dec 2026), checked 18 Dec 2026."
+    },
+    {
+     "fuel": "Diesel",
+     "gear": [
+      "AMT"
+     ],
+     "v": 21.2,
+     "u": "kmpl",
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Mahindra XUV 3XO mileage page (page updated 15 Dec 2026), checked 18 Dec 2026."
+    }
+   ]
   },
   "be-6": {
    "seats": {
@@ -95,7 +435,59 @@
    "seats": {
     "n": 5,
     "src": "Not from the brochure: the brochure doesn't print a seat count. GearStories note: every version of this car on sale is a 5-seater."
-   }
+   },
+   "effRules": [
+    {
+     "fam": "nexon",
+     "fuel": "Petrol",
+     "gear": [
+      "MT"
+     ],
+     "v": 17.44,
+     "u": "kmpl",
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Tata Nexon mileage page (page updated 15 Dec 2026), checked 18 Dec 2026."
+    },
+    {
+     "fam": "nexon",
+     "fuel": "Petrol",
+     "gear": [
+      "AMT"
+     ],
+     "v": 17.18,
+     "u": "kmpl",
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Tata Nexon mileage page (page updated 15 Dec 2026), checked 18 Dec 2026."
+    },
+    {
+     "fam": "nexon",
+     "fuel": "Petrol",
+     "gear": [
+      "DCT"
+     ],
+     "v": 17.01,
+     "u": "kmpl",
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Tata Nexon mileage page (page updated 15 Dec 2026), checked 18 Dec 2026."
+    },
+    {
+     "fam": "nexon",
+     "fuel": "Diesel",
+     "gear": [
+      "MT"
+     ],
+     "v": 23.23,
+     "u": "kmpl",
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Tata Nexon mileage page (page updated 15 Dec 2026), checked 18 Dec 2026."
+    },
+    {
+     "fam": "nexon",
+     "fuel": "CNG",
+     "gear": [
+      "MT"
+     ],
+     "v": 24,
+     "u": "km/kg",
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Tata Nexon mileage page (page updated 15 Dec 2026), checked 18 Dec 2026."
+    }
+   ]
   },
   "curvv": {
    "seats": {
@@ -107,13 +499,75 @@
    "seats": {
     "n": 5,
     "src": "Not from the brochure: the brochure doesn't print a seat count. GearStories note: every version of this car on sale is a 5-seater."
-   }
+   },
+   "effRules": [
+    {
+     "fuel": "Petrol",
+     "gear": [
+      "MT"
+     ],
+     "ps": 106,
+     "v": 17.4,
+     "u": "kmpl",
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Tata Sierra mileage page (page updated 10 Dec 2026), checked 18 Dec 2026."
+    },
+    {
+     "fuel": "Petrol",
+     "gear": [
+      "DCT"
+     ],
+     "ps": 106,
+     "v": 16.9,
+     "u": "kmpl",
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Tata Sierra mileage page (page updated 10 Dec 2026), checked 18 Dec 2026."
+    },
+    {
+     "fuel": "Petrol",
+     "gear": [
+      "AT"
+     ],
+     "ps": 160,
+     "v": 15.3,
+     "u": "kmpl",
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Tata Sierra mileage page (page updated 10 Dec 2026), checked 18 Dec 2026."
+    },
+    {
+     "fuel": "Diesel",
+     "gear": [
+      "MT"
+     ],
+     "v": 21.26,
+     "u": "kmpl",
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Tata Sierra mileage page (page updated 10 Dec 2026), checked 18 Dec 2026."
+    },
+    {
+     "fuel": "Diesel",
+     "gear": [
+      "AT"
+     ],
+     "v": 19.22,
+     "u": "kmpl",
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Tata Sierra mileage page (page updated 10 Dec 2026), checked 18 Dec 2026."
+    }
+   ]
   },
   "harrier": {
    "seats": {
     "n": 5,
     "src": "Not from the brochure: the brochure doesn't print a seat count. GearStories note: every version of this car on sale is a 5-seater."
-   }
+   },
+   "effRules": [
+    {
+     "fam": "harrier",
+     "fuel": "Diesel",
+     "gear": [
+      "MT"
+     ],
+     "v": 16.8,
+     "u": "kmpl",
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Tata Harrier mileage page (page updated 17 Dec 2026), checked 18 Dec 2026."
+    }
+   ]
   },
   "tigor-ev": {
    "seats": {
@@ -162,16 +616,228 @@
    "seats": {
     "n": 7,
     "src": "Not from the brochure: CarDekho's Jaipur price list (checked 16 Dec 2026) marks the 6-seat versions '6S'; the others are 7-seaters."
-   }
+   },
+   "effRules": [
+    {
+     "fam": "scorpio-classic",
+     "fuel": "Diesel",
+     "gear": [
+      "MT"
+     ],
+     "v": 14.44,
+     "u": "kmpl",
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Mahindra Scorpio Classic mileage page (page updated 28 Nov 2026), checked 18 Dec 2026."
+    }
+   ]
   },
   "fortuner": {
    "seats": {
     "n": 7,
     "src": "Not from the brochure: the GR-S page doesn't print a seat count. GearStories note: the GR-S is a 7-seater like every Fortuner."
-   }
+   },
+   "effRules": [
+    {
+     "fam": "fortuner",
+     "fuel": "Petrol",
+     "gear": [
+      "AT"
+     ],
+     "v": 10.26,
+     "u": "kmpl",
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Toyota Fortuner mileage page (page updated 27 Nov 2026), checked 18 Dec 2026."
+    }
+   ]
   },
   "land-cruiser-300": {
    "gearAll": "AT"
+  },
+  "alcazar": {
+   "effRules": [
+    {
+     "fuel": "Petrol",
+     "gear": [
+      "MT"
+     ],
+     "v": 17.5,
+     "u": "kmpl",
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Hyundai Alcazar mileage page (page updated 15 Dec 2026), checked 18 Dec 2026."
+    },
+    {
+     "fuel": "Petrol",
+     "gear": [
+      "DCT"
+     ],
+     "v": 18,
+     "u": "kmpl",
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Hyundai Alcazar mileage page (page updated 15 Dec 2026), checked 18 Dec 2026."
+    },
+    {
+     "fuel": "Diesel",
+     "gear": [
+      "MT"
+     ],
+     "v": 20.4,
+     "u": "kmpl",
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Hyundai Alcazar mileage page (page updated 15 Dec 2026), checked 18 Dec 2026."
+    },
+    {
+     "fuel": "Diesel",
+     "gear": [
+      "AT"
+     ],
+     "v": 18.1,
+     "u": "kmpl",
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Hyundai Alcazar mileage page (page updated 15 Dec 2026), checked 18 Dec 2026."
+    }
+   ]
+  },
+  "thar": {
+   "effRules": [
+    {
+     "fam": "thar-roxx",
+     "fuel": "Diesel",
+     "gear": [
+      "MT"
+     ],
+     "v": 15.2,
+     "u": "kmpl",
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Mahindra Thar Roxx mileage page (page updated 12 Nov 2026), checked 18 Dec 2026."
+    }
+   ]
+  },
+  "bolero-neo": {
+   "effRules": [
+    {
+     "fam": "bolero-neo",
+     "fuel": "Diesel",
+     "gear": [
+      "MT"
+     ],
+     "v": 18.04,
+     "u": "kmpl",
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Mahindra Bolero Neo mileage page (page updated 16 Dec 2026), checked 18 Dec 2026."
+    }
+   ]
+  },
+  "bolero": {
+   "effRules": [
+    {
+     "fuel": "Diesel",
+     "gear": [
+      "MT"
+     ],
+     "v": 16.5,
+     "u": "kmpl",
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Mahindra Bolero mileage page (page updated 16 Dec 2026), checked 18 Dec 2026."
+    }
+   ]
+  },
+  "altroz": {
+   "effRules": [
+    {
+     "fuel": "Petrol",
+     "gear": [
+      "MT",
+      "AMT",
+      "DCT"
+     ],
+     "v": 19.33,
+     "u": "kmpl",
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Tata Altroz mileage page (page updated 11 Dec 2026), checked 18 Dec 2026."
+    },
+    {
+     "fuel": "CNG",
+     "gear": [
+      "MT"
+     ],
+     "v": 27.8,
+     "u": "km/kg",
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Tata Altroz mileage page (page updated 11 Dec 2026), checked 18 Dec 2026."
+    },
+    {
+     "fuel": "Diesel",
+     "gear": [
+      "MT"
+     ],
+     "v": 23.64,
+     "u": "kmpl",
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Tata Altroz mileage page (page updated 11 Dec 2026), checked 18 Dec 2026."
+    }
+   ]
+  },
+  "safari": {
+   "effRules": [
+    {
+     "fuel": "Diesel",
+     "gear": [
+      "MT"
+     ],
+     "v": 16.3,
+     "u": "kmpl",
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Tata Safari mileage page (page updated 4 Dec 2026), checked 18 Dec 2026."
+    },
+    {
+     "fuel": "Diesel",
+     "gear": [
+      "AT"
+     ],
+     "v": 14.1,
+     "u": "kmpl",
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Tata Safari mileage page (page updated 4 Dec 2026), checked 18 Dec 2026."
+    }
+   ]
+  },
+  "innova-hycross": {
+   "effRules": [
+    {
+     "fuel": "Hybrid",
+     "gear": [
+      "CVT"
+     ],
+     "v": 22.58,
+     "u": "kmpl",
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Toyota Innova Hycross mileage page (page updated 16 Dec 2026), checked 18 Dec 2026."
+    }
+   ]
+  },
+  "innova-crysta": {
+   "effRules": [
+    {
+     "fuel": "Diesel",
+     "gear": [
+      "MT"
+     ],
+     "v": 15.1,
+     "u": "kmpl",
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Toyota Innova Crysta mileage page (page updated 1 Dec 2026), checked 18 Dec 2026."
+    }
+   ]
+  },
+  "camry": {
+   "effRules": [
+    {
+     "fuel": "Hybrid",
+     "gear": [
+      "CVT"
+     ],
+     "v": 25.49,
+     "u": "kmpl",
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Toyota Camry mileage page (page updated 25 Sep 2026), checked 18 Dec 2026."
+    }
+   ]
+  },
+  "vellfire": {
+   "effRules": [
+    {
+     "fuel": "Hybrid",
+     "gear": [
+      "CVT"
+     ],
+     "v": 19.28,
+     "u": "kmpl",
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Toyota Vellfire mileage page (page updated 16 Oct 2026), checked 18 Dec 2026."
+    }
+   ]
   }
  }
 }

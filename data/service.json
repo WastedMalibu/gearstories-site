@@ -1,0 +1,1258 @@
+{
+ "note": "Scheduled service estimates from third-party guides, each dated. Not brand price lists.",
+ "cars": [
+  {
+   "key": "swift",
+   "brand": "Maruti Suzuki",
+   "n": "Maruti Suzuki Swift (petrol)",
+   "k": "10,000 km or yearly",
+   "y": [
+    [
+     2500,
+     3000
+    ],
+    [
+     3000,
+     3500
+    ],
+    [
+     4000,
+     4500
+    ],
+    [
+     5000,
+     5000
+    ],
+    [
+     5000,
+     6000
+    ]
+   ],
+   "note": "Year 4 includes a fuel filter change. Spinny's own stated total is lower than its yearly rows; this shows the yearly rows added up.",
+   "src": "Spinny's 5-year running cost guide for this car (updated November to December 2026)",
+   "match": [
+    "swift|Petrol"
+   ],
+   "total": 20750,
+   "inShowroom": true
+  },
+  {
+   "key": "dzire",
+   "brand": "Maruti Suzuki",
+   "n": "Maruti Suzuki Dzire (petrol)",
+   "k": "10,000 km",
+   "y": [
+    [
+     1900,
+     2200
+    ],
+    [
+     1900,
+     2200
+    ],
+    [
+     3500,
+     3900
+    ],
+    [
+     6600,
+     7200
+    ],
+    [
+     3500,
+     3900
+    ]
+   ],
+   "note": "First two services are free labour. CNG costs a little more, about ₹19,000–21,700 over 5 years.",
+   "src": "Spinny's 5-year running cost guide for this car (updated November to December 2026)",
+   "match": [
+    "dzire|Petrol"
+   ],
+   "total": 18400,
+   "inShowroom": true
+  },
+  {
+   "key": "brezza",
+   "brand": "Maruti Suzuki",
+   "n": "Maruti Suzuki Brezza (petrol)",
+   "k": "yearly",
+   "y": [
+    [
+     3500,
+     4000
+    ],
+    [
+     4000,
+     4500
+    ],
+    [
+     5000,
+     6000
+    ],
+    [
+     6000,
+     7000
+    ],
+    [
+     7000,
+     8000
+    ]
+   ],
+   "note": "Year 4 includes brake pads and coolant.",
+   "src": "Spinny's 5-year running cost guide for this car (updated November to December 2026)",
+   "match": [
+    "brezza|Petrol"
+   ],
+   "total": 27500,
+   "inShowroom": true
+  },
+  {
+   "key": "gv",
+   "brand": "Maruti Suzuki",
+   "n": "Maruti Suzuki Grand Vitara (petrol)",
+   "k": "yearly",
+   "y": [
+    [
+     2624,
+     2624
+    ],
+    [
+     5806,
+     5806
+    ],
+    [
+     5279,
+     5279
+    ],
+    [
+     6666,
+     6666
+    ],
+    [
+     5279,
+     5279
+    ]
+   ],
+   "note": "Spinny lists these figures before GST.",
+   "src": "Spinny's 5-year running cost guide for this car (updated November to December 2026)",
+   "match": [
+    "grand-vitara|Petrol"
+   ],
+   "total": 25654,
+   "inShowroom": true
+  },
+  {
+   "key": "i20",
+   "brand": "Hyundai",
+   "n": "Hyundai i20",
+   "k": "yearly",
+   "y": [
+    [
+     2200,
+     2200
+    ],
+    [
+     3000,
+     3000
+    ],
+    [
+     7800,
+     7800
+    ],
+    [
+     7200,
+     7200
+    ],
+    [
+     6500,
+     6500
+    ]
+   ],
+   "note": "Year 3 includes a ₹4,000 battery and year 4 ₹3,000 brake pads. The Turbo DCT costs about ₹3,000 more overall.",
+   "src": "Spinny's 5-year running cost guide for this car (updated November to December 2026)",
+   "match": [
+    "i20|i20",
+    "i20|i20-n-line"
+   ],
+   "total": 26700,
+   "inShowroom": true
+  },
+  {
+   "key": "venue",
+   "brand": "Hyundai",
+   "n": "Hyundai Venue (petrol)",
+   "k": "10,000 km",
+   "y": [
+    [
+     2500,
+     3000
+    ],
+    [
+     3500,
+     4000
+    ],
+    [
+     4000,
+     4500
+    ],
+    [
+     3500,
+     4000
+    ],
+    [
+     3500,
+     4500
+    ]
+   ],
+   "note": "Diesel costs about ₹5,000–7,000 more over 5 years.",
+   "src": "Spinny's 5-year running cost guide for this car (updated November to December 2026)",
+   "match": [
+    "venue|venue|Petrol",
+    "venue|venue-n-line|Petrol"
+   ],
+   "total": 18500,
+   "inShowroom": true
+  },
+  {
+   "key": "creta",
+   "brand": "Hyundai",
+   "n": "Hyundai Creta (petrol)",
+   "k": "10,000 km or yearly",
+   "y": [
+    [
+     1832,
+     1832
+    ],
+    [
+     2213,
+     2213
+    ],
+    [
+     4805,
+     4805
+    ],
+    [
+     4735,
+     4735
+    ],
+    [
+     4354,
+     4354
+    ]
+   ],
+   "note": "First two services are free labour. Diesel costs about 15 to 20% more.",
+   "src": "Spinny's 5-year running cost guide for this car (updated November to December 2026)",
+   "match": [
+    "creta|creta|Petrol",
+    "creta|creta-n-line|Petrol"
+   ],
+   "total": 17939,
+   "inShowroom": true
+  },
+  {
+   "key": "punch",
+   "brand": "Tata",
+   "n": "Tata Punch",
+   "k": "15,000 km",
+   "y": [
+    [
+     4200,
+     4500
+    ],
+    [
+     4200,
+     4500
+    ],
+    [
+     5500,
+     6000
+    ],
+    [
+     4200,
+     4500
+    ],
+    [
+     4700,
+     5000
+    ]
+   ],
+   "note": "Tata's service interval is 15,000 km, so 5 services cover 75,000 km.",
+   "src": "Spinny's 5-year running cost guide for this car (updated November to December 2026)",
+   "match": [
+    "punch|punch"
+   ],
+   "total": 23650,
+   "inShowroom": true
+  },
+  {
+   "key": "nexon",
+   "brand": "Tata",
+   "n": "Tata Nexon",
+   "k": "15,000 km",
+   "y": [
+    [
+     6342,
+     6342
+    ],
+    [
+     6342,
+     6342
+    ],
+    [
+     7870,
+     7870
+    ],
+    [
+     6342,
+     6342
+    ],
+    [
+     6342,
+     6342
+    ]
+   ],
+   "note": "Includes wheel alignment at each visit. 5 services cover 75,000 km.",
+   "src": "Spinny's 5-year running cost guide for this car (updated November to December 2026)",
+   "match": [
+    "nexon|nexon"
+   ],
+   "total": 33238,
+   "inShowroom": true
+  },
+  {
+   "key": "xuv3xo",
+   "brand": "Mahindra",
+   "n": "Mahindra XUV 3XO",
+   "k": "yearly",
+   "y": [
+    [
+     3960,
+     3960
+    ],
+    [
+     4310,
+     4310
+    ],
+    [
+     6710,
+     6710
+    ],
+    [
+     9170,
+     9170
+    ],
+    [
+     7430,
+     7430
+    ]
+   ],
+   "note": "Figures include routine service plus extra items Spinny lists each year.",
+   "src": "Spinny's 5-year running cost guide for this car (updated November to December 2026)",
+   "match": [
+    "xuv-3xo|xuv-3xo",
+    "xuv-3xo|xuv-3xo-zng"
+   ],
+   "total": 31580,
+   "inShowroom": true
+  },
+  {
+   "key": "xuv7xop",
+   "brand": "Mahindra",
+   "n": "Mahindra XUV 7XO (petrol manual)",
+   "k": "10,000 km or yearly",
+   "y": [
+    [
+     10198,
+     10198
+    ],
+    [
+     4394,
+     4394
+    ],
+    [
+     8914,
+     8914
+    ],
+    [
+     7962,
+     7962
+    ],
+    [
+     8914,
+     8914
+    ]
+   ],
+   "note": "Year by year from V3Cars' XUV 7XO maintenance page (checked 16 Dec 2026), because Spinny gives only a 5-year total for this car (₹40,000 to ₹45,000 for petrol). Year 1 includes the first check at 2,000 km. The automatic is almost the same, about ₹40,290.",
+   "src": "V3Cars' XUV 7XO maintenance page, checked 16 Dec 2026",
+   "match": [
+    "xuv-7xo|Petrol"
+   ],
+   "total": 40382,
+   "inShowroom": true
+  },
+  {
+   "key": "xuv7xod",
+   "brand": "Mahindra",
+   "n": "Mahindra XUV 7XO (diesel manual)",
+   "k": "10,000 km or yearly",
+   "y": [
+    [
+     10454,
+     10454
+    ],
+    [
+     4086,
+     4086
+    ],
+    [
+     9042,
+     9042
+    ],
+    [
+     8545,
+     8545
+    ],
+    [
+     9042,
+     9042
+    ]
+   ],
+   "note": "Year by year from V3Cars' XUV 7XO maintenance page (checked 16 Dec 2026). Spinny gives only a 5-year total for this car and says diesel can cost up to ₹60,000. Year 1 includes the first check at 2,000 km. The automatic costs more, about ₹49,162.",
+   "src": "V3Cars' XUV 7XO maintenance page, checked 16 Dec 2026",
+   "match": [
+    "xuv-7xo|Diesel"
+   ],
+   "total": 41169,
+   "inShowroom": true
+  },
+  {
+   "key": "scorpion",
+   "brand": "Mahindra",
+   "n": "Mahindra Scorpio N (petrol manual)",
+   "k": "10,000 km a year",
+   "y": [
+    [
+     5423,
+     5423
+    ],
+    [
+     1491,
+     1491
+    ],
+    [
+     6869,
+     6869
+    ],
+    [
+     6341,
+     6341
+    ],
+    [
+     10730,
+     10730
+    ]
+   ],
+   "note": "",
+   "src": "Spinny's 5-year running cost guide for this car (updated November to December 2026)",
+   "match": [
+    "scorpio|scorpio-n|Petrol"
+   ],
+   "total": 30854,
+   "inShowroom": true
+  },
+  {
+   "key": "seltos",
+   "brand": "Kia",
+   "n": "Kia Seltos",
+   "k": "10,000 km or yearly",
+   "y": [
+    [
+     1800,
+     2300
+    ],
+    [
+     4200,
+     4700
+    ],
+    [
+     4000,
+     4500
+    ],
+    [
+     4800,
+     6000
+    ],
+    [
+     3800,
+     4300
+    ]
+   ],
+   "note": "First service is free labour. Spinny dates these estimates to June 2025.",
+   "src": "Spinny's 5-year running cost guide for this car (updated November to December 2026)",
+   "match": [],
+   "total": 20200,
+   "inShowroom": false
+  },
+  {
+   "key": "amaze",
+   "brand": "Honda",
+   "n": "Honda Amaze (petrol)",
+   "k": "10,000 km",
+   "y": [
+    [
+     2000,
+     2500
+    ],
+    [
+     3000,
+     3500
+    ],
+    [
+     5000,
+     6000
+    ],
+    [
+     4000,
+     5000
+    ],
+    [
+     5000,
+     6000
+    ]
+   ],
+   "note": "",
+   "src": "Spinny's 5-year running cost guide for this car (updated November to December 2026)",
+   "match": [],
+   "total": 21000,
+   "inShowroom": false
+  },
+  {
+   "key": "hector",
+   "brand": "MG",
+   "n": "MG Hector",
+   "k": "yearly",
+   "y": [
+    [
+     5629,
+     5629
+    ],
+    [
+     5629,
+     5629
+    ],
+    [
+     5785,
+     5785
+    ],
+    [
+     8029,
+     8029
+    ],
+    [
+     9995,
+     9995
+    ]
+   ],
+   "note": "First three services are free labour.",
+   "src": "Spinny's 5-year running cost guide for this car (updated November to December 2026)",
+   "match": [],
+   "total": 35067,
+   "inShowroom": false
+  },
+  {
+   "key": "hyryder",
+   "brand": "Toyota",
+   "n": "Toyota Urban Cruiser Hyryder",
+   "k": "yearly",
+   "y": [
+    [
+     2679,
+     2679
+    ],
+    [
+     5700,
+     5700
+    ],
+    [
+     5700,
+     5700
+    ],
+    [
+     6756,
+     6756
+    ],
+    [
+     5700,
+     5700
+    ]
+   ],
+   "note": "First routine service is free. Costs vary between mild-hybrid, strong-hybrid and CNG versions.",
+   "src": "Spinny's 5-year running cost guide for this car (updated November to December 2026)",
+   "match": [
+    "hyryder"
+   ],
+   "total": 26535,
+   "inShowroom": true
+  },
+  {
+   "key": "hycross",
+   "brand": "Toyota",
+   "n": "Toyota Innova Hycross (hybrid)",
+   "k": "yearly, up to 50,000 km",
+   "y": [
+    [
+     2833,
+     2833
+    ],
+    [
+     4836,
+     4836
+    ],
+    [
+     6467,
+     6467
+    ],
+    [
+     11911,
+     11911
+    ],
+    [
+     6467,
+     6467
+    ]
+   ],
+   "note": "Excludes tyres.",
+   "src": "Spinny's 5-year running cost guide for this car (updated November to December 2026)",
+   "match": [
+    "innova-hycross|Hybrid"
+   ],
+   "total": 32514,
+   "inShowroom": true
+  },
+  {
+   "key": "fortuner",
+   "brand": "Toyota",
+   "n": "Toyota Fortuner",
+   "k": "Toyota's recommended interval",
+   "y": [
+    [
+     2940,
+     2940
+    ],
+    [
+     6803,
+     6803
+    ],
+    [
+     8533,
+     8533
+    ],
+    [
+     8623,
+     8623
+    ],
+    [
+     4823,
+     4823
+    ]
+   ],
+   "note": "Spinny lists these before GST and add-ons, so the bill will be higher.",
+   "src": "Spinny's 5-year running cost guide for this car (updated November to December 2026)",
+   "match": [
+    "fortuner"
+   ],
+   "total": 31722,
+   "inShowroom": true
+  },
+  {
+   "key": "kushaq",
+   "brand": "Skoda",
+   "n": "Skoda Kushaq",
+   "k": "15,000 km or yearly",
+   "y": [
+    [
+     3802,
+     3802
+    ],
+    [
+     7177,
+     7177
+    ],
+    [
+     6303,
+     6303
+    ],
+    [
+     6733,
+     6733
+    ],
+    [
+     6303,
+     6303
+    ]
+   ],
+   "note": "Spinny's text states ₹33,215, but its yearly figures add up to this total.",
+   "src": "Spinny's 5-year running cost guide for this car (updated November to December 2026)",
+   "match": [],
+   "total": 30318,
+   "inShowroom": false
+  },
+  {
+   "key": "slavia",
+   "brand": "Skoda",
+   "n": "Skoda Slavia",
+   "k": "15,000 km or yearly",
+   "y": [
+    [
+     3324,
+     3324
+    ],
+    [
+     6524,
+     6524
+    ],
+    [
+     5775,
+     5775
+    ],
+    [
+     11766,
+     11766
+    ],
+    [
+     5775,
+     5775
+    ]
+   ],
+   "note": "First routine service is free. Listed before GST.",
+   "src": "Spinny's 5-year running cost guide for this car (updated November to December 2026)",
+   "match": [],
+   "total": 33164,
+   "inShowroom": false
+  },
+  {
+   "key": "virtus",
+   "brand": "Volkswagen",
+   "n": "Volkswagen Virtus",
+   "k": "yearly",
+   "y": [
+    [
+     3325,
+     3325
+    ],
+    [
+     6675,
+     6675
+    ],
+    [
+     5502,
+     5502
+    ],
+    [
+     8797,
+     8797
+    ],
+    [
+     5502,
+     5502
+    ]
+   ],
+   "note": "Spinny's stated total is ₹28,901; its yearly figures add up to this.",
+   "src": "Spinny's 5-year running cost guide for this car (updated November to December 2026)",
+   "match": [
+    "virtus"
+   ],
+   "total": 29801,
+   "inShowroom": true
+  },
+  {
+   "key": "taigun",
+   "brand": "Volkswagen",
+   "n": "Volkswagen Taigun",
+   "k": "15,000 km or yearly",
+   "y": [
+    [
+     4723,
+     4723
+    ],
+    [
+     8073,
+     8073
+    ],
+    [
+     6450,
+     6450
+    ],
+    [
+     9426,
+     9426
+    ],
+    [
+     6450,
+     6450
+    ]
+   ],
+   "note": "Year 1 labour is free, so that figure is parts only.",
+   "src": "Spinny's 5-year running cost guide for this car (updated November to December 2026)",
+   "match": [
+    "taigun"
+   ],
+   "total": 35122,
+   "inShowroom": true
+  },
+  {
+   "key": "baleno",
+   "brand": "Maruti Suzuki",
+   "n": "Maruti Suzuki Baleno (petrol)",
+   "k": "10,000 km or yearly",
+   "y": [
+    [
+     2649,
+     2649
+    ],
+    [
+     5951,
+     5951
+    ],
+    [
+     5244,
+     5244
+    ],
+    [
+     6397,
+     6397
+    ],
+    [
+     6205,
+     6205
+    ]
+   ],
+   "note": "Year 1 is the free service. Year 3 includes a battery and year 4 brake pads. Spinny states ₹26,571 in its text; its petrol table adds up to this. CNG is about ₹27,600.",
+   "src": "Spinny's Baleno running cost guide (last modified 25 Nov 2026). Checked 18 Dec 2026.",
+   "match": [
+    "baleno|Petrol"
+   ],
+   "total": 26446,
+   "inShowroom": true
+  },
+  {
+   "key": "fronx",
+   "brand": "Maruti Suzuki",
+   "n": "Maruti Suzuki Fronx (1.2 petrol)",
+   "k": "yearly",
+   "y": [
+    [
+     2317,
+     2317
+    ],
+    [
+     2317,
+     2317
+    ],
+    [
+     4356,
+     4356
+    ],
+    [
+     6248,
+     6248
+    ],
+    [
+     3961,
+     3961
+    ]
+   ],
+   "note": "Labour is free for the first 2 years or 20,000 km, so those years are parts only. Spinny says GST is not included.",
+   "src": "Spinny's Fronx running cost guide (last modified 18 Nov 2026). Checked 18 Dec 2026.",
+   "match": [
+    "fronx|Petrol"
+   ],
+   "total": 19199,
+   "inShowroom": true
+  },
+  {
+   "key": "wagonr",
+   "brand": "Maruti Suzuki",
+   "n": "Maruti Suzuki WagonR (petrol)",
+   "k": "10,000 km or yearly",
+   "y": [
+    [
+     2240,
+     2240
+    ],
+    [
+     5390,
+     5390
+    ],
+    [
+     4240,
+     4240
+    ],
+    [
+     6180,
+     6180
+    ],
+    [
+     4240,
+     4240
+    ]
+   ],
+   "note": "The first three services are free labour. Spinny's table adds up to this; its text says about ₹21,500.",
+   "src": "Spinny's WagonR service cost guide (last modified 19 Nov 2026). Checked 18 Dec 2026.",
+   "match": [
+    "wagon-r|Petrol"
+   ],
+   "total": 22290,
+   "inShowroom": true
+  },
+  {
+   "key": "ertiga",
+   "brand": "Maruti Suzuki",
+   "n": "Maruti Suzuki Ertiga (petrol)",
+   "k": "10,000 km or yearly",
+   "y": [
+    [
+     2459,
+     2459
+    ],
+    [
+     6048,
+     6048
+    ],
+    [
+     5419,
+     5419
+    ],
+    [
+     8238,
+     8238
+    ],
+    [
+     5289,
+     5289
+    ]
+   ],
+   "note": "The first service is free.",
+   "src": "Spinny's Ertiga running cost guide (last modified 4 May 2026). Checked 18 Dec 2026.",
+   "match": [
+    "ertiga|Petrol"
+   ],
+   "total": 27453,
+   "inShowroom": true
+  },
+  {
+   "key": "altok10",
+   "brand": "Maruti Suzuki",
+   "n": "Maruti Suzuki Alto K10",
+   "k": "10,000 km or yearly",
+   "y": [
+    [
+     1288,
+     1288
+    ],
+    [
+     4538,
+     4538
+    ],
+    [
+     3288,
+     3288
+    ],
+    [
+     4598,
+     4598
+    ],
+    [
+     3288,
+     3288
+    ]
+   ],
+   "note": "Year 1 routine service is free. Spinny's cost-of-ownership table on the same page repeats another car's figures, so we use its service table.",
+   "src": "Spinny's Alto K10 running cost guide (last modified 26 Nov 2026). Checked 18 Dec 2026.",
+   "match": [
+    "alto-k10"
+   ],
+   "total": 17000,
+   "inShowroom": true
+  },
+  {
+   "key": "exter",
+   "brand": "Hyundai",
+   "n": "Hyundai Exter (petrol)",
+   "k": "10,000 km or yearly",
+   "y": [
+    [
+     1601,
+     1601
+    ],
+    [
+     1818,
+     1818
+    ],
+    [
+     5069,
+     5069
+    ],
+    [
+     4709,
+     4709
+    ],
+    [
+     5677,
+     5677
+    ]
+   ],
+   "note": "Routine service is free in years 1 and 2. Spinny says GST is not included. CNG is about ₹23,200 over 50,000 km.",
+   "src": "Spinny's Exter running cost guide (last modified 27 Nov 2026). Checked 18 Dec 2026.",
+   "match": [
+    "exter|Petrol"
+   ],
+   "total": 18874,
+   "inShowroom": true
+  },
+  {
+   "key": "nios",
+   "brand": "Hyundai",
+   "n": "Hyundai Grand i10 Nios",
+   "k": "10,000 km or yearly",
+   "y": [
+    [
+     2900,
+     2900
+    ],
+    [
+     3300,
+     3300
+    ],
+    [
+     4000,
+     4000
+    ],
+    [
+     5000,
+     5000
+    ],
+    [
+     5000,
+     5000
+    ]
+   ],
+   "note": "Spinny gives these as rough estimates and calls the total approximate (₹20,000 to ₹22,000).",
+   "src": "Spinny's Grand i10 Nios running cost guide (last modified 26 Nov 2026). Checked 18 Dec 2026.",
+   "match": [
+    "grand-i10-nios"
+   ],
+   "total": 20200,
+   "inShowroom": true
+  },
+  {
+   "key": "verna",
+   "brand": "Hyundai",
+   "n": "Hyundai Verna",
+   "k": "yearly",
+   "y": [
+    [
+     1416,
+     1416
+    ],
+    [
+     1706,
+     1706
+    ],
+    [
+     4667,
+     4667
+    ],
+    [
+     4533,
+     4533
+    ],
+    [
+     4243,
+     4243
+    ]
+   ],
+   "note": "Not split by engine. Spinny says GST and add-ons are not included.",
+   "src": "Spinny's Verna running cost guide (last modified 1 Aug 2026). Checked 18 Dec 2026.",
+   "match": [
+    "verna"
+   ],
+   "total": 16565,
+   "inShowroom": true
+  },
+  {
+   "key": "tiago",
+   "brand": "Tata",
+   "n": "Tata Tiago (petrol and CNG)",
+   "k": "15,000 km or yearly",
+   "y": [
+    [
+     3400,
+     4400
+    ],
+    [
+     4000,
+     5000
+    ],
+    [
+     5500,
+     6500
+    ],
+    [
+     4000,
+     5000
+    ],
+    [
+     4500,
+     5500
+    ]
+   ],
+   "note": "Tata's interval is 15,000 km, so 5 services cover 75,000 km. Spinny calls this a general guide.",
+   "src": "Spinny's Tiago running cost guide (last modified 19 Nov 2026). Checked 18 Dec 2026.",
+   "match": [
+    "tiago|tiago"
+   ],
+   "total": 23900,
+   "inShowroom": true
+  },
+  {
+   "key": "altroz",
+   "brand": "Tata",
+   "n": "Tata Altroz (petrol)",
+   "k": "yearly",
+   "y": [
+    [
+     5975,
+     5975
+    ],
+    [
+     5975,
+     5975
+    ],
+    [
+     7458,
+     7458
+    ],
+    [
+     5975,
+     5975
+    ],
+    [
+     5975,
+     5975
+    ]
+   ],
+   "note": "Includes labour every visit. Spinny says GST and wear parts are not included.",
+   "src": "Spinny's Altroz running cost guide (published Oct 2025). Checked 18 Dec 2026.",
+   "match": [
+    "altroz|altroz|Petrol"
+   ],
+   "total": 31358,
+   "inShowroom": true
+  },
+  {
+   "key": "harrier",
+   "brand": "Tata",
+   "n": "Tata Harrier (diesel)",
+   "k": "yearly",
+   "y": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     9456,
+     9456
+    ],
+    [
+     9456,
+     9456
+    ]
+   ],
+   "note": "Spinny marks the first three years free without saying whether that covers parts, so treat years 1 to 3 as a low estimate. GST not included. Because of that, the variant finder doesn't use this figure.",
+   "src": "Spinny's Harrier running cost guide (last modified 10 Dec 2026). Checked 18 Dec 2026.",
+   "match": [],
+   "total": 18912,
+   "inShowroom": true
+  },
+  {
+   "key": "tharog",
+   "brand": "Mahindra",
+   "n": "Mahindra Thar (petrol)",
+   "k": "10,000 km or 6 months",
+   "y": [
+    [
+     1601,
+     1601
+    ],
+    [
+     4206,
+     4206
+    ],
+    [
+     2833,
+     2833
+    ],
+    [
+     6084,
+     6084
+    ],
+    [
+     2833,
+     2833
+    ]
+   ],
+   "note": "The first two services are usually free labour. Spinny says GST is not included.",
+   "src": "Spinny's Thar running cost guide (published 22 Sep 2025). Checked 18 Dec 2026.",
+   "match": [
+    "thar|thar-og|Petrol"
+   ],
+   "total": 17557,
+   "inShowroom": true
+  },
+  {
+   "key": "tharroxx",
+   "brand": "Mahindra",
+   "n": "Mahindra Thar Roxx",
+   "k": "Mahindra's schedule",
+   "y": [
+    [
+     1606,
+     1606
+    ],
+    [
+     4206,
+     4206
+    ],
+    [
+     2833,
+     2833
+    ],
+    [
+     6084,
+     6084
+    ],
+    [
+     2833,
+     2833
+    ]
+   ],
+   "note": "The first two services are complimentary. These are the 5 yearly figures Spinny uses in its cost-of-ownership table.",
+   "src": "Spinny's Thar Roxx running cost guide (last modified 28 Jul 2026). Checked 18 Dec 2026.",
+   "match": [
+    "thar|thar-roxx"
+   ],
+   "total": 17562,
+   "inShowroom": true
+  }
+ ],
+ "resale": {}
+}

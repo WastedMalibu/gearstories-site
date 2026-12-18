@@ -1,32 +1,8 @@
 /* GearStories India site script */
 {
-  /* 5-year scheduled service costs (₹). Source: Spinny 5-year running cost guides, updated Nov–Dec 2026 (XUV 7XO: V3Cars, as Spinny gives no yearly split).
+  /* 5-year scheduled service costs (₹) load from data/service.json: one entry per car, each with its own source and date.
      Each year is [low, high]; equal values mean the source gives one figure. */
-  var svc={
-    swift:{n:"Maruti Suzuki Swift (petrol)",k:"10,000 km or yearly",y:[[2500,3000],[3000,3500],[4000,4500],[5000,5000],[5000,6000]],note:"Year 4 includes a fuel filter change. Spinny's own stated total is lower than its yearly rows; this shows the yearly rows added up."},
-    dzire:{n:"Maruti Suzuki Dzire (petrol)",k:"10,000 km",y:[[1900,2200],[1900,2200],[3500,3900],[6600,7200],[3500,3900]],note:"First two services are free labour. CNG costs a little more, about ₹19,000–21,700 over 5 years."},
-    brezza:{n:"Maruti Suzuki Brezza (petrol)",k:"yearly",y:[[3500,4000],[4000,4500],[5000,6000],[6000,7000],[7000,8000]],note:"Year 4 includes brake pads and coolant."},
-    gv:{n:"Maruti Suzuki Grand Vitara (petrol)",k:"yearly",y:[[2624,2624],[5806,5806],[5279,5279],[6666,6666],[5279,5279]],note:"Spinny lists these figures before GST."},
-    i20:{n:"Hyundai i20",k:"yearly",y:[[2200,2200],[3000,3000],[7800,7800],[7200,7200],[6500,6500]],note:"Year 3 includes a ₹4,000 battery and year 4 ₹3,000 brake pads. The Turbo DCT costs about ₹3,000 more overall."},
-    venue:{n:"Hyundai Venue (petrol)",k:"10,000 km",y:[[2500,3000],[3500,4000],[4000,4500],[3500,4000],[3500,4500]],note:"Diesel costs about ₹5,000–7,000 more over 5 years."},
-    creta:{n:"Hyundai Creta (petrol)",k:"10,000 km or yearly",y:[[1832,1832],[2213,2213],[4805,4805],[4735,4735],[4354,4354]],note:"First two services are free labour. Diesel costs about 15 to 20% more."},
-    punch:{n:"Tata Punch",k:"15,000 km",y:[[4200,4500],[4200,4500],[5500,6000],[4200,4500],[4700,5000]],note:"Tata's service interval is 15,000 km, so 5 services cover 75,000 km."},
-    nexon:{n:"Tata Nexon",k:"15,000 km",y:[[6342,6342],[6342,6342],[7870,7870],[6342,6342],[6342,6342]],note:"Includes wheel alignment at each visit. 5 services cover 75,000 km."},
-    xuv3xo:{n:"Mahindra XUV 3XO",k:"yearly",y:[[3960,3960],[4310,4310],[6710,6710],[9170,9170],[7430,7430]],note:"Figures include routine service plus extra items Spinny lists each year."},
-    xuv7xop:{n:"Mahindra XUV 7XO (petrol manual)",k:"10,000 km or yearly",y:[[10198,10198],[4394,4394],[8914,8914],[7962,7962],[8914,8914]],note:"Year by year from V3Cars' XUV 7XO maintenance page (checked 16 Dec 2026), because Spinny gives only a 5-year total for this car (₹40,000 to ₹45,000 for petrol). Year 1 includes the first check at 2,000 km. The automatic is almost the same, about ₹40,290."},
-    xuv7xod:{n:"Mahindra XUV 7XO (diesel manual)",k:"10,000 km or yearly",y:[[10454,10454],[4086,4086],[9042,9042],[8545,8545],[9042,9042]],note:"Year by year from V3Cars' XUV 7XO maintenance page (checked 16 Dec 2026). Spinny gives only a 5-year total for this car and says diesel can cost up to ₹60,000. Year 1 includes the first check at 2,000 km. The automatic costs more, about ₹49,162."},
-    scorpion:{n:"Mahindra Scorpio N (petrol manual)",k:"10,000 km a year",y:[[5423,5423],[1491,1491],[6869,6869],[6341,6341],[10730,10730]],note:""},
-    seltos:{n:"Kia Seltos",k:"10,000 km or yearly",y:[[1800,2300],[4200,4700],[4000,4500],[4800,6000],[3800,4300]],note:"First service is free labour. Spinny dates these estimates to June 2025."},
-    amaze:{n:"Honda Amaze (petrol)",k:"10,000 km",y:[[2000,2500],[3000,3500],[5000,6000],[4000,5000],[5000,6000]],note:""},
-    hector:{n:"MG Hector",k:"yearly",y:[[5629,5629],[5629,5629],[5785,5785],[8029,8029],[9995,9995]],note:"First three services are free labour."},
-    hyryder:{n:"Toyota Urban Cruiser Hyryder",k:"yearly",y:[[2679,2679],[5700,5700],[5700,5700],[6756,6756],[5700,5700]],note:"First routine service is free. Costs vary between mild-hybrid, strong-hybrid and CNG versions."},
-    hycross:{n:"Toyota Innova Hycross (hybrid)",k:"yearly, up to 50,000 km",y:[[2833,2833],[4836,4836],[6467,6467],[11911,11911],[6467,6467]],note:"Excludes tyres."},
-    fortuner:{n:"Toyota Fortuner",k:"Toyota's recommended interval",y:[[2940,2940],[6803,6803],[8533,8533],[8623,8623],[4823,4823]],note:"Spinny lists these before GST and add-ons, so the bill will be higher."},
-    kushaq:{n:"Skoda Kushaq",k:"15,000 km or yearly",y:[[3802,3802],[7177,7177],[6303,6303],[6733,6733],[6303,6303]],note:"Spinny's text states ₹33,215, but its yearly figures add up to this total."},
-    slavia:{n:"Skoda Slavia",k:"15,000 km or yearly",y:[[3324,3324],[6524,6524],[5775,5775],[11766,11766],[5775,5775]],note:"First routine service is free. Listed before GST."},
-    virtus:{n:"Volkswagen Virtus",k:"yearly",y:[[3325,3325],[6675,6675],[5502,5502],[8797,8797],[5502,5502]],note:"Spinny's stated total is ₹28,901; its yearly figures add up to this."},
-    taigun:{n:"Volkswagen Taigun",k:"15,000 km or yearly",y:[[4723,4723],[8073,8073],[6450,6450],[9426,9426],[6450,6450]],note:"Year 1 labour is free, so that figure is parts only."}
-  };
+  var svc={}, svcOrder=[];
   var $=function(id){return document.getElementById(id);};
   var esc=function(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});};
   var store={get:function(k){try{return localStorage.getItem('gs_'+k);}catch(e){return null;}},set:function(k,v){try{localStorage.setItem('gs_'+k,v);}catch(e){}}};
@@ -54,11 +30,20 @@
   function reveal(els,stagger){if(!rvIO)return; [].forEach.call(els,function(el,i){el.classList.add('rv'); if(stagger)el.style.transitionDelay=Math.min(i,7)*40+'ms'; rvIO.observe(el);});}
   reveal(document.querySelectorAll('.band .head,.sr-head,.reels h2,.about>div:first-child,.pillar,.dial'));
 
-  /* Service cost estimator */
-  var keys=Object.keys(svc);
-  if($('statSvc'))$('statSvc').textContent=keys.map(function(k){return svc[k].n.replace(/\s*\(.*\)$/,'')}).filter(function(v,i,a){return a.indexOf(v)===i}).length;
+  /* Service cost estimator: the car list is built from the data file, grouped by brand, so new cars appear without code changes */
   var sSel=$('sModel');
-  var savedCar=store.get('car'); if(savedCar&&svc[savedCar])sSel.value=savedCar;
+  function svcLoad(d){
+    var cars=(d&&d.cars)||[], groups={}, order=[];
+    cars.forEach(function(c){svc[c.key]=c; if(!groups[c.brand]){groups[c.brand]=[];order.push(c.brand);} groups[c.brand].push(c);});
+    order.sort(function(x,y){var ix=groups[x].some(function(c){return c.inShowroom;}),iy=groups[y].some(function(c){return c.inShowroom;}); return ix===iy?x.localeCompare(y):(ix?-1:1);});
+    sSel.innerHTML=order.map(function(b){return '<optgroup label="'+esc(b)+(groups[b].some(function(c){return c.inShowroom;})?'':' (not in our showroom yet)')+'">'+groups[b].slice().sort(function(x,y){return x.n.localeCompare(y.n);}).map(function(c){return '<option value="'+esc(c.key)+'">'+esc(c.n.replace(new RegExp('^'+b+'\\s+'),''))+'</option>';}).join('')+'</optgroup>';}).join('');
+    svcOrder=cars.map(function(c){return c.key;});
+    var models=svcOrder.map(function(k){return svc[k].n.replace(/\s*\(.*\)$/,'');}).filter(function(v,i,a){return a.indexOf(v)===i;}).length;
+    if($('statSvc'))$('statSvc').textContent=models;
+    if($('svcChip'))$('svcChip').textContent=models+' cars · '+order.length+' brands';
+    var savedCar=store.get('car'); sSel.value=(savedCar&&svc[savedCar])?savedCar:(svc.creta?'creta':svcOrder[0]);
+    est();
+  }
   var shown={lo:0,hi:0}, seen=reduce||!hasIO, raf=0;
   function countTo(lo,hi){
     var el=$('sTotal'), from={lo:shown.lo,hi:shown.hi}, t0=null;
@@ -75,7 +60,7 @@
   }
   function est(){
     var c=svc[sSel.value]; if(!c)return;
-    store.set('car',sSel.value);
+    if(est.ready)store.set('car',sSel.value);
     var lo=0,hi=0,max=0,mi=0;
     c.y.forEach(function(r,i){lo+=r[0];hi+=r[1];if(r[1]>max){max=r[1];mi=i;}});
     $('sTotalSr').textContent='Estimated 5-year total: '+rng2(lo,hi);
@@ -87,20 +72,20 @@
       return '<div class="bar'+(i===mi?' max':'')+'"><span>Year '+(i+1)+'</span><div class="track"><div class="fill" data-w="'+w+'" style="width:'+start+'"></div></div><span class="amt">'+rng2(r[0],r[1])+'</span></div>';
     }).join('');
     if(seen)growBars();
-    $('sNote').textContent=c.n+'. Service interval: '+c.k+'.'+(c.note?' '+c.note:'');
+    $('sNote').textContent=c.n+'. Service interval: '+c.k+'.'+(c.note?' '+c.note:'')+(c.src?' Source: '+c.src+'.':'');
   }
   function growBars(){
     var fills=$('sBars').querySelectorAll('.fill');
     void $('sBars').offsetWidth;
     requestAnimationFrame(function(){[].forEach.call(fills,function(f){f.style.width=f.getAttribute('data-w')+'%';});});
   }
-  sSel.addEventListener('change',est);
-  est();
+  sSel.addEventListener('change',function(){est.ready=true; est();});
+  var svcReady=fetch('data/service.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(d){svcLoad(d);return d;}).catch(function(){sSel.innerHTML='<option>Couldn\'t load the service data. Please refresh.</option>';return null;});
   if(!seen){
     var svIO=new IntersectionObserver(function(es){if(es[0].isIntersecting){svIO.disconnect(); seen=true; var t=shown; shown={lo:0,hi:0}; countTo(t.lo,t.hi); growBars();}},{threshold:.35});
     svIO.observe($('sBars'));
   }
-  $('sShare').addEventListener('click',function(){shareLink('#service/'+sSel.value,'GearStories service cost: '+svc[sSel.value].n);});
+  $('sShare').addEventListener('click',function(){if(svc[sSel.value])shareLink('#service/'+sSel.value,'GearStories service cost: '+svc[sSel.value].n);});
 
   /* News */
   var news=[],tag='All',firstNews=true;
@@ -140,7 +125,7 @@
   function lakhTxt(l){return l>=100?'₹'+(l/100).toFixed(l>=1000?1:2).replace(/\.?0+$/,'')+' crore':'₹'+(Math.round(l*100)/100).toString()+' lakh';}
   function priceTxt(p){var l=p/1e5; return l>=100?'₹'+(l/100).toFixed(2)+' Cr':'₹'+l.toFixed(2)+' L';}
   function buildSteps(minP,maxP){
-    var lo=Math.floor(minP/5e4)*0.5, hi=Math.ceil(maxP/1e5), out=[], v=lo;
+    var lo=Math.ceil(minP/5e4)*0.5, hi=Math.ceil(maxP/1e5), out=[], v=lo;
     while(v<30&&v<hi){out.push(+v.toFixed(2)); v+=0.5;}
     v=Math.max(v,30); while(v<100&&v<hi){out.push(v); v+=2.5;}
     v=Math.max(v,100); while(v<hi){out.push(v); v+=10;}
@@ -204,9 +189,10 @@
     var lead={value:'Best value for your budget',score:'Most car for your budget',price:'Lowest price that fits'}[sortBy];
     el.innerHTML='<p class="vcount">'+out.length+' car'+(out.length>1?'s':'')+' and '+list.length+' versions fit. Showing the best version of each.</p>'+top.map(function(r,i){
       var vi=Math.round(r.val/bestVal*100), why=reasons(r), gaps=[];
-      if(r.eff==null)gaps.push('mileage'); if(r.featKnown===0)gaps.push('trim features');
+      if(r.featKnown===0)gaps.push('trim features');
       return '<div class="vcard'+(i===0?' top1':'')+'"><div class="vmain">'+(i===0?'<span class="best">'+lead+'</span>':'')+'<h4>'+esc(famName(r))+'</h4><div class="v">'+esc(r.v)+' · '+esc(r.fuel||'')+(r.gear?' '+esc(r.gear):'')+(r.ps?' · '+r.ps+' PS':'')+(r.seats?' · '+r.seats+' seats':'')+'</div>'+
         '<div class="vtags"><span class="vsc" title="GearStories score out of 100">Score '+Math.round(r.u)+'</span><span class="vvi" title="Score for the money, best in this list = 100">Value '+vi+'</span>'+why.map(function(w){return '<span>'+esc(w)+'</span>';}).join('')+'</div>'+
+        (r.eff==null?'<div class="vgap">No published mileage figure, so mileage is not counted.</div>':(r.effA?'<div class="vgap">Mileage: the ARAI figure listed by Autocar India, as the brochure gives none.</div>':''))+
         (gaps.length?'<div class="vgap">Not in the brochure: '+gaps.join(' and ')+', so not counted.</div>':'')+
         (r.nc?'<div class="vgap">Price from the maker\'s site, which names no city.</div>':'')+
         '</div><div class="price">'+priceTxt(r.p)+'</div></div>';
@@ -233,7 +219,7 @@
     $('vHowBody').innerHTML='<p>Each version gets a score out of 100. We rank each fact against every other priced version in our showroom, then weight it by how you drive. Right now, for '+STY[style].n.toLowerCase()+' and '+cityR.value+'% city driving:</p><ul class="vw">'+rows+'</ul>'+
       '<p><b>Best value</b> divides the score by the square root of the price, so a car that costs twice as much has to score about 1.4 times higher to tie. <b>Most car</b> ranks on score alone.</p>'+
       '<p>Features are read from each trim\'s brochure feature list: 6 or more airbags, ESC, ADAS, disc brakes all round, tyre pressure monitor and hill hold count as safety; sunroof, wireless phone mirroring, auto climate, rear AC vents, cruise, ventilated seats, LED headlamps, alloys, connected car tech, push start, an 8-inch or bigger touchscreen, rear camera and sensors, 360° camera and paddles count as comfort. An item fitted only on some versions of a trim counts as part.</p>'+
-      '<p>When a brochure leaves a fact out, that fact is skipped for that car rather than guessed, and the card says so. The weights are our judgement, not a maker or reviewer rating, and the percentages change as you move the sliders. Service cost counts only where Spinny or V3Cars publish a 5-year figure.</p>';
+      '<p>When a brochure leaves a fact out, that fact is skipped for that car rather than guessed, and the card says so. The weights are our judgement, not a maker or reviewer rating, and the percentages change as you move the sliders. Mileage comes from the brochure; where the brochure gives none, we use the ARAI figure listed by Autocar India and the card says so. Service cost counts only where Spinny or V3Cars publish a 5-year figure for that car and engine.</p>';
   }
   /* Eyeing a car: same money or less elsewhere, trade-offs, and where to step up next */
   function drawEyeModels(){
@@ -257,7 +243,7 @@
     if(a.featKnown&&b.featKnown){var ga=[],lo=[]; F.keys.forEach(function(k){var x=a.fm[k[0]]||0,y=b.fm[k[0]]||0; if(y>=1&&x<1)ga.push(k[1].toLowerCase()); if(x>=1&&y<1)lo.push(k[1].toLowerCase());});
       if(ga.length)plus.push('adds '+ga.slice(0,4).join(', ')+(ga.length>4?' and '+(ga.length-4)+' more':''));
       if(lo.length)minus.push('loses '+lo.slice(0,3).join(', ')+(lo.length>3?' and '+(lo.length-3)+' more':''));}
-    if(a.eff!=null&&b.eff==null&&pool(a)===pool(b))minus.push('mileage not in its brochure');
+    if(a.eff!=null&&b.eff==null&&pool(a)===pool(b))minus.push('no published mileage');
     return {plus:plus,minus:minus};
   }
   function altCard(a,r,tag){
@@ -281,10 +267,9 @@
       '<h5>Resale</h5><p class="note">'+(rs?esc(rs.text)+' <span class="esrc">'+esc(rs.src)+'</span>':'We haven\'t found a published resale figure for this car that we can cite, so we don\'t guess one.')+'</p>';
   }
   /* Share-link routes: #service/<car> and #variant?b=&body=&fuel=&tr=&ppl=&city=&st=&o= (the showroom keeps #car/ and #compare) */
-  /* Share-link routes: #service/<car> and #variant?b=&body=&fuel=&tr= (the showroom keeps #car/ and #compare) */
   function openShared(){
     var h=location.hash||'', m;
-    if((m=h.match(/^#service\/([\w-]+)$/))&&svc[m[1]]){sSel.value=m[1]; est(); go('service');}
+    if((m=h.match(/^#service\/([\w-]+)$/))){var k=m[1]; svcReady.then(function(){if(svc[k]){sSel.value=k; est(); go('service');}});}
     else if(/^#variant\?/.test(h)){
       var ps={}; h.slice(9).split('&').forEach(function(kv){var p=kv.split('=');if(p[0])ps[p[0]]=decodeURIComponent(p[1]||'');});
       var b=parseFloat(ps.b); if(!isNaN(b)){F.want=b; if(F.steps.length)setBudget(b);}
@@ -320,7 +305,7 @@
   howDraw();
   Promise.all([
     fetch('data/finder.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.json();}),
-    fetch('data/service.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null;}).catch(function(){return null;}),
+    svcReady,
     fetch('data/brands.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null;}).catch(function(){return null;})
   ]).then(function(res){
     var j=res[0], sv=res[1], br=res[2], bn={};
@@ -332,7 +317,7 @@
       var fm=j.fams[r.fi]; j.famFields.forEach(function(k,i){r[k]=fm[i];});
       r.bn=bn[r.b]||r.b; r.fm={}; j.keys.forEach(function(k,i){var c=r.feat.charAt(i); r.fm[k[0]]=c==='1'?1:(c==='h'?.5:0);});
       if(r.featKnown===0&&r.feat.charAt(j.keys.length-1)==='0')r.fm.discs4=null;
-      r.tr=r.gear?(r.gear==='MT'?'Manual':'Automatic'):null;
+      r.tr=r.gear?(r.gear==='MT'?'Manual':'Automatic'):null; r.effA=r.effX!=null&&r.effX>=0;
       var sc=svcBy[r.m+'|'+r.f+'|'+r.fuel]||svcBy[r.m+'|'+r.fuel]||svcBy[r.m+'|'+r.f]||svcBy[r.m];
       if(sc){r.svc=sc.total; r.svcN=sc.n;}
       return r;
