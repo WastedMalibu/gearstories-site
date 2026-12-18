@@ -88,13 +88,16 @@
   $('sShare').addEventListener('click',function(){if(svc[sSel.value])shareLink('#service/'+sSel.value,'GearStories service cost: '+svc[sSel.value].n);});
 
   /* News */
-  var news=[],tag='All',firstNews=true;
+  var news=[],tag='All',firstNews=true, LEAD={'Launch':6,'Price change':5,'Upcoming':5,'Safety':4,'EV':4,'Review':3,'Comparison':3,'Spy shots':3,'Sales':2};
+  function fig(id,big,small){var el=$(id); if(el)el.innerHTML=esc(big)+(small?'<small>'+esc(small)+'</small>':'');}
   function drawNews(){
     var list=tag==='All'?news:news.filter(function(i){return i.tag===tag;});
     if(tag==='All'&&list.length>=10)list=list.slice(0,Math.floor(list.length/5)*5); /* full rows of 5 on wide screens */
-    $('newsGrid').innerHTML=list.map(function(i){
+    var li=-1; /* front page: the strongest story leads (launches and price moves first, a summary helps) */
+    if(tag==='All'&&list.length>=5){var bs=-1; list.forEach(function(i,k){var sc=(LEAD[i.tag]||1)+(i.summary?4:0); if(sc>bs){bs=sc;li=k;}}); if(li>0){list=list.slice(); list.unshift(list.splice(li,1)[0]);} li=0;}
+    $('newsGrid').innerHTML=list.map(function(i,k){
       var u=/^https:\/\//.test(i.url)?i.url:'#';
-      return '<article class="news" data-tag="'+esc(String(i.tag||'News').toLowerCase().replace(/[^a-z0-9]+/g,'-'))+'"><span class="tag">'+esc(i.tag)+'</span><h3><a href="'+esc(u)+'" target="_blank" rel="noopener">'+esc(i.title)+'</a></h3>'+(i.summary?'<p>'+esc(i.summary)+'</p>':'')+'<span class="meta">'+esc(i.publisher)+' · '+esc(i.date)+'</span></article>';
+      return '<article class="news'+(k===li?' lead':'')+'" data-tag="'+esc(String(i.tag||'News').toLowerCase().replace(/[^a-z0-9]+/g,'-'))+'">'+(k===li?'<span class="kick">Lead story</span>':'')+'<span class="tag">'+esc(i.tag)+'</span><h3><a href="'+esc(u)+'" target="_blank" rel="noopener">'+esc(i.title)+'</a></h3>'+(i.summary?'<p>'+esc(i.summary)+'</p>':'')+'<span class="meta">'+esc(i.publisher)+' · '+esc(i.date)+'</span></article>';
     }).join('')||'<p class="note">No stories in this topic today.</p>';
     if(firstNews){firstNews=false; reveal($('newsGrid').querySelectorAll('.news'),true);}
   }
@@ -110,7 +113,11 @@
   fetch('news.json',{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(j){
     news=(j&&j.items)||[];
     if($('statNews'))$('statNews').textContent=news.length;
-    if(j.updated)$('newsDate').textContent='Updated '+j.updated;
+    if(j.updated){$('newsDate').textContent='Updated '+j.updated; var nd=new Date(String(j.updated).replace(/(\d+) (\w+) (\d+)/,'$2 $1, $3')); $('newsDay').textContent=isNaN(nd)?j.updated:nd.toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long',year:'numeric'});}
+    var pubs={}; news.forEach(function(i){pubs[i.publisher]=1;});
+    fig('fgNews',String(news.length),'from '+Object.keys(pubs).length+' publishers');
+    var pm=news.filter(function(i){return i.tag==='Price change';}).length; fig('fgPrice',String(pm),pm===1?'story on prices':'stories on prices');
+    if(news.length)$('figs').hidden=false;
     drawFilters(); drawNews();
   }).catch(function(){$('newsGrid').innerHTML='<p class="note">Today\'s news couldn\'t load. Please refresh the page.</p>';});
 
@@ -458,9 +465,32 @@
     var st=store.get('style'); if(STY[st]){style=st; pressGroup('vStyle','data-s',style);}
   })();
   guideShow(!store.get('guided')&&!/^#variant\?/.test(location.hash));
+  /* Budget tiles: how many priced versions and cars sit in each range (grows as brands are added) */
+  function tilesDraw(){
+    [].forEach.call(document.querySelectorAll('#bTiles .tile'),function(t){
+      var lo=+t.getAttribute('data-lo')*1e5, hi=+t.getAttribute('data-hi')*1e5, n=0, cs={};
+      F.rows.forEach(function(r){if(r.p>lo&&r.p<=hi){n++; cs[r.m]=1;}});
+      var c=Object.keys(cs).length;
+      t.querySelector('.tl-n').textContent=n?c+(c===1?' car':' cars')+' · '+n+(n===1?' version':' versions'):'Nothing here yet';
+      t.classList.toggle('none',!n);
+    });
+  }
+  /* A link to the hash already in the address bar fires no hashchange, so fire it by hand */
+  function goHash(h){if(location.hash===h)window.dispatchEvent(new Event('hashchange')); else location.hash=h;}
+  $('bTiles').addEventListener('click',function(e){var a=e.target.closest('a.tile'); if(!a)return; e.preventDefault(); goHash(a.getAttribute('href'));});
+  $('hFind').addEventListener('submit',function(e){
+    e.preventDefault();
+    goHash('#variant?b='+$('hBud').value+'&body='+encodeURIComponent($('hBody').value)+'&fuel=any&tr=any&ppl='+$('hPpl').value);
+  });
+  /* Corrections log */
+  fetch('data/corrections.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(j){
+    var it=(j&&j.items)||[], li=function(x){var d=new Date(x.d+'T00:00:00'); return '<li><time datetime="'+esc(x.d)+'">'+esc(isNaN(d)?x.d:d.toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'}))+'</time>'+esc(x.t)+'</li>';};
+    $('fixList').innerHTML=it.slice(0,4).map(li).join('')||'<li>No corrections yet.</li>';
+    if(it.length>4)$('fixList').insertAdjacentHTML('afterend','<details class="more"><summary>Show '+(it.length-4)+' earlier</summary><ol>'+it.slice(4).map(li).join('')+'</ol></details>');
+  }).catch(function(){$('fixList').innerHTML='<li>The log couldn\'t load. Please refresh the page.</li>';});
   howDraw();
   Promise.all([
-    fetch('data/finder.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.json();}),
+    (window.gsFinder=fetch('data/finder.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.json();})),
     svcReady,
     fetch('data/brands.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null;}).catch(function(){return null;}),
     fetch('data/reviews.json',{cache:'no-cache'}).then(function(r){return r.ok?r.json():null;}).catch(function(){return null;}),
@@ -493,5 +523,8 @@
     prep(); drawEyeModels();
     var ek=store.get('eye'); if(ek&&[].some.call($('eModel').options,function(o){return o.value===ek;})){$('eModel').value=ek; $('eModel').dispatchEvent(new Event('change')); var ev=store.get('eyeV'); if(ev&&[].some.call($('eVer').options,function(o){return o.value===ev;}))$('eVer').value=ev;}
     showBudget(); pick();
+    tilesDraw();
+    var cars=0; ((br&&br.brands)||[]).forEach(function(b){cars+=b.models||0;}); if(cars)fig('fgCars',String(cars),'from '+br.brands.length+' brands');
+    var lo=F.rows.reduce(function(a,r){return !a||r.p<a.p?r:a;},null); if(lo)fig('fgLow',lakhTxt(Math.floor(lo.p/1e3)/100),famName(lo));
   }).catch(function(){$('vOut').innerHTML='<p class="note">Prices couldn\'t load. Please refresh the page.</p>';});
 }

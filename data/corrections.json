@@ -1,0 +1,37 @@
+{
+ "about": "Corrections and changes to how GearStories shows figures, newest first. Each line says what changed and why.",
+ "items": [
+  {
+   "d": "2026-12-18",
+   "t": "Showroom cards now list power, mileage, length and trims as rows, with the starting price at the foot of the card."
+  },
+  {
+   "d": "2026-12-18",
+   "t": "Warranty filled in for 12 cars whose brochures give none, from each maker's own warranty page. Each item says \"Not from the brochure\" with its source and date."
+  },
+  {
+   "d": "2026-12-18",
+   "t": "Hyryder and Grand Vitara hybrids now show the combined system power (115.6 PS) instead of the engine alone. The Victoris hybrid stays marked \"(engine)\" because its brochure gives no system figure."
+  },
+  {
+   "d": "2026-12-18",
+   "t": "Card prices no longer round up, so a card never shows more than the cheapest version costs."
+  },
+  {
+   "d": "2026-12-18",
+   "t": "All power figures now read in PS. Where a brochure gives only kW, we convert at 1.36 PS per kW and show the brochure's kW beside it."
+  },
+  {
+   "d": "2026-12-18",
+   "t": "Jaipur prices refreshed for Alto K10, Swift, Dzire, Brezza, Victoris and Nexon. The Nexon now starts at ₹7,44,990, up from ₹7,39,990."
+  },
+  {
+   "d": "2026-12-16",
+   "t": "Mahindra prices are now labelled \"ex-showroom (no city named)\", because Mahindra's own site gives no city."
+  },
+  {
+   "d": "2026-12-16",
+   "t": "Instagram links corrected to @gearstories.in."
+  }
+ ]
+}
