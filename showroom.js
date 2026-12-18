@@ -148,7 +148,7 @@
         pj.rows.map(function(r){var on=r.trim===trim; return '<tr class="'+(on?'cur':'')+'"'+(on?'':' hidden')+'><th>'+esc(r.variant)+(r.dualTone?' <span class="sr-tag">Dual tone</span>':'')+'</th><td>'+(r.trim?esc(r.trim):'<span style="color:var(--muted)">Not in the brochure</span>')+'</td><td class="pr">'+inr(r.price)+'</td></tr>'}).join('')+
         '</tbody></table></div>'+(pj.note?'<p class="sr-note">'+esc(pj.note)+'</p>':'')+
         (pr.brochure?'<p class="sr-note">The fleet leaflet prints ₹'+pr.brochure.value.toLocaleString('en-IN')+' ex-showroom without naming a city; the Jaipur figure above is '+esc(b.name)+'\'s current one.</p>':'');
-    } else html+='<p class="lead">A Jaipur price is not available yet. We publish one only after checking it on '+esc(b.name)+'\'s own price page.</p>';
+    } else html+='<p class="lead">A Jaipur price is not available yet. We publish one only after checking it against a dated Jaipur price source'+(pr.note?'. '+esc(pr.note):'')+'.</p>';
     html+='</section>';
     // notes
     html+='<section class="sr-sec wrap" id="sr-nt"><h3>Notes and sources</h3>'+(f.flags||[]).map(function(x){return '<div class="sr-flag">'+esc(x)+'</div>'}).join('')+
