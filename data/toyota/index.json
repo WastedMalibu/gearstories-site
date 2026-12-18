@@ -2,7 +2,7 @@
  "schema": 1,
  "brand": "toyota",
  "name": "Toyota",
- "asOf": "2026-12-17",
+ "asOf": "2026-12-18",
  "source": "Toyota Kirloskar Motor brochures supplied to GearStories India",
  "models": [
   {
@@ -29,7 +29,7 @@
    ],
    "length": "3990",
    "brochurePrice": null,
-   "fromJaipur": 673000,
+   "fromJaipur": 699000,
    "priceNoCity": false
   },
   {

@@ -4,7 +4,7 @@
  "id": "urban-cruiser-ebella",
  "name": "Urban Cruiser Ebella",
  "body": "Electric",
- "asOf": "2026-12-17",
+ "asOf": "2026-12-18",
  "families": [
   {
    "id": "urban-cruiser-ebella",
@@ -1561,7 +1561,7 @@
     ],
     "noCity": false,
     "status": "checked",
-    "checked": "3 Oct 2026",
+    "checked": "18 Dec 2026",
     "source": "CarDekho Jaipur price page (www.cardekho.com/toyota/urban-cruiser-ebella/price-in-jaipur)",
     "brochure": null,
     "byTrim": {
@@ -1579,7 +1579,7 @@
       }
      ],
      "from": 2360000,
-     "note": "CarDekho only served a stored copy of this page dated 3 Oct 2026, and it lists the E3 only."
+     "note": "CarDekho's Jaipur page lists the E3 only; Toyota has announced no price for the E1 or E2."
     }
    }
   }

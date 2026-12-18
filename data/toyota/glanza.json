@@ -4,7 +4,7 @@
  "id": "glanza",
  "name": "Glanza",
  "body": "Hatchback",
- "asOf": "2026-12-17",
+ "asOf": "2026-12-18",
  "families": [
   {
    "id": "glanza",
@@ -1849,88 +1849,114 @@
     ],
     "noCity": false,
     "status": "checked",
-    "checked": "3 Oct 2026",
+    "checked": "18 Dec 2026",
     "source": "CarDekho Jaipur price page (www.cardekho.com/toyota/glanza/price-in-jaipur)",
     "brochure": null,
     "byTrim": {
      "E": {
-      "Jaipur": 673000
+      "Jaipur": 699000
      },
      "S": {
-      "Jaipur": 763000
-     },
-     "S CNG": {
-      "Jaipur": 849000
+      "Jaipur": 771000
      },
      "G": {
-      "Jaipur": 865000
+      "Jaipur": 873000
      },
-     "V": {
-      "Jaipur": 948000
+     "S CNG": {
+      "Jaipur": 876000
      },
      "G CNG": {
-      "Jaipur": 953000
+      "Jaipur": 968000
+     },
+     "V": {
+      "Jaipur": 999000
+     },
+     "V(O)": {
+      "Jaipur": 1049000
      }
     },
     "jaipur": {
      "rows": [
       {
        "variant": "E",
-       "price": 673000,
+       "price": 699000,
        "trim": "E",
        "dualTone": false
       },
       {
        "variant": "S",
-       "price": 763000,
+       "price": 771000,
        "trim": "S",
        "dualTone": false
       },
       {
        "variant": "S AMT",
-       "price": 828000,
+       "price": 831000,
        "trim": "S",
        "dualTone": false
       },
       {
+       "variant": "G",
+       "price": 873000,
+       "trim": "G",
+       "dualTone": false
+      },
+      {
        "variant": "S CNG",
-       "price": 849000,
+       "price": 876000,
        "trim": "S CNG",
        "dualTone": false
       },
       {
-       "variant": "G",
-       "price": 865000,
-       "trim": "G",
+       "variant": "S CNG AMT",
+       "price": 931000,
+       "trim": "S CNG",
        "dualTone": false
       },
       {
        "variant": "G AMT",
-       "price": 925000,
+       "price": 933000,
        "trim": "G",
        "dualTone": false
       },
       {
-       "variant": "V",
-       "price": 948000,
-       "trim": "V",
-       "dualTone": false
-      },
-      {
        "variant": "G CNG",
-       "price": 953000,
+       "price": 968000,
        "trim": "G CNG",
        "dualTone": false
       },
       {
-       "variant": "V AMT",
+       "variant": "V",
        "price": 999000,
        "trim": "V",
        "dualTone": false
+      },
+      {
+       "variant": "G CNG AMT",
+       "price": 1023000,
+       "trim": "G CNG",
+       "dualTone": false
+      },
+      {
+       "variant": "V(O)",
+       "price": 1049000,
+       "trim": "V(O)",
+       "dualTone": false
+      },
+      {
+       "variant": "V AMT",
+       "price": 1059000,
+       "trim": "V",
+       "dualTone": false
+      },
+      {
+       "variant": "V(O) AMT",
+       "price": 1098000,
+       "trim": "V(O)",
+       "dualTone": false
       }
      ],
-     "from": 673000,
-     "note": "CarDekho only served a stored copy of this page dated 3 Oct 2026. V(O) is not listed there."
+     "from": 699000
     }
    }
   }
