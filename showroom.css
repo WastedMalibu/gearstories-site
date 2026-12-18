@@ -15,6 +15,7 @@
 @media(max-width:1100px){.sr-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:640px){.sr-grid{grid-template-columns:minmax(0,1fr)}}
 .sr-grid>.sr-note{grid-column:1/-1}
+#srGrid{padding-bottom:84px}
 .sr-grid .skel{height:300px;border-radius:24px}
 .sr-card{text-align:left;appearance:none;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:24px;padding:28px;cursor:pointer;display:flex;flex-direction:column;font:inherit;
   transition:transform .4s cubic-bezier(.2,.7,.2,1),border-color .25s,opacity .4s ease-out;opacity:0;transform:translateY(16px)}

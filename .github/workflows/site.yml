@@ -32,6 +32,9 @@ jobs:
           git diff --cached --quiet || git commit -m "Daily news refresh"
           git push
 
+      - name: Stamp today's date in sitemap.xml
+        run: sed -i "s|<lastmod>[^<]*</lastmod>|<lastmod>$(TZ=Asia/Kolkata date +%F)</lastmod>|" sitemap.xml
+
       - uses: actions/configure-pages@v5
 
       - uses: actions/upload-pages-artifact@v4

@@ -75,7 +75,10 @@ for idx in sorted(glob.glob('data/*/index.json')):
             for sec in fam.get('specs',[]):
                 for r in sec['rows']:
                     if r['label']=='Max power':
-                        for v in r['values']:
+                        sysr=[x for x in sec['rows'] if x['label']=='Total system max power']
+                        sysv=sysr[0]['values'] if sysr else []
+                        for i,v in enumerate(r['values']):
+                            if i<len(sysv) and re.search(r'[\d.]+ PS',sysv[i]): v=sysv[i]
                             for seg in re.split(r';|\+',v):
                                 if seg.strip().lower().startswith(('front','engine')): continue
                                 mm=re.search(r'([\d.]+) PS',seg)

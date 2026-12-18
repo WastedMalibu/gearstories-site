@@ -10,7 +10,7 @@
   function toast(t){var el=$('#srToast'); el.textContent=t; el.classList.add('show'); clearTimeout(toast.t); toast.t=setTimeout(function(){el.classList.remove('show')},1800)}
   function cite(p,src){return '<span class="sr-cite" title="'+esc(src||'Brochure')+'">p.'+esc(p)+'</span>'}
   function inr(n){return '₹'+Number(n).toLocaleString('en-IN')}
-  function lakh(n){return n>=10000000?'₹'+String(+(n/10000000).toFixed(2))+' crore':'₹'+String(+(n/100000).toFixed(2))+' lakh'}
+  function lakh(n){return n>=10000000?'₹'+String(Math.floor(n/100000)/100)+' crore':'₹'+String(Math.floor(n/1000)/100)+' lakh'}
   function status(v,full){
     v=(v==null?'':String(v)).trim();
     if(v==='')return '<span class="st q">Not stated</span>';
@@ -46,13 +46,14 @@
       $('#srBodies').innerHTML=bodies.map(function(x){return '<button class="sr-pill" type="button" data-body="'+esc(x)+'" aria-pressed="'+(x===body)+'">'+esc(x)+'</button>'}).join('');
       $('#srAsOf').textContent=ix.models.length+' models · from '+ix.name+' brochures'; grid();});
   }
+  function trimTxt(m){var fl=(m.families||[]).filter(function(f){return f.kind==='fleet'}); if(!fl.length)return String(m.trims); var n=0; (m.families||[]).forEach(function(f){if(f.kind!=='fleet')n+=f.trims}); return n+' + '+(fl.every(function(f){return /^Tour\b/.test(f.name)})?'Tour':'fleet')}
   function grid(){
     var ms=brandIdx.models.filter(function(m){return body==='All'||m.body===body||(body==='Electric'&&isEV(m))});
     $('#srGrid').innerHTML=ms.map(function(m){
       var fam=m.families.filter(function(f){return f.kind!=='base'}).map(function(f){return f.name}).join(' · ');
       var pu=m.psMin?'PS':(m.kwMin?'kW':'PS'), lo=m.psMin||m.kwMin, hi=m.psMin?m.psMax:m.kwMax; var ps=lo?(lo===hi?lo:lo+'–'+hi):'—';
       return '<button type="button" class="sr-card" data-m="'+esc(m.id)+'"><span class="body">'+(m.channel?esc(m.channel)+' · ':'')+esc(m.body)+' · '+esc(m.fuels.join(', '))+'</span><h3>'+esc(m.name)+'</h3><span class="fams">'+(fam?'Also: '+esc(fam):'&nbsp;')+'</span>'+(m.fromJaipur?'<span class="from">From <b>'+lakh(m.fromJaipur)+'</b> · ex-showroom '+(m.priceNoCity?'(no city named)':'Jaipur')+'</span>':'')+
-        '<span class="rows"><span class="row"><span>Trims</span><b>'+esc(m.trims)+'</b></span><span class="row"><span>Power</span><b>'+(ps==='—'?'—':esc(String(ps).replace('.0',''))+' '+pu)+'</b></span><span class="row"><span>Length</span><b>'+(m.length?esc(m.length)+' mm':'—')+'</b></span></span></button>';
+        '<span class="rows"><span class="row"><span>Trims</span><b>'+esc(trimTxt(m))+'</b></span><span class="row"><span>Power</span><b>'+(ps==='—'?'—':esc(String(ps).replace('.0',''))+' '+pu)+'</b></span><span class="row"><span>Length</span><b>'+(m.length?esc(m.length)+' mm':'—')+'</b></span></span></button>';
     }).join('');
     var cards=$$('#srGrid .sr-card');
     if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -40px'}); cards.forEach(function(c,i){c.style.transitionDelay=(i%4)*50+'ms';io.observe(c)})} else cards.forEach(function(c){c.classList.add('in')});
@@ -96,7 +97,8 @@
     var src=f.source.label;
     var kpi=function(label){for(var g=0;g<f.specs.length;g++)for(var r=0;r<f.specs[g].rows.length;r++){var row=f.specs[g].rows[r]; if(row.label===label) return row}};
     var pw=kpi('Max power'), tq=kpi('Max torque'), len=kpi('Overall length'), wb=kpi('Wheelbase'), rng=kpi('Range (MIDC P1+P2, ARAI)')||kpi('Range*')||kpi('Range (MIDC P1+P2)')||kpi('Range (ARAI)');
-    var unitOf=function(re){return pw?pw.values.map(function(v){var x=v.match(re);return x?x.map(function(y){return y.replace(/[^\d.]/g,'')}).join('/'):''}).filter(Boolean):[]};
+    var sys=kpi('Total system max power'), one=function(y){var n=+y.replace(/[^\d.]/g,'');return String(Math.round(n*10)/10)};
+    var unitOf=function(re){return pw?pw.values.map(function(v,i){var sv=sys&&sys.values[i]; if(sv&&re.test(sv)){re.lastIndex=0; v=sv} re.lastIndex=0; var x=v.match(re);return x?x.map(one).join(' / '):''}).filter(Boolean):[]};
     var ps=unitOf(/[\d.]+ ?PS\b/g), pwu='PS'; if(!ps.length){ps=unitOf(/[\d.]+ ?kW/g); pwu='kW';}
     var uniq=function(a){return a.filter(function(v,i){return a.indexOf(v)===i})};
     var kp=[
@@ -192,10 +194,10 @@
     if(!cmp.length){sheet('Compare','<div class="wrap sr-hero"><h2>Compare</h2><div class="sr-empty">Open any car, pick a trim and choose “Add to compare”. You can compare up to four trims from different cars.</div></div>');return}
     Promise.all(cmp.map(function(c){var b=brands.filter(function(x){return x.id===c.b})[0]; return get(b.file).then(function(ix){var mv=moved(ix,c.m); if(mv){c.m=mv.to; c.f=mv.family; save()} var meta=ix.models.filter(function(x){return x.id===c.m})[0]; return get(meta.file)}).then(function(m){var f=m.families.filter(function(x){return x.id===c.f})[0]; return {c:c,m:m,f:f,ti:f.trims.indexOf(c.t)}})}))
     .then(function(items){
-      var spec=function(it,label){for(var g=0;g<it.f.specs.length;g++)for(var r=0;r<it.f.specs[g].rows.length;r++){var row=it.f.specs[g].rows[r];if(row.label===label){var u=row.values.filter(function(v,i,a){return a.indexOf(v)===i});return u.join(' / ')+(row.unit&&u[0]&&!/Not stated/.test(u[0])?' '+row.unit:'')}}return '—'};
-      var plan=function(it){return it.f.plan.filter(function(p){var c=p.cells[it.ti];return c&&c!=='-'}).map(function(p){var c=p.cells[it.ti];return p.label+(c!=='Yes'&&c!=='S'?' ('+c+')':'')}).join('; ')||it.f.specCols.join('; ')};
+      var spec=function(it,label){for(var g=0;g<it.f.specs.length;g++)for(var r=0;r<it.f.specs[g].rows.length;r++){var row=it.f.specs[g].rows[r];if(row.label===label){var u=row.values.filter(function(v,i,a){return v!=='-'&&a.indexOf(v)===i}); if(!u.length)return '—';return u.join(' / ')+(row.unit&&u[0]&&!/Not stated/.test(u[0])?' '+row.unit:'')}}return '—'};
+      var plan=function(it){var ps=it.f.plan.filter(function(p){var c=p.cells[it.ti];return c&&c!=='-'}); var t=ps.map(function(p){var c=p.cells[it.ti];return p.label+(c!=='Yes'&&c!=='S'?' ('+c+')':'')}).join('; '); if(!t)return it.f.specCols.join('; '); var col=it.f.specCols[it.ti]; if(col&&it.f.trims.join('|')===it.f.specCols.join('|')&&!/petrol|diesel|cng|hybrid|kwh|electric|battery/i.test(t))t=col+': '+t; return t};
       var price=function(it){var pj=it.f.price&&it.f.price.jaipur;if(!pj)return '—';var r=pj.rows.filter(function(x){return x.trim===it.c.t});return r.length?'From '+inr(Math.min.apply(null,r.map(function(x){return x.price})))+' ('+(it.f.price.noCity?'no city named':'Jaipur')+', tentative)':'—'};
-      var keys=[['Price',price],['Powertrains',plan],['Max power',function(it){return spec(it,'Max power')}],['Max torque',function(it){return spec(it,'Max torque')}],['Transmission',function(it){return spec(it,'Type')}],
+      var keys=[['Price',price],['Powertrains',plan],['Max power',function(it){return spec(it,'Max power')}],['Hybrid system power',function(it){return spec(it,'Total system max power')}],['Max torque',function(it){return spec(it,'Max torque')}],['Transmission',function(it){return spec(it,'Type')}],
         ['Length',function(it){return spec(it,'Overall length')}],['Width',function(it){return spec(it,'Overall width')}],['Height',function(it){return spec(it,'Overall height')}],['Wheelbase',function(it){return spec(it,'Wheelbase')}],
         ['Fuel tank',function(it){return spec(it,'Fuel tank capacity')}],['Battery',function(it){return spec(it,'Battery')}],['Range',function(it){var v=spec(it,'Range (MIDC P1+P2, ARAI)');return v==='—'?spec(it,'Range (ARAI)'):v}],['Rear brakes',function(it){return spec(it,'Rear brakes')}],
         ['Colours',function(it){var n=0;it.f.colours.groups.forEach(function(g){n+=g.items.length});return n+' listed'}],

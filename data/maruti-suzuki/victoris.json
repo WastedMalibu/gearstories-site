@@ -105,9 +105,9 @@
        "values": [
         "103.06 PS (75.8 kW) @ 6000 rpm",
         "100.6 PS (74 kW) @ 6000 rpm (petrol mode); 87.8 PS (64.6 kW) @ 5500 rpm (CNG mode)",
-        "92.45 PS (68 kW) @ 5500 rpm"
+        "92.45 PS (68 kW) @ 5500 rpm (engine)"
        ],
-       "note": null,
+       "note": "The brochure gives the strong hybrid’s engine power only, with no combined system figure.",
        "page": 14
       },
       {
