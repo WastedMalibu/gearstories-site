@@ -259,12 +259,10 @@
     var across=best(F.rows.filter(function(r){return r.m!==a.m&&r.p<=a.p&&r.p>=a.p*.8&&r.u>=a.u+4&&(r.seats||5)>=Math.min(ppl,a.seats||5);})).slice(0,3);
     var ups=NEXT[a.seg]||[], up=best(F.rows.filter(function(r){return r.m!==a.m&&ups.indexOf(r.seg)>=0&&r.p>a.p*1.1&&r.p<=a.p*1.6&&r.u>a.u;})).slice(0,2);
     var same=best(F.rows.filter(function(r){return r.m===a.m&&r.f===a.f&&r.p<=a.p*1.08&&r.p>a.p&&r.u>=a.u+3;}));
-    var rs=(F.resale||{})[a.m];
     el.innerHTML='<p class="eme">'+esc(famName(a))+' '+esc(a.v)+' scores <b>'+Math.round(a.u)+'</b> at '+priceTxt(a.p)+' for the way you drive.</p>'+
       (same.length?altCard(a,same[0],'Same car, small stretch'):'')+
       (across.length?'<h5>Same money or less, more car</h5>'+across.map(function(r){return altCard(a,r,r.seg);}).join(''):'<h5>Same money or less, more car</h5><p class="note">Nothing in our showroom beats it clearly at this price for the way you drive. Good pick.</p>')+
-      (up.length?'<h5>Where you could step up next</h5>'+up.map(function(r){return altCard(a,r,r.seg);}).join(''):'')+
-      '<h5>Resale</h5><p class="note">'+(rs?esc(rs.text)+' <span class="esrc">'+esc(rs.src)+'</span>':'We haven\'t found a published resale figure for this car that we can cite, so we don\'t guess one.')+'</p>';
+      (up.length?'<h5>Where you could step up next</h5>'+up.map(function(r){return altCard(a,r,r.seg);}).join(''):'');
   }
   /* Share-link routes: #service/<car> and #variant?b=&body=&fuel=&tr=&ppl=&city=&st=&o= (the showroom keeps #car/ and #compare) */
   function openShared(){
@@ -311,7 +309,7 @@
   ]).then(function(res){
     var j=res[0], sv=res[1], br=res[2], bn={};
     ((br&&br.brands)||[]).forEach(function(b){bn[b.id]=b.name;});
-    F.keys=j.keys; F.resale=(sv&&sv.resale)||{};
+    F.keys=j.keys;
     var svcBy={}; ((sv&&sv.cars)||[]).forEach(function(c){if(c.match)c.match.forEach(function(m){svcBy[m]=c;});});
     F.rows=j.rows.map(function(a){
       var r={}; j.rowFields.forEach(function(k,i){r[k]=a[i];});
