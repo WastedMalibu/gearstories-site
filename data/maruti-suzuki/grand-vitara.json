@@ -107,7 +107,17 @@
        "unit": "",
        "values": [
         "75.8 kW @ 6000 rpm (103.06 PS)",
-        "System 85 kW (115.56 PS); engine 68 kW @ 5500 rpm (92.45 PS)"
+        "System 85 kW (115.56 PS)"
+       ],
+       "note": null,
+       "page": 15
+      },
+      {
+       "label": "Engine power (hybrid)",
+       "unit": "",
+       "values": [
+        "-",
+        "68 kW @ 5500 rpm (92.45 PS)"
        ],
        "note": null,
        "page": 15
@@ -2182,7 +2192,6 @@
    "footnotes": [
     "Zeta (O), Alpha (O), Zeta+ (O) and Alpha+ (O) add the panoramic sunroof; the brochure prints them in the same columns as Zeta, Alpha, Zeta+ and Alpha+ (page 15).",
     "Alpha ALLGRIP and Alpha ALLGRIP (O) share the Alpha column; ALLGRIP-only items are marked (page 15).",
-    "Kerb weights marked * vary by variant (page 15).",
     "Remote AC works only on automatic variants; Suzuki Connect is subscription based (page 15)."
    ],
    "colours": {
