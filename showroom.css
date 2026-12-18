@@ -155,7 +155,7 @@ body.sr-lock{overflow:hidden}
 .sr-door::before{content:"";position:absolute;inset:0;background:radial-gradient(80% 70% at 50% 0%,rgba(201,162,75,.22),transparent 70%),linear-gradient(180deg,rgba(15,42,34,.55),rgba(15,42,34,.92));pointer-events:none}
 .sr-door>*{position:relative}
 .sr-dk{margin:0;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#D8B665}
-.sr-door h3{margin:14px auto 0;max-width:18ch;font-size:clamp(30px,4.4vw,58px);line-height:1.04;letter-spacing:-.035em;color:#F4EFE4;text-wrap:balance}
+.sr-door h3{margin:14px auto 0;max-width:24ch;font-size:clamp(30px,4.4vw,58px);line-height:1.04;letter-spacing:-.035em;color:#F4EFE4;text-wrap:balance}
 .sr-door h3 span{display:block;color:#E2C27A}
 .sr-dp{margin:14px auto 0;color:#B5C7BE;font-size:17px}
 .sr-doors{display:grid;grid-template-columns:repeat(auto-fit,minmax(132px,1fr));gap:14px;max-width:980px;margin:clamp(28px,4vw,44px) auto 0;perspective:900px}

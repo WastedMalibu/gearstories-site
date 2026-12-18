@@ -345,7 +345,7 @@
         '<dl class="vmen"><dt>Next to '+esc(famName(lead))+'</dt><dd>'+esc((d.plus.length?'Gives you '+said(d.plus).join('; ')+'. ':'')+(d.minus.length?'But '+said(d.minus).join('; ')+'.':''))+'</dd></dl>');}
     xn+=P.less.length+P.str.length;
     if(P.less.length)x+='<p class="vsplit">Spend less</p>'+P.less.map(function(r){var d=diffs(lead,r);
-      return vcard(r,'','','saves '+moneyTxt(lead.p-r.p),'<dl class="vmen"><dt>Next to our pick</dt><dd>'+esc('You save '+moneyTxt(lead.p-r.p)+(d.minus.length?', with '+said(d.minus.slice(0,2)).join('; '):'')+'.')+'</dd></dl>');}).join('');
+      return vcard(r,'','','saves '+moneyTxt(lead.p-r.p),'<dl class="vmen"><dt>Next to our pick</dt><dd>'+esc('You save '+moneyTxt(lead.p-r.p)+(d.minus.length?'. Trade-off: '+said(d.minus.slice(0,2)).join('; '):'')+'.')+'</dd></dl>');}).join('');
     if(P.str.length)x+='<p class="vsplit">Stretch a little</p>'+P.str.map(function(r){var d=diffs(lead,r);
       return vcard(r,'','',moneyTxt(r.p-bud)+' over budget','<dl class="vmen"><dt>Worth the wait?</dt><dd>'+esc('Save '+moneyTxt(r.p-bud)+' more and you get '+famName(r)+' '+r.v+(d.plus.length?': '+said(d.plus.slice(0,3)).join('; '):'')+'.'+(d.minus.length?' The catch: '+said(d.minus.slice(0,1)).join('')+'.':''))+'</dd></dl>');}).join('');
     el.innerHTML=h+moreWrap(x,xn,xn===1?'option':'options');
