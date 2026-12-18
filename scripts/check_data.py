@@ -31,5 +31,25 @@ for b in brands:
                     if not isinstance(r.get('price'), int) or r['price'] < 100000: errs.append(f"{tag}: bad price for '{r.get('variant')}'")
                     if r.get('trim') is not None and r['trim'] not in f['trims']: errs.append(f"{tag}: price row '{r['variant']}' points to unknown trim '{r['trim']}'")
                 if pj.get('from') != min(r['price'] for r in pj['rows']): errs.append(f"{tag}: 'from' price is not the lowest row")
+# Size alarm (18 Dec): warns before a new brand or brochure makes the site slow. Warnings don't stop a publish.
+KB = 1024
+LIMITS = [('data/finder.json', 400), ('data/service.json', 100), ('news.json', 60), ('index.html', 80),
+          ('app.js', 150), ('showroom.js', 120), ('style.css', 100), ('showroom.css', 60)]
+warns = []
+for f, lim in LIMITS:
+    sz = os.path.getsize(os.path.join(root, f))
+    if sz > lim * KB: warns.append(f"{f} is {sz // KB} KB, over its {lim} KB limit")
+for b in brands:
+    for m in json.load(open(os.path.join(root, b['file'])))['models']:
+        sz = os.path.getsize(os.path.join(root, m['file']))
+        if sz > 250 * KB: warns.append(f"{m['file']} is {sz // KB} KB, over the 250 KB limit for one car")
+for f in os.listdir(os.path.join(root, 'img')):
+    sz = os.path.getsize(os.path.join(root, 'img', f))
+    if sz > 150 * KB: warns.append(f"img/{f} is {sz // KB} KB, over the 150 KB limit for one image")
+up = sum(os.path.getsize(os.path.join(root, f)) for f in ['index.html', 'style.css', 'showroom.css', 'app.js', 'showroom.js', 'news.json',
+         'data/finder.json', 'data/service.json', 'data/brands.json', 'data/corrections.json', 'data/reviews.json', 'data/review-notes.json'])
+if up > 900 * KB: warns.append(f"first-load files total {up // KB} KB before compression, over the 900 KB limit")
+for w in warns: print('SIZE WARNING:', w)
+print(f"Sizes: first-load files {up // KB} KB before compression; finder data {os.path.getsize(os.path.join(root, 'data/finder.json')) // KB} KB")
 print('\n'.join(errs) or f"OK: {sum(len(json.load(open(os.path.join(root,b['file'])))['models']) for b in brands)} models checked")
 sys.exit(1 if errs else 0)

@@ -77,7 +77,7 @@
   }
   function effRow(bid,m){
     if(!EFF)return '<span class="row"><span>Mileage</span><b>…</b></span>';
-    var o=EFF[bid+'|'+m.id]||{}, ev=m.body==='Electric'||(!o.liq&&!o.cng&&!!o.ev), c=ev?o.ev:(o.liq||o.cng);
+    var o=EFF[bid+'|'+m.id]||{}, ice=(m.fuels||[]).some(function(f){return f!=='Electric'}), ev=m.body==='Electric'||(m.fuels?!ice:(!o.liq&&!o.cng&&!!o.ev)), c=ev?o.ev:(o.liq||o.cng);
     if(c&&c.star)$('#srStar').hidden=false;
     var v=c?(c.u!=='km'?'Up to ':'')+String(c.v).replace(/\.0$/,'')+' '+c.u+(c.star?'*':''):'Not in brochure';
     return '<span class="row"><span>'+(ev?'Range':'Mileage')+'</span><b'+(c?'':' class="na"')+(c&&c.star?' title="ARAI figure listed by Autocar India, not from the brochure"':'')+'>'+esc(v)+'</b></span>';
