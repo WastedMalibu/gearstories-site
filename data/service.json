@@ -524,9 +524,11 @@
    ],
    "note": "",
    "src": "Spinny's 5-year running cost guide for this car (updated November to December 2026)",
-   "match": [],
+   "match": [
+    "amaze"
+   ],
    "total": 21000,
-   "inShowroom": false
+   "inShowroom": true
   },
   {
    "key": "hector",

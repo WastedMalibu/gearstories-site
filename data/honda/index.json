@@ -1,0 +1,136 @@
+{
+ "schema": 1,
+ "brand": "honda",
+ "name": "Honda",
+ "asOf": "2026-12-19",
+ "source": "Honda Cars India brochures supplied to GearStories India",
+ "models": [
+  {
+   "id": "alpha",
+   "name": "ALPHA",
+   "body": "Electric",
+   "file": "data/honda/alpha.json",
+   "families": [
+    {
+     "id": "alpha",
+     "name": "ALPHA",
+     "kind": "base",
+     "trims": 3
+    }
+   ],
+   "trims": 3,
+   "psMin": 165,
+   "psMax": 165,
+   "fuels": [
+    "Electric"
+   ],
+   "length": "4359",
+   "brochurePrice": null,
+   "fromJaipur": 1899000,
+   "priceNoCity": false
+  },
+  {
+   "id": "amaze",
+   "name": "Amaze",
+   "body": "Sedan",
+   "file": "data/honda/amaze.json",
+   "families": [
+    {
+     "id": "amaze",
+     "name": "Amaze",
+     "kind": "base",
+     "trims": 3
+    }
+   ],
+   "trims": 3,
+   "psMin": 90,
+   "psMax": 90,
+   "fuels": [
+    "Petrol"
+   ],
+   "length": "3995",
+   "brochurePrice": null,
+   "fromJaipur": 765400,
+   "priceNoCity": false
+  },
+  {
+   "id": "city",
+   "name": "City",
+   "body": "Sedan",
+   "file": "data/honda/city.json",
+   "families": [
+    {
+     "id": "city",
+     "name": "City",
+     "kind": "base",
+     "trims": 4
+    },
+    {
+     "id": "city-ehev",
+     "name": "City e:HEV",
+     "kind": "variant",
+     "trims": 1
+    }
+   ],
+   "trims": 5,
+   "psMin": 121,
+   "psMax": 126,
+   "fuels": [
+    "Hybrid",
+    "Petrol"
+   ],
+   "length": "4594",
+   "brochurePrice": null,
+   "fromJaipur": 1199900,
+   "priceNoCity": false
+  },
+  {
+   "id": "elevate",
+   "name": "Elevate",
+   "body": "SUV",
+   "file": "data/honda/elevate.json",
+   "families": [
+    {
+     "id": "elevate",
+     "name": "Elevate",
+     "kind": "base",
+     "trims": 6
+    }
+   ],
+   "trims": 6,
+   "psMin": 121,
+   "psMax": 121,
+   "fuels": [
+    "Petrol"
+   ],
+   "length": "4312",
+   "brochurePrice": null,
+   "fromJaipur": 1180000,
+   "priceNoCity": false
+  },
+  {
+   "id": "zr-v",
+   "name": "ZR-V",
+   "body": "SUV",
+   "file": "data/honda/zr-v.json",
+   "families": [
+    {
+     "id": "zr-v",
+     "name": "ZR-V",
+     "kind": "base",
+     "trims": 1
+    }
+   ],
+   "trims": 1,
+   "psMin": 184,
+   "psMax": 184,
+   "fuels": [
+    "Hybrid"
+   ],
+   "length": "4567",
+   "brochurePrice": null,
+   "fromJaipur": 4999900,
+   "priceNoCity": false
+  }
+ ]
+}

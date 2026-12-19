@@ -1,0 +1,2782 @@
+{
+ "schema": 1,
+ "brand": "honda",
+ "id": "elevate",
+ "name": "Elevate",
+ "body": "SUV",
+ "asOf": "2026-12-19",
+ "families": [
+  {
+   "id": "elevate",
+   "name": "Elevate",
+   "kind": "base",
+   "source": {
+    "file": "Honda Elevate Brochure.pdf",
+    "label": "Honda Elevate brochure (the new Elevate)"
+   },
+   "trims": [
+    "SV",
+    "V",
+    "VX",
+    "ZX",
+    "ZX+",
+    "ZX+ Black"
+   ],
+   "plan": [
+    {
+     "label": "1.5 i-VTEC petrol, 6-speed manual",
+     "cells": [
+      "Yes",
+      "Yes",
+      "Yes",
+      "Yes",
+      "Yes",
+      "Yes"
+     ]
+    },
+    {
+     "label": "1.5 i-VTEC petrol, CVT",
+     "cells": [
+      "-",
+      "Yes",
+      "Yes",
+      "Yes",
+      "Yes",
+      "Yes"
+     ]
+    }
+   ],
+   "specCols": [
+    "1.5 petrol MT/CVT"
+   ],
+   "specPage": 34,
+   "specs": [
+    {
+     "group": "Engine",
+     "rows": [
+      {
+       "label": "Engine",
+       "unit": "",
+       "values": [
+        "1.5L i-VTEC petrol, water-cooled inline 4-cylinder DOHC with VTC, 16 valves"
+       ],
+       "note": null,
+       "page": 34
+      },
+      {
+       "label": "Displacement",
+       "unit": "cc",
+       "values": [
+        "1498"
+       ],
+       "note": null,
+       "page": 34
+      },
+      {
+       "label": "Max power",
+       "unit": "",
+       "values": [
+        "121 PS (89 kW) @ 6600 rpm"
+       ],
+       "note": null,
+       "page": 34
+      },
+      {
+       "label": "Max torque",
+       "unit": "",
+       "values": [
+        "145 Nm @ 4300 rpm"
+       ],
+       "note": null,
+       "page": 34
+      },
+      {
+       "label": "Fuel efficiency",
+       "unit": "",
+       "values": [
+        "MT 15.31 kmpl; CVT 16.61 kmpl"
+       ],
+       "note": "Fuel efficiency as certified under Rule 115 of CMVR 1989 (as the brochure states it).",
+       "page": 34
+      },
+      {
+       "label": "Fuel type",
+       "unit": "",
+       "values": [
+        "Petrol, E20 compliant"
+       ],
+       "note": null,
+       "page": 34
+      },
+      {
+       "label": "Gearbox",
+       "unit": "",
+       "values": [
+        "6-speed manual or CVT"
+       ],
+       "note": null,
+       "page": 34
+      },
+      {
+       "label": "Fuel tank",
+       "unit": "L",
+       "values": [
+        "40"
+       ],
+       "note": null,
+       "page": 34
+      }
+     ]
+    },
+    {
+     "group": "Dimensions & weight",
+     "rows": [
+      {
+       "label": "Overall length",
+       "unit": "mm",
+       "values": [
+        "4312"
+       ],
+       "note": null,
+       "page": 34
+      },
+      {
+       "label": "Overall width",
+       "unit": "mm",
+       "values": [
+        "1790"
+       ],
+       "note": null,
+       "page": 34
+      },
+      {
+       "label": "Overall height",
+       "unit": "mm",
+       "values": [
+        "1650"
+       ],
+       "note": null,
+       "page": 34
+      },
+      {
+       "label": "Wheelbase",
+       "unit": "mm",
+       "values": [
+        "2650"
+       ],
+       "note": null,
+       "page": 34
+      },
+      {
+       "label": "Kerb weight",
+       "unit": "",
+       "values": [
+        "1226 to 1291 kg"
+       ],
+       "note": null,
+       "page": 34
+      },
+      {
+       "label": "Gross weight",
+       "unit": "",
+       "values": [
+        "1650 kg (MT), 1700 kg (CVT)"
+       ],
+       "note": null,
+       "page": 34
+      },
+      {
+       "label": "Seating",
+       "unit": "",
+       "values": [
+        "5"
+       ],
+       "note": null,
+       "page": 34
+      },
+      {
+       "label": "Boot space",
+       "unit": "L",
+       "values": [
+        "458"
+       ],
+       "note": null,
+       "page": 34
+      },
+      {
+       "label": "Turning radius",
+       "unit": "m",
+       "values": [
+        "5.2"
+       ],
+       "note": null,
+       "page": 34
+      }
+     ]
+    },
+    {
+     "group": "Brakes, suspension & tyres",
+     "rows": [
+      {
+       "label": "Front suspension",
+       "unit": "",
+       "values": [
+        "McPherson strut with coil spring"
+       ],
+       "note": null,
+       "page": 34
+      },
+      {
+       "label": "Rear suspension",
+       "unit": "",
+       "values": [
+        "Torsion beam with coil spring"
+       ],
+       "note": null,
+       "page": 34
+      },
+      {
+       "label": "Front brakes",
+       "unit": "",
+       "values": [
+        "Ventilated disc"
+       ],
+       "note": null,
+       "page": 34
+      },
+      {
+       "label": "Rear brakes",
+       "unit": "",
+       "values": [
+        "Disc (CVT), drum (MT)"
+       ],
+       "note": null,
+       "page": 34
+      },
+      {
+       "label": "Parking brake",
+       "unit": "",
+       "values": [
+        "Electric with auto brake hold (CVT); mechanical (MT)"
+       ],
+       "note": null,
+       "page": 34
+      },
+      {
+       "label": "Tyres",
+       "unit": "",
+       "values": [
+        "215/60 R16 on steel wheels or 215/55 R17 on alloys; steel spare"
+       ],
+       "note": null,
+       "page": 34
+      }
+     ]
+    }
+   ],
+   "features": [
+    {
+     "section": "Safety and security",
+     "page": 41,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Honda SENSING (ADAS)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 41
+      },
+      {
+       "cat": null,
+       "label": "-Collision Mitigation Braking System (CMBS)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 41
+      },
+      {
+       "cat": null,
+       "label": "-Adaptive Cruise Control",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 41
+      },
+      {
+       "cat": null,
+       "label": "-Low-Speed Follow",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "CVT only",
+        "CVT only",
+        "CVT only"
+       ],
+       "page": 41
+      },
+      {
+       "cat": null,
+       "label": "-Lane Keeping Assist System (LKAS)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 41
+      },
+      {
+       "cat": null,
+       "label": "-Lead Car Departure Notification System",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 41
+      },
+      {
+       "cat": null,
+       "label": "-Road Departure Mitigation System",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 41
+      },
+      {
+       "cat": null,
+       "label": "-Auto High-Beam",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 41
+      },
+      {
+       "cat": null,
+       "label": "Advanced Compatibility Engineering (ACE™) Body Structure",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 41
+      },
+      {
+       "cat": null,
+       "label": "6-Airbag System (Dual Front i-SRS, Front Seats i-Side & Side Curtain)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 41
+      },
+      {
+       "cat": null,
+       "label": "Energy Absorbing Front Pretensioner Seatbelts with Load Limiter",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 41
+      },
+      {
+       "cat": null,
+       "label": "3-Point Emergency Locking retractor (ELR) Seatbelts (x5)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 41
+      },
+      {
+       "cat": null,
+       "label": "Front & Rear Seats Adjustable Head Restraints (x5)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 41
+      },
+      {
+       "cat": null,
+       "label": "ISOFIX-Compatible Rear Side Seats with Lower Anchorage & Top Tether",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 41
+      },
+      {
+       "cat": null,
+       "label": "360° Surround-Vision Camera (Multi-View)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 41
+      },
+      {
+       "cat": null,
+       "label": "LaneWatch™ Camera",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 41
+      },
+      {
+       "cat": null,
+       "label": "Multi-Angle Rear Camera with Guidelines (Normal, Wide, Top-Down Modes)",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 41
+      },
+      {
+       "cat": null,
+       "label": "Front Parking Sensors",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 41
+      },
+      {
+       "cat": null,
+       "label": "Rear Parking Sensors",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 41
+      },
+      {
+       "cat": null,
+       "label": "Rear Disc Brake",
+       "cells": [
+        "-",
+        "CVT only",
+        "CVT only",
+        "CVT only",
+        "CVT only",
+        "CVT only"
+       ],
+       "page": 41
+      },
+      {
+       "cat": null,
+       "label": "Electric Parking Brake",
+       "cells": [
+        "-",
+        "CVT only",
+        "CVT only",
+        "CVT only",
+        "CVT only",
+        "CVT only"
+       ],
+       "page": 41
+      },
+      {
+       "cat": null,
+       "label": "Auto-Brake Hold",
+       "cells": [
+        "-",
+        "CVT only",
+        "CVT only",
+        "CVT only",
+        "CVT only",
+        "CVT only"
+       ],
+       "page": 41
+      },
+      {
+       "cat": null,
+       "label": "Anti-Lock Brake System (ABS) with Electronic Brake-Force Distribution (EBD)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 41
+      },
+      {
+       "cat": null,
+       "label": "Brake Assist (BA)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 41
+      },
+      {
+       "cat": null,
+       "label": "Brake Override System",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 41
+      },
+      {
+       "cat": null,
+       "label": "Vehicle Stability Assist (VSA) with Electronic Stability & Traction Control",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 41
+      },
+      {
+       "cat": null,
+       "label": "Hill Start Assist",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 41
+      },
+      {
+       "cat": null,
+       "label": "Emergency Stop Signal",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 41
+      },
+      {
+       "cat": null,
+       "label": "Automatic Headlight Control with Light Sensor",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 41
+      },
+      {
+       "cat": null,
+       "label": "Day/ Night Inside Rear View Mirror",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 41
+      },
+      {
+       "cat": null,
+       "label": "Auto-Dimming Inside Rear-View Mirror with Frameless Design",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 41
+      },
+      {
+       "cat": null,
+       "label": "Headlight Integration with Wipers",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 41
+      },
+      {
+       "cat": null,
+       "label": "Rear Wiper & Washer (Intermittent & Reverse Gear Linked)",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 41
+      },
+      {
+       "cat": null,
+       "label": "Rear Windshield Demister",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 41
+      },
+      {
+       "cat": null,
+       "label": "Seatbelt Indicator & Reminder (All 5 Seats)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 41
+      },
+      {
+       "cat": null,
+       "label": "Speed Alarm Indicator & Reminder",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 41
+      },
+      {
+       "cat": null,
+       "label": "Door Ajar Information & Alarm",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 41
+      },
+      {
+       "cat": null,
+       "label": "Vehicle Immobilizer with Security System Alarm",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 42
+      },
+      {
+       "cat": null,
+       "label": "Dual Horn",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 42
+      },
+      {
+       "cat": null,
+       "label": "Battery Sensor",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 42
+      }
+     ]
+    },
+    {
+     "section": "Exterior design",
+     "page": 42,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Bold Mesh Front Grille with Gloss Black Upper Grille Moulding",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 42
+      },
+      {
+       "cat": null,
+       "label": "Rugged Tri-Bar Signature LED Lights",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 42
+      },
+      {
+       "cat": null,
+       "label": "Integrated LED Daytime Running Lights (DRLs), Position Lamps & Turn Indicators",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 42
+      },
+      {
+       "cat": null,
+       "label": "LED Projector Headlamps",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 42
+      },
+      {
+       "cat": null,
+       "label": "LED Projector Front Fog Lamps",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 42
+      },
+      {
+       "cat": null,
+       "label": "LED Tail Lamps with Dual Trails",
+       "cells": [
+        "S",
+        "S",
+        "-",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 42
+      },
+      {
+       "cat": null,
+       "label": "Connected LED Tail Lamps with Dual Trails",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 42
+      },
+      {
+       "cat": null,
+       "label": "Front & Rear Bumper Silver Skid Garnish",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 42
+      },
+      {
+       "cat": null,
+       "label": "Lower Door Garnish",
+       "cells": [
+        "Black",
+        "Black",
+        "Black",
+        "Two-Tone Painted",
+        "Two-Tone Painted",
+        "Black Painted"
+       ],
+       "page": 42
+      },
+      {
+       "cat": null,
+       "label": "Front, Rear, Side & Fender Lower Garnishes",
+       "cells": [
+        "Black",
+        "Black",
+        "Black",
+        "Black Painted",
+        "Black Painted",
+        "Black Painted"
+       ],
+       "page": 42
+      },
+      {
+       "cat": null,
+       "label": "Roof Rail Garnish",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "Black"
+       ],
+       "page": 42
+      },
+      {
+       "cat": null,
+       "label": "One-Touch Electric Sunroof with Slide/Tilt Function and Pinch Guard",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 42
+      },
+      {
+       "cat": null,
+       "label": "R16 Steel Wheels",
+       "cells": [
+        "S",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 42
+      },
+      {
+       "cat": null,
+       "label": "R16 Steel Wheels with Trim Cover",
+       "cells": [
+        "-",
+        "S",
+        "-",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 42
+      },
+      {
+       "cat": null,
+       "label": "Dual-Tone Diamond-Cut Berlina Black & Clear finish R17 Alloy Wheels",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 42
+      },
+      {
+       "cat": null,
+       "label": "Dual-Tone Diamond-Cut Berlina Black & Dark Clear finish R17 Alloy Wheels",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "-"
+       ],
+       "page": 42
+      },
+      {
+       "cat": null,
+       "label": "Gloss Black Painted Multi-Spoke R17 Alloy Wheels",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 42
+      },
+      {
+       "cat": null,
+       "label": "Outer Door Handles Body-Coloured Finish",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 42
+      },
+      {
+       "cat": null,
+       "label": "Shark-Fin Antenna",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 42
+      },
+      {
+       "cat": null,
+       "label": "Body-Coloured Door Mirrors",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "Black"
+       ],
+       "page": 42
+      },
+      {
+       "cat": null,
+       "label": "Integrated LED Side Turn Indicator on Door Mirrors",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 42
+      },
+      {
+       "cat": null,
+       "label": "Black Sash Tape on B-Pillar",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 42
+      },
+      {
+       "cat": null,
+       "label": "Dual-Tone Exterior Paint for Roof, A-Pillar, Shark-Fin & Door Mirrors (CVT Only)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "Dual-Tone",
+        "-"
+       ],
+       "page": 42
+      },
+      {
+       "cat": null,
+       "label": "Door Lining Inner Handle Garnish",
+       "cells": [
+        "Painted",
+        "Painted",
+        "Painted",
+        "Painted",
+        "Painted",
+        "Piano Black"
+       ],
+       "page": 42
+      }
+     ]
+    },
+    {
+     "section": "Connectivity & infotainment",
+     "page": 42,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Next Gen Honda Connect with Telematics Control Unit (TCU)",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 42
+      },
+      {
+       "cat": null,
+       "label": "-Works with Alexa",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 42
+      },
+      {
+       "cat": null,
+       "label": "-Smartwatch Connectivity",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 42
+      },
+      {
+       "cat": null,
+       "label": "Advanced Touchscreen Display Audio",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 42
+      },
+      {
+       "cat": null,
+       "label": "-20.3 cm (8\") Advanced HD Touchscreen Display Audio",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 42
+      },
+      {
+       "cat": null,
+       "label": "-26.03 cm (10.25\") Advanced HD Touchscreen Display Audio",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 42
+      },
+      {
+       "cat": null,
+       "label": "-IPS Display",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 43
+      },
+      {
+       "cat": null,
+       "label": "-Wired Smartphone Connectivity (Android Auto™, Apple CarPlay®, WebLink®)",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 43
+      },
+      {
+       "cat": null,
+       "label": "-Wireless Smartphone Connectivity (Android Auto™, Apple CarPlay®)",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 43
+      },
+      {
+       "cat": null,
+       "label": "-Voice Command Support for Smartphone Connectivity",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 43
+      },
+      {
+       "cat": null,
+       "label": "-AM/FM Digital Radio Tuner, MP3/WAV, iPod®/iPhone®",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 43
+      },
+      {
+       "cat": null,
+       "label": "-Bluetooth® for Hands Free Telephony & Audio Streaming support",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 43
+      },
+      {
+       "cat": null,
+       "label": "-Remote Control by Smartphone Application via Bluetooth®",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 43
+      },
+      {
+       "cat": null,
+       "label": "-Exclusive Sub-Display Area with Clock, Calendar, Compass, Quick Settings",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 43
+      },
+      {
+       "cat": null,
+       "label": "-Assistant Side View Monitor",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 43
+      },
+      {
+       "cat": null,
+       "label": "-Assistant Rear View Monitor",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 43
+      },
+      {
+       "cat": null,
+       "label": "USB-In Ports C-Type - Rear (x2)",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 43
+      },
+      {
+       "cat": null,
+       "label": "USB-In Ports C-Type Front (x1)",
+       "cells": [
+        "-",
+        "CVT only",
+        "CVT only",
+        "CVT only",
+        "CVT only",
+        "CVT only"
+       ],
+       "page": 43
+      },
+      {
+       "cat": null,
+       "label": "USB-In Ports A type Front (x1)",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 43
+      },
+      {
+       "cat": null,
+       "label": "Premium Surround Sound System (Speakers + Tweeters)",
+       "cells": [
+        "-",
+        "4",
+        "6 (4+2)",
+        "8 (4+4)",
+        "8 (4+4)",
+        "8 (4+4)"
+       ],
+       "page": 43
+      },
+      {
+       "cat": null,
+       "label": "Steering Mounted Audio & Hands-Free Telephone Illuminated Switches",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 43
+      },
+      {
+       "cat": null,
+       "label": "Steering Mounted Voice Recognition Switch with Illumination",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 43
+      }
+     ]
+    },
+    {
+     "section": "Interior design and colour, materials, finish",
+     "page": 43,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Premium Dual-Tone Ivory & Black Cabin",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 43
+      },
+      {
+       "cat": null,
+       "label": "Premium Dual-Tone Ivory-Black Cabin with Soft-Touch Finish",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "-"
+       ],
+       "page": 43
+      },
+      {
+       "cat": null,
+       "label": "Sporty Black Interiors with Soft-Touch Finish",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 43
+      },
+      {
+       "cat": null,
+       "label": "Instrument Panel Ambient Light (Active Orange)",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 43
+      },
+      {
+       "cat": null,
+       "label": "All 4 Doors Lining Ambient Illumination (Active Orange)",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 43
+      },
+      {
+       "cat": null,
+       "label": "Front Foot Ambient Light",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 43
+      },
+      {
+       "cat": null,
+       "label": "Front & Rear Door Pocket LED light",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 43
+      },
+      {
+       "cat": null,
+       "label": "Ambient Light (Center Console Pocket)",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 43
+      },
+      {
+       "cat": null,
+       "label": "Premium Fabric Seat Upholstery",
+       "cells": [
+        "S",
+        "S",
+        "with Stitch",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 43
+      },
+      {
+       "cat": null,
+       "label": "Exclusive Leather Seat Upholstery",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 43
+      },
+      {
+       "cat": null,
+       "label": "Leather Gear Select Knob & Boot",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 43
+      },
+      {
+       "cat": null,
+       "label": "Leather Steering Wheel with Stitch",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 43
+      },
+      {
+       "cat": null,
+       "label": "Soft Touch Leatherette Pads with Stitch on Dashboard & Door Lining",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 43
+      },
+      {
+       "cat": null,
+       "label": "Soft Touch Door Lining Armrest Pad",
+       "cells": [
+        "-",
+        "-",
+        "Fabric",
+        "Leatherette",
+        "Leatherette",
+        "Leatherette"
+       ],
+       "page": 43
+      },
+      {
+       "cat": null,
+       "label": "Door Lining Garnish",
+       "cells": [
+        "Painted",
+        "Painted",
+        "Painted",
+        "Painted",
+        "Painted",
+        "Piano Black"
+       ],
+       "page": 43
+      },
+      {
+       "cat": null,
+       "label": "AC Vents Surround Finish",
+       "cells": [
+        "Painted",
+        "Painted",
+        "Painted",
+        "Painted",
+        "Painted",
+        "Piano Black"
+       ],
+       "page": 43
+      },
+      {
+       "cat": null,
+       "label": "Steering Wheel Garnish",
+       "cells": [
+        "-",
+        "-",
+        "Gun Metallic",
+        "Gun Metallic",
+        "Gun Metallic",
+        "Piano Black"
+       ],
+       "page": 43
+      },
+      {
+       "cat": null,
+       "label": "Front AC Vents Knob & Fan/ Temperature Control Knob",
+       "cells": [
+        "Piano Black",
+        "Piano Black",
+        "Piano Black",
+        "Piano Black",
+        "Piano Black",
+        "Piano Black"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Tailgate Inside Lining Cover",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      }
+     ]
+    },
+    {
+     "section": "Comfort & convenience",
+     "page": 44,
+     "rows": [
+      {
+       "cat": null,
+       "label": "8-way Power Adjustable Driver Seat",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "4-way Power Adjustable Co-Driver Seat",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Front Ventilated Seats",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Rear Ventilated Seats",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "PM2.5 AQI display with Auto Clean Air function",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Wireless Smartphone Charger",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Honda Smart Key System with Keyless Remote (x2)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "-One-Push Start/Stop Button",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "-Touch-Sensor Based Smart Keyless Access",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "-Electrical Tailgate Lock",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "-Remote Engine Start",
+       "cells": [
+        "-",
+        "CVT only",
+        "CVT only",
+        "CVT only",
+        "CVT only",
+        "CVT only"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "-Walk-Away Auto-Lock (Customizable)",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Driver Power Windows Auto-Open/Close Function with Pinch Guard",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Follow-Me-Home / Lead-Me-To-Car Headlights (Auto Off Timer)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Automatic Folding Door Mirrors (Welcome & Auto Close Function)",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Power-Folding Door Mirrors",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Power-Adjustable Door Mirrors",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Fully Automatic Climate Control with MAX COOL mode",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Rear Air Conditioning Vents",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "PM2.5 Cabin Air Purifying Dust & Pollen Filter",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Power Central Door Lock with Driver Master Switch",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Automatic Door Locking & Unlocking",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Telescopic & Tilt Steering Adjustment for Reach & Height",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Driver Seat Height Adjuster",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Adaptive Cruise Control & LKAS Operation Switches on Steering Wheel",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "7-Speed Paddle Shifters",
+       "cells": [
+        "-",
+        "CVT only",
+        "CVT only",
+        "CVT only",
+        "CVT only",
+        "CVT only"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "LED Shift Lever Position Indicator",
+       "cells": [
+        "-",
+        "CVT only",
+        "CVT only",
+        "CVT only",
+        "CVT only",
+        "CVT only"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Easy Shift Lock Release Slot",
+       "cells": [
+        "-",
+        "CVT only",
+        "CVT only",
+        "CVT only",
+        "CVT only",
+        "CVT only"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "One-Touch Turn Signal for Lane Change Signaling",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Accessory Charging Port with Lid (Front Console x1)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Front Center Armrest & Storage Box",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Front Console Lower Pocket for Smartphones",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Floor Console Cupholders & Utility Space for Smartphones",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Rear Seat Back 60:40 Split & Foldable",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Rear Center Foldable Armrest with Cupholder",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "1L Bottle Holders in All Doors",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Assistant Back Seat Pocket",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Driver Sunvisor Vanity Mirror with Lid",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 45
+      },
+      {
+       "cat": null,
+       "label": "Driver Sunvisor Vanity Illumination",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 45
+      },
+      {
+       "cat": null,
+       "label": "Assistant Sunvisor Vanity Mirror with Lid",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 45
+      },
+      {
+       "cat": null,
+       "label": "Assistant Sunvisor Vanity Mirror Illumination",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 45
+      },
+      {
+       "cat": null,
+       "label": "Front Map Light",
+       "cells": [
+        "-",
+        "Bulb",
+        "LED",
+        "LED",
+        "LED",
+        "LED"
+       ],
+       "page": 45
+      },
+      {
+       "cat": null,
+       "label": "Interior Roof Light",
+       "cells": [
+        "Bulb",
+        "Bulb",
+        "-",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 45
+      },
+      {
+       "cat": null,
+       "label": "Capacitive-Touch Rear LED Spot Lamps",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 45
+      },
+      {
+       "cat": null,
+       "label": "Cargo Area Illumination Light",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 45
+      },
+      {
+       "cat": null,
+       "label": "Foldable Grab Handles (Soft Closing Type)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 45
+      },
+      {
+       "cat": null,
+       "label": "Luggage Area Cover",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 45
+      }
+     ]
+    },
+    {
+     "section": "Instrumentation",
+     "page": 45,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Digital-Analogue Integrated Meter with 17.7 cm (7 inch) HD Full Colour TFT MID",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 45
+      },
+      {
+       "cat": null,
+       "label": "Multi-Function Driver Information Interface",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 45
+      },
+      {
+       "cat": null,
+       "label": "-Digital Speedometer",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 45
+      },
+      {
+       "cat": null,
+       "label": "-Range & Fuel Economy Information",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 45
+      },
+      {
+       "cat": null,
+       "label": "-Average Speed & Time Information",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 45
+      },
+      {
+       "cat": null,
+       "label": "-G-Meter Display",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 45
+      },
+      {
+       "cat": null,
+       "label": "-Display Contents & Vehicle Settings Customization",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 45
+      },
+      {
+       "cat": null,
+       "label": "-Safety Support Settings",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 45
+      },
+      {
+       "cat": null,
+       "label": "-Vehicle Information & Warning Message Display",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 45
+      },
+      {
+       "cat": null,
+       "label": "-Rear Parking Sensor Proximity Display",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 45
+      },
+      {
+       "cat": null,
+       "label": "-Rear Seat Reminder",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 45
+      },
+      {
+       "cat": null,
+       "label": "-Steering Scroll Selector Wheel and Meter Control Switch",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 45
+      },
+      {
+       "cat": null,
+       "label": "Illumination Control Switch",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 45
+      },
+      {
+       "cat": null,
+       "label": "7-speed Manual Shift Mode & Position Indicator",
+       "cells": [
+        "-",
+        "CVT only",
+        "CVT only",
+        "CVT only",
+        "CVT only",
+        "CVT only"
+       ],
+       "page": 45
+      },
+      {
+       "cat": null,
+       "label": "Fuel Gauge Display with Fuel Reminder Warning",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 45
+      },
+      {
+       "cat": null,
+       "label": "Trip Meter (x2)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 45
+      },
+      {
+       "cat": null,
+       "label": "Average Fuel Economy Information",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 45
+      },
+      {
+       "cat": null,
+       "label": "Instant Fuel Economy Information",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 45
+      },
+      {
+       "cat": null,
+       "label": "Cruising Range (Distance-to-Empty) Information",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 45
+      },
+      {
+       "cat": null,
+       "label": "Outside Temperature Information",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 45
+      },
+      {
+       "cat": null,
+       "label": "Other Warning Lamps & Information",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 45
+      }
+     ]
+    }
+   ],
+   "footnotes": [
+    "The brochure names the V as an MT version in its footnote, but its feature table marks CVT-only items on the V, and CarDekho lists a V CVT; both are shown.",
+    "Low-Speed Follow for adaptive cruise control, the electric parking brake with auto hold and rear disc brakes are on CVT versions only (page 41).",
+    "The ZX+ Black edition adds an all-black cabin, gloss all-black R17 diamond-cut alloys and black perforated leather seats (page 28).",
+    "Leather on the Elevate is a mix of genuine and synthetic leather, as the brochure says. The brochure does not print a ground clearance figure."
+   ],
+   "colours": {
+    "page": 6,
+    "note": "Dual-tone paint is for the ZX+ CVT, as the feature table says (page 42).",
+    "groups": [
+     {
+      "name": "Single tone",
+      "page": 6,
+      "items": [
+       {
+        "name": "Nordic Forest Pearl",
+        "hex": "#2f3f36",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Radiant Red Metallic",
+        "hex": "#9b1b22",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Crystal Black Pearl",
+        "hex": "#111214",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Meteoroid Gray Metallic",
+        "hex": "#5e5d5a",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Obsidian Blue Pearl",
+        "hex": "#1f2a52",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Lunar Silver Metallic",
+        "hex": "#b8b9b8",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Platinum White Pearl",
+        "hex": "#ecebe6",
+        "matte": false,
+        "roof": null,
+        "new": false
+       }
+      ],
+      "interior": null
+     },
+     {
+      "name": "Dual tone (ZX+ CVT)",
+      "page": 6,
+      "items": [
+       {
+        "name": "Nordic Forest Pearl with Crystal Black Pearl roof",
+        "hex": "#2f3f36",
+        "matte": false,
+        "roof": "#111214",
+        "new": false
+       },
+       {
+        "name": "Radiant Red Metallic with Crystal Black Pearl roof",
+        "hex": "#9b1b22",
+        "matte": false,
+        "roof": "#111214",
+        "new": false
+       },
+       {
+        "name": "Platinum White Pearl with Crystal Black Pearl roof",
+        "hex": "#ecebe6",
+        "matte": false,
+        "roof": "#111214",
+        "new": false
+       }
+      ],
+      "interior": null
+     }
+    ]
+   },
+   "warranty": {
+    "page": 30,
+    "items": [
+     {
+      "label": "Standard warranty",
+      "text": "3 years, unlimited kilometres"
+     },
+     {
+      "label": "Extended warranty",
+      "text": "Up to 7 years, unlimited kilometres"
+     },
+     {
+      "label": "Anytime warranty",
+      "text": "Up to 10 years or 1,20,000 km, renewed every year from the date of purchase"
+     }
+    ]
+   },
+   "flags": [],
+   "price": {
+    "cities": [
+     "Jaipur"
+    ],
+    "noCity": false,
+    "status": "checked",
+    "checked": "19 Dec 2026",
+    "source": "CarDekho Jaipur price page (www.cardekho.com/honda/elevate/price-in-jaipur)",
+    "brochure": null,
+    "byTrim": {
+     "SV": {
+      "Jaipur": 1180000
+     },
+     "V": {
+      "Jaipur": 1229000
+     },
+     "VX": {
+      "Jaipur": 1393000
+     },
+     "ZX": {
+      "Jaipur": 1539000
+     },
+     "ZX+": {
+      "Jaipur": 1680000
+     },
+     "ZX+ Black": {
+      "Jaipur": 1690000
+     }
+    },
+    "jaipur": {
+     "rows": [
+      {
+       "variant": "SV 1.5 petrol MT",
+       "price": 1180000,
+       "trim": "SV",
+       "dualTone": false
+      },
+      {
+       "variant": "V 1.5 petrol MT",
+       "price": 1229000,
+       "trim": "V",
+       "dualTone": false
+      },
+      {
+       "variant": "V 1.5 petrol CVT",
+       "price": 1379000,
+       "trim": "V",
+       "dualTone": false
+      },
+      {
+       "variant": "VX 1.5 petrol MT",
+       "price": 1393000,
+       "trim": "VX",
+       "dualTone": false
+      },
+      {
+       "variant": "VX 1.5 petrol CVT",
+       "price": 1539000,
+       "trim": "VX",
+       "dualTone": false
+      },
+      {
+       "variant": "ZX 1.5 petrol MT",
+       "price": 1539000,
+       "trim": "ZX",
+       "dualTone": false
+      },
+      {
+       "variant": "ZX+ 1.5 petrol MT",
+       "price": 1680000,
+       "trim": "ZX+",
+       "dualTone": false
+      },
+      {
+       "variant": "ZX 1.5 petrol CVT",
+       "price": 1689000,
+       "trim": "ZX",
+       "dualTone": false
+      },
+      {
+       "variant": "ZX+ Black 1.5 petrol MT",
+       "price": 1690000,
+       "trim": "ZX+ Black",
+       "dualTone": false
+      },
+      {
+       "variant": "ZX+ 1.5 petrol CVT",
+       "price": 1830000,
+       "trim": "ZX+",
+       "dualTone": false
+      },
+      {
+       "variant": "ZX+ Black 1.5 petrol CVT",
+       "price": 1840000,
+       "trim": "ZX+ Black",
+       "dualTone": false
+      }
+     ],
+     "from": 1180000,
+     "note": "CarDekho shows these ex-showroom prices live today."
+    }
+   }
+  }
+ ]
+}
