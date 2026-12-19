@@ -24,7 +24,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600&family=Inter:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,600&family=Exo+2:ital,wght@1,800&text=Content%2C%20without%20the%20confusion.GearStories%20The%20Daily&display=swap">
-<link rel="stylesheet" href="style.css?v=f21">
+<link rel="stylesheet" href="style.css?v=f22">
 <link rel="stylesheet" href="showroom.css?v=hd3">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"WebSite","name":"GearStories","url":"https://gearstories.in/","description":"Honest, buyer-first car advice for India: daily auto news, 5-year service costs, variant finder and brochure-based spec sheets.","sameAs":["https://www.instagram.com/gearstories.in/"]}
@@ -217,6 +217,38 @@
   </div>
 </section>
 
+<section class="band s-dark" id="consult" aria-labelledby="cH">
+  <div class="wrap">
+    <div class="consult">
+      <div class="c-pitch">
+        <span class="eyebrow">Free 15-minute call</span>
+        <h2 id="cH">Still unsure? Talk it through with Bhaskar.</h2>
+        <p class="c-lead">Fifteen minutes, one on one, about the car you're weighing up. GearStories is independent: no dealer tie-ups and no commission, so the only aim is the right car for you.</p>
+        <ul class="c-points">
+          <li>Which variant is actually worth your money</li>
+          <li>Running costs beyond the showroom price</li>
+          <li>The things most buyers miss before they sign</li>
+        </ul>
+        <p class="c-slots" id="cSlots" hidden></p>
+      </div>
+      <form class="card c-form" id="cForm" novalidate>
+        <div class="form two">
+          <div><label for="cName">Your name</label><input type="text" id="cName" autocomplete="given-name" maxlength="60" required></div>
+          <div><label for="cCity">Your city</label><input type="text" id="cCity" autocomplete="address-level2" maxlength="40" required></div>
+          <div><label for="cBud">Budget</label>
+            <select id="cBud"><option value="">Choose a range</option><option>Under ₹6 lakh</option><option>₹6–8 lakh</option><option>₹8–10 lakh</option><option>₹10–12 lakh</option><option>₹12–15 lakh</option><option>₹15–20 lakh</option><option>₹20–30 lakh</option><option>₹30–50 lakh</option><option>Above ₹50 lakh</option></select></div>
+          <div><label for="cUse">What's the car for</label>
+            <select id="cUse"><option value="">Choose one</option><option>My first car</option><option>A family car</option><option>Daily commute</option><option>Upgrading my current car</option><option>Highway and road trips</option><option>Something else</option></select></div>
+        </div>
+        <label class="c-fin" id="cFinWrap" hidden><input type="checkbox" id="cFin" checked> <span>Add my variant finder shortlist: <b id="cFinTxt"></b></span></label>
+        <p class="c-err" id="cErr" role="alert" hidden></p>
+        <button class="btn c-go" type="submit" id="cGo" disabled><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20.5 11.6a8.5 8.5 0 0 1-12.6 7.4L3.5 20.5l1.5-4.3A8.5 8.5 0 1 1 20.5 11.6z"/></svg><span>Opening soon</span></button>
+        <p class="c-priv">Tapping the button opens WhatsApp with these details in a message to Bhaskar. This site doesn't save them. We use them only to reply and plan your call, never share or sell them, and delete them whenever you ask.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
 <section class="sr-band s-white" id="showroom">
   <div class="wrap">
     <div class="sr-head">
@@ -290,7 +322,7 @@
           <li><b>Instagram</b><span>@gearstories.in</span></li>
           <li><b>YouTube</b><span>coming next</span></li>
         </ul>
-        <a class="btn f-follow" href="https://www.instagram.com/gearstories.in/" target="_blank" rel="noopener">Follow on Instagram</a>
+        <div class="f-acts"><a class="btn f-follow" href="https://www.instagram.com/gearstories.in/" target="_blank" rel="noopener">Follow on Instagram</a><a class="btn ghost f-call" href="#consult">Book a free 15-minute call</a></div>
       </article>
     </div>
     <ol class="promises" aria-label="What we promise">
@@ -317,7 +349,7 @@
         </div>
         <div>
           <h4>Tools</h4>
-          <ul><li><a href="#variant">Best value variant finder</a></li><li><a href="#service">Service cost estimator</a></li></ul>
+          <ul><li><a href="#variant">Best value variant finder</a></li><li><a href="#service">Service cost estimator</a></li><li><a href="#consult">Free 15-minute car call</a></li></ul>
         </div>
       </nav>
       <div class="f-src">
@@ -338,7 +370,7 @@
   </div>
 </footer>
 
-<script src="app.js?v=f18"></script>
+<script src="app.js?v=f19"></script>
 <script src="showroom.js?v=hz3"></script>
 </body>
 </html>

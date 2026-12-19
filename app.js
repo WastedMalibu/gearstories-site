@@ -350,6 +350,7 @@
     if(P.str.length)x+='<p class="vsplit">Stretch a little</p>'+P.str.map(function(r){var d=diffs(lead,r);
       return vcard(r,'','',moneyTxt(r.p-bud)+' over budget','<dl class="vmen"><dt>Worth the wait?</dt><dd>'+esc('Save '+moneyTxt(r.p-bud)+' more and you get '+famName(r)+' '+r.v+(d.plus.length?': '+said(d.plus.slice(0,3)).join('; '):'')+'.'+(d.minus.length?' The catch: '+said(d.minus.slice(0,1)).join('')+'.':''))+'</dd></dl>');}).join('');
     el.innerHTML=h+moreWrap(x,xn,xn===1?'option':'options');
+    F.last={bud:budget(),fuel:fuel,tr:tr,picks:P.picks.map(function(r){return r.bn+' '+famName(r)+' '+r.v;})}; if(window.gsConsultFill)window.gsConsultFill();
     if(fresh){el.classList.remove('vin'); void el.offsetWidth; el.classList.add('vin');}
     sumDraw(); drawEye();
   }
@@ -498,7 +499,7 @@
   window.addEventListener('hashchange',openShared);
   openShared();
   /* A plain section link (#news, #variant...) opened from outside: keep it in place while content loads above it */
-  if(/^#(news|service|variant|showroom|about)$/.test(location.hash))go(location.hash.slice(1));
+  if(/^#(news|service|variant|consult|showroom|about)$/.test(location.hash))go(location.hash.slice(1));
   fields.forEach(function(id){$(id).addEventListener('change',pick);});
   $('vPri').addEventListener('change',howDraw);
   (function(){ /* restore last choices, unless a shared link already set them */
@@ -572,4 +573,38 @@
     var cars=0; ((br&&br.brands)||[]).forEach(function(b){cars+=b.models||0;}); if(cars)fig('fgCars',String(cars),'from '+br.brands.length+' brands');
     var lo=F.rows.reduce(function(a,r){return !a||r.p<a.p?r:a;},null); if(lo)fig('fgLow',lakhTxt(Math.floor(lo.p/1e3)/100),famName(lo));
   }).catch(function(){$('vOut').innerHTML='<p class="note">Prices couldn\'t load. Please refresh the page.</p>';});
+
+  /* Free 15-minute call: builds a WhatsApp click-to-chat message from the form. Nothing is sent to or kept by this site.
+     The number and the free-slot count live in data/consult.json and are changed by hand. */
+  (function(){
+    var form=$('cForm'); if(!form)return;
+    var C={num:'',left:null,total:10}, BUDS=[[6,'Under ₹6 lakh'],[8,'₹6–8 lakh'],[10,'₹8–10 lakh'],[12,'₹10–12 lakh'],[15,'₹12–15 lakh'],[20,'₹15–20 lakh'],[30,'₹20–30 lakh'],[50,'₹30–50 lakh'],[1e9,'Above ₹50 lakh']];
+    var touched=false;
+    function finTxt(){var L=F.last; if(!L)return ''; var bits=[lakhTxt(L.bud)+' budget']; if(L.fuel!=='any')bits.push(L.fuel.toLowerCase()); if(L.tr!=='any')bits.push(L.tr.toLowerCase()); return bits.join(', ')+(L.picks.length?'; top picks '+L.picks.slice(0,3).join(', '):'');}
+    window.gsConsultFill=function(){
+      if(!$('cFinWrap'))return; var t=finTxt(); $('cFinWrap').hidden=!t; $('cFinTxt').textContent=t;
+      if(!touched&&F.last){for(var i=0;i<BUDS.length;i++){if(F.last.bud<=BUDS[i][0]){$('cBud').value=BUDS[i][1]; break;}}}
+    };
+    $('cBud').addEventListener('change',function(){touched=true;});
+    function draw(){
+      var open=/^\d{10,15}$/.test(C.num), full=C.left!=null&&C.left<=0, s=$('cSlots');
+      if(C.left!=null){s.hidden=false; s.innerHTML='<i aria-hidden="true"></i>'+esc(full?'All '+C.total+' free slots are taken':C.left+' of '+C.total+' free slots left');}
+      if(full){form.innerHTML='<p class="c-full">All '+esc(C.total)+' free calls are booked for now. Follow <a href="https://www.instagram.com/gearstories.in/" target="_blank" rel="noopener">@gearstories.in</a> to hear when more open.</p>'; return;}
+      $('cGo').disabled=!open; $('cGo').querySelector('span').textContent=open?'Message Bhaskar on WhatsApp':'Opening soon';
+    }
+    fetch('data/consult.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(j){
+      C.num=String(j.whatsapp||'').replace(/\D/g,''); C.total=+j.slotsTotal||10; C.left=j.slotsLeft==null?null:+j.slotsLeft; draw();
+    }).catch(draw);
+    form.addEventListener('submit',function(e){
+      e.preventDefault(); if(!/^\d{10,15}$/.test(C.num))return;
+      var need=[['cName','your name'],['cCity','your city'],['cBud','a budget'],['cUse','what the car is for']], miss=[];
+      need.forEach(function(n){var el=$(n[0]), bad=!el.value.trim(); el.setAttribute('aria-invalid',bad); if(bad)miss.push(n[1]);});
+      var err=$('cErr');
+      if(miss.length){err.hidden=false; err.textContent='Please add '+(miss.length>1?miss.slice(0,-1).join(', ')+' and '+miss[miss.length-1]:miss[0])+'.'; $(need.filter(function(n){return !$(n[0]).value.trim();})[0][0]).focus(); return;}
+      err.hidden=true;
+      var m='Hi Bhaskar, I\'d like a free 15-minute car call.\nName: '+$('cName').value.trim()+'\nCity: '+$('cCity').value.trim()+'\nBudget: '+$('cBud').value+'\nThe car is for: '+$('cUse').value.toLowerCase();
+      var t=finTxt(); if(t&&$('cFin').checked)m+='\nFrom the GearStories variant finder: '+t;
+      window.open('https://wa.me/'+C.num+'?text='+encodeURIComponent(m),'_blank','noopener');
+    });
+  })();
 }

@@ -1,0 +1,7 @@
+{
+  "about": "Free 15-minute car call. whatsapp: the WhatsApp Business number in international format, digits only (for example 91 then the 10-digit number); leave empty and the button shows Opening soon. slotsTotal and slotsLeft are set by hand when a slot is taken; at 0 the form closes.",
+  "whatsapp": "",
+  "slotsTotal": 10,
+  "slotsLeft": 10,
+  "updated": "2026-12-19"
+}
