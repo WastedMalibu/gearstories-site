@@ -2,20 +2,68 @@
   "updated": "19 Dec 2026",
   "items": [
     {
+      "tag": "News",
+      "title": "6 things to know about the Tromox MC10",
+      "summary": "",
+      "publisher": "Autocar India",
+      "date": "19 Dec 2026",
+      "url": "https://www.autocarindia.com/auto-features/6-things-to-know-about-the-tromox-mc10-441434"
+    },
+    {
+      "tag": "EV",
+      "title": "JSW iCar V23 Electric SUV In Detailed Walkaround Video",
+      "summary": "",
+      "publisher": "CarTOQ",
+      "date": "19 Dec 2026",
+      "url": "https://www.cartoq.com/car-news/jsw-icar-v23-electric-suv-india-launch/"
+    },
+    {
+      "tag": "News",
+      "title": "Ceer Exobot SUV design patented in India",
+      "summary": "",
+      "publisher": "Autocar India",
+      "date": "19 Dec 2026",
+      "url": "https://www.autocarindia.com/car-news/ceer-exobot-suv-design-patented-in-india-441630"
+    },
+    {
+      "tag": "News",
+      "title": "Honda To Reveal Two New Cars At Bharat Mobility Expo",
+      "summary": "",
+      "publisher": "CarTOQ",
+      "date": "19 Dec 2026",
+      "url": "https://www.cartoq.com/car-news/honda-prelude-avancier-bharat-mobility-expo-2027/"
+    },
+    {
+      "tag": "News",
+      "title": "Mercedes-Benz Classic Car Rally 2026: All the stars",
+      "summary": "",
+      "publisher": "Autocar India",
+      "date": "19 Dec 2026",
+      "url": "https://www.autocarindia.com/auto-features/mercedes-benz-classic-car-rally-2026-all-the-stars-441435"
+    },
+    {
+      "tag": "News",
+      "title": "Mahindra Beacon eSUV Launching Jan 11: All You Need To Know",
+      "summary": "",
+      "publisher": "CarTOQ",
+      "date": "19 Dec 2026",
+      "url": "https://www.cartoq.com/car-news/mahindra-beacon-electric-suv-details/"
+    },
+    {
+      "tag": "EV",
+      "title": "India's Best City EV Below Rs 10L, 15L, 20L, 25L & 30L (On-Road)",
+      "summary": "",
+      "publisher": "CarTOQ",
+      "date": "19 Dec 2026",
+      "url": "https://www.cartoq.com/car-news/best-electric-cars-city-driving-price-brackets/"
+    },
+    {
       "tag": "EV",
       "title": "4 New MG Hybrid and Electric Cars Confirmed For 2027",
       "summary": "",
       "publisher": "CarTOQ",
       "date": "19 Dec 2026",
       "url": "https://www.cartoq.com/car-news/upcoming-mg-electric-hybrid-cars-india/"
-    },
-    {
-      "tag": "Price change",
-      "title": "Mercedes CBU Model Price Cut Up To Rs 65 Lakh – Here’s Why",
-      "summary": "Backed by a strengthening rupee and expected FTA gains, Mercedes-Benz has decided to pass on the benefits to customers at an early stage",
-      "publisher": "Rushlane",
-      "date": "19 Dec 2026",
-      "url": "https://www.rushlane.com/mercedes-cbu-model-price-cut-up-to-rs-65-lakh-heres-why-12563660.html"
     },
     {
       "tag": "EV",
@@ -34,36 +82,12 @@
       "url": "https://www.autocarindia.com/car-news/upcoming-kia-launches-and-debuts-in-2027-441628"
     },
     {
-      "tag": "EV",
-      "title": "11 Upcoming Tata SUVs Starting January 2027: Safari.EV To Kuno",
-      "summary": "",
-      "publisher": "CarTOQ",
-      "date": "19 Dec 2026",
-      "url": "https://www.cartoq.com/car-news/upcoming-tata-suvs-2027/"
-    },
-    {
       "tag": "Launch",
       "title": "Mahindra Beacon Electric SUV To Be Unveiled On 11 January 2027",
       "summary": "Mahindra has officially announced the name of its upcoming flagship electric SUV as the Beacon. Codenamed BE.07 during development, the new electric SUV will...",
       "publisher": "MotorBeam",
       "date": "18 Dec 2026",
       "url": "https://www.motorbeam.com/mahindra-beacon-electric-suv-to-be-unveiled-on-11-january-2027/"
-    },
-    {
-      "tag": "Sales",
-      "title": "Sub 4m SUV Sales Nov 2026 – Brezza, Nexon, Fronx, Punch, Venue, XUV3XO, Exter, Sonet, Thar OG",
-      "summary": "Maruti Brezza leads the segment, while Kia Syros was the only SUV among the 16 models listed to register month-on-month growth.",
-      "publisher": "Rushlane",
-      "date": "18 Dec 2026",
-      "url": "https://www.rushlane.com/sub-4m-suv-sales-nov-2026-brezza-nexon-fronx-punch-venue-12563655.html"
-    },
-    {
-      "tag": "EV",
-      "title": "How India Plans To Protect Tata, Mahindra Electric Cars From the EU FTA",
-      "summary": "",
-      "publisher": "CarTOQ",
-      "date": "18 Dec 2026",
-      "url": "https://www.cartoq.com/car-news/india-eu-fta-ev-tariff-protection-tata-mahindra/"
     },
     {
       "tag": "Launch",
@@ -74,36 +98,12 @@
       "url": "https://www.autocarindia.com/car-news/upcoming-audi-launches-and-debuts-in-2027-441627"
     },
     {
-      "tag": "Launch",
-      "title": "New Mahindra Beacon Electric SUV Teased – Premium Flagship Over 4.7m, Launch 11 Jan 2027",
-      "summary": "Ahead of its 11th January 2027 launch, Mahindra has just teased their Beacon electric SUV, based on the BE.07 concept, powered by INGLO",
-      "publisher": "Rushlane",
-      "date": "18 Dec 2026",
-      "url": "https://www.rushlane.com/new-mahindra-beacon-electric-suv-teased-premium-flagship-over-4-7m-launch-11-jan-2027-12563647.html"
-    },
-    {
       "tag": "News",
       "title": "Mahindra Beacon name revealed for production-spec BE 07 eSUV",
       "summary": "",
       "publisher": "Autocar India",
       "date": "18 Dec 2026",
       "url": "https://www.autocarindia.com/car-news/mahindra-beacon-name-revealed-for-production-spec-be-07-suv-441625"
-    },
-    {
-      "tag": "News",
-      "title": "Safest cars under Rs 10 lakh in India",
-      "summary": "",
-      "publisher": "Autocar India",
-      "date": "18 Dec 2026",
-      "url": "https://www.autocarindia.com/auto-features/safest-cars-under-rs-10-lakh-in-india-441436"
-    },
-    {
-      "tag": "Spy shots",
-      "title": "Maruti Y43 Spied Charging – Sub 4m Punch EV Rival?",
-      "summary": "Maruti Suzuki is working on a smaller electric car, to be positioned below eVitara and could be sold via the Arena showroom",
-      "publisher": "Rushlane",
-      "date": "18 Dec 2026",
-      "url": "https://www.rushlane.com/maruti-y43-spied-charging-sub-4m-punch-ev-rival-12563622.html"
     },
     {
       "tag": "Price change",
