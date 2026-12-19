@@ -6228,21 +6228,21 @@
        "page": 2
       },
       {
-       "label": "Max power (drive motor)",
+       "label": "Max power",
        "unit": "",
        "values": [
         "201.2 PS (148 kW)"
        ],
-       "note": null,
+       "note": "Drive motor. The petrol engine's own figures are listed below; the brochure gives no combined figure.",
        "page": 14
       },
       {
-       "label": "Max torque (drive motor)",
+       "label": "Max torque",
        "unit": "Nm",
        "values": [
         "237"
        ],
-       "note": null,
+       "note": "Drive motor.",
        "page": 14
       },
       {
