@@ -567,6 +567,7 @@ footer.s-dark{background:linear-gradient(to bottom,#06110D calc(var(--blend-h)*0
 /* Free 15-minute call (racing green band after the finder). The form builds a WhatsApp message; nothing is stored. */
 .founder .f-acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
 .founder .f-acts .f-follow{margin-top:0}
+.founder .f-acts .btn{flex:1 1 auto}
 .founder .f-call{background:transparent;border-color:#437263;color:#F4EFE4}
 .founder .f-call:hover{border-color:#F4EFE4}
 .consult{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(32px,5vw,72px);align-items:center}
