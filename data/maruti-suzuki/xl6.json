@@ -1740,7 +1740,7 @@
     ],
     "noCity": false,
     "status": "checked",
-    "checked": "18 Dec 2026",
+    "checked": "19 Dec 2026",
     "source": "CarDekho Jaipur price page (www.cardekho.com/maruti/xl6/price-in-jaipur)",
     "brochure": null,
     "byTrim": {
@@ -1800,13 +1800,13 @@
       },
       {
        "variant": "Alpha Plus AT",
-       "price": 1432100,
+       "price": 1457100,
        "trim": "Alpha+",
        "dualTone": false
       },
       {
        "variant": "Alpha Plus AT Dual Tone",
-       "price": 1447500,
+       "price": 1472500,
        "trim": "Alpha+",
        "dualTone": true
       }

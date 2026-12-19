@@ -2041,7 +2041,7 @@
     ],
     "noCity": false,
     "status": "checked",
-    "checked": "18 Dec 2026",
+    "checked": "19 Dec 2026",
     "source": "CarDekho Jaipur price page (www.cardekho.com/skoda/kushaq/price-in-jaipur)",
     "brochure": null,
     "byTrim": {
@@ -2049,16 +2049,16 @@
       "Jaipur": 1069000
      },
      "Signature": {
-      "Jaipur": 1459000
+      "Jaipur": 1469000
      },
      "Sportline": {
-      "Jaipur": 1474000
+      "Jaipur": 1489000
      },
      "Prestige": {
-      "Jaipur": 1679000
+      "Jaipur": 1694000
      },
      "Monte Carlo": {
-      "Jaipur": 1789000
+      "Jaipur": 1809000
      }
     },
     "jaipur": {
@@ -2071,67 +2071,67 @@
       },
       {
        "variant": "1.0 Classic+ AT",
-       "price": 1289000,
+       "price": 1304000,
        "trim": "Classic+",
        "dualTone": false
       },
       {
        "variant": "1.0 Signature",
-       "price": 1459000,
+       "price": 1469000,
        "trim": "Signature",
        "dualTone": false
       },
       {
        "variant": "1.0 Sportline",
-       "price": 1474000,
+       "price": 1489000,
        "trim": "Sportline",
        "dualTone": false
       },
       {
        "variant": "1.0 Signature AT",
-       "price": 1559000,
+       "price": 1569000,
        "trim": "Signature",
        "dualTone": false
       },
       {
        "variant": "1.0 Sportline AT",
-       "price": 1574000,
+       "price": 1589000,
        "trim": "Sportline",
        "dualTone": false
       },
       {
        "variant": "1.0 Prestige",
-       "price": 1679000,
+       "price": 1694000,
        "trim": "Prestige",
        "dualTone": false
       },
       {
        "variant": "1.0 Prestige AT",
-       "price": 1759000,
+       "price": 1779000,
        "trim": "Prestige",
        "dualTone": false
       },
       {
        "variant": "1.0 Monte Carlo AT",
-       "price": 1789000,
+       "price": 1809000,
        "trim": "Monte Carlo",
        "dualTone": false
       },
       {
        "variant": "1.5 Prestige DSG",
-       "price": 1879000,
+       "price": 1899000,
        "trim": "Prestige",
        "dualTone": false
       },
       {
        "variant": "1.5 Monte Carlo DSG",
-       "price": 1899000,
+       "price": 1919000,
        "trim": "Monte Carlo",
        "dualTone": false
       }
      ],
      "from": 1069000,
-     "note": "CarDekho shows the base price live; the other versions come from its Jaipur table, which says prices were updated in October 2026. Its live Jaipur on-road prices match them."
+     "note": "All versions from CarDekho's Jaipur price table, checked 19 Dec 2026."
     }
    }
   }
