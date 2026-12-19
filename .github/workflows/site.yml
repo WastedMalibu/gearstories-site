@@ -28,6 +28,9 @@ jobs:
         continue-on-error: true
         run: python3 scripts/update_reviews.py
 
+      - name: Check the data before publishing (stops here, and the live site stays as it was, if a file is broken)
+        run: python3 scripts/check_data.py
+
       - name: Save the new news.json to the repo
         if: github.event_name != 'push'
         run: |
@@ -35,6 +38,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add news.json data/reviews.json
           git diff --cached --quiet || git commit -m "Daily news refresh"
+          git pull --rebase origin main
           git push
 
       - name: Stamp today's date in sitemap.xml
