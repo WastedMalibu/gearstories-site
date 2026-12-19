@@ -591,3 +591,19 @@ footer.s-dark{background:linear-gradient(to bottom,#06110D calc(var(--blend-h)*0
 .c-full{margin:0;font-size:16px}
 @media(max-width:900px){.consult{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:720px){.c-lead{font-size:17px}}
+/* Floating reminder for the free call: top right, under the header, away from the compare button at the bottom right */
+.c-pill{position:fixed;right:16px;top:calc(var(--hdr,68px) + 12px);z-index:30;display:flex;align-items:center;background:#0F2A22;color:#F4EFE4;border:1px solid #C9A24B;border-radius:999px;box-shadow:0 10px 28px -10px rgba(15,42,34,.6);opacity:0;transform:translateY(-8px);transition:opacity .3s,transform .3s;pointer-events:none}
+.c-pill.on{opacity:1;transform:none;pointer-events:auto}
+.c-pill[hidden]{display:none}
+.c-pill a{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 6px 0 16px;color:inherit;text-decoration:none;font:600 14px var(--body)}
+.c-pill a i{width:8px;height:8px;border-radius:50%;background:#C9A24B;flex:none;animation:cpPulse 2.4s ease-in-out infinite}
+.c-pill b{font-weight:600;color:#D8B665}
+.c-pill b:empty{display:none}
+.c-pill .cp-s{display:none}
+.c-pill button{width:40px;height:44px;border:0;background:none;color:#B5C7BE;font:400 22px/1 var(--body);cursor:pointer;border-radius:0 999px 999px 0}
+.c-pill button:hover{color:#F4EFE4}
+body.sr-car .c-pill{display:none}
+@keyframes cpPulse{0%,100%{box-shadow:0 0 0 0 rgba(201,162,75,.55)}50%{box-shadow:0 0 0 6px rgba(201,162,75,0)}}
+@media(max-width:720px){.c-pill{right:12px}.c-pill .cp-l{display:none}.c-pill .cp-s{display:inline}.c-pill a{font-size:13px;padding-left:14px}}
+@media(prefers-reduced-motion:reduce){.c-pill{transition:none}.c-pill a i{animation:none}}
+

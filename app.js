@@ -586,15 +586,31 @@
       if(!touched&&F.last){for(var i=0;i<BUDS.length;i++){if(F.last.bud<=BUDS[i][0]){$('cBud').value=BUDS[i][1]; break;}}}
     };
     $('cBud').addEventListener('change',function(){touched=true;});
+    /* Floating reminder: shows once the visitor scrolls past the cover, hides while the call section is on screen, and stays away for the visit once closed */
+    function pill(left){
+      var p=$('cPill'); if(!p)return;
+      var x=null; try{x=sessionStorage.getItem('gs_pillX');}catch(e){}
+      if(left===0||x){p.hidden=true; return;}
+      $('cPillN').textContent=left!=null?'· '+left+' left':'';
+      if(pill.on)return; pill.on=true; p.hidden=false;
+      var inView=false, sec=$('consult'), hdr=document.querySelector('.top');
+      function place(){if(hdr)document.documentElement.style.setProperty('--hdr',hdr.offsetHeight+'px');}
+      function show(){p.classList.toggle('on',!inView&&(window.pageYOffset||0)>Math.min(600,window.innerHeight*.8));}
+      if(window.IntersectionObserver&&sec)new IntersectionObserver(function(es){inView=es[0].isIntersecting; show();},{threshold:.15}).observe(sec);
+      window.addEventListener('scroll',show,{passive:true}); window.addEventListener('resize',function(){place(); show();});
+      place(); show();
+      $('cPillX').addEventListener('click',function(){try{sessionStorage.setItem('gs_pillX','1');}catch(e){} p.classList.remove('on'); setTimeout(function(){p.hidden=true;},300);});
+    }
     function draw(){
       var open=/^\d{10,15}$/.test(C.num), full=C.left!=null&&C.left<=0, s=$('cSlots');
       if(C.left!=null){s.hidden=false; s.innerHTML='<i aria-hidden="true"></i>'+esc(full?'All '+C.total+' free slots are taken':C.left+' of '+C.total+' free slots left');}
-      if(full){form.innerHTML='<p class="c-full">All '+esc(C.total)+' free calls are booked for now. Follow <a href="https://www.instagram.com/gearstories.in/" target="_blank" rel="noopener">@gearstories.in</a> to hear when more open.</p>'; return;}
+      if(full){pill(0); form.innerHTML='<p class="c-full">All '+esc(C.total)+' free calls are booked for now. Follow <a href="https://www.instagram.com/gearstories.in/" target="_blank" rel="noopener">@gearstories.in</a> to hear when more open.</p>'; return;}
       $('cGo').disabled=!open; $('cGo').querySelector('span').textContent=open?'Message Bhaskar on WhatsApp':'Opening soon';
+      pill(C.left);
     }
     fetch('data/consult.json',{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(j){
       C.num=String(j.whatsapp||'').replace(/\D/g,''); C.total=+j.slotsTotal||10; C.left=j.slotsLeft==null?null:+j.slotsLeft; draw();
-    }).catch(draw);
+    }).catch(function(){draw();});
     form.addEventListener('submit',function(e){
       e.preventDefault(); if(!/^\d{10,15}$/.test(C.num))return;
       var need=[['cName','your name'],['cCity','your city'],['cBud','a budget'],['cUse','what the car is for']], miss=[];
