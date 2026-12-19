@@ -326,6 +326,7 @@ def main():
                     if row['eff'] is None and ex.get('effRules'):
                         for rule in ex['effRules']:
                             if rule.get('fam') and rule['fam'] != fam['id']: continue
+                            if rule.get('vre') and not re.search(rule['vre'], v): continue
                             if rule['fuel'] != fuel or gear not in rule['gear']: continue
                             if rule.get('ps') is not None and (ps is None or abs(ps - rule['ps']) > 0.6): continue
                             row['eff'], row['effU'], row['effSrc'] = rule['v'], rule['u'], rule['src']; break

@@ -566,6 +566,15 @@
      "v": 16.8,
      "u": "kmpl",
      "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Tata Harrier mileage page (page updated 17 Dec 2026), checked 18 Dec 2026."
+    },
+    {
+     "fuel": "Diesel",
+     "gear": [
+      "AT"
+     ],
+     "v": 16.8,
+     "u": "kmpl",
+     "src": "Not from the brochure: ARAI-certified figure as stated in the text of Autocar India's Tata Harrier mileage page, which gives 16.8 kmpl for the diesel with either gearbox (page updated 17 Dec 2026), checked 19 Dec 2026."
     }
    ]
   },
@@ -702,6 +711,17 @@
      "v": 15.2,
      "u": "kmpl",
      "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Mahindra Thar Roxx mileage page (page updated 12 Nov 2026), checked 18 Dec 2026."
+    },
+    {
+     "fuel": "Petrol",
+     "gear": [
+      "MT"
+     ],
+     "v": 15.2,
+     "u": "kmpl",
+     "ps": 161.8,
+     "fam": "thar-roxx",
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Mahindra Thar Roxx mileage page (page updated 15 Dec 2026), checked 19 Dec 2026."
     }
    ]
   },
@@ -716,6 +736,16 @@
      "v": 18.04,
      "u": "kmpl",
      "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Mahindra Bolero Neo mileage page (page updated 16 Dec 2026), checked 18 Dec 2026."
+    },
+    {
+     "fuel": "Diesel",
+     "gear": [
+      "MT"
+     ],
+     "v": 14,
+     "u": "kmpl",
+     "fam": "bolero-neo-plus",
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Mahindra Bolero Neo+ mileage page (page updated 23 Nov 2026), checked 19 Dec 2026."
     }
    ]
   },
@@ -861,25 +891,185 @@
    "gear": {
     "Exclusive 7 Seater PHEV": "AT",
     "Essence 7 Seater PHEV": "AT"
-   }
+   },
+   "effRules": [
+    {
+     "fuel": "Petrol",
+     "gear": [
+      "MT"
+     ],
+     "v": 13.79,
+     "u": "kmpl",
+     "ps": 143,
+     "fam": "hector",
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's MG Hector mileage page (page updated 16 Dec 2026), checked 19 Dec 2026."
+    },
+    {
+     "fuel": "Petrol",
+     "gear": [
+      "CVT"
+     ],
+     "v": 12.34,
+     "u": "kmpl",
+     "ps": 143,
+     "fam": "hector",
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's MG Hector mileage page (page updated 16 Dec 2026), checked 19 Dec 2026."
+    },
+    {
+     "fuel": "Petrol",
+     "gear": [
+      "MT"
+     ],
+     "v": 13.79,
+     "u": "kmpl",
+     "ps": 143,
+     "fam": "hector-plus",
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's MG Hector Plus mileage page (page updated 16 Dec 2026), checked 19 Dec 2026."
+    },
+    {
+     "fuel": "Petrol",
+     "gear": [
+      "CVT"
+     ],
+     "v": 12.34,
+     "u": "kmpl",
+     "ps": 143,
+     "fam": "hector-plus",
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's MG Hector Plus mileage page (page updated 16 Dec 2026), checked 19 Dec 2026."
+    }
+   ]
   },
   "syros": {
    "seats": {
     "n": 5,
     "src": "Not from the brochure: the Syros EV brochure doesn't print a seat count. GearStories note: the Syros brochure lists 5 seats for the same body."
-   }
+   },
+   "effRules": [
+    {
+     "fuel": "Petrol",
+     "gear": [
+      "MT"
+     ],
+     "v": 18.2,
+     "u": "kmpl",
+     "ps": 120.1,
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Kia Syros mileage page (page updated 15 Dec 2026), checked 19 Dec 2026."
+    },
+    {
+     "fuel": "Petrol",
+     "gear": [
+      "DCT"
+     ],
+     "v": 17.68,
+     "u": "kmpl",
+     "ps": 120.1,
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Kia Syros mileage page (page updated 15 Dec 2026), checked 19 Dec 2026."
+    },
+    {
+     "fuel": "Diesel",
+     "gear": [
+      "MT"
+     ],
+     "v": 17.65,
+     "u": "kmpl",
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Kia Syros mileage page (page updated 15 Dec 2026), checked 19 Dec 2026."
+    },
+    {
+     "fuel": "Diesel",
+     "gear": [
+      "AT"
+     ],
+     "v": 20.75,
+     "u": "kmpl",
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Kia Syros mileage page (page updated 15 Dec 2026), checked 19 Dec 2026."
+    }
+   ]
   },
   "duster": {
    "seats": {
     "n": 5,
     "src": "Not from the brochure: the Renault Duster brochure doesn't print a seat count. GearStories note: it is sold as a 5-seater."
-   }
+   },
+   "effRules": [
+    {
+     "fuel": "Petrol",
+     "gear": [
+      "MT"
+     ],
+     "v": 19.41,
+     "u": "kmpl",
+     "ps": 100,
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Renault Duster mileage page (page updated 17 Dec 2026), checked 19 Dec 2026."
+    },
+    {
+     "fuel": "Petrol",
+     "gear": [
+      "MT"
+     ],
+     "v": 17.75,
+     "u": "kmpl",
+     "ps": 163,
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Renault Duster mileage page (page updated 17 Dec 2026), checked 19 Dec 2026."
+    },
+    {
+     "fuel": "Petrol",
+     "gear": [
+      "DCT"
+     ],
+     "v": 18.45,
+     "u": "kmpl",
+     "ps": 163,
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Renault Duster mileage page (page updated 17 Dec 2026), checked 19 Dec 2026."
+    }
+   ]
   },
   "kiger": {
    "seats": {
     "n": 5,
     "src": "Not from the brochure: the Renault Kiger brochure doesn't print a seat count. GearStories note: it is sold as a 5-seater."
-   }
+   },
+   "effRules": [
+    {
+     "fuel": "Petrol",
+     "gear": [
+      "MT"
+     ],
+     "v": 19.83,
+     "u": "kmpl",
+     "ps": 72,
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Renault Kiger mileage page (page updated 15 Dec 2026), checked 19 Dec 2026."
+    },
+    {
+     "fuel": "Petrol",
+     "gear": [
+      "AMT"
+     ],
+     "v": 19.83,
+     "u": "kmpl",
+     "ps": 72,
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Renault Kiger mileage page (page updated 15 Dec 2026), checked 19 Dec 2026."
+    },
+    {
+     "fuel": "Petrol",
+     "gear": [
+      "MT"
+     ],
+     "v": 20.38,
+     "u": "kmpl",
+     "ps": 100,
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Renault Kiger mileage page (page updated 15 Dec 2026), checked 19 Dec 2026."
+    },
+    {
+     "fuel": "Petrol",
+     "gear": [
+      "CVT"
+     ],
+     "v": 17.63,
+     "u": "kmpl",
+     "ps": 100,
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Renault Kiger mileage page (page updated 15 Dec 2026), checked 19 Dec 2026."
+    }
+   ]
   },
   "magnite": {
    "seats": {
@@ -898,6 +1088,258 @@
   },
   "seal": {
    "body": "Sedan"
+  },
+  "seltos": {
+   "effRules": [
+    {
+     "fuel": "Petrol",
+     "gear": [
+      "MT"
+     ],
+     "v": 16.5,
+     "u": "kmpl",
+     "ps": 114.8,
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Kia Seltos mileage page (page updated 19 Dec 2026), checked 19 Dec 2026."
+    },
+    {
+     "fuel": "Petrol",
+     "gear": [
+      "CVT"
+     ],
+     "v": 16.5,
+     "u": "kmpl",
+     "ps": 114.8,
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Kia Seltos mileage page (page updated 19 Dec 2026), checked 19 Dec 2026."
+    },
+    {
+     "fuel": "Petrol",
+     "gear": [
+      "DCT"
+     ],
+     "v": 17.5,
+     "u": "kmpl",
+     "ps": 159.8,
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Kia Seltos mileage page (page updated 19 Dec 2026), checked 19 Dec 2026."
+    },
+    {
+     "fuel": "Diesel",
+     "gear": [
+      "MT"
+     ],
+     "v": 19.4,
+     "u": "kmpl",
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Kia Seltos mileage page (page updated 19 Dec 2026), checked 19 Dec 2026."
+    },
+    {
+     "fuel": "Diesel",
+     "gear": [
+      "AT"
+     ],
+     "v": 17.8,
+     "u": "kmpl",
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Kia Seltos mileage page (page updated 19 Dec 2026), checked 19 Dec 2026."
+    }
+   ]
+  },
+  "sonet": {
+   "effRules": [
+    {
+     "fuel": "Petrol",
+     "gear": [
+      "MT"
+     ],
+     "v": 18.8,
+     "u": "kmpl",
+     "ps": 82.9,
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Kia Sonet mileage page (page updated 15 Dec 2026), checked 19 Dec 2026."
+    },
+    {
+     "fuel": "Petrol",
+     "gear": [
+      "DCT"
+     ],
+     "v": 18.7,
+     "u": "kmpl",
+     "ps": 119.6,
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Kia Sonet mileage page (page updated 15 Dec 2026), checked 19 Dec 2026."
+    },
+    {
+     "fuel": "Diesel",
+     "gear": [
+      "MT"
+     ],
+     "v": 24.1,
+     "u": "kmpl",
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Kia Sonet mileage page (page updated 15 Dec 2026), checked 19 Dec 2026."
+    },
+    {
+     "fuel": "Diesel",
+     "gear": [
+      "AT"
+     ],
+     "v": 18.6,
+     "u": "kmpl",
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Kia Sonet mileage page (page updated 15 Dec 2026), checked 19 Dec 2026."
+    }
+   ]
+  },
+  "carens": {
+   "effRules": [
+    {
+     "fuel": "Petrol",
+     "gear": [
+      "MT"
+     ],
+     "v": 15.34,
+     "u": "kmpl",
+     "ps": 114.8,
+     "fam": "carens-clavis",
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Kia Carens Clavis mileage page (page updated 08 Dec 2026), checked 19 Dec 2026."
+    },
+    {
+     "fuel": "Petrol",
+     "gear": [
+      "MT"
+     ],
+     "v": 15.95,
+     "u": "kmpl",
+     "ps": 159.9,
+     "fam": "carens-clavis",
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Kia Carens Clavis mileage page (page updated 08 Dec 2026), checked 19 Dec 2026."
+    },
+    {
+     "fuel": "Petrol",
+     "gear": [
+      "DCT"
+     ],
+     "v": 16.66,
+     "u": "kmpl",
+     "ps": 159.9,
+     "fam": "carens-clavis",
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Kia Carens Clavis mileage page (page updated 08 Dec 2026), checked 19 Dec 2026."
+    },
+    {
+     "fuel": "Diesel",
+     "gear": [
+      "MT"
+     ],
+     "v": 19.54,
+     "u": "kmpl",
+     "fam": "carens-clavis",
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Kia Carens Clavis mileage page (page updated 08 Dec 2026), checked 19 Dec 2026."
+    },
+    {
+     "fuel": "Diesel",
+     "gear": [
+      "AT"
+     ],
+     "v": 17.5,
+     "u": "kmpl",
+     "fam": "carens-clavis",
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Kia Carens Clavis mileage page (page updated 08 Dec 2026), checked 19 Dec 2026."
+    }
+   ]
+  },
+  "sorento": {
+   "effRules": [
+    {
+     "fuel": "Hybrid",
+     "gear": [
+      "AT"
+     ],
+     "v": 17.7,
+     "u": "kmpl",
+     "vre": "AWD",
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Kia Sorento mileage page (AWD figure) (page updated 19 Dec 2026), checked 19 Dec 2026."
+    },
+    {
+     "fuel": "Diesel",
+     "gear": [
+      "DCT"
+     ],
+     "v": 15.79,
+     "u": "kmpl",
+     "vre": "AWD",
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Kia Sorento mileage page (AWD figure) (page updated 19 Dec 2026), checked 19 Dec 2026."
+    },
+    {
+     "fuel": "Hybrid",
+     "gear": [
+      "AT"
+     ],
+     "v": 19.6,
+     "u": "kmpl",
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Kia Sorento mileage page (2WD figure) (page updated 19 Dec 2026), checked 19 Dec 2026."
+    },
+    {
+     "fuel": "Diesel",
+     "gear": [
+      "DCT"
+     ],
+     "v": 17.66,
+     "u": "kmpl",
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Kia Sorento mileage page (2WD figure) (page updated 19 Dec 2026), checked 19 Dec 2026."
+    }
+   ]
+  },
+  "carnival": {
+   "effRules": [
+    {
+     "fuel": "Diesel",
+     "gear": [
+      "AT"
+     ],
+     "v": 14.85,
+     "u": "kmpl",
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Kia Carnival mileage page (page updated 19 Dec 2026), checked 19 Dec 2026."
+    }
+   ]
+  },
+  "kwid": {
+   "effRules": [
+    {
+     "fuel": "Petrol",
+     "gear": [
+      "MT"
+     ],
+     "v": 21.7,
+     "u": "kmpl",
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Renault Kwid mileage page (page updated 09 Dec 2026), checked 19 Dec 2026."
+    },
+    {
+     "fuel": "Petrol",
+     "gear": [
+      "AMT"
+     ],
+     "v": 22.5,
+     "u": "kmpl",
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Renault Kwid mileage page (page updated 09 Dec 2026), checked 19 Dec 2026."
+    }
+   ]
+  },
+  "triber": {
+   "effRules": [
+    {
+     "fuel": "Petrol",
+     "gear": [
+      "MT"
+     ],
+     "v": 19.76,
+     "u": "kmpl",
+     "ps": 72,
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Renault Triber mileage page (page updated 15 Dec 2026), checked 19 Dec 2026."
+    },
+    {
+     "fuel": "Petrol",
+     "gear": [
+      "AMT"
+     ],
+     "v": 19.59,
+     "u": "kmpl",
+     "ps": 72,
+     "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Renault Triber mileage page (page updated 15 Dec 2026), checked 19 Dec 2026."
+    }
+   ]
   }
  }
 }
