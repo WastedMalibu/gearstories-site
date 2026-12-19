@@ -1,0 +1,227 @@
+{
+ "schema": 1,
+ "brand": "kia",
+ "name": "Kia",
+ "asOf": "2026-12-19",
+ "source": "Kia India brochures supplied to GearStories India",
+ "models": [
+  {
+   "id": "carens",
+   "name": "Carens",
+   "body": "MPV",
+   "file": "data/kia/carens.json",
+   "families": [
+    {
+     "id": "carens-clavis",
+     "name": "Carens Clavis",
+     "kind": "base",
+     "trims": 11
+    },
+    {
+     "id": "carens-clavis-ev",
+     "name": "Carens Clavis EV",
+     "kind": "ev",
+     "trims": 9
+    },
+    {
+     "id": "carens",
+     "name": "Carens",
+     "kind": "base",
+     "trims": 1
+    }
+   ],
+   "trims": 21,
+   "psMin": 96,
+   "psMax": 171.3,
+   "fuels": [
+    "CNG",
+    "Diesel",
+    "Electric",
+    "Petrol"
+   ],
+   "length": "4550",
+   "brochurePrice": null,
+   "fromJaipur": 1111900,
+   "priceNoCity": false
+  },
+  {
+   "id": "carnival",
+   "name": "Carnival",
+   "body": "MPV",
+   "file": "data/kia/carnival.json",
+   "families": [
+    {
+     "id": "carnival",
+     "name": "Carnival",
+     "kind": "base",
+     "trims": 1
+    }
+   ],
+   "trims": 1,
+   "psMin": 193.1,
+   "psMax": 193.1,
+   "fuels": [
+    "Diesel"
+   ],
+   "length": "5155",
+   "brochurePrice": null,
+   "fromJaipur": 5964900,
+   "priceNoCity": false
+  },
+  {
+   "id": "ev6",
+   "name": "EV6",
+   "body": "Electric",
+   "file": "data/kia/ev6.json",
+   "families": [
+    {
+     "id": "ev6",
+     "name": "EV6",
+     "kind": "base",
+     "trims": 1
+    }
+   ],
+   "trims": 1,
+   "psMin": 325,
+   "psMax": 325,
+   "fuels": [
+    "Electric"
+   ],
+   "length": "4695",
+   "brochurePrice": null,
+   "fromJaipur": 6597937,
+   "priceNoCity": false
+  },
+  {
+   "id": "ev9",
+   "name": "EV9",
+   "body": "Electric",
+   "file": "data/kia/ev9.json",
+   "families": [
+    {
+     "id": "ev9",
+     "name": "EV9",
+     "kind": "base",
+     "trims": 1
+    }
+   ],
+   "trims": 1,
+   "psMin": 384.2,
+   "psMax": 384.2,
+   "fuels": [
+    "Electric"
+   ],
+   "length": "5015",
+   "brochurePrice": null,
+   "fromJaipur": 12380952,
+   "priceNoCity": false
+  },
+  {
+   "id": "seltos",
+   "name": "Seltos",
+   "body": "SUV",
+   "file": "data/kia/seltos.json",
+   "families": [
+    {
+     "id": "seltos",
+     "name": "Seltos",
+     "kind": "base",
+     "trims": 11
+    }
+   ],
+   "trims": 11,
+   "psMin": 114.8,
+   "psMax": 159.8,
+   "fuels": [
+    "Diesel",
+    "Petrol"
+   ],
+   "length": "4460",
+   "brochurePrice": null,
+   "fromJaipur": 1124900,
+   "priceNoCity": false
+  },
+  {
+   "id": "sonet",
+   "name": "Sonet",
+   "body": "SUV",
+   "file": "data/kia/sonet.json",
+   "families": [
+    {
+     "id": "sonet",
+     "name": "Sonet",
+     "kind": "base",
+     "trims": 8
+    }
+   ],
+   "trims": 8,
+   "psMin": 82.9,
+   "psMax": 119.6,
+   "fuels": [
+    "Diesel",
+    "Petrol"
+   ],
+   "length": "3995",
+   "brochurePrice": null,
+   "fromJaipur": 744900,
+   "priceNoCity": false
+  },
+  {
+   "id": "sorento",
+   "name": "Sorento",
+   "body": "SUV",
+   "file": "data/kia/sorento.json",
+   "families": [
+    {
+     "id": "sorento",
+     "name": "Sorento",
+     "kind": "base",
+     "trims": 9
+    }
+   ],
+   "trims": 9,
+   "psMin": 180,
+   "psMax": 193,
+   "fuels": [
+    "Diesel",
+    "Hybrid"
+   ],
+   "length": "4815",
+   "brochurePrice": null,
+   "fromJaipur": 2799000,
+   "priceNoCity": false
+  },
+  {
+   "id": "syros",
+   "name": "Syros",
+   "body": "SUV",
+   "file": "data/kia/syros.json",
+   "families": [
+    {
+     "id": "syros",
+     "name": "Syros",
+     "kind": "base",
+     "trims": 7
+    },
+    {
+     "id": "syros-ev",
+     "name": "Syros EV",
+     "kind": "ev",
+     "trims": 7
+    }
+   ],
+   "trims": 14,
+   "psMin": 115.6,
+   "psMax": 171,
+   "fuels": [
+    "Diesel",
+    "Electric",
+    "Petrol"
+   ],
+   "length": "3995",
+   "brochurePrice": null,
+   "fromJaipur": 841900,
+   "priceNoCity": false
+  }
+ ]
+}

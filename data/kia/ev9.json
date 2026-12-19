@@ -1,0 +1,1154 @@
+{
+ "schema": 1,
+ "brand": "kia",
+ "id": "ev9",
+ "name": "EV9",
+ "body": "Electric",
+ "asOf": "2026-12-19",
+ "families": [
+  {
+   "id": "ev9",
+   "name": "EV9",
+   "kind": "base",
+   "source": {
+    "file": "Kia EV9 Brochure.pdf",
+    "label": "Kia EV9 brochure"
+   },
+   "trims": [
+    "GT-Line AWD 6-Seater"
+   ],
+   "plan": [
+    {
+     "label": "99.8 kWh, dual motor AWD, 6 seats",
+     "cells": [
+      "Yes"
+     ]
+    }
+   ],
+   "specCols": [
+    "99.8 kWh AWD"
+   ],
+   "specPage": 10,
+   "specs": [
+    {
+     "group": "Motor & battery",
+     "rows": [
+      {
+       "label": "Max power",
+       "unit": "",
+       "values": [
+        "384.23 PS"
+       ],
+       "note": null,
+       "page": 10
+      },
+      {
+       "label": "Max torque",
+       "unit": "Nm",
+       "values": [
+        "700"
+       ],
+       "note": null,
+       "page": 10
+      },
+      {
+       "label": "Battery",
+       "unit": "kWh",
+       "values": [
+        "99.8"
+       ],
+       "note": null,
+       "page": 10
+      },
+      {
+       "label": "Drive",
+       "unit": "",
+       "values": [
+        "AWD"
+       ],
+       "note": null,
+       "page": 10
+      },
+      {
+       "label": "Gearbox",
+       "unit": "",
+       "values": [
+        "Automatic (shift-by-wire)"
+       ],
+       "note": null,
+       "page": 10
+      },
+      {
+       "label": "0-100 km/h",
+       "unit": "s",
+       "values": [
+        "5.3"
+       ],
+       "note": null,
+       "page": 10
+      }
+     ]
+    },
+    {
+     "group": "Range",
+     "rows": [
+      {
+       "label": "Range",
+       "unit": "",
+       "values": [
+        "561 km (ARAI MIDC full)"
+       ],
+       "note": null,
+       "page": 10
+      }
+     ]
+    },
+    {
+     "group": "Charging",
+     "rows": [
+      {
+       "label": "DC fast charging, 10-80% (350 kW)",
+       "unit": "",
+       "values": [
+        "About 24 minutes"
+       ],
+       "note": null,
+       "page": 10
+      }
+     ]
+    },
+    {
+     "group": "Dimensions",
+     "rows": [
+      {
+       "label": "Overall length",
+       "unit": "mm",
+       "values": [
+        "5015"
+       ],
+       "note": null,
+       "page": 10
+      },
+      {
+       "label": "Overall width",
+       "unit": "mm",
+       "values": [
+        "1980"
+       ],
+       "note": null,
+       "page": 10
+      },
+      {
+       "label": "Overall height",
+       "unit": "mm",
+       "values": [
+        "1780"
+       ],
+       "note": "With roof rails.",
+       "page": 10
+      },
+      {
+       "label": "Wheelbase",
+       "unit": "mm",
+       "values": [
+        "3100"
+       ],
+       "note": null,
+       "page": 10
+      },
+      {
+       "label": "Seating",
+       "unit": "",
+       "values": [
+        "6 (2+2+2)"
+       ],
+       "note": null,
+       "page": 10
+      },
+      {
+       "label": "Frunk",
+       "unit": "L",
+       "values": [
+        "52"
+       ],
+       "note": null,
+       "page": 10
+      }
+     ]
+    },
+    {
+     "group": "Brakes, suspension & tyres",
+     "rows": [
+      {
+       "label": "Front suspension",
+       "unit": "",
+       "values": [
+        "McPherson strut"
+       ],
+       "note": null,
+       "page": 10
+      },
+      {
+       "label": "Rear suspension",
+       "unit": "",
+       "values": [
+        "Multi-link"
+       ],
+       "note": null,
+       "page": 10
+      },
+      {
+       "label": "Brakes",
+       "unit": "",
+       "values": [
+        "Disc, all wheels"
+       ],
+       "note": null,
+       "page": 10
+      },
+      {
+       "label": "Tyres",
+       "unit": "",
+       "values": [
+        "275/50 R20; tyre mobility kit, no spare"
+       ],
+       "note": null,
+       "page": 10
+      }
+     ]
+    }
+   ],
+   "features": [
+    {
+     "section": "Exterior",
+     "rows": [
+      {
+       "cat": null,
+       "label": "GT-Line Exterior Styling",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Body Colored Exterior Flush Door Handles - Automatic",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Starmap Daytime Running Lights (SDRL)",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Digital Pattern Lighting Grille",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Intelligent Ice Cube LED Projection Headlamps (ILED)",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Dynamic Welcome Function",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Starmap LED Rear Combination Lamp",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Glossy Black ORVM (heated & memory function)",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Glossy Black Beltline",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Glossy Black Door Garnish with Gunmetal Paint Accents",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Gunmetal Sporty Skid Plates",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Black Bridge Type Roof Rack",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Glossy Black Wheel Arch Cladding",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Rain Sensing Wipers",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Rear Spoiler with LED HMSL",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "LED Rear Fog Lamps",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Hidden Rear Wiper",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "R20 – 50.8cm (20”) Sporty Crystal-cut Alloys",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      }
+     ],
+     "page": 10
+    },
+    {
+     "section": "Interior",
+     "rows": [
+      {
+       "cat": null,
+       "label": "Dual Tone Leatherette seats",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "4-spoke Leatherette Steering Wheel",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Illuminated Steering Wheel Emblem",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Cupholder with Sliding Cover - 1 st Row",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Extendable Central Console Tray with Under Storage",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "64 Color Dual Tone Ambient Lighting",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Suede Headlining",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Dual Sunroof (Front - Tilt & Open, Rear – Sliding Curtain)",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Metal Scuff Plates",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Sporty Alloy Pedals",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      }
+     ],
+     "page": 10
+    },
+    {
+     "section": "Convenience",
+     "rows": [
+      {
+       "cat": null,
+       "label": "Electric Adjust Tilt and Telescopic Steering Wheel with Memory Function",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Drive Mode & Terrain Mode",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Paddle Shifters (I – Pedal & Regenerative Braking)",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Shift-by-wire Selector",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "18-way Driver Power Seat with Memory Function",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Easy Access Driver Seat",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Driver Comfort Seat",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "12-way Front Passenger Power Seat",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Passenger Seat Electric Adjust - Rear Buttons",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "2 nd Row Captain Seats with 8-Way Power Adjust",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Massage Seats -2 nd Row",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Wide Wing out Headrests-2 nd Row",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "1 st & 2 nd Row Heated & Ventilated Seats",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "1 st & 2nd Row Relaxation Comfort Seats with Leg Support",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "2 nd Row Seat – One Touch Fold",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "3 rd Row 50:50 Split",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "3 rd Row Power Recline Seats",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Remote Folding Seats - 2 nd & 3 rd Row",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Smart Power Tailgate",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Electronic Parking Brake with Auto Hold Function",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Wireless Android Auto and Apple CarPlay",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Powered Child Safety Lock",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Independently Controlled 3-zone Fully Automatic Temperature Control",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Roof AC Vents - 2 nd Row & 3rd Row",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Rear Occupant Alert",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Head up Display – Windshield Projection",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Smartphone Wireless Charger with Cooling Function",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "6 USB Type-C Port (2EA per row)",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Frunk (52 l )",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Tire Mobility Kit (TMK)",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      }
+     ],
+     "page": 10
+    },
+    {
+     "section": "Infotainment & Technology",
+     "rows": [
+      {
+       "cat": null,
+       "label": "Next-gen Kia Connect with 100+ Features",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Kia Digital Key 2.0",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Over-the-air Software Updates",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Trinity Panoramic Display",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "31.24 cm (12.3”) HD Display Instrument Cluster",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "12.7 cm (5”) HD HVAC Controls",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "31.24 cm (12.3”) HD Touchscreen Navigation",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Hidden Haptic Touchscreen Buttons",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Digital IRVM",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Vehicle-to-load (3.68 kW power outlet)",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Meridian Premium Sound System with 14 Speakers",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Active Sound Design",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      }
+     ],
+     "page": 10
+    },
+    {
+     "section": "Safety",
+     "rows": [
+      {
+       "cat": null,
+       "label": "10 Airbags",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "ABS (Anti-lock Brake System)",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "ESC (Electronic Stability Control)",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "DBC (Downhill Brake Control)",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "MCB (Multi Collision Brake)",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "BAS (Brake Assistant System)",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "VSM (Vehicle Stability Management)",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "ESS (Emergency Stop Signal)",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Front, Side & Rear Parking sensors",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "All-wheel Disc Brakes",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      }
+     ],
+     "page": 10
+    },
+    {
+     "section": "ADAS Level 2 with 27 autonomous features",
+     "rows": [
+      {
+       "cat": null,
+       "label": "Forward Collision Warning",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Forward Collision Avoidance Assist - Car/ Pedestrian/ Cyclist/ Junction Turning/ Junction Crossing",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Forward Collision Avoidance Assist - Lane Change Oncoming & Side",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Forward Collision Avoidance Assist - Driver & Auto Evasive Steering Assist",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Forward Collision Avoidance Assist -Direct Oncoming",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Parking Collision Avoidance Assist-Reverse",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Blind Spot Collision Warning",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Blind Spot Collision Avoidance Assist",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Rear Cross Traffic Collision Warning",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Rear Cross Traffic Collision Avoidance Assist",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "High Beam Assist",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Safe Exit Warning",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Safe Exit Assist",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Driver Attention Warning",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Leading Vehicle Departure Alert",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Lane Departure Warning",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Lane Keep Assist",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Smart Cruise Control with Stop & Go, Machine Learning",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Lane Following Assist",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "360 Degree Camera",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Blind View Monitor",
+       "cells": [
+        "S"
+       ],
+       "page": 10
+      }
+     ],
+     "page": 10
+    }
+   ],
+   "footnotes": [
+    "The EV9 is sold in one trim, GT-Line AWD 6-Seater; the feature list is printed by area, not by trim.",
+    "The brochure prints no warranty terms, boot space or ground clearance. It notes the pictures show an overseas model.",
+    "The 350 kW charger figure for fast charging is as the brochure states it (page 6)."
+   ],
+   "colours": {
+    "page": 10,
+    "note": "Interiors: White & Black, or Brown & Black.",
+    "groups": [
+     {
+      "name": "GT-Line AWD 6-Seater",
+      "page": 10,
+      "items": [
+       {
+        "name": "Snow White Pearl",
+        "hex": "#f2f2ef",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Ocean Blue",
+        "hex": "#2a4a6b",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Pebble Gray",
+        "hex": "#8a8b86",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Panthera Metal",
+        "hex": "#4a4b47",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Aurora Black Pearl",
+        "hex": "#16171a",
+        "matte": false,
+        "roof": null,
+        "new": false
+       }
+      ],
+      "interior": null
+     }
+    ]
+   },
+   "warranty": {
+    "page": 10,
+    "items": []
+   },
+   "flags": [],
+   "price": {
+    "cities": [
+     "Jaipur"
+    ],
+    "noCity": false,
+    "status": "checked",
+    "checked": "19 Dec 2026",
+    "source": "CarDekho Jaipur price page (www.cardekho.com/kia/ev9/price-in-jaipur)",
+    "brochure": null,
+    "byTrim": {
+     "GT-Line AWD 6-Seater": {
+      "Jaipur": 12380952
+     }
+    },
+    "jaipur": {
+     "rows": [
+      {
+       "variant": "GT-Line AWD 6 Seater (99.8 kWh)",
+       "price": 12380952,
+       "trim": "GT-Line AWD 6-Seater",
+       "dualTone": false
+      }
+     ],
+     "from": 12380952,
+     "note": "CarDekho shows this ex-showroom price live, to the rupee as printed."
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,4408 @@
+{
+ "schema": 1,
+ "brand": "kia",
+ "id": "syros",
+ "name": "Syros",
+ "body": "SUV",
+ "asOf": "2026-12-19",
+ "families": [
+  {
+   "id": "syros",
+   "name": "Syros",
+   "kind": "base",
+   "source": {
+    "file": "Kia Syros Brochure.pdf",
+    "label": "Kia Syros brochure (2026 Syros)"
+   },
+   "trims": [
+    "HTE",
+    "HTE (O)",
+    "HTK (EX)",
+    "HTK+",
+    "HTK+ (O)",
+    "HTX",
+    "HTX (O)"
+   ],
+   "plan": [
+    {
+     "label": "1.0 turbo petrol (Smartstream G1.0 T-GDi), 6-speed manual",
+     "cells": [
+      "Yes",
+      "Yes",
+      "Yes",
+      "Yes",
+      "Yes",
+      "-",
+      "-"
+     ]
+    },
+    {
+     "label": "1.0 turbo petrol (Smartstream G1.0 T-GDi), 7-speed DCT",
+     "cells": [
+      "-",
+      "-",
+      "-",
+      "Yes",
+      "Yes",
+      "Yes",
+      "Yes"
+     ]
+    },
+    {
+     "label": "1.5 diesel (CRDi VGT), 6-speed manual",
+     "cells": [
+      "-",
+      "Yes",
+      "Yes",
+      "Yes",
+      "Yes",
+      "-",
+      "-"
+     ]
+    },
+    {
+     "label": "1.5 diesel (CRDi VGT), 6-speed automatic",
+     "cells": [
+      "-",
+      "-",
+      "-",
+      "Yes",
+      "Yes",
+      "Yes",
+      "Yes"
+     ]
+    }
+   ],
+   "specCols": [
+    "1.0 turbo petrol MT/DCT",
+    "1.5 diesel MT/AT"
+   ],
+   "specPage": 7,
+   "specs": [
+    {
+     "group": "Engine",
+     "rows": [
+      {
+       "label": "Engine",
+       "unit": "",
+       "values": [
+        "Smartstream G1.0 T-GDi turbo petrol",
+        "1.5L CRDi VGT diesel"
+       ],
+       "note": null,
+       "page": 7
+      },
+      {
+       "label": "Displacement",
+       "unit": "cc",
+       "values": [
+        "998",
+        "1493"
+       ],
+       "note": null,
+       "page": 7
+      },
+      {
+       "label": "Max power",
+       "unit": "",
+       "values": [
+        "120.1 PS (88.3 kW) @ 6000 rpm",
+        "115.6 PS (85 kW) @ 4000 rpm"
+       ],
+       "note": null,
+       "page": 7
+      },
+      {
+       "label": "Max torque",
+       "unit": "",
+       "values": [
+        "172 Nm @ 1500-4000 rpm",
+        "250 Nm @ 1500-2750 rpm"
+       ],
+       "note": null,
+       "page": 7
+      },
+      {
+       "label": "Gearbox",
+       "unit": "",
+       "values": [
+        "6-speed manual or 7-speed DCT",
+        "6-speed manual or 6-speed automatic"
+       ],
+       "note": null,
+       "page": 7
+      },
+      {
+       "label": "Drive",
+       "unit": "",
+       "values": [
+        "2WD",
+        "2WD"
+       ],
+       "note": null,
+       "page": 7
+      },
+      {
+       "label": "Fuel tank",
+       "unit": "L",
+       "values": [
+        "45",
+        "45"
+       ],
+       "note": null,
+       "page": 7
+      }
+     ]
+    },
+    {
+     "group": "Dimensions",
+     "rows": [
+      {
+       "label": "Overall length",
+       "unit": "mm",
+       "values": [
+        "3995",
+        "3995"
+       ],
+       "note": null,
+       "page": 7
+      },
+      {
+       "label": "Overall width",
+       "unit": "mm",
+       "values": [
+        "1805",
+        "1805"
+       ],
+       "note": null,
+       "page": 7
+      },
+      {
+       "label": "Overall height",
+       "unit": "mm",
+       "values": [
+        "1680",
+        "1680"
+       ],
+       "note": "With R17 or R16 alloy wheels and roof rails.",
+       "page": 7
+      },
+      {
+       "label": "Wheelbase",
+       "unit": "mm",
+       "values": [
+        "2550",
+        "2550"
+       ],
+       "note": null,
+       "page": 7
+      },
+      {
+       "label": "Seating",
+       "unit": "",
+       "values": [
+        "5",
+        "5"
+       ],
+       "note": null,
+       "page": 7
+      },
+      {
+       "label": "Boot space",
+       "unit": "L",
+       "values": [
+        "465",
+        "465"
+       ],
+       "note": "VDA method, with the 2nd row slid fully forward.",
+       "page": 7
+      }
+     ]
+    },
+    {
+     "group": "Brakes, suspension & tyres",
+     "rows": [
+      {
+       "label": "Front suspension",
+       "unit": "",
+       "values": [
+        "McPherson strut with coil spring",
+        "McPherson strut with coil spring"
+       ],
+       "note": null,
+       "page": 7
+      },
+      {
+       "label": "Rear suspension",
+       "unit": "",
+       "values": [
+        "Coupled torsion beam axle (CTBA) with coil spring",
+        "Coupled torsion beam axle (CTBA) with coil spring"
+       ],
+       "note": null,
+       "page": 7
+      },
+      {
+       "label": "Brakes",
+       "unit": "",
+       "values": [
+        "Disc all round (automatic); front disc and rear drum (MT only)",
+        "Disc all round (automatic); front disc and rear drum (MT only)"
+       ],
+       "note": null,
+       "page": 7
+      },
+      {
+       "label": "Tyres",
+       "unit": "",
+       "values": [
+        "215/55 R17, 215/60 R16 or 195/65 R15; spare 195/65 R15 steel without cover",
+        "215/55 R17, 215/60 R16 or 195/65 R15; spare 195/65 R15 steel without cover"
+       ],
+       "note": null,
+       "page": 7
+      }
+     ]
+    }
+   ],
+   "features": [
+    {
+     "section": "Standard on HTE",
+     "rows": [
+      {
+       "cat": null,
+       "label": "Kia Signature Digital Tiger Face, Ice Cube Halogen Headlamps",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "R15 - 38.02 cm (R15\") Steel Wheels with Full Cover",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Streamline Door Handles, Side Door Garnish with Body Color Accents",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Black High Glossy Front & Rear Skid Plates with Body Colored Aero Inserts",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Black High Glossy Front Hood Garnish",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Black High Glossy Outside Rear View Mirror",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "LED Front Fog Lamps, LED High Mounted Stop Lamp",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Shark Fin Antenna, Integrated Spoiler",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "All Black & Grey Dual Tone Interiors with Matte Orange Accents",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Black & Grey Semi-Leatherette Seats",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Bio Melange Crash Pad Garnish, Double D-Cut Steering Wheel",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "30.48 cm (12\") Full Segment LCD Cluster with 10.5 cm (4.2”) Color TFT MID",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "26.04 cm (10.25”) HD Touchscreen",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "4 Speakers",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Wireless Android Auto & Apple CarPlay",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Bluetooth Connectivity",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Steering Wheel Mounted Controls",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "C-type USB Charger (Front x2 and Rear x2)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Front 12V Power Outlet",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Electric Power Steering",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Tilt Steering, All Door Power Windows with Illumination",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Rear Door Sunshade Curtains",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Centre Console with Armrest & Cup Holders",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Retractable Roof Assist Handle, Room & Map Lamp (Bulb type)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "2 nd Row Bench Type Seat, Front Passenger Adjustable Headrest",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Remote Key with Central Locking, Day and Night Rear View Mirror",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Electrically Adjustable Outside Mirror",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Manual Air Conditioner",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Rear AC Vents, Sunglass Holder",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Burglar Alarm",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      }
+     ],
+     "page": 7
+    },
+    {
+     "section": "Added on HTE (O)",
+     "rows": [
+      {
+       "cat": null,
+       "label": "Electric Sunroof",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Room & Map Lamp (LED type)",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "R16 - 40.56 cm (16”) Crystal Cut Alloy Wheels",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Driver Seat Height Adjust",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "2 Tweeters",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Highline Tyre Pressure Monitor (TPMS)",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Passenger Side Seat Back Pocket",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      }
+     ],
+     "page": 7
+    },
+    {
+     "section": "Added on HTK (EX)",
+     "rows": [
+      {
+       "cat": null,
+       "label": "Ice Cube MFR LED Headlamps",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Starmap LED DRLs with Integrated Turn Signal",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Starmap LED Tail Lamps",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Black High Glossy Bridge Type Roof Rails",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Rear View Camera with Dynamic Guidelines",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Electric Adjust Outside Mirrors with Auto Hold & LED Turn Signal",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Auto Light Control",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Passenger Side Vanity Mirror",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      }
+     ],
+     "page": 7
+    },
+    {
+     "section": "Added on HTK+",
+     "rows": [
+      {
+       "cat": null,
+       "label": "Dual Pane Panoramic Sunroof",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Cloud Blue & Grey Dual Tone Interiors with Mint Green Accents",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Cloud Blue & Grey Semi-Leatherette Seats",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Pad Print - Crash Pad Garnish",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Smart Key with Push Button Start (automatic only features)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Electric Parking Brake with Auto Hold (automatic only features)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Paddle Shifters (automatic only features)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Drive Mode Select [Eco/ Normal/ Sport] (automatic only features)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Traction Control Mode [Sand/ Mud/ Snow] (automatic only features)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Driver Door Window Up/ Down through Smart Key (automatic only features)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "60:40 Split Rear Seats with Slide & Recline Function",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Rear Centre Armrest with Cup Holders, Adjustable Rear Seat Headrests",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Cruise Control with Manual Speed Limit Assist, Rear Defogger",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Driver One Touch Auto Up/ Down with Safety",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Centre Console with Armrest & Cup Holders (MT only)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "LED Map & LED Personal Reading Lamps",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Rear Disc Brakes (automatic only features)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Centre Console with Armrest & Retractable Cup Holders (automatic only features)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Headlamp Escort (automatic only features)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      }
+     ],
+     "page": 7
+    },
+    {
+     "section": "Added on HTK+ (O)",
+     "rows": [
+      {
+       "cat": null,
+       "label": "Cloud Blue & Grey Leatherette Seats",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Double D-Cut Dual Tone Leatherette Wrapped Steering Wheel",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Leatherette Wrapped Gear Knob",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Leatherette Wrapped Centre Door (Trim & Armrest)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Smart Key with Push Button Start",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Driver Door Window Up/ Down through Smart Key",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Rear Wiper and Washer",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Headlamp Escort",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Rear Parcel Shelf & Luggage Lamps (Bulb type)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Passenger Side Multi Seat Back Pockets",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Driver Side Seat Back Pocket",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      }
+     ],
+     "page": 7
+    },
+    {
+     "section": "Added on HTX",
+     "rows": [
+      {
+       "cat": null,
+       "label": "New R17 - 43.66 cm (17”) Sporty Crystal Cut Alloy Wheels",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Neon Colored Brake Calipers",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "All Grey Dual Tone Interiors with Matte Orange Accents",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Dual Tone Grey Leatherette Seats",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "31.24 cm (12.3”) HD Touchscreen",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Harman Kardon Premium 8 Speakers Sound System",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Smart Dashcam with Dual Camera (With Mobile App) (HTX only)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "-"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Electric Parking Brake with Auto Hold",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Paddle Shifters",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Drive Mode Select [Eco/ Normal/ Sport]",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Traction Control Mode [Sand/ Mud/ Snow]",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Front Ventilated Seats",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Smartphone Wireless Charger",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "4-Way Power Driver Seat",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Rear Disc Brakes",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Centre Console with Armrest & Retractable Cup Holders",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 7
+      }
+     ],
+     "page": 7
+    },
+    {
+     "section": "Added on HTX (O)",
+     "rows": [
+      {
+       "cat": null,
+       "label": "31.24 cm (12.3”) HD Touchscreen Navigation Cockpit",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "31.24 cm (12.3”) HD Display Instrument Cluster",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Kia Connect 2.0",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Over-the-Air (OTA) Software Updates",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "12.7 cm (5”) Touchscreen – Fully Automatic Air Conditioner Control",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Rear Ventilated Seats (Seat thigh only)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Auto Anti-Glare Rear View Mirror with Kia Connect Controls",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 7
+      }
+     ],
+     "page": 7
+    },
+    {
+     "section": "Standard safety (all trims)",
+     "rows": [
+      {
+       "cat": null,
+       "label": "Front Dual Airbags",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Front Seat Side Airbags",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Side Curtain Airbags",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "ABS (Anti-lock Brake System) with EBD",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "BAS (Brakeforce Assist System)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "ESC (Electronic Stability Control)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "VSM (Vehicle Stability Management)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "HAC (Hill-start Assist Control)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "ESS (Emergency Stop Signal)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Child Lock",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Rear Parking Sensors x4",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Speed Sensing Auto Door Lock",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Impact Sensing Auto Door Unlock",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Front & Rear All Seat 3-Point Seat Belts with Reminder",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "ISOFIX (Rear Anchors)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Front Passenger Airbag On/ Off Switch",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Front Passenger Airbag On/ Off Indicator",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Rear Occupant Alert",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "Rollover Sensors",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      },
+      {
+       "cat": null,
+       "label": "LED Front Fog Lamps",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 7
+      }
+     ],
+     "page": 7
+    }
+   ],
+   "footnotes": [
+    "Each trim gets everything in the trim it builds on, as the brochure lists it: HTE (O) builds on HTE; HTK (EX) builds on HTE (O); HTK+ builds on HTK (EX); HTK+ (O) builds on HTK+; HTX builds on HTK+ (O); HTX (O) builds on HTX.",
+    "Where a later trim lists an upgrade of an item (wheels, screen, seats), both rows show as fitted; the upgrade replaces the earlier item.",
+    "The brochure does not print fuel efficiency, ground clearance or kerb weight.",
+    "The Smart Dashcam is on the HTX only; the brochure says it is not available on the HTX (O) (page 1).",
+    "The brochure says the Syros is rated 5 stars by Bharat NCAP (30.21/32 adult, 44.42/49 child occupant protection)."
+   ],
+   "colours": {
+    "page": 7,
+    "note": null,
+    "groups": [
+     {
+      "name": "All trims",
+      "page": 7,
+      "items": [
+       {
+        "name": "Gravity Grey",
+        "hex": "#55585c",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Ivory Silver Matte",
+        "hex": "#bdbcb6",
+        "matte": true,
+        "roof": null,
+        "new": true
+       },
+       {
+        "name": "Magma Red",
+        "hex": "#9e1b22",
+        "matte": false,
+        "roof": null,
+        "new": true
+       },
+       {
+        "name": "Frost Blue",
+        "hex": "#7e98ab",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Ivory Silver Gloss",
+        "hex": "#c9c8c2",
+        "matte": false,
+        "roof": null,
+        "new": true
+       },
+       {
+        "name": "Pewter Olive",
+        "hex": "#5b604a",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Imperial Blue",
+        "hex": "#26385f",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Aurora Black Pearl",
+        "hex": "#16171a",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Glacier White Pearl",
+        "hex": "#f1f1ee",
+        "matte": false,
+        "roof": null,
+        "new": false
+       }
+      ],
+      "interior": null
+     }
+    ]
+   },
+   "warranty": {
+    "page": 1,
+    "items": [
+     {
+      "label": "Standard warranty",
+      "text": "3 years, unlimited kilometres"
+     },
+     {
+      "label": "Extended warranty",
+      "text": "My Convenience Plus extended warranty option, up to 7 years and up to 1,60,000 km"
+     },
+     {
+      "label": "Roadside assistance",
+      "text": "24x7 nationwide"
+     }
+    ]
+   },
+   "flags": [
+    "Power in PS is worked out from the brochure's kW figure (1 kW = 1.36 PS); the brochure's own kW figure is shown in brackets."
+   ],
+   "price": {
+    "cities": [
+     "Jaipur"
+    ],
+    "noCity": false,
+    "status": "checked",
+    "checked": "19 Dec 2026",
+    "source": "CarDekho Jaipur price page (www.cardekho.com/kia/syros/price-in-jaipur)",
+    "brochure": null,
+    "byTrim": {
+     "HTE": {
+      "Jaipur": 841900
+     },
+     "HTE (O)": {
+      "Jaipur": 921900
+     },
+     "HTK (EX)": {
+      "Jaipur": 981900
+     },
+     "HTK+": {
+      "Jaipur": 1075900
+     },
+     "HTK+ (O)": {
+      "Jaipur": 1201900
+     },
+     "HTX": {
+      "Jaipur": 1401900
+     },
+     "HTX (O)": {
+      "Jaipur": 1499899
+     }
+    },
+    "jaipur": {
+     "rows": [
+      {
+       "variant": "HTE 1.0 turbo petrol MT",
+       "price": 841900,
+       "trim": "HTE",
+       "dualTone": false
+      },
+      {
+       "variant": "HTE (O) 1.0 turbo petrol MT",
+       "price": 921900,
+       "trim": "HTE (O)",
+       "dualTone": false
+      },
+      {
+       "variant": "HTK (EX) 1.0 turbo petrol MT",
+       "price": 981900,
+       "trim": "HTK (EX)",
+       "dualTone": false
+      },
+      {
+       "variant": "HTE (O) 1.5 diesel MT",
+       "price": 999900,
+       "trim": "HTE (O)",
+       "dualTone": false
+      },
+      {
+       "variant": "HTK (EX) 1.5 diesel MT",
+       "price": 1061900,
+       "trim": "HTK (EX)",
+       "dualTone": false
+      },
+      {
+       "variant": "HTK+ 1.0 turbo petrol MT",
+       "price": 1075900,
+       "trim": "HTK+",
+       "dualTone": false
+      },
+      {
+       "variant": "HTK+ 1.5 diesel MT",
+       "price": 1155900,
+       "trim": "HTK+",
+       "dualTone": false
+      },
+      {
+       "variant": "HTK+ 1.0 turbo petrol DCT",
+       "price": 1195900,
+       "trim": "HTK+",
+       "dualTone": false
+      },
+      {
+       "variant": "HTK+ (O) 1.0 turbo petrol MT",
+       "price": 1201900,
+       "trim": "HTK+ (O)",
+       "dualTone": false
+      },
+      {
+       "variant": "HTK+ 1.5 diesel AT",
+       "price": 1275900,
+       "trim": "HTK+",
+       "dualTone": false
+      },
+      {
+       "variant": "HTK+ (O) 1.5 diesel MT",
+       "price": 1281900,
+       "trim": "HTK+ (O)",
+       "dualTone": false
+      },
+      {
+       "variant": "HTK+ (O) 1.0 turbo petrol DCT",
+       "price": 1321900,
+       "trim": "HTK+ (O)",
+       "dualTone": false
+      },
+      {
+       "variant": "HTX 1.0 turbo petrol DCT",
+       "price": 1401900,
+       "trim": "HTX",
+       "dualTone": false
+      },
+      {
+       "variant": "HTK+ (O) 1.5 diesel AT",
+       "price": 1401900,
+       "trim": "HTK+ (O)",
+       "dualTone": false
+      },
+      {
+       "variant": "HTX 1.5 diesel AT",
+       "price": 1481900,
+       "trim": "HTX",
+       "dualTone": false
+      },
+      {
+       "variant": "HTX (O) 1.0 turbo petrol DCT",
+       "price": 1499899,
+       "trim": "HTX (O)",
+       "dualTone": false
+      },
+      {
+       "variant": "HTX (O) 1.5 diesel AT",
+       "price": 1581900,
+       "trim": "HTX (O)",
+       "dualTone": false
+      }
+     ],
+     "from": 841900,
+     "note": "CarDekho served a stored copy of its Jaipur price table (3 Oct 2026); the HTE ex-showroom price shown live today matches it. CarDekho calls the trims \"Opt\", \"EX\" and \"Plus\"."
+    }
+   }
+  },
+  {
+   "id": "syros-ev",
+   "name": "Syros EV",
+   "kind": "ev",
+   "source": {
+    "file": "Kia Syros EV Brochure.pdf",
+    "label": "Kia Syros EV brochure"
+   },
+   "trims": [
+    "HTK",
+    "HTK+",
+    "HTX",
+    "HTK+ ER",
+    "HTX ER",
+    "HTX+ ER",
+    "X-Line ER"
+   ],
+   "plan": [
+    {
+     "label": "42 kWh",
+     "cells": [
+      "Yes",
+      "Yes",
+      "Yes",
+      "-",
+      "-",
+      "-",
+      "-"
+     ]
+    },
+    {
+     "label": "51.4 kWh (Extended Range)",
+     "cells": [
+      "-",
+      "-",
+      "-",
+      "Yes",
+      "Yes",
+      "Yes",
+      "Yes"
+     ]
+    }
+   ],
+   "specCols": [
+    "42 kWh",
+    "51.4 kWh"
+   ],
+   "specPage": 11,
+   "specs": [
+    {
+     "group": "Motor & battery",
+     "rows": [
+      {
+       "label": "Max power",
+       "unit": "",
+       "values": [
+        "135 PS (99 kW)",
+        "171 PS (126 kW)"
+       ],
+       "note": null,
+       "page": 11
+      },
+      {
+       "label": "Max torque",
+       "unit": "Nm",
+       "values": [
+        "255",
+        "255"
+       ],
+       "note": null,
+       "page": 11
+      },
+      {
+       "label": "Battery",
+       "unit": "kWh",
+       "values": [
+        "42",
+        "51.4"
+       ],
+       "note": null,
+       "page": 11
+      },
+      {
+       "label": "Battery type",
+       "unit": "",
+       "values": [
+        "Liquid-cooled lithium-ion",
+        "Liquid-cooled lithium-ion"
+       ],
+       "note": null,
+       "page": 11
+      },
+      {
+       "label": "Gearbox",
+       "unit": "",
+       "values": [
+        "Automatic (shift-by-wire)",
+        "Automatic (shift-by-wire)"
+       ],
+       "note": null,
+       "page": 11
+      }
+     ]
+    },
+    {
+     "group": "Range",
+     "rows": [
+      {
+       "label": "Range",
+       "unit": "",
+       "values": [
+        "443 km (MIDC part 1 + part 2)",
+        "526 km (MIDC part 1 + part 2)"
+       ],
+       "note": null,
+       "page": 11
+      }
+     ]
+    },
+    {
+     "group": "Charging",
+     "rows": [
+      {
+       "label": "Charger connection",
+       "unit": "",
+       "values": [
+        "CCS2",
+        "CCS2"
+       ],
+       "note": null,
+       "page": 11
+      },
+      {
+       "label": "AC charging, 10-100% (11 kW)",
+       "unit": "",
+       "values": [
+        "About 4 hours",
+        "About 4 h 50 min"
+       ],
+       "note": null,
+       "page": 11
+      },
+      {
+       "label": "DC fast charging, 10-80% (100 kW)",
+       "unit": "",
+       "values": [
+        "About 39 minutes",
+        "About 39 minutes"
+       ],
+       "note": null,
+       "page": 11
+      }
+     ]
+    },
+    {
+     "group": "Dimensions",
+     "rows": [
+      {
+       "label": "Overall length",
+       "unit": "mm",
+       "values": [
+        "3995",
+        "3995"
+       ],
+       "note": null,
+       "page": 11
+      },
+      {
+       "label": "Overall width",
+       "unit": "mm",
+       "values": [
+        "1805",
+        "1805"
+       ],
+       "note": null,
+       "page": 11
+      },
+      {
+       "label": "Overall height",
+       "unit": "mm",
+       "values": [
+        "1670",
+        "1670"
+       ],
+       "note": "With roof rails.",
+       "page": 11
+      },
+      {
+       "label": "Wheelbase",
+       "unit": "mm",
+       "values": [
+        "2550",
+        "2550"
+       ],
+       "note": null,
+       "page": 11
+      },
+      {
+       "label": "Frunk",
+       "unit": "L",
+       "values": [
+        "16",
+        "16"
+       ],
+       "note": null,
+       "page": 5
+      }
+     ]
+    },
+    {
+     "group": "Brakes, suspension & tyres",
+     "rows": [
+      {
+       "label": "Front suspension",
+       "unit": "",
+       "values": [
+        "McPherson strut with coil spring",
+        "McPherson strut with coil spring"
+       ],
+       "note": null,
+       "page": 11
+      },
+      {
+       "label": "Rear suspension",
+       "unit": "",
+       "values": [
+        "Coupled torsion beam axle (CTBA) with coil spring",
+        "Coupled torsion beam axle (CTBA) with coil spring"
+       ],
+       "note": null,
+       "page": 11
+      },
+      {
+       "label": "Brakes",
+       "unit": "",
+       "values": [
+        "Disc, all wheels",
+        "Disc, all wheels"
+       ],
+       "note": null,
+       "page": 11
+      },
+      {
+       "label": "Tyres",
+       "unit": "",
+       "values": [
+        "215/60 R16",
+        "215/55 R17"
+       ],
+       "note": null,
+       "page": 11
+      },
+      {
+       "label": "Spare",
+       "unit": "",
+       "values": [
+        "125/80 D16 compact steel",
+        "125/80 D16 compact steel"
+       ],
+       "note": null,
+       "page": 11
+      }
+     ]
+    }
+   ],
+   "features": [
+    {
+     "section": "Standard on HTK",
+     "rows": [
+      {
+       "cat": null,
+       "label": "Kia Signature Digital Tiger Face",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Star Map LED DRLs, Ice Cube LED MFR Headlamps",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Starmap LED Combination Tail Lamps",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "LED Front Fog Lamps, LED High Mounted Stop Lamp",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "R16 - 40.56 cm (16”) Crystal Cut Dual Tone Aero Alloy Wheels",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Streamline Door Handles",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Glossy Black Outside Rear View Mirror",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Glossy Black Front & Rear Skid Plates with Body Colored Aero Inserts",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Glossy Black Garnish Type Roof Rails",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Side Door Garnish with Body Color Accents",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Shark Fin Antenna, Integrated Spoiler",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Cloud Blue & Grey Semi-Leatherette Seats",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Double D-Cut Steering Wheel",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "31.24 cm (12.3”) HD Display Instrument Cluster",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "31.24 cm (12.3”) HD Touchscreen",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "12.7 cm (5”) Touchscreen – Fully Automatic Air Conditioner Control",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Wireless Android Auto & Apple CarPlay",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "4 Speakers & 2 Tweeters",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Steering Wheel Mounted Controls",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Shift-by-Wire (SBW) – Column Type",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Paddle Shifters for i-Pedal & Regen Braking",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Smart Key with Push Button Start",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Electric Power Steering with Tilt Adjust",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Drive Mode Select [Eco/ Normal/ Sport]",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "C-Type USB Charger (Front x2 and Rear x2)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Front 12V Power Outlet",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Portable Charging Cable (3.3 kW)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Floating Console with Premium Sliding Cover, Retractable Cup Holders & Open Storage",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Electric Adjust Outside Mirrors with Auto Fold & LED Turn Signal",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Electric Parking Brake (EPB) with Auto Hold",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "All Door Power Windows with Illumination",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Rear Door Sunshade Curtains, Frunk with Cover",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Highline Tyre Pressure Monitor (TPMS)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Front Passenger Adjustable Headrest, 2 nd Row Bench Type Seat",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Front Center Armrest with Storage, Sunglass Holder",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Rear AC Vents, Seatback Pocket (Passenger)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Auto Light Control with Headlamp Escort Function",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Virtual Engine Sound System, Day and Night Rear View Mirror",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "All Wheel Disc Brakes",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Burglar Alarm, Immobilizer, Central Locking",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      }
+     ],
+     "page": 11
+    },
+    {
+     "section": "Added on HTK+",
+     "rows": [
+      {
+       "cat": null,
+       "label": "Rear View Camera with Dynamic Assistance",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Cruise Control with Manual Speed Limit Assist",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "100W C-Type USB Charger (Front x1)",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      }
+     ],
+     "page": 11
+    },
+    {
+     "section": "Added on HTX",
+     "rows": [
+      {
+       "cat": null,
+       "label": "Dual Pane Panoramic Sunroof",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Rear Wiper and Washer",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "LED Rear Turn Signal",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Metal Print Crash Pad Garnish",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "All Door Windows Up/ Down with Smart Key",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "All Door Windows One Touch Auto Up/ Down with Safety",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "60:40 Split Rear Seats with Slide & Recline Function",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Rear Centre Armrest with Cup Holders",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Rear Adjustable Headrests, Rear Defogger, Rear Parcel Shelf",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "LED Personal & Map Lamps",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Seatback Pocket (Driver), Luggage Lamps",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      }
+     ],
+     "page": 11
+    },
+    {
+     "section": "Added on HTK+ ER",
+     "rows": [
+      {
+       "cat": null,
+       "label": "R17 – 43.66 cm (17”) Crystal Cut Dual Tone Aero Alloy Wheels",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      }
+     ],
+     "page": 11
+    },
+    {
+     "section": "Added on HTX ER",
+     "rows": [
+      {
+       "cat": null,
+       "label": "Kia Connect 2.0, Over-the-Air (OTA) Software Updates",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Day & Night Rear View Mirror with Kia Connect 2.0 Controls",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      }
+     ],
+     "page": 11
+    },
+    {
+     "section": "Added on HTX+ ER",
+     "rows": [
+      {
+       "cat": null,
+       "label": "Auto Streamline Door Handles",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Onyx Black & Off-White Leatherette Seats",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Double D-Cut - Dual Tone Leatherette Wrapped Steering Wheel",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Leatherette Wrapped Side Door Trims & Armrest",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Sporty Metal Pedals",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "31.24 cm (12.3”) HD Touchscreen Navigation Cockpit",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Harman Kardon Premium 8 Speakers Sound System",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Smart Dashcam with Dual Camera (With Mobile App) (HTX+ ER only)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "-"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Auto Antiglare Rear View Mirror with Kia Connect 2.0 Controls",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Battery Heating System",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Kia Connect 2.0 with 95+ Connected Car Features",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Front Ventilated Seats",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Rear Ventilated Seats (Seat only)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "4-Way Power Driver Seat",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Wireless Phone Charger",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Front Parking Sensors x4",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 11
+      }
+     ],
+     "page": 11
+    },
+    {
+     "section": "Added on X-Line ER",
+     "rows": [
+      {
+       "cat": null,
+       "label": "1 st Row 64 Color Ambient Mood Lighting",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "1 st Row LED Footwell Lamps",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Onyx Black & Hunter Green Leatherette Seats",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "ADAS Level 2 with 16 Autonomous Features #",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Front Collision Warning (FCW)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Front Collision-Avoidance Assist-Car (FCA-Car)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Front Collision-Avoidance Assist-Pedestrian (FCA-Ped)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Front Collision-Avoidance Assist-Cycle (FCA-Cyc)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Lane Departure Warning (LDW)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Lane Keeping Assist (LKA)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Lane Following Assist (LFA)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "High Beam Assist (HBA)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Driver Attention Warning (DAW)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Front Collision-Avoidance Assist-Junction Turning (FCA-JT)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Smart Cruise Control (SCC) with Stop and Go and Manual Speed Limit Assist (MSLA)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Leading Vehicle Departure Alert (LVDA)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Parking Collision Avoidance Assist - Reverse (PCA-R)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "360 Degree Camera",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Blind View Monitor in Cluster",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Front Collision-Avoidance Assist-Direct Oncoming (FCA-DO)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "V2L - Vehicle to Load [Internal]",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Puddle Lamps with Kia Logo Projection, Digital Key",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Side Parking Sensors x4",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 11
+      }
+     ],
+     "page": 11
+    },
+    {
+     "section": "Standard safety (all trims)",
+     "rows": [
+      {
+       "cat": null,
+       "label": "Front Dual Airbags",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Front Seat Side Airbags",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Side Curtain Airbags",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "ABS (Anti-lock Brake System)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "BAS (Brake Assist System)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "ESC (Electronic Stability Control)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "VSM (Vehicle Stability Management)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "HAC (Hill-start Assist Control)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "ESS (Emergency Stop Signal)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Highline Tyre Pressure Monitor",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Electric Parking Brake with Auto Hold",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "LED Front Fog Lamps",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Auto Light Control & Headlamp Escort Function",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Virtual Engine Sound System",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Child Lock",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Rear Parking Sensors x4",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Speed Sensing Auto Door Locks",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Impact Sensing Auto Door Unlock",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Front & Rear All Seat 3-Point Seat Belts with Reminder",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "ISOFIX (Rear Anchors)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Front Passenger Airbag On/ Off Switch",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Front Passenger Airbag On/ Off Indicator",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Rear Occupant Alert",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Rollover Sensors",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      }
+     ],
+     "page": 11
+    }
+   ],
+   "footnotes": [
+    "Each trim gets everything in the trim it builds on, as the brochure lists it: HTK+ builds on HTK; HTX builds on HTK+; HTK+ ER builds on HTK+; HTX ER builds on HTX; HTX+ ER builds on HTX ER; X-Line ER builds on HTX+ ER.",
+    "Where a later trim lists an upgrade of an item (wheels, screen, seats), both rows show as fitted; the upgrade replaces the earlier item.",
+    "The brochure does not print boot space, seat count or ground clearance.",
+    "The Smart Dashcam is on the HTX+ ER only, not the X-Line ER (page 11).",
+    "ADAS Level 2 is on the X-Line ER only (page 1)."
+   ],
+   "colours": {
+    "page": 11,
+    "note": "Xclusive Matte Graphite is for the X-Line ER; Aurora Black Pearl is also offered on it.",
+    "groups": [
+     {
+      "name": "All trims",
+      "page": 11,
+      "items": [
+       {
+        "name": "Ivory Silver Matte",
+        "hex": "#bdbcb6",
+        "matte": true,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Frost Blue",
+        "hex": "#7e98ab",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Gravity Grey",
+        "hex": "#55585c",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Pewter Olive",
+        "hex": "#5b604a",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Magma Red",
+        "hex": "#9e1b22",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Ivory Silver Gloss",
+        "hex": "#c9c8c2",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Aurora Black Pearl",
+        "hex": "#16171a",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Glacier White Pearl",
+        "hex": "#f1f1ee",
+        "matte": false,
+        "roof": null,
+        "new": false
+       }
+      ],
+      "interior": null
+     },
+     {
+      "name": "X-Line ER",
+      "page": 11,
+      "items": [
+       {
+        "name": "Xclusive Matte Graphite",
+        "hex": "#3d3f42",
+        "matte": true,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Aurora Black Pearl",
+        "hex": "#16171a",
+        "matte": false,
+        "roof": null,
+        "new": false
+       }
+      ],
+      "interior": null
+     }
+    ]
+   },
+   "warranty": {
+    "page": 1,
+    "items": [
+     {
+      "label": "Standard warranty",
+      "text": "3 years, unlimited kilometres (3 years or 1,00,000 km for commercial use)"
+     },
+     {
+      "label": "HV battery warranty",
+      "text": "Lifetime for the first user; 8 years or 1,60,000 km for the second user; not for commercial use"
+     },
+     {
+      "label": "Roadside assistance",
+      "text": "3 years, 24x7"
+     }
+    ]
+   },
+   "flags": [],
+   "price": {
+    "cities": [
+     "Jaipur"
+    ],
+    "noCity": false,
+    "status": "checked",
+    "checked": "19 Dec 2026",
+    "source": "CarDekho Jaipur price page (www.cardekho.com/kia/syros-ev/price-in-jaipur)",
+    "brochure": null,
+    "byTrim": {
+     "HTK": {
+      "Jaipur": 1349900
+     },
+     "HTK+": {
+      "Jaipur": 1499900
+     },
+     "HTX": {
+      "Jaipur": 1599900
+     },
+     "HTK+ ER": {
+      "Jaipur": 1699900
+     },
+     "HTX ER": {
+      "Jaipur": 1799900
+     },
+     "HTX+ ER": {
+      "Jaipur": 1949900
+     },
+     "X-Line ER": {
+      "Jaipur": 1999900
+     }
+    },
+    "jaipur": {
+     "rows": [
+      {
+       "variant": "HTK (42 kWh)",
+       "price": 1349900,
+       "trim": "HTK",
+       "dualTone": false
+      },
+      {
+       "variant": "HTK+ (42 kWh)",
+       "price": 1499900,
+       "trim": "HTK+",
+       "dualTone": false
+      },
+      {
+       "variant": "HTX (42 kWh)",
+       "price": 1599900,
+       "trim": "HTX",
+       "dualTone": false
+      },
+      {
+       "variant": "HTK+ ER (51.4 kWh)",
+       "price": 1699900,
+       "trim": "HTK+ ER",
+       "dualTone": false
+      },
+      {
+       "variant": "HTX ER (51.4 kWh)",
+       "price": 1799900,
+       "trim": "HTX ER",
+       "dualTone": false
+      },
+      {
+       "variant": "HTX+ ER (51.4 kWh)",
+       "price": 1949900,
+       "trim": "HTX+ ER",
+       "dualTone": false
+      },
+      {
+       "variant": "X-Line ER (51.4 kWh)",
+       "price": 1999900,
+       "trim": "X-Line ER",
+       "dualTone": false
+      }
+     ],
+     "from": 1349900,
+     "note": "CarDekho served a stored copy of its Jaipur price table (27 Sep 2026); the HTK ex-showroom price shown live today matches it. Full prices with the battery."
+    }
+   }
+  }
+ ]
+}

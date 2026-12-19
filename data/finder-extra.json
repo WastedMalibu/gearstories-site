@@ -862,6 +862,12 @@
     "Exclusive 7 Seater PHEV": "AT",
     "Essence 7 Seater PHEV": "AT"
    }
+  },
+  "syros": {
+   "seats": {
+    "n": 5,
+    "src": "Not from the brochure: the Syros EV brochure doesn't print a seat count. GearStories note: the Syros brochure lists 5 seats for the same body."
+   }
   }
  }
 }

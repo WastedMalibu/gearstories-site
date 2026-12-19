@@ -489,9 +489,11 @@
    ],
    "note": "First service is free labour. Spinny dates these estimates to June 2025.",
    "src": "Spinny's 5-year running cost guide for this car (updated November to December 2026)",
-   "match": [],
+   "match": [
+    "seltos"
+   ],
    "total": 20200,
-   "inShowroom": false
+   "inShowroom": true
   },
   {
    "key": "amaze",
