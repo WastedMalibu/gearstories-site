@@ -90,22 +90,22 @@
       },
       {
        "label": "0-100 km/h",
-       "unit": "s",
+       "unit": "",
        "values": [
-        "7.3",
+        "7.3 s",
         "-",
-        "4.5"
+        "4.5 s"
        ],
        "note": "Dynamic from page 4; Performance from page 8.",
        "page": 4
       },
       {
        "label": "Top speed",
-       "unit": "km/h",
+       "unit": "",
        "values": [
         "-",
         "-",
-        "215"
+        "215 km/h"
        ],
        "note": null,
        "page": 8
@@ -216,10 +216,173 @@
      ]
     }
    ],
-   "features": [],
+   "features": [
+    {
+     "section": "New energy",
+     "page": 13,
+     "rows": [
+      {
+       "cat": null,
+       "label": "AC charging port, 7 kW",
+       "cells": [
+        "S",
+        "-",
+        "-"
+       ],
+       "page": 13
+      },
+      {
+       "cat": null,
+       "label": "AC charging port, 11 kW",
+       "cells": [
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 13
+      },
+      {
+       "cat": null,
+       "label": "Portable charging cable (mode 2)",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 13
+      },
+      {
+       "cat": null,
+       "label": "DC charging port, CCS2",
+       "cells": [
+        "Supports 110 kW",
+        "150 kW",
+        "150 kW"
+       ],
+       "page": 13
+      },
+      {
+       "cat": null,
+       "label": "VTOL function",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 13
+      },
+      {
+       "cat": null,
+       "label": "Regenerative braking",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 13
+      }
+     ]
+    },
+    {
+     "section": "Safety",
+     "page": 13,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Front, side and curtain airbags",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 13
+      },
+      {
+       "cat": null,
+       "label": "Driver far-side airbag",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 13
+      },
+      {
+       "cat": null,
+       "label": "Rear side airbags",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 13
+      },
+      {
+       "cat": null,
+       "label": "Dual stage pretensioners on front seat belts",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 13
+      },
+      {
+       "cat": null,
+       "label": "Pretensioners on rear seat belts",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 13
+      },
+      {
+       "cat": null,
+       "label": "Seat belt reminder, front & rear",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 13
+      },
+      {
+       "cat": null,
+       "label": "360° camera",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 13
+      },
+      {
+       "cat": null,
+       "label": "Front parking sensors (2 zones)",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 13
+      },
+      {
+       "cat": null,
+       "label": "Rear parking sensors (4 zones)",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 13
+      }
+     ]
+    }
+   ],
    "footnotes": [
     "The spec page in this brochure is a low-resolution picture. Only figures we could read clearly are shown; the rest are left out rather than guessed.",
-    "The feature table on the same page is just as blurry, so features are not listed yet. A sharper copy of the brochure would fill this in.",
+    "The rest of the feature table on the same page is just as blurry, so only the new energy and the first safety rows are listed. A sharper copy of the brochure would fill this in.",
     "CarDekho also lists a Premium Festive Edition. It is not in this brochure, so it is left out.",
     "The brochure prints no warranty terms."
    ],
@@ -265,7 +428,7 @@
     ]
    },
    "warranty": {
-    "page": null,
+    "page": 13,
     "items": []
    },
    "flags": [],

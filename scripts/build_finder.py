@@ -248,6 +248,7 @@ def main():
         for m in idx['models']:
             car = load(m['file'])
             ex = EXTRA.get('models', {}).get(m['id'], {})
+            if ex.get('skip'): continue
             for fam in car['families']:
                 j = (fam.get('price') or {}).get('jaipur')
                 if not j or not j.get('rows'): continue
