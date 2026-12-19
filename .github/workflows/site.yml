@@ -40,11 +40,16 @@ jobs:
       - name: Stamp today's date in sitemap.xml
         run: sed -i "s|<lastmod>[^<]*</lastmod>|<lastmod>$(TZ=Asia/Kolkata date +%F)</lastmod>|" sitemap.xml
 
+      - name: Gather only the files the site serves
+        run: |
+          mkdir -p _site
+          tar --exclude=./.git --exclude=./.github --exclude=./_site --exclude=./scripts --exclude=./README.md --exclude=./SPECS.md --exclude=./.gitignore -cf - . | tar -xf - -C _site
+
       - uses: actions/configure-pages@v5
 
       - uses: actions/upload-pages-artifact@v4
         with:
-          path: .
+          path: _site
 
   deploy:
     needs: build

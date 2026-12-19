@@ -29,7 +29,7 @@ Feature cells: `S` standard, `-` not offered, empty string not stated in the bro
 ## Adding prices
 
 Prices are tentative ex-showroom figures for Jaipur only. Other cities come later.
-Each family's `price.jaipur.rows` lists every version exactly as Hyundai's Jaipur price page names it, with its price and the brochure trim it belongs to (`null` when the version is not a brochure trim, such as Aura SX+). Set `status` to `checked` and record `checked` (date) and `source`. Only use the maker's own price page. `scripts/check_data.py` checks that every row points to a real trim and that `from` is the lowest price.
+Each family's `price.jaipur.rows` lists every version exactly as Hyundai's Jaipur price page names it, with its price and the brochure trim it belongs to (`null` when the version is not a brochure trim, such as Aura SX+). Set `status` to `checked` and record `checked` (date) and `source`. Use the price source each brand's rule names: Hyundai's own Jaipur page, Mahindra's own site (no city named), or CarDekho's Jaipur price page for the other brands. `scripts/check_data.py` checks that every row points to a real trim and that `from` is the lowest price.
 
 ## Adding a brand
 

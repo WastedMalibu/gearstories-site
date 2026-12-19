@@ -12,12 +12,11 @@ repository runs the daily news refresh.
 | `img/` | Your logo, the studio photo (wide for computers, tall for phones) and the tab icons, all compressed for the web |
 | `og-image.jpg` | The preview image when the link is shared |
 | `news.json` | Today's news. The daily job rewrites it |
-| `prices.json` | Variant prices for the finder. You update it by hand (see below) |
 | `showroom.js`, `showroom.css` | The Showroom: model grid, per-model sheet (trims, specs, features, colours, warranty, price) and compare up to 4 trims |
 | `data/brands.json`, `data/<brand>/index.json`, `data/<brand>/<model>.json` | Brochure-verified data, one file per model, loaded only when a car is opened. See `SPECS.md` |
 | `scripts/check_data.py` | Checks every data file against the schema before you publish (run `python3 scripts/check_data.py`) |
 | `scripts/update_news.py` | Reads Autocar India, Rushlane and CarTOQ feeds and writes `news.json` |
-| `.github/workflows/site.yml` | Publishes the site, and runs the news refresh every day at 7:30 AM IST |
+| `.github/workflows/site.yml` | Publishes the site (without `scripts/`, `README.md` and `SPECS.md`), and runs the news refresh every day at 7:47 AM IST |
 
 ## Steps
 
@@ -68,10 +67,9 @@ repository runs the daily news refresh.
   across Autocar India, Rushlane and CarTOQ, and republishes the site. If fewer than 6 stories come back, it keeps
   yesterday's news rather than showing an empty page. Topic labels are picked by keywords, so an odd one may be off.
   You can run it any time from **Actions** > **Run workflow**.
-- **Prices, by hand**: there's no free, reliable price feed, and copying prices off sites like CarDekho automatically
-  breaks easily and can go against their terms. Brands change prices only a few times a year. When a price changes,
-  open `prices.json` in the repo, click the pencil icon, edit the `price_lakh` value and the `updated` date, and commit.
-  The site republishes in about a minute.
+- **Prices**: each model's prices live in its own file under `data/<brand>/<model>.json` (`price.jaipur.rows`, with the
+  date checked). A daily price check reports moved prices, and they are updated there, then `scripts/build_finder.py`
+  rebuilds `data/finder.json`. The site republishes in about a minute.
 - **Heads-up**: GitHub pauses scheduled jobs in a repo with no activity for 60 days. The daily news commit counts
   as activity, but glance at the Actions tab now and then.
 - **Sharing preview**: for WhatsApp and other link previews, edit `index.html` and change

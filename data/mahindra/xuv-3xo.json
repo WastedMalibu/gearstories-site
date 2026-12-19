@@ -3649,9 +3649,9 @@
       },
       {
        "label": "Ground clearance",
-       "unit": "mm",
+       "unit": "",
        "values": [
-        "Min 190"
+        "Min 190 mm"
        ],
        "note": "As per IS:9435",
        "page": 5
