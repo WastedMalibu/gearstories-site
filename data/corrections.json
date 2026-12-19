@@ -3,6 +3,10 @@
  "items": [
   {
    "d": "2026-12-19",
+   "t": "Tiago Creative petrol manual and AMT prices were the wrong way round; they now match CarDekho's Jaipur page (manual ₹7,10,990, AMT ₹7,65,990). The Kodiaq and Octavia RS now count as automatics in the variant finder's gearbox filter."
+  },
+  {
+   "d": "2026-12-19",
    "t": "Mileage added for 203 petrol, diesel and hybrid versions whose brochures print none, from the ARAI-certified figures Autocar India lists, each marked as not from the brochure. This covers Kia (Seltos, Sonet, Syros, Carens Clavis, Sorento, Carnival), Renault (Duster, Kiger, Kwid, Triber), MG Hector and Hector Plus petrol, Thar Roxx petrol manual, Bolero Neo+ and Harrier diesel automatic. Cars whose makers have not published an ARAI figure still show none, and we do not use real-world test figures in their place."
   },
   {

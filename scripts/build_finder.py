@@ -280,6 +280,7 @@ def main():
                     if not gear:
                         gb = low(val_at(gbR, ci) or '') + ' ' + low(colname)
                         gs = {g for g, p in GEAR_PATTERNS if re.search(p, gb)}
+                        if 'AT' in gs and len(gs) == 2 and (gs - {'AT'}) <= {'DCT', 'CVT', 'AMT'}: gs = gs - {'AT'}  # e.g. '7-speed DSG automatic'
                         if gs == {'MT'}: gear = 'MT'
                         elif len(gs) == 1: gear = gs.pop()
                     if not gear and fuel == 'Hybrid': gear = 'CVT'
