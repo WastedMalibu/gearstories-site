@@ -3,6 +3,10 @@
  "items": [
   {
    "d": "2026-12-19",
+   "t": "The Hyryder hybrid now uses its brochure's total system power (115.56 PS) in the variant finder, like the Grand Vitara hybrid. The Aura SX+ AMT now uses the SX trim's features, as the brochure lists the AMT under SX. The Aura Corporate CNG and Virtus Anniversary Edition are left out of the variant finder, because their brochures don't list them, so their features are unknown."
+  },
+  {
+   "d": "2026-12-19",
    "t": "Tiago Creative petrol manual and AMT prices were the wrong way round; they now match CarDekho's Jaipur page (manual ₹7,10,990, AMT ₹7,65,990). The Kodiaq and Octavia RS now count as automatics in the variant finder's gearbox filter."
   },
   {

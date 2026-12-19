@@ -106,7 +106,10 @@
      "u": "km/kg",
      "src": "Not from the brochure: ARAI-certified figure as listed on Autocar India's Hyundai Aura mileage page (page updated 6 Dec 2026), checked 18 Dec 2026."
     }
-   ]
+   ],
+   "skipVersions": {
+    "1.2 CNG MT Corporate CNG": "Priced on CarDekho Jaipur, but the brochure's feature table has no Corporate column, so its features are unknown."
+   }
   },
   "verna": {
    "seats": {
@@ -601,6 +604,9 @@
    "seats": {
     "n": 5,
     "src": "Not from the brochure: the brochure doesn't print a seat count. GearStories note: every version of this car on sale is a 5-seater."
+   },
+   "skipVersions": {
+    "Anniversary Edition": "Priced on CarDekho Jaipur, but the brochure has no Anniversary Edition, so its engine, gearbox and features are unknown."
    }
   },
   "taigun": {

@@ -256,6 +256,7 @@ def main():
                 plan = fam.get('plan') or []
                 seatR = find_row(fam, r'seat(ing|s)?( capacity)?$|^seating|seating capacity|no\.? of seats|^seats')
                 powR = find_row(fam, r'max(imum)? power|^power|system power|combined power|motor power', avoid=r'motor power')
+                sysR = find_row(fam, r'system (max(imum)? )?power|total system|combined power')
                 if not powR: powR = find_row(fam, r'power')
                 effR = find_row(fam, r'fuel efficiency|fuel economy|mileage|range|efficiency', avoid=r'turning|driving range of|charging')
                 bootR = find_row(fam, r'boot|luggage|cargo')
@@ -267,6 +268,7 @@ def main():
                 seg = seg_of(segBody, m.get('length'))
                 for r in j['rows']:
                     v = r['variant']; trim = r.get('trim')
+                    if v in (ex.get('skipVersions') or {}): continue  # priced, but matches no brochure trim
                     ti = trims.index(trim) if trim in trims else None
                     tplan = ' '.join(p['label'] for p in plan if ti is not None and ti < len(p.get('cells') or []) and cell_state(p['cells'][ti]))
                     ci = pick_col(fam, v, '')
@@ -288,6 +290,11 @@ def main():
                     gear = ex.get('gear', {}).get(v, gear) or ex.get('gearAll')
                     trans = None if not gear else ('Manual' if gear == 'MT' else 'Automatic')
                     ps = ps_of(val_at(powR, ci), gear, fuel)
+                    if sysR is not None and sysR is not powR and fuel == 'Hybrid':
+                        sv = val_at(sysR, ci)
+                        if sv and sv.strip() not in ('-', '—'):
+                            ps2 = ps_of(sv, gear, fuel)
+                            if ps2: ps = ps2
                     e, eu = eff_of(val_at(effR, ci), gear, fuel)
                     seats = range_first(val_at(seatR, ci), 2, 9)
                     seatsSrc = 'brochure' if seats else None
