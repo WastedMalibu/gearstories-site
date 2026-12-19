@@ -231,6 +231,7 @@
   function nice(t){return t.replace(/\badas\b/gi,'ADAS').replace(/\bled\b/gi,'LED').replace(/android auto \/ carplay/gi,'Android Auto / Apple CarPlay').replace(/\bac\b/gi,'AC').replace(/\besc\b/gi,'ESC').replace(/\bev\b/gi,'EV');}
   /* diffs() lines in plain words: "−145 PS power" reads "145 PS less power" */
   function said(l){return l.map(function(t){return nice(t.replace(/^([+−])([\d.]+) (\S*) ?(.*)$/,function(m,sg,n,u,lab){var w=sg==='+'?' more ':(lab?' less ':' fewer '); return lab?n+' '+u+w+lab:n+w+u;}));});}
+  function missList(r,W,n){var o=[]; for(var k in W){if(!((r.fm[k]||0)>=.5))o.push(k);} o.sort(function(a,b){return W[b]-W[a];}); return o.slice(0,n).map(function(k){for(var i=0;i<F.keys.length;i++)if(F.keys[i][0]===k)return nice(F.keys[i][1].toLowerCase()); return k;});}
   function featList(r,W,n){var o=[]; for(var k in W){if((r.fm[k]||0)>=1)o.push(k);} o.sort(function(a,b){return W[b]-W[a];}); return o.slice(0,n).map(function(k){for(var i=0;i<F.keys.length;i++)if(F.keys[i][0]===k)return nice(F.keys[i][1].toLowerCase()); return k;});}
   /* Plain-words notes, judged against the other cars that fit your budget and filters (not the whole showroom) */
   function mentor(r,P,W,full){
@@ -255,7 +256,7 @@
     var LOSE={
       own:function(){return 'Smaller than most cars at this money.';},
       comf:function(){return 'Fewer comfort features than others at this price.';},
-      safe:function(){return 'Safety kit is basic for the money.';},
+      safe:function(){var l=missList(r,SAFE,3); return 'Lighter safety kit than others here'+(l.length?'. Not in the brochure: '+l.join(', '):'')+'.';},
       perf:function(){return 'Modest power ('+r.ps+' PS)'+(hard||city<50?', so plan highway overtakes.':'.');},
       eff:function(){return r.eff==null?null:'Mileage is on the low side ('+effTxt(r)+').';},
       boot:function(){return r.boot?'Small boot ('+r.boot+' litres).':null;},
