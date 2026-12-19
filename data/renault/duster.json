@@ -1,0 +1,1989 @@
+{
+ "schema": 1,
+ "brand": "renault",
+ "id": "duster",
+ "name": "Duster",
+ "body": "SUV",
+ "asOf": "2026-12-19",
+ "families": [
+  {
+   "id": "duster",
+   "name": "Duster",
+   "kind": "base",
+   "source": {
+    "file": "Renault New Duster.pdf",
+    "label": "Renault New Duster brochure"
+   },
+   "trims": [
+    "Authentic",
+    "Evolution",
+    "Adventure",
+    "Techno+",
+    "Iconic",
+    "Iconic Launch Edition"
+   ],
+   "plan": [
+    {
+     "label": "1.0 Turbo TCe 100 petrol, 6-speed manual",
+     "cells": [
+      "Yes",
+      "Yes",
+      "Yes",
+      "-",
+      "-",
+      "-"
+     ]
+    },
+    {
+     "label": "1.3 Turbo TCe 160 petrol, 6-speed manual",
+     "cells": [
+      "-",
+      "Yes",
+      "Yes",
+      "Yes",
+      "Yes",
+      "Yes"
+     ]
+    },
+    {
+     "label": "1.3 Turbo TCe 160 petrol, 6-speed DCT",
+     "cells": [
+      "-",
+      "Yes",
+      "Yes",
+      "Yes",
+      "Yes",
+      "Yes"
+     ]
+    }
+   ],
+   "specCols": [
+    "1.0 turbo petrol MT",
+    "1.3 turbo petrol MT/DCT"
+   ],
+   "specPage": 20,
+   "specs": [
+    {
+     "group": "Engine",
+     "rows": [
+      {
+       "label": "Engine",
+       "unit": "",
+       "values": [
+        "Turbo TCe 100, 3-cylinder petrol",
+        "Turbo TCe 160, 4-cylinder petrol"
+       ],
+       "note": null,
+       "page": 20
+      },
+      {
+       "label": "Displacement",
+       "unit": "cc",
+       "values": [
+        "999",
+        "1333"
+       ],
+       "note": null,
+       "page": 20
+      },
+      {
+       "label": "Max power",
+       "unit": "",
+       "values": [
+        "100 PS @ 5000 rpm",
+        "163 PS @ 5250 rpm"
+       ],
+       "note": null,
+       "page": 20
+      },
+      {
+       "label": "Max torque",
+       "unit": "",
+       "values": [
+        "166 Nm @ 2000-3750 rpm",
+        "280 Nm @ 2000-3500 rpm"
+       ],
+       "note": null,
+       "page": 20
+      },
+      {
+       "label": "Gearbox",
+       "unit": "",
+       "values": [
+        "6-speed manual",
+        "6-speed manual or 6-speed DCT (wet clutch) with e-shifter"
+       ],
+       "note": null,
+       "page": 20
+      },
+      {
+       "label": "Fuel type",
+       "unit": "",
+       "values": [
+        "Petrol, E20 compatible",
+        "Petrol, E20 compatible"
+       ],
+       "note": null,
+       "page": 20
+      }
+     ]
+    },
+    {
+     "group": "Dimensions",
+     "rows": [
+      {
+       "label": "Overall length",
+       "unit": "mm",
+       "values": [
+        "4346",
+        "4346"
+       ],
+       "note": null,
+       "page": 21
+      },
+      {
+       "label": "Overall width",
+       "unit": "mm",
+       "values": [
+        "1815",
+        "1815"
+       ],
+       "note": null,
+       "page": 21
+      },
+      {
+       "label": "Overall height",
+       "unit": "mm",
+       "values": [
+        "1701",
+        "1701"
+       ],
+       "note": null,
+       "page": 21
+      },
+      {
+       "label": "Wheelbase",
+       "unit": "mm",
+       "values": [
+        "2657",
+        "2657"
+       ],
+       "note": null,
+       "page": 21
+      },
+      {
+       "label": "Ground clearance",
+       "unit": "mm",
+       "values": [
+        "212",
+        "212"
+       ],
+       "note": null,
+       "page": 21
+      },
+      {
+       "label": "Boot space",
+       "unit": "",
+       "values": [
+        "518 L to the parcel shelf; 700 L to the roof",
+        "518 L to the parcel shelf; 700 L to the roof"
+       ],
+       "note": null,
+       "page": 8
+      },
+      {
+       "label": "Approach / departure angle",
+       "unit": "",
+       "values": [
+        "26.9° / 34.7°",
+        "26.9° / 34.7°"
+       ],
+       "note": null,
+       "page": 4
+      }
+     ]
+    }
+   ],
+   "features": [
+    {
+     "section": "Standard on Authentic",
+     "page": 13,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Eco LED headlamps with LED DRL",
+       "cells": [
+        "S",
+        "S",
+        "-",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 13
+      },
+      {
+       "cat": null,
+       "label": "LED tail lamps",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 13
+      },
+      {
+       "cat": null,
+       "label": "17.78 cm (7\") TFT driver display",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 13
+      },
+      {
+       "cat": null,
+       "label": "All power windows with auto up/down function",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 13
+      },
+      {
+       "cat": null,
+       "label": "Black upholstery with grey stitches",
+       "cells": [
+        "S",
+        "S",
+        "-",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 13
+      },
+      {
+       "cat": null,
+       "label": "43.18 cm (17\") steel wheels with wheel caps",
+       "cells": [
+        "S",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 13
+      }
+     ]
+    },
+    {
+     "section": "Added on Evolution",
+     "page": 14,
+     "rows": [
+      {
+       "cat": null,
+       "label": "LED horizontal rear light bar",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "25.65 cm (10.1\") openR link multimedia system",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Rear view camera with dynamic guideline & auto zoom",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Cruise control",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "43.18 cm (17\") ocean alloy wheels",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 14
+      }
+     ]
+    },
+    {
+     "section": "Added on Adventure",
+     "page": 15,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Full LED headlamps",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 15
+      },
+      {
+       "cat": null,
+       "label": "Electric panoramic sunroof",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 15
+      },
+      {
+       "cat": null,
+       "label": "Electric powered tailgate",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 15
+      },
+      {
+       "cat": null,
+       "label": "Connected car services with My Renault app",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 15
+      },
+      {
+       "cat": null,
+       "label": "Brown upholstery with embossed geometrical textile",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "-",
+        "-"
+       ],
+       "page": 15
+      }
+     ]
+    },
+    {
+     "section": "Added on Techno+",
+     "page": 16,
+     "rows": [
+      {
+       "cat": null,
+       "label": "26.03 cm (10.25\") TFT driver display",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 16
+      },
+      {
+       "cat": null,
+       "label": "Blind spot warning",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 16
+      },
+      {
+       "cat": null,
+       "label": "Front & side parking assist",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 16
+      },
+      {
+       "cat": null,
+       "label": "45.72 cm (18\") outback diamond cut alloy wheels",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "-"
+       ],
+       "page": 16
+      }
+     ]
+    },
+    {
+     "section": "Added on Iconic",
+     "page": 17,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Electric powered front seats with 6-way adjust and manual lumbar support for driver and passenger",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 17
+      },
+      {
+       "cat": null,
+       "label": "Front ventilated seats",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 17
+      },
+      {
+       "cat": null,
+       "label": "OpenR link multimedia system with Google built-in",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 17
+      },
+      {
+       "cat": null,
+       "label": "17 advanced driver-assistance systems",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 17
+      },
+      {
+       "cat": null,
+       "label": "Hill descent control (DCT only)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "DCT only",
+        "DCT only"
+       ],
+       "page": 17
+      },
+      {
+       "cat": null,
+       "label": "Mountain jade leatherette upholstery with Renault logo pattern",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 17
+      }
+     ]
+    },
+    {
+     "section": "Added on Iconic Launch Edition",
+     "page": 18,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Himalayan inspired side embellisher",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 18
+      },
+      {
+       "cat": null,
+       "label": "Specific iconic yellow door decal",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 18
+      },
+      {
+       "cat": null,
+       "label": "Specific iconic yellow accents on front grille, tailgate and roof bar",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 18
+      },
+      {
+       "cat": null,
+       "label": "45.72 cm (18\") adventure black alloy wheels",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 18
+      }
+     ]
+    },
+    {
+     "section": "Safety (from the safety pages)",
+     "page": 22,
+     "rows": [
+      {
+       "cat": null,
+       "label": "6 airbags",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 22
+      },
+      {
+       "cat": null,
+       "label": "ISOFIX child seat mounts",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 22
+      }
+     ]
+    },
+    {
+     "section": "The 17 driver-assistance systems (Iconic)",
+     "page": 10,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Adaptive cruise control with stop & go",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Active emergency braking (urban, pedestrian, cyclist)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Lane departure warning",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Lane keep assist",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Driver attention alert",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Distance warning alert",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Traffic sign recognition",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Auto high/low beam",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Speed limiter",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "360° around view 3D camera",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 10
+      }
+     ]
+    }
+   ],
+   "footnotes": [
+    "The brochure lists a few highlights for each trim rather than a full equipment table. We read each trim as including the trims below it, and where a trim lists an upgrade (wheels, upholstery, screens or lamps) the earlier item is shown as replaced. Equipment the brochure doesn't name is not shown.",
+    "The brochure prints no fuel efficiency, kerb weight, fuel tank or tyre size for the petrol Duster.",
+    "Which trims get which engine comes from CarDekho's price list; the brochure doesn't say.",
+    "The 17 driver-assistance systems also include cruise control, blind spot warning, hill start assist, front, side and rear parking assist and the rear camera, which the trim pages list earlier (page 10).",
+    "The 6 airbags and ISOFIX mounts are named on the brochure's safety program page (page 22), which does not tie them to a trim."
+   ],
+   "colours": {
+    "page": 12,
+    "note": "Authentic and Evolution come in white, silver or black only. The Iconic Launch Edition comes only in mountain jade green with a stealth black roof.",
+    "groups": [
+     {
+      "name": "Single tone",
+      "page": 11,
+      "items": [
+       {
+        "name": "Pearl white",
+        "hex": "#efeeea",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Moonlight silver",
+        "hex": "#b9bbbd",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Stealth black",
+        "hex": "#141517",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "River blue (Adventure and above)",
+        "hex": "#2b4f7a",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Sunset red (Adventure and above)",
+        "hex": "#a3242a",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Mountain jade green (Adventure and above)",
+        "hex": "#4d6a5a",
+        "matte": false,
+        "roof": null,
+        "new": false
+       }
+      ],
+      "interior": null
+     },
+     {
+      "name": "Dual tone (Adventure and above)",
+      "page": 12,
+      "items": [
+       {
+        "name": "Mountain jade green with stealth black",
+        "hex": "#4d6a5a",
+        "matte": false,
+        "roof": "#141517",
+        "new": false
+       },
+       {
+        "name": "Pearl white with stealth black",
+        "hex": "#efeeea",
+        "matte": false,
+        "roof": "#141517",
+        "new": false
+       },
+       {
+        "name": "Sunset red with stealth black (Adventure, Techno+)",
+        "hex": "#a3242a",
+        "matte": false,
+        "roof": "#141517",
+        "new": false
+       },
+       {
+        "name": "River blue with stealth black",
+        "hex": "#2b4f7a",
+        "matte": false,
+        "roof": "#141517",
+        "new": false
+       }
+      ],
+      "interior": null
+     }
+    ]
+   },
+   "warranty": {
+    "page": 23,
+    "items": [
+     {
+      "label": "Standard warranty",
+      "text": "3 years"
+     },
+     {
+      "label": "Renault Forever program",
+      "text": "Up to 7 years or 1,50,000 km in all, whichever is earlier: 4 more years after the standard warranty, a 1-year (1,00,000 km) extension after each yearly scheduled service at a Renault workshop"
+     },
+     {
+      "label": "Transfer",
+      "text": "The remaining warranty moves to the next owner"
+     }
+    ]
+   },
+   "flags": [],
+   "price": {
+    "cities": [
+     "Jaipur"
+    ],
+    "noCity": false,
+    "status": "checked",
+    "checked": "19 Dec 2026",
+    "source": "CarDekho Jaipur price page (www.cardekho.com/renault/duster/price-in-jaipur)",
+    "brochure": null,
+    "byTrim": {
+     "Authentic": {
+      "Jaipur": 1049000
+     },
+     "Evolution": {
+      "Jaipur": 1169000
+     },
+     "Adventure": {
+      "Jaipur": 1299000
+     },
+     "Techno+": {
+      "Jaipur": 1529000
+     },
+     "Iconic": {
+      "Jaipur": 1699000
+     },
+     "Iconic Launch Edition": {
+      "Jaipur": 1719000
+     }
+    },
+    "jaipur": {
+     "rows": [
+      {
+       "variant": "Authentic 1.0 Turbo MT",
+       "price": 1049000,
+       "trim": "Authentic",
+       "dualTone": false
+      },
+      {
+       "variant": "Evolution 1.0 Turbo MT",
+       "price": 1169000,
+       "trim": "Evolution",
+       "dualTone": false
+      },
+      {
+       "variant": "Adventure 1.0 Turbo MT",
+       "price": 1299000,
+       "trim": "Adventure",
+       "dualTone": false
+      },
+      {
+       "variant": "Evolution 1.3 Turbo MT",
+       "price": 1299000,
+       "trim": "Evolution",
+       "dualTone": false
+      },
+      {
+       "variant": "Adventure 1.3 Turbo MT",
+       "price": 1399000,
+       "trim": "Adventure",
+       "dualTone": false
+      },
+      {
+       "variant": "Evolution 1.3 Turbo DCT",
+       "price": 1449000,
+       "trim": "Evolution",
+       "dualTone": false
+      },
+      {
+       "variant": "Techno+ 1.3 Turbo MT",
+       "price": 1529000,
+       "trim": "Techno+",
+       "dualTone": false
+      },
+      {
+       "variant": "Adventure 1.3 Turbo DCT",
+       "price": 1539000,
+       "trim": "Adventure",
+       "dualTone": false
+      },
+      {
+       "variant": "Techno+ 1.3 Turbo MT DT",
+       "price": 1549000,
+       "trim": "Techno+",
+       "dualTone": true
+      },
+      {
+       "variant": "Techno+ 1.3 Turbo DCT",
+       "price": 1669000,
+       "trim": "Techno+",
+       "dualTone": false
+      },
+      {
+       "variant": "Techno+ 1.3 Turbo DCT DT",
+       "price": 1689000,
+       "trim": "Techno+",
+       "dualTone": true
+      },
+      {
+       "variant": "Iconic 1.3 Turbo MT",
+       "price": 1699000,
+       "trim": "Iconic",
+       "dualTone": false
+      },
+      {
+       "variant": "Iconic 1.3 Turbo MT DT",
+       "price": 1719000,
+       "trim": "Iconic",
+       "dualTone": true
+      },
+      {
+       "variant": "Iconic Launch Edition 1.3 Turbo MT",
+       "price": 1719000,
+       "trim": "Iconic Launch Edition",
+       "dualTone": false
+      },
+      {
+       "variant": "Iconic 1.3 Turbo DCT",
+       "price": 1849000,
+       "trim": "Iconic",
+       "dualTone": false
+      },
+      {
+       "variant": "Iconic 1.3 Turbo DCT DT",
+       "price": 1869000,
+       "trim": "Iconic",
+       "dualTone": true
+      },
+      {
+       "variant": "Iconic Launch Edition 1.3 Turbo DCT",
+       "price": 1869000,
+       "trim": "Iconic Launch Edition",
+       "dualTone": false
+      }
+     ],
+     "from": 1049000,
+     "note": "CarDekho's Jaipur Duster table was a stored copy (24 Sep 2026); every price here matches the live CarDekho price list today. Older 'Techno' (not Techno+) versions in the stored copy are left out, because neither the brochure nor today's list has them. DT is dual tone."
+    }
+   }
+  },
+  {
+   "id": "duster-hybrid",
+   "name": "Duster Strong Hybrid",
+   "kind": "variant",
+   "source": {
+    "file": "Renault New Duster Strong Hybrid.pdf",
+    "label": "Renault New Duster strong hybrid E-Tech 160 brochure"
+   },
+   "trims": [
+    "Evolution",
+    "Techno",
+    "Emotion"
+   ],
+   "plan": [
+    {
+     "label": "1.8 strong hybrid E-Tech 160, multi-mode automatic",
+     "cells": [
+      "Yes",
+      "Yes",
+      "Yes"
+     ]
+    }
+   ],
+   "specCols": [
+    "1.8 E-Tech 160 strong hybrid"
+   ],
+   "specPage": 16,
+   "specs": [
+    {
+     "group": "Engine & hybrid system",
+     "rows": [
+      {
+       "label": "Engine",
+       "unit": "",
+       "values": [
+        "1.8L 4-cylinder petrol, E20 compatible"
+       ],
+       "note": null,
+       "page": 16
+      },
+      {
+       "label": "Displacement",
+       "unit": "cc",
+       "values": [
+        "1789"
+       ],
+       "note": null,
+       "page": 16
+      },
+      {
+       "label": "Max power",
+       "unit": "",
+       "values": [
+        "160 PS system"
+       ],
+       "note": "Combined maximum power of the hybrid system, as the brochure gives it.",
+       "page": 16
+      },
+      {
+       "label": "Engine power",
+       "unit": "",
+       "values": [
+        "110 PS @ 5300-5800 rpm"
+       ],
+       "note": null,
+       "page": 16
+      },
+      {
+       "label": "Motor power",
+       "unit": "",
+       "values": [
+        "50 PS @ 5000-7000 rpm (traction motor)"
+       ],
+       "note": null,
+       "page": 16
+      },
+      {
+       "label": "Max torque",
+       "unit": "",
+       "values": [
+        "175 Nm @ 3000 rpm (engine); 208 Nm (motor)"
+       ],
+       "note": null,
+       "page": 16
+      },
+      {
+       "label": "Battery",
+       "unit": "",
+       "values": [
+        "1.4 kWh lithium-ion, 247 V, self-charging"
+       ],
+       "note": null,
+       "page": 16
+      },
+      {
+       "label": "Fuel efficiency",
+       "unit": "",
+       "values": [
+        "29 kmpl"
+       ],
+       "note": "As the brochure states it (\"best in segment\"); it does not name the test.",
+       "page": 6
+      },
+      {
+       "label": "Gearbox",
+       "unit": "",
+       "values": [
+        "Multi-mode automatic: 2 electric gears and 4 petrol gears"
+       ],
+       "note": null,
+       "page": 16
+      },
+      {
+       "label": "0-100 km/h",
+       "unit": "s",
+       "values": [
+        "9.61"
+       ],
+       "note": null,
+       "page": 6
+      },
+      {
+       "label": "Fuel tank",
+       "unit": "L",
+       "values": [
+        "50"
+       ],
+       "note": null,
+       "page": 16
+      }
+     ]
+    },
+    {
+     "group": "Dimensions",
+     "rows": [
+      {
+       "label": "Overall length",
+       "unit": "mm",
+       "values": [
+        "4346"
+       ],
+       "note": null,
+       "page": 16
+      },
+      {
+       "label": "Overall width",
+       "unit": "mm",
+       "values": [
+        "1815"
+       ],
+       "note": null,
+       "page": 16
+      },
+      {
+       "label": "Overall height",
+       "unit": "mm",
+       "values": [
+        "1694"
+       ],
+       "note": "With roof bars.",
+       "page": 16
+      },
+      {
+       "label": "Wheelbase",
+       "unit": "mm",
+       "values": [
+        "2657"
+       ],
+       "note": null,
+       "page": 16
+      },
+      {
+       "label": "Ground clearance",
+       "unit": "mm",
+       "values": [
+        "212"
+       ],
+       "note": null,
+       "page": 16
+      },
+      {
+       "label": "Boot space",
+       "unit": "",
+       "values": [
+        "About 372 L to the parcel shelf; about 544 L to the roof"
+       ],
+       "note": null,
+       "page": 16
+      }
+     ]
+    },
+    {
+     "group": "Brakes, suspension & tyres",
+     "rows": [
+      {
+       "label": "Front suspension",
+       "unit": "",
+       "values": [
+        "MacPherson strut with lower transverse link, anti-roll bar and FDD"
+       ],
+       "note": null,
+       "page": 16
+      },
+      {
+       "label": "Rear suspension",
+       "unit": "",
+       "values": [
+        "Twist beam with coil spring and FDD"
+       ],
+       "note": null,
+       "page": 16
+      },
+      {
+       "label": "Brakes",
+       "unit": "",
+       "values": [
+        "Disc, all wheels"
+       ],
+       "note": null,
+       "page": 16
+      },
+      {
+       "label": "Tyres",
+       "unit": "",
+       "values": [
+        "225/55 R18"
+       ],
+       "note": null,
+       "page": 16
+      }
+     ]
+    }
+   ],
+   "features": [
+    {
+     "section": "Standard on Evolution",
+     "page": 13,
+     "rows": [
+      {
+       "cat": null,
+       "label": "25.65 cm (10.1\") openR link multimedia system",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 13
+      },
+      {
+       "cat": null,
+       "label": "LED tail lamps & horizontal rear light bar",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 13
+      },
+      {
+       "cat": null,
+       "label": "All power windows with auto up/down function",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 13
+      },
+      {
+       "cat": null,
+       "label": "Cruise control",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 13
+      },
+      {
+       "cat": null,
+       "label": "Black seat upholstery with grey stitches",
+       "cells": [
+        "S",
+        "-",
+        "-"
+       ],
+       "page": 13
+      },
+      {
+       "cat": null,
+       "label": "45.72 cm (18\") \"ridge\" flex wheels",
+       "cells": [
+        "S",
+        "S",
+        "-"
+       ],
+       "page": 13
+      }
+     ]
+    },
+    {
+     "section": "Added on Techno",
+     "page": 14,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Electric panoramic sunroof",
+       "cells": [
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Renault hands-free access card with push button start",
+       "cells": [
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Full LED headlamps",
+       "cells": [
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Desert beige semi leatherette seat upholstery",
+       "cells": [
+        "-",
+        "S",
+        "-"
+       ],
+       "page": 14
+      }
+     ]
+    },
+    {
+     "section": "Added on Emotion",
+     "page": 15,
+     "rows": [
+      {
+       "cat": null,
+       "label": "26.03 cm (10.25\") TFT driver display",
+       "cells": [
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 15
+      },
+      {
+       "cat": null,
+       "label": "Electric powered tailgate",
+       "cells": [
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 15
+      },
+      {
+       "cat": null,
+       "label": "Electric & ventilated front seats with 6-way adjust",
+       "cells": [
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 15
+      },
+      {
+       "cat": null,
+       "label": "Dune brown leatherette seat upholstery",
+       "cells": [
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 15
+      },
+      {
+       "cat": null,
+       "label": "45.72 cm (18\") outback diamond cut alloy wheels",
+       "cells": [
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 15
+      }
+     ]
+    },
+    {
+     "section": "38 standard safety features",
+     "page": 10,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Front airbags, driver & passenger",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Side airbags, driver & passenger",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Curtain airbags",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "ABS",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "EBD with brake assist",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Electronic stability program",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Traction control system",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Cornering stability control",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Tyre pressure monitoring system (TPMS)",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Seatbelt with load limiter, front",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Seat belt pretensioners, front",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "3-point seat belts, all seats",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Seatbelt reminder, all seats",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Rear occupant alert",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "ISOFIX",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Rear parking assist",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Hill start assist",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Rear view camera",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Emergency stop signal (ESS)",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Impact sensing door unlock",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Speed sensing door lock",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Inside door override, all doors",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Immobilizer",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Burglar alarm",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Central locking",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Front passenger airbag on/off switch and indicator",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Pedestrian protection",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Speed alert warning",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Power windows with auto up/down & safety, all",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Follow me home headlamps",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Rollover sensor",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Automatic headlamps",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "All seat head rests adjustable",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Day/night IRVM (manual)",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Rear door child lock",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Cruise control & speed limiter",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 10
+      }
+     ]
+    }
+   ],
+   "footnotes": [
+    "The brochure lists a few highlights for each trim rather than a full equipment table. We read each trim as including the trims below it, and where a trim lists an upgrade (wheels, upholstery, screens or lamps) the earlier item is shown as replaced. Equipment the brochure doesn't name is not shown.",
+    "The brochure says the hybrid can drive up to 80% of city running in EV mode and has a range of 1400+ km (page 6)."
+   ],
+   "colours": {
+    "page": 12,
+    "note": "Evolution comes in white, silver or black only; dual tone is for the Techno and Emotion.",
+    "groups": [
+     {
+      "name": "Single tone",
+      "page": 11,
+      "items": [
+       {
+        "name": "Pearl white",
+        "hex": "#efeeea",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Moonlight silver",
+        "hex": "#b9bbbd",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Stealth black",
+        "hex": "#141517",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "River blue (Techno, Emotion)",
+        "hex": "#2b4f7a",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Sunset red (Techno, Emotion)",
+        "hex": "#a3242a",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Mountain jade green (Techno, Emotion)",
+        "hex": "#4d6a5a",
+        "matte": false,
+        "roof": null,
+        "new": false
+       }
+      ],
+      "interior": null
+     },
+     {
+      "name": "Dual tone (Techno, Emotion)",
+      "page": 12,
+      "items": [
+       {
+        "name": "Mountain jade green with stealth black",
+        "hex": "#4d6a5a",
+        "matte": false,
+        "roof": "#141517",
+        "new": false
+       },
+       {
+        "name": "Pearl white with stealth black",
+        "hex": "#efeeea",
+        "matte": false,
+        "roof": "#141517",
+        "new": false
+       },
+       {
+        "name": "Sunset red with stealth black",
+        "hex": "#a3242a",
+        "matte": false,
+        "roof": "#141517",
+        "new": false
+       },
+       {
+        "name": "River blue with stealth black",
+        "hex": "#2b4f7a",
+        "matte": false,
+        "roof": "#141517",
+        "new": false
+       }
+      ],
+      "interior": null
+     }
+    ]
+   },
+   "warranty": {
+    "page": 19,
+    "items": [
+     {
+      "label": "Standard warranty",
+      "text": "3 years"
+     },
+     {
+      "label": "Renault Forever program",
+      "text": "Up to 7 years or 1,50,000 km in all, whichever is earlier: 4 more years after the standard warranty, a 1-year (1,00,000 km) extension after each yearly scheduled service at a Renault workshop"
+     },
+     {
+      "label": "Transfer",
+      "text": "The remaining warranty moves to the next owner"
+     },
+     {
+      "label": "Hybrid battery",
+      "text": "8 years or 1,60,000 km, whichever is earlier"
+     }
+    ]
+   },
+   "flags": [],
+   "price": {
+    "cities": [
+     "Jaipur"
+    ],
+    "noCity": false,
+    "status": "checked",
+    "checked": "19 Dec 2026",
+    "source": "CarDekho Jaipur price page (www.cardekho.com/renault/duster/price-in-jaipur)",
+    "brochure": null,
+    "byTrim": {
+     "Evolution": {
+      "Jaipur": 1699000
+     },
+     "Techno": {
+      "Jaipur": 1899000
+     },
+     "Emotion": {
+      "Jaipur": 1949000
+     }
+    },
+    "jaipur": {
+     "rows": [
+      {
+       "variant": "Evolution 1.8 strong hybrid AT",
+       "price": 1699000,
+       "trim": "Evolution",
+       "dualTone": false
+      },
+      {
+       "variant": "Techno 1.8 strong hybrid AT",
+       "price": 1899000,
+       "trim": "Techno",
+       "dualTone": false
+      },
+      {
+       "variant": "Emotion 1.8 strong hybrid AT",
+       "price": 1949000,
+       "trim": "Emotion",
+       "dualTone": false
+      }
+     ],
+     "from": 1699000,
+     "note": "CarDekho's Jaipur table copy predates the hybrid, so these are the ex-showroom prices on CarDekho's live Duster price list today, which it shows under New Delhi; its other Duster prices are the same in both cities."
+    }
+   }
+  }
+ ]
+}

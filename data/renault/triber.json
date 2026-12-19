@@ -1,0 +1,997 @@
+{
+ "schema": 1,
+ "brand": "renault",
+ "id": "triber",
+ "name": "Triber",
+ "body": "MPV",
+ "asOf": "2026-12-19",
+ "families": [
+  {
+   "id": "triber",
+   "name": "Triber",
+   "kind": "base",
+   "source": {
+    "file": "Renault Triber.pdf",
+    "label": "Renault Triber brochure (Triber TCe 100PS, Jul 2025)"
+   },
+   "trims": [
+    "Authentic",
+    "Evolution",
+    "Techno",
+    "Emotion"
+   ],
+   "plan": [
+    {
+     "label": "1.0 energy petrol, 5-speed manual",
+     "cells": [
+      "Yes",
+      "Yes",
+      "Yes",
+      "Yes"
+     ]
+    },
+    {
+     "label": "1.0 energy petrol, easy-R AMT",
+     "cells": [
+      "-",
+      "-",
+      "-",
+      "Yes"
+     ]
+    },
+    {
+     "label": "1.0 turbo TCe 100 petrol, 5-speed manual",
+     "cells": [
+      "-",
+      "Yes",
+      "Yes",
+      "Yes"
+     ]
+    },
+    {
+     "label": "Seats: 7 (3rd row removable)",
+     "cells": [
+      "Yes",
+      "Yes",
+      "Yes",
+      "Yes"
+     ]
+    }
+   ],
+   "specCols": [
+    "1.0 energy petrol",
+    "1.0 turbo petrol"
+   ],
+   "specPage": 17,
+   "specs": [
+    {
+     "group": "Engine",
+     "rows": [
+      {
+       "label": "Engine",
+       "unit": "",
+       "values": [
+        "1.0L energy petrol (multi point fuel injection)",
+        "1.0L turbo TCe 100 petrol"
+       ],
+       "note": null,
+       "page": 17
+      },
+      {
+       "label": "Max power",
+       "unit": "",
+       "values": [
+        "72 PS @ 6250 rpm",
+        "100 PS @ 5000 rpm"
+       ],
+       "note": null,
+       "page": 17
+      },
+      {
+       "label": "Max torque",
+       "unit": "",
+       "values": [
+        "96 Nm @ 3500 rpm",
+        "180 Nm @ 2000-3750 rpm"
+       ],
+       "note": null,
+       "page": 17
+      },
+      {
+       "label": "Gearbox",
+       "unit": "",
+       "values": [
+        "5-speed manual or easy-R AMT",
+        "5-speed manual"
+       ],
+       "note": null,
+       "page": 17
+      },
+      {
+       "label": "Fuel efficiency",
+       "unit": "",
+       "values": [
+        "-",
+        "21 kmpl"
+       ],
+       "note": "As certified under rule 115 (G) of CMVR 1989, as the brochure says. It gives no figure for the energy engine.",
+       "page": 9
+      },
+      {
+       "label": "0-100 km/h",
+       "unit": "",
+       "values": [
+        "-",
+        "Under 10.8 s"
+       ],
+       "note": null,
+       "page": 2
+      },
+      {
+       "label": "Fuel tank",
+       "unit": "L",
+       "values": [
+        "40",
+        "40"
+       ],
+       "note": null,
+       "page": 17
+      }
+     ]
+    },
+    {
+     "group": "Dimensions",
+     "rows": [
+      {
+       "label": "Overall length",
+       "unit": "mm",
+       "values": [
+        "3985",
+        "3985"
+       ],
+       "note": null,
+       "page": 18
+      },
+      {
+       "label": "Overall width",
+       "unit": "",
+       "values": [
+        "1734 mm body; 1935 mm across the mirrors, as the drawing shows",
+        "1734 mm body; 1935 mm across the mirrors, as the drawing shows"
+       ],
+       "note": null,
+       "page": 18
+      },
+      {
+       "label": "Overall height",
+       "unit": "mm",
+       "values": [
+        "1643",
+        "1643"
+       ],
+       "note": null,
+       "page": 18
+      },
+      {
+       "label": "Wheelbase",
+       "unit": "mm",
+       "values": [
+        "2636",
+        "2636"
+       ],
+       "note": null,
+       "page": 18
+      },
+      {
+       "label": "Ground clearance",
+       "unit": "mm",
+       "values": [
+        "182",
+        "182"
+       ],
+       "note": null,
+       "page": 18
+      },
+      {
+       "label": "Seating",
+       "unit": "",
+       "values": [
+        "7",
+        "7"
+       ],
+       "note": null,
+       "page": 4
+      },
+      {
+       "label": "Boot space",
+       "unit": "",
+       "values": [
+        "625 L with the 3rd row removed (5-seater)",
+        "625 L with the 3rd row removed (5-seater)"
+       ],
+       "note": null,
+       "page": 2
+      }
+     ]
+    }
+   ],
+   "features": [
+    {
+     "section": "Standard on Authentic",
+     "page": 12,
+     "rows": [
+      {
+       "cat": null,
+       "label": "2nd row seats: slide, recline & full flat fold",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "2nd row seats: one touch fold & tumble",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "3rd row easyfix seats: fold and tumble function",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Front & rear power windows",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Sporty all black woven upholstery",
+       "cells": [
+        "S",
+        "S",
+        "-",
+        "-"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "35.56 cm steel wheels with \"downtown\" covers",
+       "cells": [
+        "S",
+        "S",
+        "-",
+        "-"
+       ],
+       "page": 12
+      }
+     ]
+    },
+    {
+     "section": "Added on Evolution",
+     "page": 13,
+     "rows": [
+      {
+       "cat": null,
+       "label": "20.32 cm display link floating touchscreen",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 13
+      },
+      {
+       "cat": null,
+       "label": "Rear-view camera",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 13
+      },
+      {
+       "cat": null,
+       "label": "2 front & 2 rear speakers with steering mounted controls",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 13
+      },
+      {
+       "cat": null,
+       "label": "Independent rear AC with 2nd and 3rd row vents",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 13
+      }
+     ]
+    },
+    {
+     "section": "Added on Techno",
+     "page": 14,
+     "rows": [
+      {
+       "cat": null,
+       "label": "LED signature tail lamps",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Roof rails with load carrying capacity (50 kg)",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Electrically adjustable and foldable ORVMs with LED turn indicators",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Driver seat armrest & height adjuster",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Refrigerated centre console storage",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 6
+      },
+      {
+       "cat": null,
+       "label": "Suave black & greige woven upholstery",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "38.1 cm \"landscape\" black styled flex wheels",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "-"
+       ],
+       "page": 14
+      }
+     ]
+    },
+    {
+     "section": "Added on Emotion",
+     "page": 15,
+     "rows": [
+      {
+       "cat": null,
+       "label": "LED head lamps, DRLs, fog lamps & tail lamps",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 15
+      },
+      {
+       "cat": null,
+       "label": "Auto headlamps and rain sensing wipers",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 15
+      },
+      {
+       "cat": null,
+       "label": "Cruise control",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 15
+      },
+      {
+       "cat": null,
+       "label": "Auto AC",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 15
+      },
+      {
+       "cat": null,
+       "label": "Wireless smartphone replication (Android Auto™, Apple CarPlay®)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "17.78 cm TFT instrument cluster",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Wireless charger",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Cooled lower glove box",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 6
+      },
+      {
+       "cat": null,
+       "label": "38.1 cm \"landscape\" dual-tone styled flex wheel covers",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 15
+      }
+     ]
+    },
+    {
+     "section": "21 standard safety features",
+     "page": 10,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Anti-lock braking system",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "EBD with brake assist",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Electronic stability program",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Hill start assist",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Speed alert warning",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Traction control system",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Rear parking sensors",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Curtain airbags",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Front airbags, driver and passenger",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "2 side airbags (front seats)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Front seat belt with load limiter",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Seat belt with pretensioner (driver only)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Seat belt reminder, driver + passenger",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Rear seat belt reminder",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "3-point seat belts, all seats",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "ISOFIX with child seat anchorages",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Impact sensing lock-unlock",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Speed sensing door lock",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Rear door child lock",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Pedestrian protection",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Tyre pressure monitoring system",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Follow me home head lamps",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Front parking sensors",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Take-a-break reminder",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 10
+      }
+     ]
+    }
+   ],
+   "footnotes": [
+    "The brochure lists a few highlights for each trim rather than a full equipment table. We read each trim as including the trims below it, and where a trim lists an upgrade (wheels, upholstery, screens or lamps) the earlier item is shown as replaced. Equipment the brochure doesn't name is not shown.",
+    "The brochure prints no displacement, kerb weight or tyre size for the Triber. The AMT comes only with the energy engine (page 17); CarDekho lists it on the Emotion.",
+    "A footnote on the Emotion page says one item is for manual versions only, without saying which (page 15).",
+    "A government-approved CNG kit can be fitted by Renault dealers in some states on the energy engine, with a 3-year or 1,00,000 km kit warranty (page 20). It is not shown as a version here."
+   ],
+   "colours": {
+    "page": 11,
+    "note": "Authentic comes in white, silver or black; amber terracotta starts from the Techno.",
+    "groups": [
+     {
+      "name": "Single tone",
+      "page": 11,
+      "items": [
+       {
+        "name": "Ice cool white",
+        "hex": "#f2f2f0",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Moonlight silver",
+        "hex": "#b9bbbd",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Stealth black",
+        "hex": "#141517",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Shadow grey (Evolution and above)",
+        "hex": "#5b5e61",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Zanskar blue (Evolution and above)",
+        "hex": "#2e5d8a",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Amber terracotta (Techno, Emotion)",
+        "hex": "#9a5a3c",
+        "matte": false,
+        "roof": null,
+        "new": false
+       }
+      ],
+      "interior": null
+     },
+     {
+      "name": "Dual tone, mystery black roof (Emotion)",
+      "page": 11,
+      "items": [
+       {
+        "name": "Amber terracotta with mystery black roof",
+        "hex": "#9a5a3c",
+        "matte": false,
+        "roof": "#141517",
+        "new": false
+       },
+       {
+        "name": "Shadow grey with mystery black roof",
+        "hex": "#5b5e61",
+        "matte": false,
+        "roof": "#141517",
+        "new": false
+       },
+       {
+        "name": "Ice cool white with mystery black roof",
+        "hex": "#f2f2f0",
+        "matte": false,
+        "roof": "#141517",
+        "new": false
+       }
+      ],
+      "interior": null
+     }
+    ]
+   },
+   "warranty": {
+    "page": 22,
+    "items": [
+     {
+      "label": "Standard warranty",
+      "text": "3 years or 1,00,000 km, whichever is earlier"
+     }
+    ]
+   },
+   "flags": [],
+   "price": {
+    "cities": [
+     "Jaipur"
+    ],
+    "noCity": false,
+    "status": "checked",
+    "checked": "19 Dec 2026",
+    "source": "CarDekho Jaipur price page (www.cardekho.com/renault/triber/price-in-jaipur)",
+    "brochure": null,
+    "byTrim": {
+     "Authentic": {
+      "Jaipur": 580875
+     },
+     "Evolution": {
+      "Jaipur": 673605
+     },
+     "Techno": {
+      "Jaipur": 744120
+     },
+     "Emotion": {
+      "Jaipur": 805350
+     }
+    },
+    "jaipur": {
+     "rows": [
+      {
+       "variant": "Authentic energy MT",
+       "price": 580875,
+       "trim": "Authentic",
+       "dualTone": false
+      },
+      {
+       "variant": "Evolution energy MT",
+       "price": 673605,
+       "trim": "Evolution",
+       "dualTone": false
+      },
+      {
+       "variant": "Techno energy MT",
+       "price": 744120,
+       "trim": "Techno",
+       "dualTone": false
+      },
+      {
+       "variant": "Evolution 1.0 turbo MT",
+       "price": 784900,
+       "trim": "Evolution",
+       "dualTone": false
+      },
+      {
+       "variant": "Emotion energy MT",
+       "price": 805350,
+       "trim": "Emotion",
+       "dualTone": false
+      },
+      {
+       "variant": "Emotion energy MT dual tone",
+       "price": 826350,
+       "trim": "Emotion",
+       "dualTone": true
+      },
+      {
+       "variant": "Emotion energy AMT",
+       "price": 852950,
+       "trim": "Emotion",
+       "dualTone": false
+      },
+      {
+       "variant": "Techno 1.0 turbo MT",
+       "price": 853900,
+       "trim": "Techno",
+       "dualTone": false
+      },
+      {
+       "variant": "Emotion energy AMT dual tone",
+       "price": 873950,
+       "trim": "Emotion",
+       "dualTone": true
+      },
+      {
+       "variant": "Emotion 1.0 turbo MT",
+       "price": 899900,
+       "trim": "Emotion",
+       "dualTone": false
+      },
+      {
+       "variant": "Emotion 1.0 turbo MT dual tone",
+       "price": 920900,
+       "trim": "Emotion",
+       "dualTone": true
+      }
+     ],
+     "from": 580875,
+     "note": "CarDekho shows these ex-showroom prices live today; odd last digits are as CarDekho prints them."
+    }
+   }
+  }
+ ]
+}

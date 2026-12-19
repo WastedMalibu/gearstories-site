@@ -1,0 +1,1070 @@
+{
+ "schema": 1,
+ "brand": "renault",
+ "id": "kiger",
+ "name": "Kiger",
+ "body": "SUV",
+ "asOf": "2026-12-19",
+ "families": [
+  {
+   "id": "kiger",
+   "name": "Kiger",
+   "kind": "base",
+   "source": {
+    "file": "Renault Kiger.pdf",
+    "label": "Renault Kiger brochure (new generation Kiger, Aug 2025)"
+   },
+   "trims": [
+    "Authentic",
+    "Evolution",
+    "Evolution+",
+    "Techno",
+    "Emotion"
+   ],
+   "plan": [
+    {
+     "label": "1.0 energy petrol, 5-speed manual",
+     "cells": [
+      "Yes",
+      "Yes",
+      "Yes",
+      "Yes",
+      "Yes"
+     ]
+    },
+    {
+     "label": "1.0 energy petrol, easy-R AMT",
+     "cells": [
+      "-",
+      "Yes",
+      "Yes",
+      "Yes",
+      "-"
+     ]
+    },
+    {
+     "label": "1.0 turbo petrol, 5-speed manual",
+     "cells": [
+      "-",
+      "-",
+      "Yes",
+      "Yes",
+      "Yes"
+     ]
+    },
+    {
+     "label": "1.0 turbo petrol, X-Tronic CVT",
+     "cells": [
+      "-",
+      "-",
+      "-",
+      "Yes",
+      "Yes"
+     ]
+    }
+   ],
+   "specCols": [
+    "1.0 energy petrol MT/AMT",
+    "1.0 turbo petrol MT/CVT"
+   ],
+   "specPage": 16,
+   "specs": [
+    {
+     "group": "Engine",
+     "rows": [
+      {
+       "label": "Engine",
+       "unit": "",
+       "values": [
+        "1.0L energy petrol",
+        "1.0L turbo petrol"
+       ],
+       "note": null,
+       "page": 16
+      },
+      {
+       "label": "Max power",
+       "unit": "",
+       "values": [
+        "72 PS @ 6250 rpm",
+        "100 PS @ 5000 rpm"
+       ],
+       "note": null,
+       "page": 16
+      },
+      {
+       "label": "Max torque",
+       "unit": "",
+       "values": [
+        "96 Nm @ 3400-3600 rpm",
+        "160 Nm @ 2800-3600 rpm (MT); 152 Nm @ 2200-4400 rpm (CVT)"
+       ],
+       "note": null,
+       "page": 16
+      },
+      {
+       "label": "Gearbox",
+       "unit": "",
+       "values": [
+        "5-speed manual or easy-R AMT",
+        "5-speed manual or X-Tronic CVT"
+       ],
+       "note": null,
+       "page": 16
+      },
+      {
+       "label": "Fuel type",
+       "unit": "",
+       "values": [
+        "Petrol, E20 compatible",
+        "Petrol, E20 compatible"
+       ],
+       "note": null,
+       "page": 16
+      },
+      {
+       "label": "Fuel tank",
+       "unit": "L",
+       "values": [
+        "40",
+        "40"
+       ],
+       "note": null,
+       "page": 16
+      },
+      {
+       "label": "0-100 km/h",
+       "unit": "",
+       "values": [
+        "-",
+        "11 s (turbo CVT)"
+       ],
+       "note": null,
+       "page": 4
+      }
+     ]
+    },
+    {
+     "group": "Dimensions",
+     "rows": [
+      {
+       "label": "Overall length",
+       "unit": "mm",
+       "values": [
+        "3990",
+        "3990"
+       ],
+       "note": null,
+       "page": 17
+      },
+      {
+       "label": "Overall width",
+       "unit": "",
+       "values": [
+        "1912 mm across the mirrors, as the drawing shows",
+        "1912 mm across the mirrors, as the drawing shows"
+       ],
+       "note": null,
+       "page": 17
+      },
+      {
+       "label": "Overall height",
+       "unit": "mm",
+       "values": [
+        "1605",
+        "1605"
+       ],
+       "note": null,
+       "page": 17
+      },
+      {
+       "label": "Wheelbase",
+       "unit": "mm",
+       "values": [
+        "2500",
+        "2500"
+       ],
+       "note": null,
+       "page": 17
+      },
+      {
+       "label": "Ground clearance",
+       "unit": "mm",
+       "values": [
+        "205",
+        "205"
+       ],
+       "note": null,
+       "page": 16
+      },
+      {
+       "label": "Boot space",
+       "unit": "L",
+       "values": [
+        "405",
+        "405"
+       ],
+       "note": null,
+       "page": 7
+      }
+     ]
+    }
+   ],
+   "features": [
+    {
+     "section": "Standard on Authentic",
+     "page": 10,
+     "rows": [
+      {
+       "cat": null,
+       "label": "6 airbags",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "LED DRL and tail lamps",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Remote keyless entry",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "All power windows",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Black fabric upholstery",
+       "cells": [
+        "S",
+        "S",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "40.64 cm steel wheels with \"voyage\" wheel covers",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "-",
+        "-"
+       ],
+       "page": 10
+      }
+     ]
+    },
+    {
+     "section": "Added on Evolution",
+     "page": 11,
+     "rows": [
+      {
+       "cat": null,
+       "label": "20.32 cm display link floating touchscreen",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Rear view camera",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Rear air conditioning vents",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Android Auto™ and Apple CarPlay®",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 11
+      }
+     ]
+    },
+    {
+     "section": "Added on Evolution+",
+     "page": 12,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Auto AC",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Smart access card & push start/stop",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Wireless smartphone replication with Android Auto™ and Apple CarPlay®",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Light embossed fabric upholstery",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "-"
+       ],
+       "page": 12
+      }
+     ]
+    },
+    {
+     "section": "Added on Techno",
+     "page": 13,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Tri-octa LED pure vision headlamps",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 13
+      },
+      {
+       "cat": null,
+       "label": "Roof bars (50 kg load carrying capacity)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 13
+      },
+      {
+       "cat": null,
+       "label": "Powerfold ORVMs",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 13
+      },
+      {
+       "cat": null,
+       "label": "Rear wiper & washer",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 13
+      },
+      {
+       "cat": null,
+       "label": "40.64 cm \"discover\" flex wheels",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "-"
+       ],
+       "page": 13
+      }
+     ]
+    },
+    {
+     "section": "Added on Emotion",
+     "page": 14,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Ventilated leatherette seats",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Auto head lamps and rain sensing wipers",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Multi-view camera",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Drive modes",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "40.64 cm evasion diamond cut alloy wheels",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Light leatherette upholstery",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 14
+      }
+     ]
+    },
+    {
+     "section": "21 standard safety features",
+     "page": 8,
+     "rows": [
+      {
+       "cat": null,
+       "label": "ABS",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "EBD with brake assist",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Electronic stability program",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Hill start assist",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Traction control system",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Pedestrian protection",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Speed alert warning",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Speed sensing door lock",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Reverse parking sensors",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Curtain airbags",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Front airbags",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Side airbags, driver & passenger",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Front seat belt reminder, driver & passenger",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Rear seat belt reminder",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Front seat belts with load limiter",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Seat belt with pretensioner (driver only)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "3-point seat belts, all seats",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "ISOFIX",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Impact sensing door unlock",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Rear door child lock",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Tyre pressure monitoring system",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Follow me home head lamps",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Take-a-break reminder",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 8
+      }
+     ]
+    }
+   ],
+   "footnotes": [
+    "The brochure lists a few highlights for each trim rather than a full equipment table. We read each trim as including the trims below it, and where a trim lists an upgrade (wheels, upholstery, screens or lamps) the earlier item is shown as replaced. Equipment the brochure doesn't name is not shown.",
+    "The brochure prints no fuel efficiency, kerb weight, displacement, tyre size or warranty terms for the Kiger.",
+    "Which trims get which engine comes from CarDekho's price list; the brochure doesn't say.",
+    "A government-approved CNG kit can be fitted by Renault dealers in some states on manual energy versions (not the turbo), with a 3-year or 1,00,000 km kit warranty (page 19). It is not shown as a version here."
+   ],
+   "colours": {
+    "page": 9,
+    "note": "Oasis yellow and radiant red come only as dual tones on the Techno and Emotion.",
+    "groups": [
+     {
+      "name": "Single tone",
+      "page": 9,
+      "items": [
+       {
+        "name": "Ice cool white (Authentic to Evolution+)",
+        "hex": "#f2f2f0",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Moonlight silver",
+        "hex": "#b9bbbd",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Stealth black",
+        "hex": "#141517",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Shadow grey (Evolution, Evolution+)",
+        "hex": "#5b5e61",
+        "matte": false,
+        "roof": null,
+        "new": true
+       },
+       {
+        "name": "Caspian blue (Techno, Emotion)",
+        "hex": "#22476e",
+        "matte": false,
+        "roof": null,
+        "new": false
+       }
+      ],
+      "interior": null
+     },
+     {
+      "name": "Dual tone, mystery black roof (Techno, Emotion)",
+      "page": 9,
+      "items": [
+       {
+        "name": "Oasis yellow with mystery black roof",
+        "hex": "#d9a92b",
+        "matte": false,
+        "roof": "#141517",
+        "new": true
+       },
+       {
+        "name": "Shadow grey with mystery black roof",
+        "hex": "#5b5e61",
+        "matte": false,
+        "roof": "#141517",
+        "new": true
+       },
+       {
+        "name": "Ice cool white with mystery black roof",
+        "hex": "#f2f2f0",
+        "matte": false,
+        "roof": "#141517",
+        "new": false
+       },
+       {
+        "name": "Radiant red with mystery black roof",
+        "hex": "#a8202a",
+        "matte": false,
+        "roof": "#141517",
+        "new": false
+       }
+      ],
+      "interior": null
+     }
+    ]
+   },
+   "warranty": {
+    "page": 19,
+    "items": []
+   },
+   "flags": [],
+   "price": {
+    "cities": [
+     "Jaipur"
+    ],
+    "noCity": false,
+    "status": "checked",
+    "checked": "19 Dec 2026",
+    "source": "CarDekho Jaipur price page (www.cardekho.com/renault/kiger/price-in-jaipur)",
+    "brochure": null,
+    "byTrim": {
+     "Authentic": {
+      "Jaipur": 581000
+     },
+     "Evolution": {
+      "Jaipur": 659000
+     },
+     "Evolution+": {
+      "Jaipur": 703000
+     },
+     "Techno": {
+      "Jaipur": 760000
+     },
+     "Emotion": {
+      "Jaipur": 850000
+     }
+    },
+    "jaipur": {
+     "rows": [
+      {
+       "variant": "Authentic energy MT",
+       "price": 581000,
+       "trim": "Authentic",
+       "dualTone": false
+      },
+      {
+       "variant": "Evolution energy MT",
+       "price": 659000,
+       "trim": "Evolution",
+       "dualTone": false
+      },
+      {
+       "variant": "Evolution energy AMT",
+       "price": 703000,
+       "trim": "Evolution",
+       "dualTone": false
+      },
+      {
+       "variant": "Evolution+ energy MT",
+       "price": 703000,
+       "trim": "Evolution+",
+       "dualTone": false
+      },
+      {
+       "variant": "Evolution+ energy AMT",
+       "price": 749000,
+       "trim": "Evolution+",
+       "dualTone": false
+      },
+      {
+       "variant": "Techno energy MT",
+       "price": 760000,
+       "trim": "Techno",
+       "dualTone": false
+      },
+      {
+       "variant": "Techno energy MT DT",
+       "price": 760000,
+       "trim": "Techno",
+       "dualTone": true
+      },
+      {
+       "variant": "Evolution+ 1.0 turbo MT",
+       "price": 793000,
+       "trim": "Evolution+",
+       "dualTone": false
+      },
+      {
+       "variant": "Techno energy AMT",
+       "price": 810000,
+       "trim": "Techno",
+       "dualTone": false
+      },
+      {
+       "variant": "Techno energy AMT DT",
+       "price": 810000,
+       "trim": "Techno",
+       "dualTone": true
+      },
+      {
+       "variant": "Emotion energy MT",
+       "price": 850000,
+       "trim": "Emotion",
+       "dualTone": false
+      },
+      {
+       "variant": "Emotion energy MT DT",
+       "price": 850000,
+       "trim": "Emotion",
+       "dualTone": true
+      },
+      {
+       "variant": "Techno 1.0 turbo MT",
+       "price": 850000,
+       "trim": "Techno",
+       "dualTone": false
+      },
+      {
+       "variant": "Emotion 1.0 turbo MT",
+       "price": 940000,
+       "trim": "Emotion",
+       "dualTone": false
+      },
+      {
+       "variant": "Emotion 1.0 turbo MT DT",
+       "price": 940000,
+       "trim": "Emotion",
+       "dualTone": true
+      },
+      {
+       "variant": "Techno 1.0 turbo CVT",
+       "price": 940000,
+       "trim": "Techno",
+       "dualTone": false
+      },
+      {
+       "variant": "Techno 1.0 turbo CVT DT",
+       "price": 940000,
+       "trim": "Techno",
+       "dualTone": true
+      },
+      {
+       "variant": "Emotion 1.0 turbo CVT",
+       "price": 1040000,
+       "trim": "Emotion",
+       "dualTone": false
+      },
+      {
+       "variant": "Emotion 1.0 turbo CVT DT",
+       "price": 1040000,
+       "trim": "Emotion",
+       "dualTone": true
+      }
+     ],
+     "from": 581000,
+     "note": "CarDekho shows these ex-showroom prices live today. DT is dual tone; CarDekho lists it at the same price."
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,112 @@
+{
+ "schema": 1,
+ "brand": "renault",
+ "name": "Renault",
+ "asOf": "2026-12-19",
+ "source": "Renault India brochures supplied to GearStories India",
+ "models": [
+  {
+   "id": "duster",
+   "name": "Duster",
+   "body": "SUV",
+   "file": "data/renault/duster.json",
+   "families": [
+    {
+     "id": "duster",
+     "name": "Duster",
+     "kind": "base",
+     "trims": 6
+    },
+    {
+     "id": "duster-hybrid",
+     "name": "Duster Strong Hybrid",
+     "kind": "variant",
+     "trims": 3
+    }
+   ],
+   "trims": 9,
+   "psMin": 100,
+   "psMax": 163,
+   "fuels": [
+    "Hybrid",
+    "Petrol"
+   ],
+   "length": "4346",
+   "brochurePrice": null,
+   "fromJaipur": 1049000,
+   "priceNoCity": false
+  },
+  {
+   "id": "kiger",
+   "name": "Kiger",
+   "body": "SUV",
+   "file": "data/renault/kiger.json",
+   "families": [
+    {
+     "id": "kiger",
+     "name": "Kiger",
+     "kind": "base",
+     "trims": 5
+    }
+   ],
+   "trims": 5,
+   "psMin": 72,
+   "psMax": 100,
+   "fuels": [
+    "Petrol"
+   ],
+   "length": "3990",
+   "brochurePrice": null,
+   "fromJaipur": 581000,
+   "priceNoCity": false
+  },
+  {
+   "id": "kwid",
+   "name": "Kwid",
+   "body": "Hatchback",
+   "file": "data/renault/kwid.json",
+   "families": [
+    {
+     "id": "kwid",
+     "name": "Kwid",
+     "kind": "base",
+     "trims": 2
+    }
+   ],
+   "trims": 2,
+   "psMin": 69,
+   "psMax": 69,
+   "fuels": [
+    "Petrol"
+   ],
+   "length": "3731",
+   "brochurePrice": null,
+   "fromJaipur": 452900,
+   "priceNoCity": false
+  },
+  {
+   "id": "triber",
+   "name": "Triber",
+   "body": "MPV",
+   "file": "data/renault/triber.json",
+   "families": [
+    {
+     "id": "triber",
+     "name": "Triber",
+     "kind": "base",
+     "trims": 4
+    }
+   ],
+   "trims": 4,
+   "psMin": 72,
+   "psMax": 100,
+   "fuels": [
+    "Petrol"
+   ],
+   "length": "3985",
+   "brochurePrice": null,
+   "fromJaipur": 580875,
+   "priceNoCity": false
+  }
+ ]
+}

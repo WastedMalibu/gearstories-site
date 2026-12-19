@@ -1,0 +1,1010 @@
+{
+ "schema": 1,
+ "brand": "renault",
+ "id": "kwid",
+ "name": "Kwid",
+ "body": "Hatchback",
+ "asOf": "2026-12-19",
+ "families": [
+  {
+   "id": "kwid",
+   "name": "Kwid",
+   "kind": "base",
+   "source": {
+    "file": "Renault Kwid.pdf",
+    "label": "Renault Kwid brochure"
+   },
+   "trims": [
+    "Evolution",
+    "Climber"
+   ],
+   "plan": [
+    {
+     "label": "1.0 SCe petrol, 5-speed manual",
+     "cells": [
+      "Yes",
+      "Yes"
+     ]
+    },
+    {
+     "label": "1.0 SCe petrol, easy-R AMT",
+     "cells": [
+      "Yes",
+      "Yes"
+     ]
+    }
+   ],
+   "specCols": [
+    "1.0 petrol MT/AMT"
+   ],
+   "specPage": 11,
+   "specs": [
+    {
+     "group": "Engine",
+     "rows": [
+      {
+       "label": "Engine",
+       "unit": "",
+       "values": [
+        "1.0 SCe 3-cylinder petrol"
+       ],
+       "note": null,
+       "page": 11
+      },
+      {
+       "label": "Displacement",
+       "unit": "cc",
+       "values": [
+        "999"
+       ],
+       "note": null,
+       "page": 11
+      },
+      {
+       "label": "Max power",
+       "unit": "",
+       "values": [
+        "69 PS @ 5500 rpm"
+       ],
+       "note": null,
+       "page": 11
+      },
+      {
+       "label": "Max torque",
+       "unit": "",
+       "values": [
+        "92.5 Nm @ 4250 rpm"
+       ],
+       "note": null,
+       "page": 11
+      },
+      {
+       "label": "Gearbox",
+       "unit": "",
+       "values": [
+        "5-speed manual or easy-R AMT"
+       ],
+       "note": null,
+       "page": 11
+      },
+      {
+       "label": "Fuel tank",
+       "unit": "L",
+       "values": [
+        "28"
+       ],
+       "note": null,
+       "page": 11
+      }
+     ]
+    },
+    {
+     "group": "Dimensions",
+     "rows": [
+      {
+       "label": "Overall length",
+       "unit": "mm",
+       "values": [
+        "3731"
+       ],
+       "note": null,
+       "page": 11
+      },
+      {
+       "label": "Overall width",
+       "unit": "mm",
+       "values": [
+        "1579"
+       ],
+       "note": null,
+       "page": 11
+      },
+      {
+       "label": "Overall height",
+       "unit": "",
+       "values": [
+        "1474 mm (1490 mm Climber, with roof rails)"
+       ],
+       "note": null,
+       "page": 11
+      },
+      {
+       "label": "Wheelbase",
+       "unit": "mm",
+       "values": [
+        "2422"
+       ],
+       "note": null,
+       "page": 13
+      },
+      {
+       "label": "Ground clearance",
+       "unit": "mm",
+       "values": [
+        "184"
+       ],
+       "note": "Unladen.",
+       "page": 11
+      },
+      {
+       "label": "Seating",
+       "unit": "",
+       "values": [
+        "5"
+       ],
+       "note": null,
+       "page": 6
+      },
+      {
+       "label": "Boot space",
+       "unit": "",
+       "values": [
+        "279 L (up to 620 L)"
+       ],
+       "note": null,
+       "page": 11
+      }
+     ]
+    },
+    {
+     "group": "Brakes, suspension & tyres",
+     "rows": [
+      {
+       "label": "Front suspension",
+       "unit": "",
+       "values": [
+        "MacPherson strut with lower transverse link"
+       ],
+       "note": null,
+       "page": 11
+      },
+      {
+       "label": "Rear suspension",
+       "unit": "",
+       "values": [
+        "Twist beam with coil spring"
+       ],
+       "note": null,
+       "page": 11
+      },
+      {
+       "label": "Front brakes",
+       "unit": "",
+       "values": [
+        "Disc"
+       ],
+       "note": null,
+       "page": 11
+      },
+      {
+       "label": "Rear brakes",
+       "unit": "",
+       "values": [
+        "Drum"
+       ],
+       "note": null,
+       "page": 11
+      },
+      {
+       "label": "Tyres",
+       "unit": "",
+       "values": [
+        "165/70 on 35.56 cm (14-inch) wheels"
+       ],
+       "note": null,
+       "page": 11
+      }
+     ]
+    }
+   ],
+   "features": [
+    {
+     "section": "Exterior design",
+     "page": 12,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Stylised graphite grille",
+       "cells": [
+        "S",
+        "satin chrome inserts"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Body colour bumpers",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Integrated roof spoiler",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Side indicators on wheel arch claddings",
+       "cells": [
+        "S",
+        "-"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "ORVMs with turn indicators",
+       "cells": [
+        "-",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Wheel cover",
+       "cells": [
+        "full wheel cover",
+        "dual tone wheel cover"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Stylised door decals",
+       "cells": [
+        "S",
+        "-"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Door protection cladding",
+       "cells": [
+        "-",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Silver streak LED DRLs",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "B-pillar applique",
+       "cells": [
+        "-",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Arching roof rails with white inserts",
+       "cells": [
+        "-",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "SUV-styled front & rear skid plates with white inserts",
+       "cells": [
+        "-",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Climber 2D insignia on C-pillar - dual tone",
+       "cells": [
+        "-",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Headlamp protectors with white accents",
+       "cells": [
+        "-",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Dual tone body colour",
+       "cells": [
+        "-",
+        "S"
+       ],
+       "page": 12
+      }
+     ]
+    },
+    {
+     "section": "Interior design",
+     "page": 12,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Fabric upholstery",
+       "cells": [
+        "grey melange",
+        "metal mustard & white with striped embossing"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Stylised gear knob with bellow",
+       "cells": [
+        "S",
+        "-"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Stylised shiny black gear knob",
+       "cells": [
+        "-",
+        "white embellisher & white stitched bellow"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Piano black centre fascia",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Multimedia surround",
+       "cells": [
+        "chrome",
+        "white"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Chrome inserts on HVAC control panel and air vents",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "AMT dial surround",
+       "cells": [
+        "chrome",
+        "white"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Front door panel with white deco",
+       "cells": [
+        "-",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Chrome parking brake button",
+       "cells": [
+        "-",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Chrome inner door handles",
+       "cells": [
+        "-",
+        "S"
+       ],
+       "page": 12
+      }
+     ]
+    },
+    {
+     "section": "Comfort and technology",
+     "page": 12,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Antenna",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Intermittent front wiper & auto wiping while washing",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "On-board trip computer",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Electric power steering",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Rear seats - foldable backrest",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Sunvisor (co-driver)",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Lane change indicator",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Manual air conditioning with heater – 4-speed / 5-mode",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "ORVMs adjustment",
+       "cells": [
+        "internally adjustable",
+        "electrically adjustable"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Power windows",
+       "cells": [
+        "front",
+        "front & rear"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Rear parcel shelf",
+       "cells": [
+        "-",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Rear grab handles",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Pollen filter",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Remote keyless entry with central locking",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Steering mounted audio controls",
+       "cells": [
+        "-",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Rearview camera with guidelines",
+       "cells": [
+        "-",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Cabin light with theatre-dimming",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "12V front power socket",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "20.32 cm touchscreen mediaNAV with Android Auto™ & Apple CarPlay™",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Front speakers (x2)",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "LED digital instrument cluster",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Fast USB charger",
+       "cells": [
+        "-",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Traffic assistance mode (only AMT)",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Day-night IRVM",
+       "cells": [
+        "-",
+        "S"
+       ],
+       "page": 12
+      }
+     ]
+    },
+    {
+     "section": "Safety",
+     "page": 12,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Rear seat belt reminder",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Front seat belts with load limiter",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Reverse parking sensors",
+       "cells": [
+        "S",
+        "-"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Seat belt with pre-tensioner (driver only)",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Electronic stability program",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Traction control system",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Front driver airbag",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Front passenger airbag",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Pedestrian protection",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Speed alert warning",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Driver & passenger seat belt reminder",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "ABS",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "EBD with brake assist",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Rear door child lock",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Hill start assist (only AMT)",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Speed sensing door locking",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "3-point seat belts - all seats (new)",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "Impact sensing door unlock",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 12
+      },
+      {
+       "cat": null,
+       "label": "2 side airbags",
+       "cells": [
+        "-",
+        "S"
+       ],
+       "page": 10
+      },
+      {
+       "cat": null,
+       "label": "Curtain airbags",
+       "cells": [
+        "-",
+        "S"
+       ],
+       "page": 10
+      }
+     ]
+    }
+   ],
+   "footnotes": [
+    "Six airbags and the rear camera are on the Climber only; reverse parking sensors are on the Evolution only; hill start assist is on AMT versions only (pages 7 and 10).",
+    "The brochure prints no fuel efficiency, kerb weight or warranty terms for the Kwid.",
+    "A government-approved CNG kit can be fitted by Renault dealers in some states on manual versions, with a 3-year or 1,00,000 km kit warranty (page 15). CarDekho lists Kwid CNG prices, but they are not shown as versions here."
+   ],
+   "colours": {
+    "page": 8,
+    "note": "Dual tones are for the Climber; monotones for the Evolution.",
+    "groups": [
+     {
+      "name": "Evolution (monotone)",
+      "page": 8,
+      "items": [
+       {
+        "name": "Fiery red",
+        "hex": "#b0262c",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Zanskar blue",
+        "hex": "#2e5d8a",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Outback bronze",
+        "hex": "#7a5c3e",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Moonlight silver",
+        "hex": "#b9bbbd",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Ice cool white",
+        "hex": "#f2f2f0",
+        "matte": false,
+        "roof": null,
+        "new": false
+       }
+      ],
+      "interior": null
+     },
+     {
+      "name": "Climber (mystery black roof)",
+      "page": 8,
+      "items": [
+       {
+        "name": "Fiery red with mystery black roof",
+        "hex": "#b0262c",
+        "matte": false,
+        "roof": "#141517",
+        "new": false
+       },
+       {
+        "name": "Zanskar blue with mystery black roof",
+        "hex": "#2e5d8a",
+        "matte": false,
+        "roof": "#141517",
+        "new": false
+       },
+       {
+        "name": "Ice cool white with mystery black roof",
+        "hex": "#f2f2f0",
+        "matte": false,
+        "roof": "#141517",
+        "new": false
+       },
+       {
+        "name": "Moonlight silver with mystery black roof",
+        "hex": "#b9bbbd",
+        "matte": false,
+        "roof": "#141517",
+        "new": false
+       }
+      ],
+      "interior": null
+     }
+    ]
+   },
+   "warranty": {
+    "page": 15,
+    "items": []
+   },
+   "flags": [],
+   "price": {
+    "cities": [
+     "Jaipur"
+    ],
+    "noCity": false,
+    "status": "checked",
+    "checked": "19 Dec 2026",
+    "source": "CarDekho Jaipur price page (www.cardekho.com/renault/kwid/price-in-jaipur)",
+    "brochure": null,
+    "byTrim": {
+     "Evolution": {
+      "Jaipur": 452900
+     },
+     "Climber": {
+      "Jaipur": 514900
+     }
+    },
+    "jaipur": {
+     "rows": [
+      {
+       "variant": "Evolution 1.0 MT",
+       "price": 452900,
+       "trim": "Evolution",
+       "dualTone": false
+      },
+      {
+       "variant": "Evolution 1.0 AMT",
+       "price": 489900,
+       "trim": "Evolution",
+       "dualTone": false
+      },
+      {
+       "variant": "Climber 1.0 MT",
+       "price": 514900,
+       "trim": "Climber",
+       "dualTone": false
+      },
+      {
+       "variant": "Climber 1.0 AMT",
+       "price": 560900,
+       "trim": "Climber",
+       "dualTone": false
+      }
+     ],
+     "from": 452900,
+     "note": "CarDekho shows these ex-showroom prices live today."
+    }
+   }
+  }
+ ]
+}
