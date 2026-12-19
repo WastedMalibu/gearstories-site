@@ -3,67 +3,75 @@
   "items": [
     {
       "tag": "News",
+      "title": "Gadkari Say V2V Tech Will Reduce Accidents By 80% But What Is V2V Tech?",
+      "summary": "",
+      "publisher": "CarTOQ",
+      "date": "19 Dec 2026",
+      "url": "https://www.cartoq.com/car-news/v2v-technology-gadkari-road-accidents/"
+    },
+    {
+      "tag": "Industry",
+      "title": "Supreme Court: Reduce Or Suspend Toll For Broken Or Unfinished Highways",
+      "summary": "",
+      "publisher": "CarTOQ",
+      "date": "19 Dec 2026",
+      "url": "https://www.cartoq.com/car-news/supreme-court-toll-charges-highway-quality/"
+    },
+    {
+      "tag": "EV",
+      "title": "Chinese Electric Supercar Beats Porsche: Denza Z Racing Sets New Record At Nurburgring",
+      "summary": "",
+      "publisher": "CarTOQ",
+      "date": "19 Dec 2026",
+      "url": "https://www.cartoq.com/car-news/denza-z-racing-nurburgring-ev-lap-record/"
+    },
+    {
+      "tag": "Sales",
+      "title": "4.2m to 4.5m SUV Sales Nov 2026 – Creta, Victoris, Seltos, Vitara, Sierra, Hyryder, ROXX, Elevate, Bayon",
+      "summary": "Under 4.5m Mid-size SUV sales grew 19.20% YoY in November, with Hyundai Creta leading Maruti Victoris by just 862 units.",
+      "publisher": "Rushlane",
+      "date": "19 Dec 2026",
+      "url": "https://www.rushlane.com/4-2m-to-4-5m-suv-sales-nov-2026-creta-victoris-seltos-vitara-sierra-12563680.html"
+    },
+    {
+      "tag": "Launch",
+      "title": "Upcoming Land Rover launches and debuts in 2027",
+      "summary": "",
+      "publisher": "Autocar India",
+      "date": "19 Dec 2026",
+      "url": "https://www.autocarindia.com/car-news/upcoming-land-rover-launches-and-debuts-in-2027-441631"
+    },
+    {
+      "tag": "EV",
+      "title": "Man Uses Power Bank To Charge EV: Is This Practical? [Video]",
+      "summary": "",
+      "publisher": "CarTOQ",
+      "date": "19 Dec 2026",
+      "url": "https://www.cartoq.com/car-life/tata-punch-ev-owner-charges-using-portable-power-station/"
+    },
+    {
+      "tag": "News",
+      "title": "Best value for money cars under Rs 10 lakh",
+      "summary": "",
+      "publisher": "Autocar India",
+      "date": "19 Dec 2026",
+      "url": "https://www.autocarindia.com/auto-features/best-value-for-money-cars-under-rs-10-lakh-441438"
+    },
+    {
+      "tag": "News",
+      "title": "Top year-end discounts on mass-market sedans",
+      "summary": "",
+      "publisher": "Autocar India",
+      "date": "19 Dec 2026",
+      "url": "https://www.autocarindia.com/car-news/top-year-end-discounts-on-mass-market-sedans-441629"
+    },
+    {
+      "tag": "News",
       "title": "Volkswagen Virtus facelift pros and cons explained",
       "summary": "",
       "publisher": "Autocar India",
       "date": "19 Dec 2026",
       "url": "https://www.autocarindia.com/auto-features/volkswagen-virtus-facelift-pros-and-cons-explained-441433"
-    },
-    {
-      "tag": "News",
-      "title": "6 things to know about the Tromox MC10",
-      "summary": "",
-      "publisher": "Autocar India",
-      "date": "19 Dec 2026",
-      "url": "https://www.autocarindia.com/auto-features/6-things-to-know-about-the-tromox-mc10-441434"
-    },
-    {
-      "tag": "EV",
-      "title": "JSW iCar V23 Electric SUV In Detailed Walkaround Video",
-      "summary": "",
-      "publisher": "CarTOQ",
-      "date": "19 Dec 2026",
-      "url": "https://www.cartoq.com/car-news/jsw-icar-v23-electric-suv-india-launch/"
-    },
-    {
-      "tag": "News",
-      "title": "Ceer Exobot SUV design patented in India",
-      "summary": "",
-      "publisher": "Autocar India",
-      "date": "19 Dec 2026",
-      "url": "https://www.autocarindia.com/car-news/ceer-exobot-suv-design-patented-in-india-441630"
-    },
-    {
-      "tag": "News",
-      "title": "Honda To Reveal Two New Cars At Bharat Mobility Expo",
-      "summary": "",
-      "publisher": "CarTOQ",
-      "date": "19 Dec 2026",
-      "url": "https://www.cartoq.com/car-news/honda-prelude-avancier-bharat-mobility-expo-2027/"
-    },
-    {
-      "tag": "News",
-      "title": "Mahindra Beacon eSUV Launching Jan 11: All You Need To Know",
-      "summary": "",
-      "publisher": "CarTOQ",
-      "date": "19 Dec 2026",
-      "url": "https://www.cartoq.com/car-news/mahindra-beacon-electric-suv-details/"
-    },
-    {
-      "tag": "News",
-      "title": "Mercedes-Benz Classic Car Rally 2026: All the stars",
-      "summary": "",
-      "publisher": "Autocar India",
-      "date": "19 Dec 2026",
-      "url": "https://www.autocarindia.com/auto-features/mercedes-benz-classic-car-rally-2026-all-the-stars-441435"
-    },
-    {
-      "tag": "EV",
-      "title": "India's Best City EV Below Rs 10L, 15L, 20L, 25L & 30L (On-Road)",
-      "summary": "",
-      "publisher": "CarTOQ",
-      "date": "19 Dec 2026",
-      "url": "https://www.cartoq.com/car-news/best-electric-cars-city-driving-price-brackets/"
     },
     {
       "tag": "Spy shots",
@@ -96,14 +104,6 @@
       "publisher": "Rushlane",
       "date": "18 Dec 2026",
       "url": "https://www.rushlane.com/sub-4m-suv-sales-nov-2026-brezza-nexon-fronx-punch-venue-12563655.html"
-    },
-    {
-      "tag": "Launch",
-      "title": "New Mahindra Beacon Electric SUV Teased – Premium Flagship Over 4.7m, Launch 11 Jan 2027",
-      "summary": "Ahead of its 11th January 2027 launch, Mahindra has just teased their Beacon electric SUV, based on the BE.07 concept, powered by INGLO",
-      "publisher": "Rushlane",
-      "date": "18 Dec 2026",
-      "url": "https://www.rushlane.com/new-mahindra-beacon-electric-suv-teased-premium-flagship-over-4-7m-launch-11-jan-2027-12563647.html"
     },
     {
       "tag": "Price change",
