@@ -586,20 +586,27 @@
       if(!touched&&F.last){for(var i=0;i<BUDS.length;i++){if(F.last.bud<=BUDS[i][0]){$('cBud').value=BUDS[i][1]; break;}}}
     };
     $('cBud').addEventListener('change',function(){touched=true;});
-    /* Floating reminder: shows once the visitor scrolls past the cover, hides while the call section is on screen, and stays away for the visit once closed */
+    /* Floating reminder: shows once the visitor scrolls past the cover and hides while the call section is on screen or a car page is open.
+       The × hides it for 45 seconds; it comes back until it has been closed 3 times, then stays away for the visit. */
+    var PILL_BACK=45000, PILL_MAX=3;
     function pill(left){
       var p=$('cPill'); if(!p)return;
-      var x=null; try{x=sessionStorage.getItem('gs_pillX');}catch(e){}
-      if(left===0||x){p.hidden=true; return;}
-      $('cPillN').textContent=left!=null?'· '+left+' left':'';
+      var n=0; try{n=+sessionStorage.getItem('gs_pillN')||0;}catch(e){}
+      if(left===0||n>=PILL_MAX){p.hidden=true; return;}
+      $('cPillN').textContent=left!=null?'· '+left+' left':'· limited slots';
       if(pill.on)return; pill.on=true; p.hidden=false;
-      var inView=false, sec=$('consult'), hdr=document.querySelector('.top');
+      var inView=false, backAt=0, sec=$('consult'), hdr=document.querySelector('.top');
       function place(){if(hdr)document.documentElement.style.setProperty('--hdr',hdr.offsetHeight+'px');}
-      function show(){p.classList.toggle('on',!inView&&(window.pageYOffset||0)>Math.min(600,window.innerHeight*.8));}
+      function show(){p.classList.toggle('on',!p.hidden&&!inView&&Date.now()>=backAt&&(window.pageYOffset||0)>Math.min(600,window.innerHeight*.8));}
       if(window.IntersectionObserver&&sec)new IntersectionObserver(function(es){inView=es[0].isIntersecting; show();},{threshold:.15}).observe(sec);
       window.addEventListener('scroll',show,{passive:true}); window.addEventListener('resize',function(){place(); show();});
       place(); show();
-      $('cPillX').addEventListener('click',function(){try{sessionStorage.setItem('gs_pillX','1');}catch(e){} p.classList.remove('on'); setTimeout(function(){p.hidden=true;},300);});
+      $('cPillX').addEventListener('click',function(){
+        n++; try{sessionStorage.setItem('gs_pillN',String(n));}catch(e){}
+        p.classList.remove('on');
+        if(n>=PILL_MAX){setTimeout(function(){p.hidden=true;},300); return;}
+        backAt=Date.now()+PILL_BACK; setTimeout(show,PILL_BACK+50);
+      });
     }
     function draw(){
       var open=/^\d{10,15}$/.test(C.num), full=C.left!=null&&C.left<=0, s=$('cSlots');
