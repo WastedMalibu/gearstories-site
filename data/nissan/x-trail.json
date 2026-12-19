@@ -1,0 +1,831 @@
+{
+ "schema": 1,
+ "brand": "nissan",
+ "id": "x-trail",
+ "name": "X-Trail",
+ "body": "SUV",
+ "asOf": "2026-12-19",
+ "families": [
+  {
+   "id": "x-trail",
+   "name": "X-Trail",
+   "kind": "base",
+   "source": {
+    "file": "Nissan X-Trail Brochure.pdf",
+    "label": "Nissan X-Trail brochure"
+   },
+   "trims": [
+    "STD"
+   ],
+   "plan": [
+    {
+     "label": "1.5 VC-Turbo petrol with 12V mild hybrid, X-TRONIC CVT, 2WD",
+     "cells": [
+      "Yes"
+     ]
+    },
+    {
+     "label": "Seats: 7 in 3 rows",
+     "cells": [
+      "Yes"
+     ]
+    }
+   ],
+   "specCols": [
+    "1.5 VC-Turbo petrol CVT"
+   ],
+   "specPage": 38,
+   "specs": [
+    {
+     "group": "Engine",
+     "rows": [
+      {
+       "label": "Engine",
+       "unit": "",
+       "values": [
+        "1.5L variable compression turbo petrol (KR15) with ALiS 12V mild hybrid"
+       ],
+       "note": null,
+       "page": 38
+      },
+      {
+       "label": "Displacement",
+       "unit": "cc",
+       "values": [
+        "1498"
+       ],
+       "note": null,
+       "page": 38
+      },
+      {
+       "label": "Max power",
+       "unit": "",
+       "values": [
+        "163 PS @ 4800 rpm"
+       ],
+       "note": null,
+       "page": 38
+      },
+      {
+       "label": "Max torque",
+       "unit": "",
+       "values": [
+        "300 Nm @ 2800-3600 rpm"
+       ],
+       "note": null,
+       "page": 38
+      },
+      {
+       "label": "Gearbox",
+       "unit": "",
+       "values": [
+        "X-TRONIC CVT, 2WD"
+       ],
+       "note": null,
+       "page": 38
+      },
+      {
+       "label": "Fuel efficiency",
+       "unit": "",
+       "values": [
+        "13.7 kmpl"
+       ],
+       "note": "The brochure gives it with reference to WVTA, not ARAI.",
+       "page": 38
+      },
+      {
+       "label": "Fuel tank",
+       "unit": "L",
+       "values": [
+        "55"
+       ],
+       "note": null,
+       "page": 38
+      }
+     ]
+    },
+    {
+     "group": "Dimensions & weight",
+     "rows": [
+      {
+       "label": "Overall length",
+       "unit": "mm",
+       "values": [
+        "4680"
+       ],
+       "note": null,
+       "page": 38
+      },
+      {
+       "label": "Overall width",
+       "unit": "mm",
+       "values": [
+        "1840"
+       ],
+       "note": null,
+       "page": 38
+      },
+      {
+       "label": "Overall height",
+       "unit": "mm",
+       "values": [
+        "1725"
+       ],
+       "note": "Unladen.",
+       "page": 38
+      },
+      {
+       "label": "Wheelbase",
+       "unit": "mm",
+       "values": [
+        "2705"
+       ],
+       "note": null,
+       "page": 38
+      },
+      {
+       "label": "Ground clearance",
+       "unit": "mm",
+       "values": [
+        "210"
+       ],
+       "note": null,
+       "page": 38
+      },
+      {
+       "label": "Seating",
+       "unit": "",
+       "values": [
+        "7"
+       ],
+       "note": null,
+       "page": 38
+      },
+      {
+       "label": "Boot space",
+       "unit": "",
+       "values": [
+        "177 L behind the 3rd row; 585 L behind the 2nd row; 1424 L to the roof with 2nd and 3rd rows folded"
+       ],
+       "note": null,
+       "page": 38
+      },
+      {
+       "label": "Kerb weight",
+       "unit": "kg",
+       "values": [
+        "1676"
+       ],
+       "note": null,
+       "page": 38
+      },
+      {
+       "label": "Gross vehicle weight",
+       "unit": "kg",
+       "values": [
+        "2285"
+       ],
+       "note": null,
+       "page": 38
+      },
+      {
+       "label": "Turning radius",
+       "unit": "m",
+       "values": [
+        "5.5"
+       ],
+       "note": null,
+       "page": 38
+      }
+     ]
+    },
+    {
+     "group": "Brakes, suspension & tyres",
+     "rows": [
+      {
+       "label": "Brakes",
+       "unit": "",
+       "values": [
+        "Ventilated discs, front and rear"
+       ],
+       "note": null,
+       "page": 38
+      },
+      {
+       "label": "Front suspension",
+       "unit": "",
+       "values": [
+        "Independent strut with twin tube shock absorbers"
+       ],
+       "note": null,
+       "page": 38
+      },
+      {
+       "label": "Rear suspension",
+       "unit": "",
+       "values": [
+        "Independent multi-link with twin tube shock absorbers"
+       ],
+       "note": null,
+       "page": 38
+      },
+      {
+       "label": "Tyres",
+       "unit": "",
+       "values": [
+        "255/45 R20 alloy; repair kit, no spare"
+       ],
+       "note": null,
+       "page": 38
+      }
+     ]
+    }
+   ],
+   "features": [
+    {
+     "section": "Safety",
+     "page": 37,
+     "rows": [
+      {
+       "cat": null,
+       "label": "7 airbags: 2 front, 2 side, 2 curtain and 1 front far side",
+       "cells": [
+        "S"
+       ],
+       "page": 37
+      },
+      {
+       "cat": null,
+       "label": "VDC (vehicle dynamic control)",
+       "cells": [
+        "S"
+       ],
+       "page": 37
+      },
+      {
+       "cat": null,
+       "label": "TCS (traction control system)",
+       "cells": [
+        "S"
+       ],
+       "page": 37
+      },
+      {
+       "cat": null,
+       "label": "HSA (hill start assist) with auto hold",
+       "cells": [
+        "S"
+       ],
+       "page": 37
+      },
+      {
+       "cat": null,
+       "label": "Brake assist (BA)",
+       "cells": [
+        "S"
+       ],
+       "page": 37
+      },
+      {
+       "cat": null,
+       "label": "Brake limited slip differential (BLSD)",
+       "cells": [
+        "S"
+       ],
+       "page": 37
+      },
+      {
+       "cat": null,
+       "label": "ABS (anti-lock braking system)",
+       "cells": [
+        "S"
+       ],
+       "page": 37
+      },
+      {
+       "cat": null,
+       "label": "EBD (electronic brake-force distribution)",
+       "cells": [
+        "S"
+       ],
+       "page": 37
+      },
+      {
+       "cat": null,
+       "label": "Front & rear parking sensors",
+       "cells": [
+        "S"
+       ],
+       "page": 37
+      },
+      {
+       "cat": null,
+       "label": "Splash free wipers",
+       "cells": [
+        "S"
+       ],
+       "page": 37
+      },
+      {
+       "cat": null,
+       "label": "Tyre pressure monitoring system",
+       "cells": [
+        "S"
+       ],
+       "page": 37
+      },
+      {
+       "cat": null,
+       "label": "All wheel disc brakes",
+       "cells": [
+        "S"
+       ],
+       "page": 37
+      },
+      {
+       "cat": null,
+       "label": "Emergency stop signal",
+       "cells": [
+        "S"
+       ],
+       "page": 37
+      }
+     ]
+    },
+    {
+     "section": "Design",
+     "page": 37,
+     "rows": [
+      {
+       "cat": null,
+       "label": "LED headlamps",
+       "cells": [
+        "S"
+       ],
+       "page": 37
+      },
+      {
+       "cat": null,
+       "label": "LED daytime running lights",
+       "cells": [
+        "S"
+       ],
+       "page": 37
+      },
+      {
+       "cat": null,
+       "label": "LED rear lamps with rain drop effect",
+       "cells": [
+        "S"
+       ],
+       "page": 37
+      },
+      {
+       "cat": null,
+       "label": "Floating centre console with butterfly opening",
+       "cells": [
+        "S"
+       ],
+       "page": 37
+      },
+      {
+       "cat": null,
+       "label": "Black cloth seat upholstery",
+       "cells": [
+        "S"
+       ],
+       "page": 37
+      },
+      {
+       "cat": null,
+       "label": "PVC centre console and door armrest",
+       "cells": [
+        "S"
+       ],
+       "page": 37
+      },
+      {
+       "cat": null,
+       "label": "Smooth leather steering wheel",
+       "cells": [
+        "S"
+       ],
+       "page": 37
+      },
+      {
+       "cat": null,
+       "label": "Rear centre armrest with 2 cup holders",
+       "cells": [
+        "S"
+       ],
+       "page": 37
+      },
+      {
+       "cat": null,
+       "label": "Roof rails",
+       "cells": [
+        "S"
+       ],
+       "page": 37
+      },
+      {
+       "cat": null,
+       "label": "Rear spoiler",
+       "cells": [
+        "S"
+       ],
+       "page": 37
+      },
+      {
+       "cat": null,
+       "label": "Sunglasses holder",
+       "cells": [
+        "S"
+       ],
+       "page": 37
+      },
+      {
+       "cat": null,
+       "label": "Seat back pockets",
+       "cells": [
+        "S"
+       ],
+       "page": 37
+      },
+      {
+       "cat": null,
+       "label": "Shark fin antenna",
+       "cells": [
+        "S"
+       ],
+       "page": 37
+      },
+      {
+       "cat": null,
+       "label": "Engine cover",
+       "cells": [
+        "S"
+       ],
+       "page": 37
+      },
+      {
+       "cat": null,
+       "label": "Retractable and removable tonneau cover",
+       "cells": [
+        "S"
+       ],
+       "page": 37
+      },
+      {
+       "cat": null,
+       "label": "UV cut glass",
+       "cells": [
+        "S"
+       ],
+       "page": 37
+      },
+      {
+       "cat": null,
+       "label": "Luggage board",
+       "cells": [
+        "S"
+       ],
+       "page": 37
+      }
+     ]
+    },
+    {
+     "section": "Convenience",
+     "page": 37,
+     "rows": [
+      {
+       "cat": null,
+       "label": "2nd row seats 40-20-40 folding with recline",
+       "cells": [
+        "S"
+       ],
+       "page": 37
+      },
+      {
+       "cat": null,
+       "label": "3rd row seats 50-50 folding",
+       "cells": [
+        "S"
+       ],
+       "page": 37
+      },
+      {
+       "cat": null,
+       "label": "Dual zone automatic air conditioner with tri mode option",
+       "cells": [
+        "S"
+       ],
+       "page": 37
+      },
+      {
+       "cat": null,
+       "label": "Multi drive modes (normal, eco, sport)",
+       "cells": [
+        "S"
+       ],
+       "page": 37
+      },
+      {
+       "cat": null,
+       "label": "Cap-less fuel filler",
+       "cells": [
+        "S"
+       ],
+       "page": 37
+      },
+      {
+       "cat": null,
+       "label": "Electrically adjustable & auto folding outside mirrors",
+       "cells": [
+        "S"
+       ],
+       "page": 37
+      },
+      {
+       "cat": null,
+       "label": "Steering mounted controls",
+       "cells": [
+        "S"
+       ],
+       "page": 37
+      },
+      {
+       "cat": null,
+       "label": "Rain sensing wipers",
+       "cells": [
+        "S"
+       ],
+       "page": 37
+      },
+      {
+       "cat": null,
+       "label": "4 speakers, 2 tweeters",
+       "cells": [
+        "S"
+       ],
+       "page": 37
+      },
+      {
+       "cat": null,
+       "label": "Smart key with push button start",
+       "cells": [
+        "S"
+       ],
+       "page": 37
+      },
+      {
+       "cat": null,
+       "label": "Auto dim inside rear view mirror",
+       "cells": [
+        "S"
+       ],
+       "page": 37
+      },
+      {
+       "cat": null,
+       "label": "6-way manually adjustable driver & passenger seats",
+       "cells": [
+        "S"
+       ],
+       "page": 37
+      },
+      {
+       "cat": null,
+       "label": "Driver seat 2-way electric lumbar",
+       "cells": [
+        "S"
+       ],
+       "page": 37
+      },
+      {
+       "cat": null,
+       "label": "Passenger seat lifter + 2-way manual lumbar",
+       "cells": [
+        "S"
+       ],
+       "page": 37
+      },
+      {
+       "cat": null,
+       "label": "Rear defogger",
+       "cells": [
+        "S"
+       ],
+       "page": 37
+      },
+      {
+       "cat": null,
+       "label": "Smartphone wireless charger",
+       "cells": [
+        "S"
+       ],
+       "page": 37
+      },
+      {
+       "cat": null,
+       "label": "Paddle shifters",
+       "cells": [
+        "S"
+       ],
+       "page": 37
+      },
+      {
+       "cat": null,
+       "label": "Tilt and telescopic steering adjustment",
+       "cells": [
+        "S"
+       ],
+       "page": 37
+      },
+      {
+       "cat": null,
+       "label": "2 USB Type-A & 2 USB Type-C",
+       "cells": [
+        "S"
+       ],
+       "page": 37
+      },
+      {
+       "cat": null,
+       "label": "2 x 12V sockets",
+       "cells": [
+        "S"
+       ],
+       "page": 37
+      }
+     ]
+    },
+    {
+     "section": "Technology",
+     "page": 37,
+     "rows": [
+      {
+       "cat": null,
+       "label": "20.32 cm infotainment display",
+       "cells": [
+        "S"
+       ],
+       "page": 37
+      },
+      {
+       "cat": null,
+       "label": "Apple CarPlay & Android Auto (optional)",
+       "cells": [
+        "S"
+       ],
+       "page": 37
+      },
+      {
+       "cat": null,
+       "label": "31.2 cm full TFT digital instrument cluster",
+       "cells": [
+        "S"
+       ],
+       "page": 37
+      },
+      {
+       "cat": null,
+       "label": "Around view monitor with moving object detection",
+       "cells": [
+        "S"
+       ],
+       "page": 37
+      },
+      {
+       "cat": null,
+       "label": "Panoramic electric sunroof",
+       "cells": [
+        "S"
+       ],
+       "page": 37
+      },
+      {
+       "cat": null,
+       "label": "Electronic parking brake (EPB)",
+       "cells": [
+        "S"
+       ],
+       "page": 37
+      },
+      {
+       "cat": null,
+       "label": "Ambient lighting: centre console",
+       "cells": [
+        "S"
+       ],
+       "page": 37
+      },
+      {
+       "cat": null,
+       "label": "Cruise control",
+       "cells": [
+        "S"
+       ],
+       "page": 37
+      },
+      {
+       "cat": null,
+       "label": "Auto headlamp",
+       "cells": [
+        "S"
+       ],
+       "page": 37
+      },
+      {
+       "cat": null,
+       "label": "Rear view camera",
+       "cells": [
+        "S"
+       ],
+       "page": 37
+      },
+      {
+       "cat": null,
+       "label": "Touch sensor door handles (front)",
+       "cells": [
+        "S"
+       ],
+       "page": 37
+      }
+     ]
+    }
+   ],
+   "footnotes": [
+    "The brochure lists one version; CarDekho calls it STD.",
+    "The brochure prints no warranty terms for the X-Trail.",
+    "Apple CarPlay & Android Auto is marked optional in the brochure (page 37)."
+   ],
+   "colours": {
+    "page": 38,
+    "note": null,
+    "groups": [
+     {
+      "name": "Colours",
+      "page": 38,
+      "items": [
+       {
+        "name": "Diamond black",
+        "hex": "#111214",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Pearl white",
+        "hex": "#efeeea",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Champagne silver",
+        "hex": "#c9bfa8",
+        "matte": false,
+        "roof": null,
+        "new": false
+       }
+      ],
+      "interior": null
+     }
+    ]
+   },
+   "warranty": {
+    "page": 39,
+    "items": []
+   },
+   "flags": [],
+   "price": {
+    "cities": [
+     "Jaipur"
+    ],
+    "noCity": false,
+    "status": "checked",
+    "checked": "19 Dec 2026",
+    "source": "CarDekho Jaipur price page (www.cardekho.com/nissan/x-trail/price-in-jaipur)",
+    "brochure": null,
+    "byTrim": {
+     "STD": {
+      "Jaipur": 4819862
+     }
+    },
+    "jaipur": {
+     "rows": [
+      {
+       "variant": "X-Trail STD",
+       "price": 4819862,
+       "trim": "STD",
+       "dualTone": false
+      }
+     ],
+     "from": 4819862,
+     "note": "CarDekho shows this ex-showroom price live today; the odd last digits are as CarDekho prints them."
+    }
+   }
+  }
+ ]
+}

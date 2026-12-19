@@ -1,0 +1,1893 @@
+{
+ "schema": 1,
+ "brand": "nissan",
+ "id": "gravite",
+ "name": "Gravite",
+ "body": "MPV",
+ "asOf": "2026-12-19",
+ "families": [
+  {
+   "id": "gravite",
+   "name": "Gravite",
+   "kind": "base",
+   "source": {
+    "file": "Nissan Gravite Brochure.pdf",
+    "label": "Nissan Gravite brochure"
+   },
+   "trims": [
+    "Visia",
+    "Acenta",
+    "N-Connecta",
+    "Tekna",
+    "Tekna Launch Edition"
+   ],
+   "plan": [
+    {
+     "label": "1.0 petrol (B4D), 5-speed manual",
+     "cells": [
+      "Yes",
+      "Yes",
+      "Yes",
+      "Yes",
+      "Yes"
+     ]
+    },
+    {
+     "label": "1.0 petrol (B4D), 5-speed EZ-Shift AMT",
+     "cells": [
+      "-",
+      "-",
+      "Yes",
+      "Yes",
+      "Yes"
+     ]
+    },
+    {
+     "label": "Seats: 7 (3rd row removable)",
+     "cells": [
+      "Yes",
+      "Yes",
+      "Yes",
+      "Yes",
+      "Yes"
+     ]
+    }
+   ],
+   "specCols": [
+    "NA petrol MT",
+    "NA petrol AMT"
+   ],
+   "specPage": 8,
+   "specs": [
+    {
+     "group": "Engine",
+     "rows": [
+      {
+       "label": "Engine",
+       "unit": "",
+       "values": [
+        "1.0L petrol (B4D)",
+        "1.0L petrol (B4D) with EZ-Shift AMT"
+       ],
+       "note": null,
+       "page": 8
+      },
+      {
+       "label": "Displacement",
+       "unit": "cc",
+       "values": [
+        "999",
+        "999"
+       ],
+       "note": null,
+       "page": 8
+      },
+      {
+       "label": "Bore x stroke",
+       "unit": "mm",
+       "values": [
+        "71 x 84.1",
+        "71 x 84.1"
+       ],
+       "note": null,
+       "page": 8
+      },
+      {
+       "label": "Max power",
+       "unit": "",
+       "values": [
+        "72 PS @ 6250 rpm",
+        "72 PS @ 6250 rpm"
+       ],
+       "note": null,
+       "page": 8
+      },
+      {
+       "label": "Max torque",
+       "unit": "",
+       "values": [
+        "96 Nm @ 3400-3600 rpm",
+        "96 Nm @ 3400-3600 rpm"
+       ],
+       "note": null,
+       "page": 8
+      },
+      {
+       "label": "Gearbox",
+       "unit": "",
+       "values": [
+        "5-speed manual",
+        "5-speed AMT"
+       ],
+       "note": null,
+       "page": 8
+      },
+      {
+       "label": "Fuel efficiency",
+       "unit": "",
+       "values": [
+        "19.3 kmpl",
+        "19.6 kmpl"
+       ],
+       "note": "ARAI certified, as the brochure says.",
+       "page": 8
+      },
+      {
+       "label": "Fuel tank",
+       "unit": "L",
+       "values": [
+        "40",
+        "40"
+       ],
+       "note": null,
+       "page": 8
+      }
+     ]
+    },
+    {
+     "group": "Dimensions & weight",
+     "rows": [
+      {
+       "label": "Overall length",
+       "unit": "mm",
+       "values": [
+        "3987",
+        "3987"
+       ],
+       "note": null,
+       "page": 8
+      },
+      {
+       "label": "Overall width",
+       "unit": "mm",
+       "values": [
+        "1734",
+        "1734"
+       ],
+       "note": null,
+       "page": 8
+      },
+      {
+       "label": "Overall height",
+       "unit": "mm",
+       "values": [
+        "1643",
+        "1643"
+       ],
+       "note": null,
+       "page": 8
+      },
+      {
+       "label": "Wheelbase",
+       "unit": "mm",
+       "values": [
+        "2636",
+        "2636"
+       ],
+       "note": null,
+       "page": 8
+      },
+      {
+       "label": "Ground clearance",
+       "unit": "mm",
+       "values": [
+        "182",
+        "182"
+       ],
+       "note": null,
+       "page": 8
+      },
+      {
+       "label": "Seating",
+       "unit": "",
+       "values": [
+        "7",
+        "7"
+       ],
+       "note": null,
+       "page": 6
+      },
+      {
+       "label": "Boot space",
+       "unit": "",
+       "values": [
+        "625 L as a 5-seater (3rd row removed); 320 L as a 6-seater (one 3rd row seat removed)",
+        "625 L as a 5-seater (3rd row removed); 320 L as a 6-seater (one 3rd row seat removed)"
+       ],
+       "note": null,
+       "page": 8
+      },
+      {
+       "label": "Kerb weight",
+       "unit": "kg",
+       "values": [
+        "988",
+        "993"
+       ],
+       "note": "Top-end versions, as the brochure gives it.",
+       "page": 8
+      },
+      {
+       "label": "Gross vehicle weight",
+       "unit": "kg",
+       "values": [
+        "1533",
+        "1538"
+       ],
+       "note": null,
+       "page": 8
+      }
+     ]
+    },
+    {
+     "group": "Brakes, suspension & tyres",
+     "rows": [
+      {
+       "label": "Front brakes",
+       "unit": "",
+       "values": [
+        "Disc",
+        "Disc"
+       ],
+       "note": null,
+       "page": 8
+      },
+      {
+       "label": "Rear brakes",
+       "unit": "",
+       "values": [
+        "Drum",
+        "Drum"
+       ],
+       "note": null,
+       "page": 8
+      },
+      {
+       "label": "Front suspension",
+       "unit": "",
+       "values": [
+        "MacPherson strut with lower transverse link",
+        "MacPherson strut with lower transverse link"
+       ],
+       "note": null,
+       "page": 8
+      },
+      {
+       "label": "Rear suspension",
+       "unit": "",
+       "values": [
+        "Twist beam with coil spring",
+        "Twist beam with coil spring"
+       ],
+       "note": null,
+       "page": 8
+      },
+      {
+       "label": "Tyres",
+       "unit": "",
+       "values": [
+        "165/80 R14 (Visia, Acenta, N-Connecta); 185/65 R15 (Tekna)",
+        "165/80 R14 (Visia, Acenta, N-Connecta); 185/65 R15 (Tekna)"
+       ],
+       "note": null,
+       "page": 8
+      }
+     ]
+    }
+   ],
+   "features": [
+    {
+     "section": "Standard on Visia",
+     "page": 8,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Interior ambience: expansive dual tone theme",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Projector headlamp",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "-",
+        "-"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Crystal edge tail lamp",
+       "cells": [
+        "S",
+        "S",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Piano black 2D grille design",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Upper grille with satin silver garnish",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Protective C-shaped accent, front & rear",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Black skid plates",
+       "cells": [
+        "S",
+        "-",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Tail gate connecting garnish",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "R14 (35.6 cm) steel wheels with centre cap",
+       "cells": [
+        "S",
+        "-",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Sporty seat with active hexagon pattern",
+       "cells": [
+        "S",
+        "S",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Nissan signature dashboard decoration",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Dashboard decoration with 3D hexagon central pattern",
+       "cells": [
+        "S",
+        "S",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "LED cabin lights",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Adjustable headrest, 2nd & 3rd row",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Centre console with open storage",
+       "cells": [
+        "S",
+        "S",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "8.89 cm LED digital instrument cluster",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "-",
+        "-"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Front power windows",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Electronic power & tilt adjustable steering",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "12V front power outlet",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Manual adjustable outside mirrors",
+       "cells": [
+        "S",
+        "S",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "1st row seats with slide & recline",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "2nd row seats with slide & recline",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "2nd row seats with 60:40 split, 40% tumble, 60% fold",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "3rd row seats with 50:50 split and fold",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "3rd row removable independent seats",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Dual horn",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "6 airbags (2 front, 2 side, 2 curtain)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "ESP (electronic stability program)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "TCS (traction control system)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "HSA (hill start assist)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "BAS (brake assist system)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "ABS (anti-lock braking system)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "EBD (electronic brake-force distribution)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Rear parking sensors",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "TPMS (tyre pressure monitoring system)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Automatic warning hazard on heavy braking",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "3-point seat belt for all seats",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Seat belt reminder for all seats",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Seat belt with pretensioner (driver only)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Front seat belt with load limiter",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "2nd row seat belts with retractor",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Door ajar warning",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Speed alert warning",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "ISOFIX child seat anchorages & rear door child lock",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      }
+     ]
+    },
+    {
+     "section": "Added on Acenta",
+     "page": 8,
+     "rows": [
+      {
+       "cat": null,
+       "label": "R14 (35.56 cm) steel wheels with full wheel cover",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "-",
+        "-"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Silver skid plates",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Piano black outside mirrors",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Piano black door handles",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "-",
+        "-"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Rear assist grips on front passenger, 2nd & 3rd row",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Independent rear AC with 2nd & 3rd row vents",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Independent AC control, 1st & 2nd row vents",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Rear room lamps",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Take away belongings reminder",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Floating 20.32 cm (8\") touchscreen infotainment system",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Wireless Android Auto & Apple CarPlay",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Trip meter information: eco scoring & eco coaching",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Steering mounted audio & Bluetooth telephony controls",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Front speakers (2)",
+       "cells": [
+        "-",
+        "S",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Remote central locking",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "USB port in 1st row",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Speed sensing auto door lock",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Impact sensing auto door unlock",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      }
+     ]
+    },
+    {
+     "section": "Added on N-Connecta",
+     "page": 8,
+     "rows": [
+      {
+       "cat": null,
+       "label": "LED turn indicators on outside mirrors",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Crystal edge LED tail lamp",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Functional roof rail with 50 kg capacity",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Door cladding decal",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Dual tone suede & fabric seats with active hexagon pattern",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "-",
+        "-"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Dashboard decoration with wooden hairline finish",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Upper glove box",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Cooled lower glove box",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Leatherette steering wheel cover",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Seat back pocket, front passenger side",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Vanity mirror, passenger side",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Front & rear speakers (4)",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Rear camera with projection guidelines",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Centre console with cooled storage",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Electrically adjustable outside mirrors",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Day & night adjustable IRVM",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Rear power windows",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Rear wiper & washer",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Rear window defogger",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "PM2.5 particle & pollen filter",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "12V power outlet, 2nd row",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      }
+     ]
+    },
+    {
+     "section": "Added on Tekna",
+     "page": 8,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Signature LED headlamp with integrated LED DRLs",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Front LED fog lamp",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "R15 (38.1 cm) dual tone flex wheels",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Chrome door handles",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Premium suede & leatherette seats with layered hexagon pattern",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Driver centre armrest",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Seat back pocket, driver side",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Driver seat height adjuster",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "17.78 cm (7\") full digital advanced multi-functional cluster",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Premium i-Key with push button start/stop",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Walk away lock (WAL) & approach unlock (AUL)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Cruise control (MT only)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "MT only",
+        "MT only"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Wireless charger (Nissan Genuine Accessory)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Welcome goodbye sequence with auto fold outside mirrors",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Auto headlamp",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Steering mounted cluster controls",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "2 tweeters",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Front parking sensors",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Rain sensing wipers",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "One touch driver window up/down",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "12V power outlet, 3rd row",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Take a break reminder",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 8
+      }
+     ]
+    },
+    {
+     "section": "Added on Tekna Launch Edition",
+     "page": 8,
+     "rows": [
+      {
+       "cat": null,
+       "label": "C-shaped aero accents (Nissan Genuine Accessory)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Wheel arch aero inserts (Nissan Genuine Accessory)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Drift flow graphics (Nissan Genuine Accessory)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Door visor (Nissan Genuine Accessory)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Premium chrome belt-line (Nissan Genuine Accessory)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Gear bezel chrome (Nissan Genuine Accessory)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Premium speakers by JBL (Nissan approved accessory)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Dual dash cam (Nissan approved accessory)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Air purifier (Nissan approved accessory)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Ambient mood light (Nissan approved accessory)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Neck cushions, 2 (Nissan approved accessory)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Lumbar cushions, 2 (Nissan approved accessory)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 8
+      }
+     ]
+    }
+   ],
+   "footnotes": [
+    "The brochure lists each grade as \"all features of\" the grade below plus its own items, so each grade here includes the ones below it. Where a grade lists an upgrade (wheels, seats, screens, lamps), the earlier item is shown as replaced.",
+    "The Tekna Launch Edition adds dealer accessories: Nissan Genuine Accessories and supplier-made Nissan approved accessories, whose warranty is 1 year from the supplier (page 8).",
+    "The EZ-Shift AMT comes on the N-Connecta and Tekna (page 8); CarDekho also lists it on the Tekna Launch Edition.",
+    "The brochure doesn't mention CNG. CarDekho lists Gravite CNG prices, but they are not shown as versions here."
+   ],
+   "colours": {
+    "page": 8,
+    "note": "Visia comes in blade silver or storm white; onyx black and metallic grey start from the Acenta; forest green from the N-Connecta.",
+    "groups": [
+     {
+      "name": "Colours",
+      "page": 8,
+      "items": [
+       {
+        "name": "Blade silver",
+        "hex": "#b9bbbd",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Storm white",
+        "hex": "#f2f2f0",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Onyx black (Acenta and above)",
+        "hex": "#141517",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Metallic grey (Acenta and above)",
+        "hex": "#5b5e61",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Forest green (N-Connecta and above)",
+        "hex": "#2f4a3a",
+        "matte": false,
+        "roof": null,
+        "new": false
+       }
+      ],
+      "interior": null
+     }
+    ]
+   },
+   "warranty": {
+    "page": 7,
+    "items": [
+     {
+      "label": "Standard warranty",
+      "text": "3 years or 1,00,000 km, whichever comes earlier"
+     },
+     {
+      "label": "Roadside assistance",
+      "text": "3 years, 24x7, standard"
+     },
+     {
+      "label": "Extended warranty (paid)",
+      "text": "Up to 10 years or 2,00,000 km"
+     },
+     {
+      "label": "Pre-paid maintenance (paid)",
+      "text": "5 years or 50,000 km plan"
+     }
+    ]
+   },
+   "flags": [],
+   "price": {
+    "cities": [
+     "Jaipur"
+    ],
+    "noCity": false,
+    "status": "checked",
+    "checked": "19 Dec 2026",
+    "source": "CarDekho Jaipur price page (www.cardekho.com/nissan/gravite/price-in-jaipur)",
+    "brochure": null,
+    "byTrim": {
+     "Visia": {
+      "Jaipur": 573400
+     },
+     "Acenta": {
+      "Jaipur": 668400
+     },
+     "N-Connecta": {
+      "Jaipur": 738400
+     },
+     "Tekna": {
+      "Jaipur": 808000
+     },
+     "Tekna Launch Edition": {
+      "Jaipur": 852500
+     }
+    },
+    "jaipur": {
+     "rows": [
+      {
+       "variant": "Visia MT",
+       "price": 573400,
+       "trim": "Visia",
+       "dualTone": false
+      },
+      {
+       "variant": "Acenta MT",
+       "price": 668400,
+       "trim": "Acenta",
+       "dualTone": false
+      },
+      {
+       "variant": "N-Connecta MT",
+       "price": 738400,
+       "trim": "N-Connecta",
+       "dualTone": false
+      },
+      {
+       "variant": "N-Connecta EZ-Shift AMT",
+       "price": 795000,
+       "trim": "N-Connecta",
+       "dualTone": false
+      },
+      {
+       "variant": "Tekna MT",
+       "price": 808000,
+       "trim": "Tekna",
+       "dualTone": false
+      },
+      {
+       "variant": "Tekna Launch Edition MT",
+       "price": 852500,
+       "trim": "Tekna Launch Edition",
+       "dualTone": false
+      },
+      {
+       "variant": "Tekna EZ-Shift AMT",
+       "price": 864000,
+       "trim": "Tekna",
+       "dualTone": false
+      },
+      {
+       "variant": "Tekna Launch Edition EZ-Shift AMT",
+       "price": 908500,
+       "trim": "Tekna Launch Edition",
+       "dualTone": false
+      }
+     ],
+     "from": 573400,
+     "note": "CarDekho shows these ex-showroom prices live today; odd last digits are as CarDekho prints them. CNG versions are left out."
+    }
+   }
+  }
+ ]
+}

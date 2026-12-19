@@ -880,6 +880,18 @@
     "n": 5,
     "src": "Not from the brochure: the Renault Kiger brochure doesn't print a seat count. GearStories note: it is sold as a 5-seater."
    }
+  },
+  "magnite": {
+   "seats": {
+    "n": 5,
+    "src": "Not from the brochure: the Nissan Magnite brochure doesn't print a seat count. GearStories note: it is sold as a 5-seater."
+   }
+  },
+  "tekton": {
+   "seats": {
+    "n": 5,
+    "src": "Not from the brochure: the Nissan Tekton brochure doesn't print a seat count. GearStories note: it is sold as a 5-seater."
+   }
   }
  }
 }

@@ -1,0 +1,2672 @@
+{
+ "schema": 1,
+ "brand": "nissan",
+ "id": "magnite",
+ "name": "Magnite",
+ "body": "SUV",
+ "asOf": "2026-12-19",
+ "families": [
+  {
+   "id": "magnite",
+   "name": "Magnite",
+   "kind": "base",
+   "source": {
+    "file": "Nissan Magnite Brochure.pdf",
+    "label": "Nissan New Magnite brochure (Oct 2024)"
+   },
+   "trims": [
+    "Visia",
+    "Visia+",
+    "Acenta",
+    "N-Connecta",
+    "Tekna",
+    "Tekna+"
+   ],
+   "plan": [
+    {
+     "label": "1.0 petrol (B4D), 5-speed manual",
+     "cells": [
+      "Yes",
+      "Yes",
+      "Yes",
+      "Yes",
+      "Yes",
+      "Yes"
+     ]
+    },
+    {
+     "label": "1.0 petrol (B4D), 5-speed EZ-Shift AMT",
+     "cells": [
+      "Yes",
+      "-",
+      "Yes",
+      "Yes",
+      "Yes",
+      "Yes"
+     ]
+    },
+    {
+     "label": "1.0 turbo petrol (HRA0), 5-speed manual",
+     "cells": [
+      "-",
+      "-",
+      "-",
+      "Yes",
+      "Yes",
+      "Yes"
+     ]
+    },
+    {
+     "label": "1.0 turbo petrol (HRA0), X-TRONIC CVT",
+     "cells": [
+      "-",
+      "-",
+      "Yes",
+      "Yes",
+      "Yes",
+      "Yes"
+     ]
+    }
+   ],
+   "specCols": [
+    "NA petrol MT",
+    "NA petrol AMT",
+    "turbo petrol MT",
+    "turbo petrol CVT"
+   ],
+   "specPage": 46,
+   "specs": [
+    {
+     "group": "Engine",
+     "rows": [
+      {
+       "label": "Engine",
+       "unit": "",
+       "values": [
+        "1.0L petrol (B4D)",
+        "1.0L petrol (B4D) with EZ-Shift AMT",
+        "1.0L turbo petrol (HRA0)",
+        "1.0L turbo petrol (HRA0) with X-TRONIC CVT"
+       ],
+       "note": null,
+       "page": 46
+      },
+      {
+       "label": "Displacement",
+       "unit": "cc",
+       "values": [
+        "999",
+        "999",
+        "999",
+        "999"
+       ],
+       "note": null,
+       "page": 46
+      },
+      {
+       "label": "Bore x stroke",
+       "unit": "mm",
+       "values": [
+        "71 x 84.1",
+        "71 x 84.1",
+        "72.2 x 81.3",
+        "72.2 x 81.3"
+       ],
+       "note": null,
+       "page": 46
+      },
+      {
+       "label": "Max power",
+       "unit": "",
+       "values": [
+        "72 PS @ 6250 rpm",
+        "72 PS @ 6250 rpm",
+        "100 PS @ 5000 rpm",
+        "100 PS @ 5000 rpm"
+       ],
+       "note": null,
+       "page": 46
+      },
+      {
+       "label": "Max torque",
+       "unit": "",
+       "values": [
+        "96 Nm @ 3400-3600 rpm",
+        "96 Nm @ 3400-3600 rpm",
+        "160 Nm @ 2800-3600 rpm",
+        "152 Nm @ 2200-4400 rpm"
+       ],
+       "note": null,
+       "page": 46
+      },
+      {
+       "label": "Gearbox",
+       "unit": "",
+       "values": [
+        "5-speed manual",
+        "5-speed AMT",
+        "5-speed manual",
+        "CVT"
+       ],
+       "note": null,
+       "page": 46
+      },
+      {
+       "label": "Fuel efficiency",
+       "unit": "",
+       "values": [
+        "19.4 kmpl",
+        "19.7 kmpl",
+        "19.9 kmpl",
+        "17.9 kmpl"
+       ],
+       "note": "ARAI certified, as the brochure says.",
+       "page": 46
+      },
+      {
+       "label": "Fuel tank",
+       "unit": "L",
+       "values": [
+        "40",
+        "40",
+        "40",
+        "40"
+       ],
+       "note": null,
+       "page": 46
+      }
+     ]
+    },
+    {
+     "group": "Dimensions & weight",
+     "rows": [
+      {
+       "label": "Overall length",
+       "unit": "mm",
+       "values": [
+        "3994",
+        "3994",
+        "3994",
+        "3994"
+       ],
+       "note": null,
+       "page": 46
+      },
+      {
+       "label": "Overall width",
+       "unit": "mm",
+       "values": [
+        "1758",
+        "1758",
+        "1758",
+        "1758"
+       ],
+       "note": null,
+       "page": 46
+      },
+      {
+       "label": "Overall height",
+       "unit": "mm",
+       "values": [
+        "1572",
+        "1572",
+        "1572",
+        "1572"
+       ],
+       "note": null,
+       "page": 46
+      },
+      {
+       "label": "Wheelbase",
+       "unit": "mm",
+       "values": [
+        "2500",
+        "2500",
+        "2500",
+        "2500"
+       ],
+       "note": null,
+       "page": 46
+      },
+      {
+       "label": "Ground clearance",
+       "unit": "mm",
+       "values": [
+        "205",
+        "205",
+        "205",
+        "205"
+       ],
+       "note": null,
+       "page": 46
+      },
+      {
+       "label": "Boot space",
+       "unit": "",
+       "values": [
+        "336 L; 690 L with the rear seat folded",
+        "336 L; 690 L with the rear seat folded",
+        "336 L; 690 L with the rear seat folded",
+        "336 L; 690 L with the rear seat folded"
+       ],
+       "note": null,
+       "page": 46
+      },
+      {
+       "label": "Turning radius",
+       "unit": "m",
+       "values": [
+        "5.0",
+        "5.0",
+        "5.0",
+        "5.0"
+       ],
+       "note": null,
+       "page": 46
+      },
+      {
+       "label": "Kerb weight",
+       "unit": "kg",
+       "values": [
+        "1019",
+        "1019",
+        "1103",
+        "1103"
+       ],
+       "note": "Top-end versions, as the brochure gives it.",
+       "page": 46
+      }
+     ]
+    },
+    {
+     "group": "Brakes, suspension & tyres",
+     "rows": [
+      {
+       "label": "Front brakes",
+       "unit": "",
+       "values": [
+        "Disc",
+        "Disc",
+        "Disc",
+        "Disc"
+       ],
+       "note": null,
+       "page": 46
+      },
+      {
+       "label": "Rear brakes",
+       "unit": "",
+       "values": [
+        "Drum",
+        "Drum",
+        "Drum",
+        "Drum"
+       ],
+       "note": null,
+       "page": 46
+      },
+      {
+       "label": "Front suspension",
+       "unit": "",
+       "values": [
+        "MacPherson strut with lower transverse link",
+        "MacPherson strut with lower transverse link",
+        "MacPherson strut with lower transverse link",
+        "MacPherson strut with lower transverse link"
+       ],
+       "note": null,
+       "page": 46
+      },
+      {
+       "label": "Rear suspension",
+       "unit": "",
+       "values": [
+        "Twin tube telescopic shock absorber",
+        "Twin tube telescopic shock absorber",
+        "Twin tube telescopic shock absorber",
+        "Twin tube telescopic shock absorber"
+       ],
+       "note": null,
+       "page": 46
+      },
+      {
+       "label": "Tyres",
+       "unit": "",
+       "values": [
+        "195/60 R16 (spare 165/80 R14)",
+        "195/60 R16 (spare 165/80 R14)",
+        "195/60 R16 (spare 165/80 R14)",
+        "195/60 R16 (spare 165/80 R14)"
+       ],
+       "note": null,
+       "page": 46
+      }
+     ]
+    }
+   ],
+   "features": [
+    {
+     "section": "Standard on Visia",
+     "page": 44,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Interior ambience: stylish black",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "-",
+        "-"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "6 airbags (2 front, 2 side, 2 curtain)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Bolder honeycomb grille with dual tone finish",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Rear armrest with cup & mobile holder",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "60:40 split rear seat",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "3-point seat belt for all seats",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Seat-belt reminder for all seats",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "ISOFIX child seat anchorages",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Chrome finish outside door handles",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "VDC (vehicle dynamic control)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "TCS (traction control system)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "HSA (hill start assist)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "HBA (hydraulic brake assist)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "ABS (anti-lock braking system)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "EBD (electronic brake-force distribution)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "TPMS (tyre pressure monitoring system)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "R16 steel wheels",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Front & rear power windows",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Multi-information cluster with 8.89 cm (3.5\") LCD display",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Functional roof rails (50 kg capacity)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Adjustable front & rear seat headrests",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Integrated rear spoiler",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Sleek halogen headlamp",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "-",
+        "-"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Wide split tail lamps with signature",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "-",
+        "-"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Electronic power & tilt adjustable steering",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "PM 2.5 cabin air filter",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Dual tone seat fabric",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "-",
+        "-"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Door armrest with fabric cushion",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Child lock in rear doors",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Immobilizer",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "All door pockets with 1 L bottle holder",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Room lamps",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "12V front power outlet",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Rear parking sensor",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Foot rest (AMT only)",
+       "cells": [
+        "AMT only",
+        "AMT only",
+        "AMT only",
+        "AMT only",
+        "AMT only",
+        "AMT only"
+       ],
+       "page": 44
+      }
+     ]
+    },
+    {
+     "section": "Added on Visia+",
+     "page": 44,
+     "rows": [
+      {
+       "cat": null,
+       "label": "22.86 cm (9\") touchscreen infotainment system",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Wireless Android Auto & Apple CarPlay",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Bluetooth connectivity",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "In-built Wi-Fi tethering",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Front & rear speakers (4)",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Rear camera with projection guidelines",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Rear wiper & washer",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Rear defogger",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Sharkfin antenna",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      }
+     ]
+    },
+    {
+     "section": "Added on Acenta",
+     "page": 44,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Premium new i-Key (Turbo only)",
+       "cells": [
+        "-",
+        "-",
+        "Turbo only",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Walk away lock (WAL) (Turbo only)",
+       "cells": [
+        "-",
+        "-",
+        "Turbo only",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Approach unlock (AUL) (Turbo only)",
+       "cells": [
+        "-",
+        "-",
+        "Turbo only",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Bold new skid plates",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Automatic air conditioner",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Push button start/stop (Turbo only)",
+       "cells": [
+        "-",
+        "-",
+        "Turbo only",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Remote keyless entry",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Height adjustable driver's seat",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Steering mounted audio & Bluetooth telephony controls",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Electrically adjustable outside mirrors",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Electrically folding outside mirrors",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Central door lock",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "LED turn indicators on outside mirrors",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Driver side auto up/down power window with anti-pinch",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Dual tone wheel cover",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Speed sensing auto door lock",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Impact sensing auto door unlock",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Anti-roll bar (Turbo only)",
+       "cells": [
+        "-",
+        "-",
+        "Turbo only",
+        "Turbo only",
+        "Turbo only",
+        "Turbo only"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Dual horn",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Anti-theft alarm",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      }
+     ]
+    },
+    {
+     "section": "Added on N-Connecta",
+     "page": 44,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Dual tone R16 diamond cut alloy wheels",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "17.78 cm (7\") full digital advanced multi-functional cluster with dark theme",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "3D sound by ARKAMYS (4 speakers + 2 tweeters)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Patterned film wrapped dashboard with gloss black finisher",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "-",
+        "-"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Premium door fabric insert with double stitching",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "-",
+        "-"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Electronic bezel-less auto dimming IRVM",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Premium new i-Key",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Walk away lock (WAL)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Approach unlock (AUL)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Rear USB Type-C chargers",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Front centre armrest with storage",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "-"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Signature L-shape LED daytime running lights",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Push button start/stop",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Rear AC vent",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Floating 20.32 cm (8\") touchscreen infotainment system",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Voice recognition & Bluetooth connectivity",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Eco scoring & eco coaching",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Steering mounted cluster & voice recognition controls",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "10 L storage glovebox with illumination",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Rear parcel tray",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Integrated side cladding with silver accent",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Trunk lamp",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      }
+     ]
+    },
+    {
+     "section": "Added on Tekna",
+     "page": 45,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Interior ambience: luxurious light grey",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "-"
+       ],
+       "page": 45
+      },
+      {
+       "cat": null,
+       "label": "3D honeycomb gradient LED tail lamp",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 45
+      },
+      {
+       "cat": null,
+       "label": "PlasmaCluster ionizer",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 45
+      },
+      {
+       "cat": null,
+       "label": "Light grey leather wrapped dashboard with orange double stitch",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "-"
+       ],
+       "page": 45
+      },
+      {
+       "cat": null,
+       "label": "Light grey leather door insert",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "-"
+       ],
+       "page": 45
+      },
+      {
+       "cat": null,
+       "label": "Leather wrapped steering wheel with orange stitch",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 45
+      },
+      {
+       "cat": null,
+       "label": "Remote engine start (Turbo only)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "Turbo only",
+        "Turbo only"
+       ],
+       "page": 45
+      },
+      {
+       "cat": null,
+       "label": "Auto headlamp",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 45
+      },
+      {
+       "cat": null,
+       "label": "Auto-folding outside mirrors",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 45
+      },
+      {
+       "cat": null,
+       "label": "Rain-sensing wiper",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 45
+      },
+      {
+       "cat": null,
+       "label": "Cooled glove box",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 45
+      },
+      {
+       "cat": null,
+       "label": "LED bi-projector headlamp",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 45
+      },
+      {
+       "cat": null,
+       "label": "Lightsaber style LED turn indicator in headlamp",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 45
+      },
+      {
+       "cat": null,
+       "label": "360° around view monitor",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 45
+      },
+      {
+       "cat": null,
+       "label": "Cruise control (MT/CVT only)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "MT/CVT only",
+        "MT/CVT only"
+       ],
+       "page": 45
+      },
+      {
+       "cat": null,
+       "label": "Front LED fog lamp",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 45
+      },
+      {
+       "cat": null,
+       "label": "Premium chrome belt-line",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 45
+      },
+      {
+       "cat": null,
+       "label": "Premium embossed black fabric seats with leather accent",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "-"
+       ],
+       "page": 45
+      },
+      {
+       "cat": null,
+       "label": "Manual handbrake with leather wrap and grey stitch",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 45
+      }
+     ]
+    },
+    {
+     "section": "Added on Tekna+",
+     "page": 45,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Interior ambience: premium 2 tone brown/orange",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 45
+      },
+      {
+       "cat": null,
+       "label": "Brownish orange leather wrapped dashboard",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 45
+      },
+      {
+       "cat": null,
+       "label": "Brownish orange leather door insert",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 45
+      },
+      {
+       "cat": null,
+       "label": "Premium MODURE leather quilted seats with heat guard tech",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 45
+      },
+      {
+       "cat": null,
+       "label": "Front armrest with storage and brownish orange leather wrapping",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 45
+      },
+      {
+       "cat": null,
+       "label": "Continuous multi colour ambient light with memory function",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 45
+      }
+     ]
+    }
+   ],
+   "footnotes": [
+    "The brochure lists each grade as \"all features of\" the grade below plus its own items, so each grade here includes the ones below it. Where a grade lists an upgrade (wheels, seats, screens, lamps), the earlier item is shown as replaced.",
+    "The brochure says \"leather\" in its feature names means synthetic leather (leatherette).",
+    "The Visia+ lists a 9-inch touchscreen and the N-Connecta an 8-inch floating touchscreen; we read the N-Connecta screen as replacing it. The brochure marks the 9-inch screen with a symbol it does not explain on that page.",
+    "The Visia comes as a manual or AMT; the Visia+ as a manual only (page 47).",
+    "A government-approved CNG retrofit kit from a third party is offered (page 48). CarDekho lists Magnite CNG prices, but they are not shown as versions here.",
+    "Global NCAP (2025): 5 stars for adult safety and 3 stars for child safety, as the brochure states (page 48)."
+   ],
+   "colours": {
+    "page": 45,
+    "note": "Dual tones are for the N-Connecta and above. The Visia gets onyx black and flare garnet red with the AMT only.",
+    "groups": [
+     {
+      "name": "Dual tone (N-Connecta and above)",
+      "page": 45,
+      "items": [
+       {
+        "name": "Pearl white & onyx black",
+        "hex": "#efeeea",
+        "matte": false,
+        "roof": "#141517",
+        "new": false
+       },
+       {
+        "name": "Flare garnet red & onyx black",
+        "hex": "#8e1f2a",
+        "matte": false,
+        "roof": "#141517",
+        "new": false
+       },
+       {
+        "name": "Blade silver & onyx black",
+        "hex": "#b9bbbd",
+        "matte": false,
+        "roof": "#141517",
+        "new": false
+       },
+       {
+        "name": "Sunrise copper orange & onyx black",
+        "hex": "#b5562a",
+        "matte": false,
+        "roof": "#141517",
+        "new": true
+       }
+      ],
+      "interior": null
+     },
+     {
+      "name": "Mono tone",
+      "page": 45,
+      "items": [
+       {
+        "name": "Blade silver (all but Tekna+)",
+        "hex": "#b9bbbd",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Storm white (Visia)",
+        "hex": "#f2f2f0",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Pearl white (Visia+ to Tekna)",
+        "hex": "#efeeea",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Onyx black",
+        "hex": "#141517",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Flare garnet red (not Visia+ or Tekna+)",
+        "hex": "#8e1f2a",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Olive bronze (N-Connecta and above)",
+        "hex": "#6b5e3e",
+        "matte": false,
+        "roof": null,
+        "new": true
+       },
+       {
+        "name": "Metallic grey (N-Connecta and above)",
+        "hex": "#5b5e61",
+        "matte": false,
+        "roof": null,
+        "new": true
+       },
+       {
+        "name": "Sunrise copper orange (N-Connecta and above)",
+        "hex": "#b5562a",
+        "matte": false,
+        "roof": null,
+        "new": true
+       }
+      ],
+      "interior": null
+     }
+    ]
+   },
+   "warranty": {
+    "page": 48,
+    "items": [
+     {
+      "label": "Standard warranty",
+      "text": "3 years or 1,00,000 km, whichever comes first"
+     },
+     {
+      "label": "Extended warranty",
+      "text": "Can be extended to 10 years or 2,00,000 km at extra cost"
+     }
+    ]
+   },
+   "flags": [],
+   "price": {
+    "cities": [
+     "Jaipur"
+    ],
+    "noCity": false,
+    "status": "checked",
+    "checked": "19 Dec 2026",
+    "source": "CarDekho Jaipur price page (www.cardekho.com/nissan/magnite/price-in-jaipur)",
+    "brochure": null,
+    "byTrim": {
+     "Visia": {
+      "Jaipur": 569400
+     },
+     "Visia+": {
+      "Jaipur": 626000
+     },
+     "Acenta": {
+      "Jaipur": 687000
+     },
+     "N-Connecta": {
+      "Jaipur": 750000
+     },
+     "Tekna": {
+      "Jaipur": 843000
+     },
+     "Tekna+": {
+      "Jaipur": 876000
+     }
+    },
+    "jaipur": {
+     "rows": [
+      {
+       "variant": "Visia MT",
+       "price": 569400,
+       "trim": "Visia",
+       "dualTone": false
+      },
+      {
+       "variant": "Visia+ MT",
+       "price": 626000,
+       "trim": "Visia+",
+       "dualTone": false
+      },
+      {
+       "variant": "Visia AMT",
+       "price": 630000,
+       "trim": "Visia",
+       "dualTone": false
+      },
+      {
+       "variant": "Acenta MT",
+       "price": 687000,
+       "trim": "Acenta",
+       "dualTone": false
+      },
+      {
+       "variant": "Acenta AMT",
+       "price": 742000,
+       "trim": "Acenta",
+       "dualTone": false
+      },
+      {
+       "variant": "N-Connecta MT",
+       "price": 750000,
+       "trim": "N-Connecta",
+       "dualTone": false
+      },
+      {
+       "variant": "N-Connecta AMT",
+       "price": 805000,
+       "trim": "N-Connecta",
+       "dualTone": false
+      },
+      {
+       "variant": "Tekna MT",
+       "price": 843000,
+       "trim": "Tekna",
+       "dualTone": false
+      },
+      {
+       "variant": "Tekna+ MT",
+       "price": 876000,
+       "trim": "Tekna+",
+       "dualTone": false
+      },
+      {
+       "variant": "N-Connecta Turbo MT",
+       "price": 881000,
+       "trim": "N-Connecta",
+       "dualTone": false
+      },
+      {
+       "variant": "Tekna AMT",
+       "price": 898000,
+       "trim": "Tekna",
+       "dualTone": false
+      },
+      {
+       "variant": "Acenta Turbo CVT",
+       "price": 930000,
+       "trim": "Acenta",
+       "dualTone": false
+      },
+      {
+       "variant": "Tekna+ AMT",
+       "price": 931000,
+       "trim": "Tekna+",
+       "dualTone": false
+      },
+      {
+       "variant": "Tekna Turbo MT",
+       "price": 961000,
+       "trim": "Tekna",
+       "dualTone": false
+      },
+      {
+       "variant": "N-Connecta Turbo CVT",
+       "price": 974000,
+       "trim": "N-Connecta",
+       "dualTone": false
+      },
+      {
+       "variant": "Tekna+ Turbo MT",
+       "price": 995000,
+       "trim": "Tekna+",
+       "dualTone": false
+      },
+      {
+       "variant": "Tekna Turbo CVT",
+       "price": 1069000,
+       "trim": "Tekna",
+       "dualTone": false
+      },
+      {
+       "variant": "Tekna+ Turbo CVT",
+       "price": 1099000,
+       "trim": "Tekna+",
+       "dualTone": false
+      }
+     ],
+     "from": 569400,
+     "note": "CarDekho shows these ex-showroom prices live today. Kuro edition prices are on the Magnite Kuro version; CNG retrofit versions are left out."
+    }
+   }
+  },
+  {
+   "id": "magnite-kuro",
+   "name": "Magnite Kuro",
+   "kind": "variant",
+   "source": {
+    "file": "Nissan Magnite Kuro Brochure.pdf",
+    "label": "Nissan Magnite Kuro edition brochure"
+   },
+   "trims": [
+    "Kuro"
+   ],
+   "plan": [
+    {
+     "label": "1.0 petrol (B4D), 5-speed manual",
+     "cells": [
+      "Yes"
+     ]
+    },
+    {
+     "label": "1.0 petrol (B4D), 5-speed EZ-Shift AMT",
+     "cells": [
+      "Yes"
+     ]
+    },
+    {
+     "label": "1.0 turbo petrol (HRA0), 5-speed manual",
+     "cells": [
+      "Yes"
+     ]
+    },
+    {
+     "label": "1.0 turbo petrol (HRA0), X-TRONIC CVT",
+     "cells": [
+      "Yes"
+     ]
+    }
+   ],
+   "specCols": [
+    "NA petrol MT",
+    "NA petrol AMT",
+    "turbo petrol MT",
+    "turbo petrol CVT"
+   ],
+   "specPage": 4,
+   "specs": [
+    {
+     "group": "Engine",
+     "rows": [
+      {
+       "label": "Engine",
+       "unit": "",
+       "values": [
+        "1.0L petrol (B4D)",
+        "1.0L petrol (B4D) with EZ-Shift AMT",
+        "1.0L turbo petrol (HRA0)",
+        "1.0L turbo petrol (HRA0) with X-TRONIC CVT"
+       ],
+       "note": null,
+       "page": 4
+      },
+      {
+       "label": "Displacement",
+       "unit": "cc",
+       "values": [
+        "999",
+        "999",
+        "999",
+        "999"
+       ],
+       "note": null,
+       "page": 4
+      },
+      {
+       "label": "Bore x stroke",
+       "unit": "mm",
+       "values": [
+        "71 x 84.1",
+        "71 x 84.1",
+        "72.2 x 81.3",
+        "72.2 x 81.3"
+       ],
+       "note": null,
+       "page": 4
+      },
+      {
+       "label": "Max power",
+       "unit": "",
+       "values": [
+        "72 PS @ 6250 rpm",
+        "72 PS @ 6250 rpm",
+        "100 PS @ 5000 rpm",
+        "100 PS @ 5000 rpm"
+       ],
+       "note": null,
+       "page": 4
+      },
+      {
+       "label": "Max torque",
+       "unit": "",
+       "values": [
+        "96 Nm @ 3400-3600 rpm",
+        "96 Nm @ 3400-3600 rpm",
+        "160 Nm @ 2800-3600 rpm",
+        "152 Nm @ 2200-4400 rpm"
+       ],
+       "note": null,
+       "page": 4
+      },
+      {
+       "label": "Gearbox",
+       "unit": "",
+       "values": [
+        "5-speed manual",
+        "5-speed AMT",
+        "5-speed manual",
+        "CVT"
+       ],
+       "note": null,
+       "page": 4
+      },
+      {
+       "label": "Fuel efficiency",
+       "unit": "",
+       "values": [
+        "19.4 kmpl",
+        "19.7 kmpl",
+        "19.9 kmpl",
+        "17.9 kmpl"
+       ],
+       "note": "ARAI certified, as the brochure says.",
+       "page": 4
+      },
+      {
+       "label": "Fuel tank",
+       "unit": "L",
+       "values": [
+        "40",
+        "40",
+        "40",
+        "40"
+       ],
+       "note": null,
+       "page": 4
+      }
+     ]
+    },
+    {
+     "group": "Dimensions & weight",
+     "rows": [
+      {
+       "label": "Overall length",
+       "unit": "mm",
+       "values": [
+        "3994",
+        "3994",
+        "3994",
+        "3994"
+       ],
+       "note": null,
+       "page": 4
+      },
+      {
+       "label": "Overall width",
+       "unit": "mm",
+       "values": [
+        "1758",
+        "1758",
+        "1758",
+        "1758"
+       ],
+       "note": null,
+       "page": 4
+      },
+      {
+       "label": "Overall height",
+       "unit": "mm",
+       "values": [
+        "1572",
+        "1572",
+        "1572",
+        "1572"
+       ],
+       "note": null,
+       "page": 4
+      },
+      {
+       "label": "Wheelbase",
+       "unit": "mm",
+       "values": [
+        "2500",
+        "2500",
+        "2500",
+        "2500"
+       ],
+       "note": null,
+       "page": 4
+      },
+      {
+       "label": "Ground clearance",
+       "unit": "mm",
+       "values": [
+        "205",
+        "205",
+        "205",
+        "205"
+       ],
+       "note": null,
+       "page": 4
+      },
+      {
+       "label": "Boot space",
+       "unit": "",
+       "values": [
+        "336 L; 690 L with the rear seat folded",
+        "336 L; 690 L with the rear seat folded",
+        "336 L; 690 L with the rear seat folded",
+        "336 L; 690 L with the rear seat folded"
+       ],
+       "note": null,
+       "page": 4
+      },
+      {
+       "label": "Turning radius",
+       "unit": "m",
+       "values": [
+        "5.0",
+        "5.0",
+        "5.0",
+        "5.0"
+       ],
+       "note": null,
+       "page": 4
+      }
+     ]
+    },
+    {
+     "group": "Brakes, suspension & tyres",
+     "rows": [
+      {
+       "label": "Front brakes",
+       "unit": "",
+       "values": [
+        "Disc",
+        "Disc",
+        "Disc",
+        "Disc"
+       ],
+       "note": null,
+       "page": 4
+      },
+      {
+       "label": "Rear brakes",
+       "unit": "",
+       "values": [
+        "Drum",
+        "Drum",
+        "Drum",
+        "Drum"
+       ],
+       "note": null,
+       "page": 4
+      },
+      {
+       "label": "Front suspension",
+       "unit": "",
+       "values": [
+        "MacPherson strut with lower transverse link",
+        "MacPherson strut with lower transverse link",
+        "MacPherson strut with lower transverse link",
+        "MacPherson strut with lower transverse link"
+       ],
+       "note": null,
+       "page": 4
+      },
+      {
+       "label": "Rear suspension",
+       "unit": "",
+       "values": [
+        "Twin tube telescopic shock absorber",
+        "Twin tube telescopic shock absorber",
+        "Twin tube telescopic shock absorber",
+        "Twin tube telescopic shock absorber"
+       ],
+       "note": null,
+       "page": 4
+      },
+      {
+       "label": "Tyres",
+       "unit": "",
+       "values": [
+        "195/60 R16 (spare 165/80 R14)",
+        "195/60 R16 (spare 165/80 R14)",
+        "195/60 R16 (spare 165/80 R14)",
+        "195/60 R16 (spare 165/80 R14)"
+       ],
+       "note": null,
+       "page": 4
+      }
+     ]
+    }
+   ],
+   "features": [
+    {
+     "section": "Based on the N-Connecta",
+     "page": 4,
+     "rows": [
+      {
+       "cat": null,
+       "label": "ABS & EBD",
+       "cells": [
+        "S"
+       ],
+       "page": 4
+      },
+      {
+       "cat": null,
+       "label": "Traction control system (TCS)",
+       "cells": [
+        "S"
+       ],
+       "page": 4
+      },
+      {
+       "cat": null,
+       "label": "Hill start assist (HSA)",
+       "cells": [
+        "S"
+       ],
+       "page": 4
+      },
+      {
+       "cat": null,
+       "label": "R16 diamond cut alloy wheels",
+       "cells": [
+        "S"
+       ],
+       "page": 4
+      },
+      {
+       "cat": null,
+       "label": "LED daytime running lights",
+       "cells": [
+        "S"
+       ],
+       "page": 4
+      },
+      {
+       "cat": null,
+       "label": "Push button start/stop",
+       "cells": [
+        "S"
+       ],
+       "page": 4
+      },
+      {
+       "cat": null,
+       "label": "Auto air conditioner",
+       "cells": [
+        "S"
+       ],
+       "page": 4
+      },
+      {
+       "cat": null,
+       "label": "Rear wiper & defogger",
+       "cells": [
+        "S"
+       ],
+       "page": 4
+      },
+      {
+       "cat": null,
+       "label": "Floating 20.32 cm (8\") touchscreen infotainment system",
+       "cells": [
+        "S"
+       ],
+       "page": 4
+      },
+      {
+       "cat": null,
+       "label": "Wi-Fi connect for Android Auto & Apple CarPlay",
+       "cells": [
+        "S"
+       ],
+       "page": 4
+      },
+      {
+       "cat": null,
+       "label": "Steering mounted controls: audio/telephone, TFT meter, voice recognition",
+       "cells": [
+        "S"
+       ],
+       "page": 4
+      },
+      {
+       "cat": null,
+       "label": "17.78 cm (7\") TFT advanced drive assist display",
+       "cells": [
+        "S"
+       ],
+       "page": 4
+      },
+      {
+       "cat": null,
+       "label": "Front & rear speakers (4) & front tweeters (2), 3D sound by ARKAMYS",
+       "cells": [
+        "S"
+       ],
+       "page": 4
+      },
+      {
+       "cat": null,
+       "label": "Premium i-Key with approach unlock & walk away lock",
+       "cells": [
+        "S"
+       ],
+       "page": 4
+      },
+      {
+       "cat": null,
+       "label": "Auto dimming IRVM",
+       "cells": [
+        "S"
+       ],
+       "page": 4
+      },
+      {
+       "cat": null,
+       "label": "Illuminated glove box",
+       "cells": [
+        "S"
+       ],
+       "page": 4
+      }
+     ]
+    },
+    {
+     "section": "Kuro edition extras",
+     "page": 4,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Black exterior: black alloy wheels, piano black signature grille, resin black skid plate, dark door side mouldings, black door handles, gloss black roof rails",
+       "cells": [
+        "S"
+       ],
+       "page": 4
+      },
+      {
+       "cat": null,
+       "label": "Dark interior: dark roof liner, sun visors and grab handles, piano black steering wheel insert, black air vents, door trims, gear shift garnish and inner door handles",
+       "cells": [
+        "S"
+       ],
+       "page": 4
+      },
+      {
+       "cat": null,
+       "label": "Premium dark themed front dashboard",
+       "cells": [
+        "S"
+       ],
+       "page": 4
+      },
+      {
+       "cat": null,
+       "label": "Signature LED headlamps with lightsaber turn indicator",
+       "cells": [
+        "S"
+       ],
+       "page": 4
+      },
+      {
+       "cat": null,
+       "label": "Front armrest in black fabric",
+       "cells": [
+        "S"
+       ],
+       "page": 4
+      },
+      {
+       "cat": null,
+       "label": "Rear AC vent",
+       "cells": [
+        "S"
+       ],
+       "page": 4
+      }
+     ]
+    }
+   ],
+   "footnotes": [
+    "The Kuro is an edition built on the N-Connecta, with a black exterior and interior pack (page 4). Its other equipment follows the N-Connecta on the Magnite.",
+    "Kuro badging, the sable black wireless charger and the seat covers shown are Nissan Genuine Accessories, and the stealth dashcam is a supplier accessory, not standard fitment (page 4).",
+    "The Kuro brochure prints no kerb weight."
+   ],
+   "colours": {
+    "page": 4,
+    "note": "The Kuro comes in onyx black only.",
+    "groups": [
+     {
+      "name": "Colour",
+      "page": 4,
+      "items": [
+       {
+        "name": "Onyx black",
+        "hex": "#141517",
+        "matte": false,
+        "roof": null,
+        "new": false
+       }
+      ],
+      "interior": null
+     }
+    ]
+   },
+   "warranty": {
+    "page": 4,
+    "items": [
+     {
+      "label": "Standard warranty",
+      "text": "3 years or 1,00,000 km, whichever comes first"
+     }
+    ]
+   },
+   "flags": [],
+   "price": {
+    "cities": [
+     "Jaipur"
+    ],
+    "noCity": false,
+    "status": "checked",
+    "checked": "19 Dec 2026",
+    "source": "CarDekho Jaipur price page (www.cardekho.com/nissan/magnite/price-in-jaipur)",
+    "brochure": null,
+    "byTrim": {
+     "Kuro": {
+      "Jaipur": 785000
+     }
+    },
+    "jaipur": {
+     "rows": [
+      {
+       "variant": "Kuro MT",
+       "price": 785000,
+       "trim": "Kuro",
+       "dualTone": false
+      },
+      {
+       "variant": "Kuro AMT",
+       "price": 840000,
+       "trim": "Kuro",
+       "dualTone": false
+      },
+      {
+       "variant": "Kuro Turbo MT",
+       "price": 916000,
+       "trim": "Kuro",
+       "dualTone": false
+      },
+      {
+       "variant": "Kuro Turbo CVT",
+       "price": 999400,
+       "trim": "Kuro",
+       "dualTone": false
+      }
+     ],
+     "from": 785000,
+     "note": "CarDekho lists these as the Magnite KURO Edition, live today."
+    }
+   }
+  }
+ ]
+}

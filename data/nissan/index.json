@@ -1,0 +1,111 @@
+{
+ "schema": 1,
+ "brand": "nissan",
+ "name": "Nissan",
+ "asOf": "2026-12-19",
+ "source": "Nissan India brochures supplied to GearStories India",
+ "models": [
+  {
+   "id": "gravite",
+   "name": "Gravite",
+   "body": "MPV",
+   "file": "data/nissan/gravite.json",
+   "families": [
+    {
+     "id": "gravite",
+     "name": "Gravite",
+     "kind": "base",
+     "trims": 5
+    }
+   ],
+   "trims": 5,
+   "psMin": 72,
+   "psMax": 72,
+   "fuels": [
+    "Petrol"
+   ],
+   "length": "3987",
+   "brochurePrice": null,
+   "fromJaipur": 573400,
+   "priceNoCity": false
+  },
+  {
+   "id": "magnite",
+   "name": "Magnite",
+   "body": "SUV",
+   "file": "data/nissan/magnite.json",
+   "families": [
+    {
+     "id": "magnite",
+     "name": "Magnite",
+     "kind": "base",
+     "trims": 6
+    },
+    {
+     "id": "magnite-kuro",
+     "name": "Magnite Kuro",
+     "kind": "variant",
+     "trims": 1
+    }
+   ],
+   "trims": 7,
+   "psMin": 72,
+   "psMax": 100,
+   "fuels": [
+    "Petrol"
+   ],
+   "length": "3994",
+   "brochurePrice": null,
+   "fromJaipur": 569400,
+   "priceNoCity": false
+  },
+  {
+   "id": "tekton",
+   "name": "Tekton",
+   "body": "SUV",
+   "file": "data/nissan/tekton.json",
+   "families": [
+    {
+     "id": "tekton",
+     "name": "Tekton",
+     "kind": "base",
+     "trims": 6
+    }
+   ],
+   "trims": 6,
+   "psMin": 100,
+   "psMax": 163,
+   "fuels": [
+    "Petrol"
+   ],
+   "length": "4349",
+   "brochurePrice": null,
+   "fromJaipur": 1049000,
+   "priceNoCity": false
+  },
+  {
+   "id": "x-trail",
+   "name": "X-Trail",
+   "body": "SUV",
+   "file": "data/nissan/x-trail.json",
+   "families": [
+    {
+     "id": "x-trail",
+     "name": "X-Trail",
+     "kind": "base",
+     "trims": 1
+    }
+   ],
+   "trims": 1,
+   "psMin": 163,
+   "psMax": 163,
+   "fuels": [
+    "Petrol"
+   ],
+   "length": "4680",
+   "brochurePrice": null,
+   "fromJaipur": 4819862,
+   "priceNoCity": false
+  }
+ ]
+}
