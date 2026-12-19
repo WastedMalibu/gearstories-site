@@ -1,0 +1,1665 @@
+{
+ "schema": 1,
+ "brand": "mg",
+ "id": "comet-ev",
+ "name": "Comet EV",
+ "body": "Electric",
+ "asOf": "2026-12-19",
+ "families": [
+  {
+   "id": "comet-ev",
+   "name": "Comet EV",
+   "kind": "base",
+   "source": {
+    "file": "MG Comet EV - Brochure.pdf",
+    "label": "MG Comet EV brochure (prices from 1 Oct 2026)"
+   },
+   "trims": [
+    "Executive",
+    "Excite",
+    "Excite FC",
+    "Exclusive",
+    "Exclusive FC"
+   ],
+   "plan": [
+    {
+     "label": "17.3 kWh, 3.3 kW charging",
+     "cells": [
+      "Yes",
+      "Yes",
+      "-",
+      "Yes",
+      "-"
+     ]
+    },
+    {
+     "label": "17.4 kWh, 7.4 kW AC fast charging (FC)",
+     "cells": [
+      "-",
+      "-",
+      "Yes",
+      "-",
+      "Yes"
+     ]
+    }
+   ],
+   "specCols": [
+    "17.3 kWh",
+    "17.4 kWh (FC)"
+   ],
+   "specPage": 18,
+   "specs": [
+    {
+     "group": "Motor & battery",
+     "rows": [
+      {
+       "label": "Motor type",
+       "unit": "",
+       "values": [
+        "Permanent magnet synchronous motor",
+        "Permanent magnet synchronous motor"
+       ],
+       "note": null,
+       "page": 18
+      },
+      {
+       "label": "Max power",
+       "unit": "",
+       "values": [
+        "42 PS",
+        "42 PS"
+       ],
+       "note": null,
+       "page": 18
+      },
+      {
+       "label": "Max torque",
+       "unit": "Nm",
+       "values": [
+        "110",
+        "110"
+       ],
+       "note": null,
+       "page": 18
+      },
+      {
+       "label": "Battery",
+       "unit": "kWh",
+       "values": [
+        "17.3",
+        "17.4"
+       ],
+       "note": null,
+       "page": 18
+      },
+      {
+       "label": "Gearbox",
+       "unit": "",
+       "values": [
+        "Automatic",
+        "Automatic"
+       ],
+       "note": null,
+       "page": 18
+      }
+     ]
+    },
+    {
+     "group": "Range",
+     "rows": [
+      {
+       "label": "Range",
+       "unit": "",
+       "values": [
+        "230 km (ARAI)",
+        "230 km (ARAI)"
+       ],
+       "note": null,
+       "page": 18
+      }
+     ]
+    },
+    {
+     "group": "Charging",
+     "rows": [
+      {
+       "label": "Charger connection",
+       "unit": "",
+       "values": [
+        "Type 2",
+        "Type 2"
+       ],
+       "note": null,
+       "page": 18
+      },
+      {
+       "label": "AC charging, 0-100% at 3.3 kW",
+       "unit": "",
+       "values": [
+        "About 7 hours",
+        "About 7 hours"
+       ],
+       "note": null,
+       "page": 18
+      },
+      {
+       "label": "AC charging, 0-100% at 7.4 kW",
+       "unit": "",
+       "values": [
+        "-",
+        "About 3.5 hours"
+       ],
+       "note": null,
+       "page": 18
+      }
+     ]
+    },
+    {
+     "group": "Dimensions",
+     "rows": [
+      {
+       "label": "Overall length",
+       "unit": "mm",
+       "values": [
+        "2974",
+        "2974"
+       ],
+       "note": null,
+       "page": 18
+      },
+      {
+       "label": "Overall width",
+       "unit": "",
+       "values": [
+        "1505 mm (without mirrors)",
+        "1505 mm (without mirrors)"
+       ],
+       "note": null,
+       "page": 18
+      },
+      {
+       "label": "Overall height",
+       "unit": "mm",
+       "values": [
+        "1640",
+        "1640"
+       ],
+       "note": null,
+       "page": 18
+      },
+      {
+       "label": "Wheelbase",
+       "unit": "mm",
+       "values": [
+        "2010",
+        "2010"
+       ],
+       "note": null,
+       "page": 18
+      },
+      {
+       "label": "Turning radius",
+       "unit": "m",
+       "values": [
+        "4.2",
+        "4.2"
+       ],
+       "note": "The brochure labels this \"(mm)\"; 4.2 can only be metres.",
+       "page": 18
+      },
+      {
+       "label": "Seating",
+       "unit": "",
+       "values": [
+        "4",
+        "4"
+       ],
+       "note": null,
+       "page": 4
+      }
+     ]
+    },
+    {
+     "group": "Brakes, suspension & tyres",
+     "rows": [
+      {
+       "label": "Front suspension",
+       "unit": "",
+       "values": [
+        "McPherson strut",
+        "McPherson strut"
+       ],
+       "note": null,
+       "page": 18
+      },
+      {
+       "label": "Rear suspension",
+       "unit": "",
+       "values": [
+        "Multi-link coil suspension",
+        "Multi-link coil suspension"
+       ],
+       "note": null,
+       "page": 18
+      },
+      {
+       "label": "Front brakes",
+       "unit": "",
+       "values": [
+        "Disc",
+        "Disc"
+       ],
+       "note": null,
+       "page": 18
+      },
+      {
+       "label": "Rear brakes",
+       "unit": "",
+       "values": [
+        "Drum (disc on Exclusive and Exclusive FC)",
+        "Drum (disc on Exclusive and Exclusive FC)"
+       ],
+       "note": null,
+       "page": 18
+      },
+      {
+       "label": "Tyres",
+       "unit": "",
+       "values": [
+        "145/70 R12",
+        "145/70 R12"
+       ],
+       "note": null,
+       "page": 18
+      }
+     ]
+    }
+   ],
+   "features": [
+    {
+     "section": "Exteriors",
+     "page": 19,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Halogen Headlamp & Taillamp",
+       "cells": [
+        "S",
+        "-",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Modern Parallel Steps LED Headlamp and Taillamp",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Illuminated MG Logo",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "R12 Steel Wheels With Wheel Cover",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "LED turn indicators on ORVMs",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Outside door handle with Chrome",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Body Coloured ORVM & Side Garnish",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Aero Wiper (Boneless Wiper)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Extended Horizon Front & Rear Connecting Lights",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Turn Indicator Integrated DRL",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      }
+     ]
+    },
+    {
+     "section": "Interiors",
+     "page": 19,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Interior Theme – Starlight Black (Carbon black + Light Warm Grey)",
+       "cells": [
+        "S",
+        "-",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Interior Theme – Space Grey (Light Fog grey + Jade white grey )",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Fabric Seat Upholstery",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "-",
+        "-"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Leather Seat Upholstery",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Rear 50:50 Split seats",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Inside door handle with Chrome",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Leather Wrapped Steering Wheel",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "PVC Layering on door trim",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      }
+     ]
+    },
+    {
+     "section": "Safety",
+     "page": 19,
+     "rows": [
+      {
+       "cat": null,
+       "label": "IP67 Rated Battery",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Dual Front Airbags",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "ABS + EBD",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Rear Parking Sensors",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "ISOFIX Rear Child Anchor",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Front & Rear Seat belt reminder",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Driver & Co-Driver 3-point Seat Belt with Load Limiter",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Rear seat belt - 3-point seat belt",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Manual Parking Brake",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "-",
+        "-"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Manual Day/Night IRVM",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Follow me home headlamps",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Speed sensing auto door lock",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Impact sensing door unlock",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Tyre Pressure Monitoring System (Indirect)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "LED Rear fog lamp",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Reverse Parking Camera",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Electronic Parking Brake",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "Rear Disc Brake",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 19
+      },
+      {
+       "cat": null,
+       "label": "ESC + HHC",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 19
+      }
+     ]
+    },
+    {
+     "section": "Comfort & Convenience",
+     "page": 20,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Full Digital Cluster with 17.78 cm Embedded LCD Screen",
+       "cells": [
+        "S",
+        "-",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 20
+      },
+      {
+       "cat": null,
+       "label": "Full Digital Cluster with 26.04 cm Embedded LCD Screen",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 20
+      },
+      {
+       "cat": null,
+       "label": "Remote Central Locking",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 20
+      },
+      {
+       "cat": null,
+       "label": "One Key Seat Turning mechanism for 2 row entry (Co-Driver seat only)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 20
+      },
+      {
+       "cat": null,
+       "label": "Creep Mode",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 20
+      },
+      {
+       "cat": null,
+       "label": "Keyless Entry",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 20
+      },
+      {
+       "cat": null,
+       "label": "No Of Keys",
+       "cells": [
+        "1 Foldable Key",
+        "2 Foldable Keys",
+        "2 Foldable Keys",
+        "Intelligent Key",
+        "Intelligent Key"
+       ],
+       "page": 20
+      },
+      {
+       "cat": null,
+       "label": "Front Power Windows",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 20
+      },
+      {
+       "cat": null,
+       "label": "Manual AC & Heater",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 20
+      },
+      {
+       "cat": null,
+       "label": "Power Adjust ORVM",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 20
+      },
+      {
+       "cat": null,
+       "label": "0.5L Bottle holder in doors",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 20
+      },
+      {
+       "cat": null,
+       "label": "Front Co-Driver grab handle",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 20
+      },
+      {
+       "cat": null,
+       "label": "Driver & Co-Driver Vanity Mirror",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 20
+      },
+      {
+       "cat": null,
+       "label": "Smart Start System",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 20
+      },
+      {
+       "cat": null,
+       "label": "Digital Key with sharing function",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 20
+      },
+      {
+       "cat": null,
+       "label": "Power Foldable ORVM",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 20
+      },
+      {
+       "cat": null,
+       "label": "Driver window Auto Up",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 20
+      },
+      {
+       "cat": null,
+       "label": "Tilt Steering",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 20
+      }
+     ]
+    },
+    {
+     "section": "Infotainment & Connected Car",
+     "page": 20,
+     "rows": [
+      {
+       "cat": null,
+       "label": "2 Speakers",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "-",
+        "-"
+       ],
+       "page": 20
+      },
+      {
+       "cat": null,
+       "label": "4 Speakers",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 20
+      },
+      {
+       "cat": null,
+       "label": "Basic Audio",
+       "cells": [
+        "S",
+        "-",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 20
+      },
+      {
+       "cat": null,
+       "label": "10.25-inch (26 cm) Touchscreen Infotainment System",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 20
+      },
+      {
+       "cat": null,
+       "label": "Bluetooth Music & Calling",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 20
+      },
+      {
+       "cat": null,
+       "label": "Steering Mounted Audio Controls",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 20
+      },
+      {
+       "cat": null,
+       "label": "Front 12V Power outlet",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 20
+      },
+      {
+       "cat": null,
+       "label": "2 USB Ports",
+       "cells": [
+        "Slow Charging",
+        "Fast Charging",
+        "Fast Charging",
+        "Fast Charging",
+        "Fast Charging"
+       ],
+       "page": 20
+      },
+      {
+       "cat": null,
+       "label": "i-Smart 2.0 - 55+ Connected car features",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 20
+      },
+      {
+       "cat": null,
+       "label": "Wireless Android Auto & Apple Car Play",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 20
+      }
+     ]
+    },
+    {
+     "section": "i-SMART Connected Car Features",
+     "page": 21,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Voice commands for car functions, AC ON/OFF, radio, remaining mileage, etc.",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 21
+      },
+      {
+       "cat": null,
+       "label": "Chit Chat Voice Interaction",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 21
+      },
+      {
+       "cat": null,
+       "label": "30+ Hinglish Voice Commands",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 21
+      },
+      {
+       "cat": null,
+       "label": "Voice Commands for Weather, Cricket, Calculator, Clock, Date/Day, Horoscope, Dictionary, News & Knowledge",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 21
+      },
+      {
+       "cat": null,
+       "label": "Widget Customization of Homescreen with Multiple Pages",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 21
+      },
+      {
+       "cat": null,
+       "label": "Customisable Widget Color with 7 color palette for Homepage of Infotainment Screen",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 21
+      },
+      {
+       "cat": null,
+       "label": "Headunit Theme Store with New EVERGREEN Theme",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 21
+      },
+      {
+       "cat": null,
+       "label": "Valet Mode",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 21
+      },
+      {
+       "cat": null,
+       "label": "Quiet Mode",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 21
+      },
+      {
+       "cat": null,
+       "label": "Customizable Lock Screen Wallpaper",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 21
+      },
+      {
+       "cat": null,
+       "label": "Brightness Sync Function (for infotainment and cluster)",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 21
+      },
+      {
+       "cat": null,
+       "label": "Birthday Wish on Headunit (with customisable date option)",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 21
+      },
+      {
+       "cat": null,
+       "label": "Charging details on infotainment",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 21
+      },
+      {
+       "cat": null,
+       "label": "Maximum speed setting (from 30 to 80 kmph)",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 21
+      },
+      {
+       "cat": null,
+       "label": "Online Music app",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 21
+      },
+      {
+       "cat": null,
+       "label": "Digital Bluetooth Key with Key sharing function",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 21
+      },
+      {
+       "cat": null,
+       "label": "Audio, AC ON/OFF in Car Remote control in i-SMART app",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 21
+      },
+      {
+       "cat": null,
+       "label": "Live Location Sharing & Tracking",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 21
+      },
+      {
+       "cat": null,
+       "label": "Remote car Lock/unlock",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 21
+      },
+      {
+       "cat": null,
+       "label": "Find My Car",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 21
+      },
+      {
+       "cat": null,
+       "label": "Vehicle Status Check on App",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 21
+      },
+      {
+       "cat": null,
+       "label": "Vehicle Start Alarm",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 21
+      },
+      {
+       "cat": null,
+       "label": "Geo-Fence",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 21
+      },
+      {
+       "cat": null,
+       "label": "Vehicle Overspeed Alert with Customisable speed limit",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 21
+      },
+      {
+       "cat": null,
+       "label": "Smart Drive Information",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 21
+      },
+      {
+       "cat": null,
+       "label": "Charging Station Search",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 21
+      },
+      {
+       "cat": null,
+       "label": "100% charging notification on i-SMART app",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 21
+      },
+      {
+       "cat": null,
+       "label": "i-SMART App for Smartwatch",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 21
+      },
+      {
+       "cat": null,
+       "label": "Critical Tyre Pressure Voice Alert",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 21
+      },
+      {
+       "cat": null,
+       "label": "Low Battery Alert at Ignition ON",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 21
+      },
+      {
+       "cat": null,
+       "label": "e-Call (Safety)",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 21
+      },
+      {
+       "cat": null,
+       "label": "i-Call (Convenience)",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 21
+      },
+      {
+       "cat": null,
+       "label": "Wi-Fi Connectivity (Home Wi-Fi/Mobile Hotspot)",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 21
+      },
+      {
+       "cat": null,
+       "label": "Over The Air (OTA) Updates",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 21
+      },
+      {
+       "cat": null,
+       "label": "Preloaded Greeting message on entry (with customized message option)",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 21
+      },
+      {
+       "cat": null,
+       "label": "Departure \"Good Bye\" message on exit",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 21
+      },
+      {
+       "cat": null,
+       "label": "Ecotree- CO2 saved data on infotainment & i-SMART app",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 21
+      }
+     ]
+    }
+   ],
+   "footnotes": [
+    "The feature table prints Excite with Excite FC, and Exclusive with Exclusive FC, in one column each (pages 19 to 21).",
+    "The price includes a 3.3 kW wall box charger with standard installation up to 100 m (page 17)."
+   ],
+   "colours": {
+    "page": 12,
+    "note": "Sticker packs and interior/exterior colour packs are sold as personalisation options (page 13).",
+    "groups": [
+     {
+      "name": "All trims",
+      "page": 12,
+      "items": [
+       {
+        "name": "Candy White",
+        "hex": "#f2f2ee",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Aurora Silver",
+        "hex": "#b9bcc0",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Starry Black",
+        "hex": "#141518",
+        "matte": false,
+        "roof": null,
+        "new": false
+       }
+      ],
+      "interior": null
+     }
+    ]
+   },
+   "warranty": {
+    "page": 14,
+    "items": [
+     {
+      "label": "Standard warranty",
+      "text": "3 years or 1,00,000 km"
+     },
+     {
+      "label": "Battery warranty",
+      "text": "8 years or 1,20,000 km (page 7)"
+     },
+     {
+      "label": "Roadside assistance",
+      "text": "3 years"
+     },
+     {
+      "label": "Free labour services",
+      "text": "First 2 scheduled services"
+     }
+    ]
+   },
+   "flags": [],
+   "price": {
+    "cities": [
+     "Jaipur"
+    ],
+    "noCity": false,
+    "status": "checked",
+    "checked": "19 Dec 2026",
+    "source": "CarDekho Jaipur price page (www.cardekho.com/mg/comet-ev/price-in-jaipur)",
+    "brochure": null,
+    "byTrim": {
+     "Executive": {
+      "Jaipur": 789800
+     },
+     "Excite": {
+      "Jaipur": 899800
+     },
+     "Excite FC": {
+      "Jaipur": 926800
+     },
+     "Exclusive": {
+      "Jaipur": 989800
+     },
+     "Exclusive FC": {
+      "Jaipur": 1016800
+     }
+    },
+    "jaipur": {
+     "rows": [
+      {
+       "variant": "Executive (17.3 kWh)",
+       "price": 789800,
+       "trim": "Executive",
+       "dualTone": false
+      },
+      {
+       "variant": "Excite (17.3 kWh)",
+       "price": 899800,
+       "trim": "Excite",
+       "dualTone": false
+      },
+      {
+       "variant": "Excite FC (17.4 kWh)",
+       "price": 926800,
+       "trim": "Excite FC",
+       "dualTone": false
+      },
+      {
+       "variant": "Exclusive (17.3 kWh)",
+       "price": 989800,
+       "trim": "Exclusive",
+       "dualTone": false
+      },
+      {
+       "variant": "Exclusive FC (17.4 kWh)",
+       "price": 1016800,
+       "trim": "Exclusive FC",
+       "dualTone": false
+      }
+     ],
+     "from": 789800,
+     "note": "CarDekho shows the Executive ex-showroom price live; the others are MG's brochure list (1 Oct 2026, page 17), which CarDekho's live Jaipur on-road prices match. CarDekho also lists a Blackstorm edition the brochure does not cover."
+    }
+   }
+  }
+ ]
+}

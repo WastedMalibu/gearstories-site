@@ -50,6 +50,14 @@
    "file": "data/skoda/index.json",
    "models": 6,
    "added": "2026-12-18"
+  },
+  {
+   "id": "mg",
+   "name": "MG",
+   "maker": "JSW MG Motor India",
+   "file": "data/mg/index.json",
+   "models": 6,
+   "added": "2026-12-19"
   }
  ]
 }

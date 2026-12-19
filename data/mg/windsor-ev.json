@@ -1,0 +1,2311 @@
+{
+ "schema": 1,
+ "brand": "mg",
+ "id": "windsor-ev",
+ "name": "Windsor EV",
+ "body": "Electric",
+ "asOf": "2026-12-19",
+ "families": [
+  {
+   "id": "windsor-ev",
+   "name": "Windsor EV",
+   "kind": "base",
+   "source": {
+    "file": "MG Windsor EV - Brochure.pdf",
+    "label": "MG Windsor EV brochure (prices from 1 Oct 2026)"
+   },
+   "trims": [
+    "Excite",
+    "Exclusive",
+    "Essence",
+    "Exclusive Pro",
+    "Essence Pro"
+   ],
+   "plan": [
+    {
+     "label": "38 kWh",
+     "cells": [
+      "Yes",
+      "Yes",
+      "Yes",
+      "-",
+      "-"
+     ]
+    },
+    {
+     "label": "52.9 kWh",
+     "cells": [
+      "-",
+      "-",
+      "-",
+      "Yes",
+      "Yes"
+     ]
+    }
+   ],
+   "specCols": [
+    "38 kWh",
+    "52.9 kWh"
+   ],
+   "specPage": 40,
+   "specs": [
+    {
+     "group": "Motor & battery",
+     "rows": [
+      {
+       "label": "Motor type",
+       "unit": "",
+       "values": [
+        "Permanent magnet synchronous motor",
+        "Permanent magnet synchronous motor"
+       ],
+       "note": null,
+       "page": 40
+      },
+      {
+       "label": "Max power",
+       "unit": "",
+       "values": [
+        "136 PS (100 kW)",
+        "136 PS (100 kW)"
+       ],
+       "note": null,
+       "page": 40
+      },
+      {
+       "label": "Max torque",
+       "unit": "Nm",
+       "values": [
+        "200",
+        "200"
+       ],
+       "note": null,
+       "page": 40
+      },
+      {
+       "label": "Battery",
+       "unit": "kWh",
+       "values": [
+        "38",
+        "52.9"
+       ],
+       "note": null,
+       "page": 40
+      },
+      {
+       "label": "Gearbox",
+       "unit": "",
+       "values": [
+        "Automatic",
+        "Automatic"
+       ],
+       "note": null,
+       "page": 40
+      }
+     ]
+    },
+    {
+     "group": "Range",
+     "rows": [
+      {
+       "label": "Range",
+       "unit": "",
+       "values": [
+        "332 km (MIDC part 1 + part 2)",
+        "449 km (MIDC part 1 + part 2)"
+       ],
+       "note": null,
+       "page": 40
+      }
+     ]
+    },
+    {
+     "group": "Charging",
+     "rows": [
+      {
+       "label": "Charger connection",
+       "unit": "",
+       "values": [
+        "CCS2",
+        "CCS2"
+       ],
+       "note": null,
+       "page": 40
+      },
+      {
+       "label": "AC charging, 10-100%",
+       "unit": "",
+       "values": [
+        "About 13.5 hours (3.3 kW); about 7 hours (7.4 kW)",
+        "About 9.5 hours (7.4 kW)"
+       ],
+       "note": null,
+       "page": 40
+      },
+      {
+       "label": "DC fast charging, 20-80%",
+       "unit": "",
+       "values": [
+        "About 45 minutes (45 kW)",
+        "About 50 minutes (60 kW)"
+       ],
+       "note": null,
+       "page": 40
+      },
+      {
+       "label": "Max fast charging",
+       "unit": "kW",
+       "values": [
+        "45",
+        "60"
+       ],
+       "note": null,
+       "page": 40
+      }
+     ]
+    },
+    {
+     "group": "Dimensions",
+     "rows": [
+      {
+       "label": "Overall length",
+       "unit": "mm",
+       "values": [
+        "4295",
+        "4295"
+       ],
+       "note": null,
+       "page": 40
+      },
+      {
+       "label": "Overall width",
+       "unit": "",
+       "values": [
+        "1850 mm (2126 mm with mirrors)",
+        "1850 mm (2126 mm with mirrors)"
+       ],
+       "note": null,
+       "page": 40
+      },
+      {
+       "label": "Overall height",
+       "unit": "mm",
+       "values": [
+        "1677",
+        "1677"
+       ],
+       "note": null,
+       "page": 40
+      },
+      {
+       "label": "Wheelbase",
+       "unit": "mm",
+       "values": [
+        "2700",
+        "2700"
+       ],
+       "note": null,
+       "page": 40
+      },
+      {
+       "label": "Ground clearance",
+       "unit": "",
+       "values": [
+        "186 mm (unladen)",
+        "186 mm (unladen)"
+       ],
+       "note": null,
+       "page": 40
+      },
+      {
+       "label": "Boot space",
+       "unit": "",
+       "values": [
+        "604 L (Excite, Exclusive); 579 L (Essence)",
+        "579 L"
+       ],
+       "note": null,
+       "page": 40
+      }
+     ]
+    },
+    {
+     "group": "Brakes, suspension & tyres",
+     "rows": [
+      {
+       "label": "Front suspension",
+       "unit": "",
+       "values": [
+        "MacPherson strut",
+        "MacPherson strut"
+       ],
+       "note": null,
+       "page": 40
+      },
+      {
+       "label": "Rear suspension",
+       "unit": "",
+       "values": [
+        "Torsion beam",
+        "Torsion beam"
+       ],
+       "note": null,
+       "page": 40
+      },
+      {
+       "label": "Brakes",
+       "unit": "",
+       "values": [
+        "Disc, front and rear",
+        "Disc, front and rear"
+       ],
+       "note": null,
+       "page": 40
+      },
+      {
+       "label": "Tyres",
+       "unit": "",
+       "values": [
+        "215/60 R17 or 215/55 R18",
+        "215/55 R18"
+       ],
+       "note": null,
+       "page": 40
+      }
+     ]
+    }
+   ],
+   "features": [
+    {
+     "section": "Exteriors",
+     "page": 41,
+     "rows": [
+      {
+       "cat": null,
+       "label": "LED Projector Headlamps",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 41
+      },
+      {
+       "cat": null,
+       "label": "LED Daytime Running Lights",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 41
+      },
+      {
+       "cat": null,
+       "label": "StarStreak LED Front Positioning Lamps",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 41
+      },
+      {
+       "cat": null,
+       "label": "SmartFlow LED Tail Light",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 41
+      },
+      {
+       "cat": null,
+       "label": "Illuminated Front MG Logo",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 41
+      },
+      {
+       "cat": null,
+       "label": "Wheels: R17 steel Wheel with Wheel Cover",
+       "cells": [
+        "S",
+        "-",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 41
+      },
+      {
+       "cat": null,
+       "label": "Wheels: R18 diamond cut Alloy Wheels",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "-",
+        "-"
+       ],
+       "page": 41
+      },
+      {
+       "cat": null,
+       "label": "Wheels: R18 dual tone machined Alloy Wheels",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 41
+      },
+      {
+       "cat": null,
+       "label": "Turn Indicators on Outside Rear View Mirror",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 41
+      },
+      {
+       "cat": null,
+       "label": "Flush Door Handles",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 41
+      },
+      {
+       "cat": null,
+       "label": "Glass Antenna",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 41
+      },
+      {
+       "cat": null,
+       "label": "Chrome Finish on Window Beltline",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 41
+      }
+     ]
+    },
+    {
+     "section": "Interiors",
+     "page": 41,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Knight Black Interiors",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "-",
+        "-"
+       ],
+       "page": 41
+      },
+      {
+       "cat": null,
+       "label": "Gold Interior Highlights",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 41
+      },
+      {
+       "cat": null,
+       "label": "Dual Tone Ivory Interiors",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 41
+      },
+      {
+       "cat": null,
+       "label": "Leather pack: dashboard",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 41
+      },
+      {
+       "cat": null,
+       "label": "Leather pack: driver armrest",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 41
+      },
+      {
+       "cat": null,
+       "label": "Leather pack: door trims",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 41
+      },
+      {
+       "cat": null,
+       "label": "Leather pack: steering wheel",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 41
+      },
+      {
+       "cat": null,
+       "label": "Seat upholstery: fabric",
+       "cells": [
+        "S",
+        "-",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 41
+      },
+      {
+       "cat": null,
+       "label": "Seat upholstery: leather",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 41
+      },
+      {
+       "cat": null,
+       "label": "60:40 Rear Split Seats",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 41
+      },
+      {
+       "cat": null,
+       "label": "Front & Rear Height Adjustable Headrests",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 41
+      },
+      {
+       "cat": null,
+       "label": "Front console storage: open storage",
+       "cells": [
+        "S",
+        "-",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 41
+      },
+      {
+       "cat": null,
+       "label": "Front console storage: roller shutter",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 41
+      },
+      {
+       "cat": null,
+       "label": "Multi Colour LED Ambient Lights (With 256 Colours)",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "-",
+        "S"
+       ],
+       "page": 41
+      },
+      {
+       "cat": null,
+       "label": "LED Luggage Lamp",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 41
+      },
+      {
+       "cat": null,
+       "label": "Rear AC Vents",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 41
+      },
+      {
+       "cat": null,
+       "label": "PM2.5 Filter",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "-",
+        "S"
+       ],
+       "page": 41
+      },
+      {
+       "cat": null,
+       "label": "LED front reading lamp",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 41
+      },
+      {
+       "cat": null,
+       "label": "LED Rear Reading Lights",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 41
+      }
+     ]
+    },
+    {
+     "section": "Infotainment",
+     "page": 41,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Infotainment display: 25.6 cm (10.1 inch) touch display",
+       "cells": [
+        "S",
+        "-",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 41
+      },
+      {
+       "cat": null,
+       "label": "Infotainment display: 39.6 cm (15.6 inch) GrandView touch display",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 41
+      },
+      {
+       "cat": null,
+       "label": "USB + FM + Bluetooth Music & Calling",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 41
+      },
+      {
+       "cat": null,
+       "label": "Steering Mounted Audio Controls",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 41
+      },
+      {
+       "cat": null,
+       "label": "USB Chargers (Front 2 - 1 Type A & 1 Type C/Rear 1 - Type C)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 41
+      },
+      {
+       "cat": null,
+       "label": "12V Power Outlet",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 41
+      },
+      {
+       "cat": null,
+       "label": "Wireless Android Auto & Apple Carplay",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 41
+      },
+      {
+       "cat": null,
+       "label": "6 Speakers",
+       "cells": [
+        "S",
+        "S",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 41
+      },
+      {
+       "cat": null,
+       "label": "9 Speakers Audio System by Infinity",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 41
+      }
+     ]
+    },
+    {
+     "section": "Comfort & Convenience",
+     "page": 42,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Infinity View Glass Roof",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "-",
+        "S"
+       ],
+       "page": 42
+      },
+      {
+       "cat": null,
+       "label": "Ventilated front row seats (driver & co-driver)",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "-",
+        "S"
+       ],
+       "page": 42
+      },
+      {
+       "cat": null,
+       "label": "Aero-Lounge seats: multi-level reclining rear seat",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 42
+      },
+      {
+       "cat": null,
+       "label": "Instrument cluster: fully digital 17.7 cm (7 inch) LCD",
+       "cells": [
+        "S",
+        "-",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 42
+      },
+      {
+       "cat": null,
+       "label": "Instrument cluster: fully digital 22.3 cm (8.8 inch) LCD",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 42
+      },
+      {
+       "cat": null,
+       "label": "Driver seat: manual height adjustment",
+       "cells": [
+        "S",
+        "-",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 42
+      },
+      {
+       "cat": null,
+       "label": "Driver seat: 6-way power adjustable",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 42
+      },
+      {
+       "cat": null,
+       "label": "Powered Tailgate",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 42
+      },
+      {
+       "cat": null,
+       "label": "Steering Column Mounted E-shifter",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 42
+      },
+      {
+       "cat": null,
+       "label": "Smart Entry System",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 42
+      },
+      {
+       "cat": null,
+       "label": "Smart Start System",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 42
+      },
+      {
+       "cat": null,
+       "label": "Smart Flush Door Handles",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 42
+      },
+      {
+       "cat": null,
+       "label": "Tilt & Telescopic Steering Wheel",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 42
+      },
+      {
+       "cat": null,
+       "label": "Cruise Control",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 42
+      },
+      {
+       "cat": null,
+       "label": "Fully Automatic Temperature Control",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 42
+      },
+      {
+       "cat": null,
+       "label": "Wireless Smartphone Charger",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 42
+      },
+      {
+       "cat": null,
+       "label": "Outside Rear View Mirror with Electric Adjustment",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 42
+      },
+      {
+       "cat": null,
+       "label": "ORVM fold: manual",
+       "cells": [
+        "S",
+        "-",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 42
+      },
+      {
+       "cat": null,
+       "label": "ORVM fold: power folding with auto fold",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 42
+      },
+      {
+       "cat": null,
+       "label": "Sunvisor with Vanity Mirror & Illumination",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 42
+      },
+      {
+       "cat": null,
+       "label": "All 4 door power windows",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 42
+      },
+      {
+       "cat": null,
+       "label": "All Door Window One Touch Auto Down",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 42
+      },
+      {
+       "cat": null,
+       "label": "Driver Side Window Auto Up",
+       "cells": [
+        "S",
+        "-",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 42
+      },
+      {
+       "cat": null,
+       "label": "All Door Window One Touch Auto Up with Anti Pinch",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 42
+      },
+      {
+       "cat": null,
+       "label": "Rear Seat Centre Armrest with Cup Holder",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 42
+      },
+      {
+       "cat": null,
+       "label": "V2L (Vehicle To Load)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 42
+      },
+      {
+       "cat": null,
+       "label": "V2V (Vehicle To Vehicle)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 42
+      }
+     ]
+    },
+    {
+     "section": "Safety",
+     "page": 42,
+     "rows": [
+      {
+       "cat": null,
+       "label": "6 Airbags (Dual Front, Side & Curtain)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 42
+      },
+      {
+       "cat": null,
+       "label": "3-Point Seat Belt (All Seats)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 42
+      },
+      {
+       "cat": null,
+       "label": "Seat Belt Reminder (All Seats)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 42
+      },
+      {
+       "cat": null,
+       "label": "Electronic Stability Program",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 42
+      },
+      {
+       "cat": null,
+       "label": "Hill Hold Assist",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 42
+      },
+      {
+       "cat": null,
+       "label": "Hill Descent Control",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 42
+      },
+      {
+       "cat": null,
+       "label": "Emergency Stop Signal (ESS)",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 42
+      },
+      {
+       "cat": null,
+       "label": "360 Degree Camera",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 42
+      },
+      {
+       "cat": null,
+       "label": "Rear Parking Sensors",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 42
+      },
+      {
+       "cat": null,
+       "label": "LED Cornering Lights",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 42
+      },
+      {
+       "cat": null,
+       "label": "LED Rear Fog Lamps",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 42
+      },
+      {
+       "cat": null,
+       "label": "Tyre Pressure Monitoring System: indirect",
+       "cells": [
+        "S",
+        "-",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 42
+      },
+      {
+       "cat": null,
+       "label": "Tyre Pressure Monitoring System: direct",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 42
+      },
+      {
+       "cat": null,
+       "label": "All 4 Disc Brakes",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 42
+      },
+      {
+       "cat": null,
+       "label": "Auto Hold",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 42
+      },
+      {
+       "cat": null,
+       "label": "Electric Parking Brake",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 42
+      },
+      {
+       "cat": null,
+       "label": "ISOFIX",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 42
+      },
+      {
+       "cat": null,
+       "label": "Rain Sensing Wipers",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 42
+      },
+      {
+       "cat": null,
+       "label": "Auto Headlamps",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 42
+      },
+      {
+       "cat": null,
+       "label": "Follow Me Home Headlamps",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 42
+      },
+      {
+       "cat": null,
+       "label": "Dual Horn",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 43
+      },
+      {
+       "cat": null,
+       "label": "Child Lock",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 43
+      },
+      {
+       "cat": null,
+       "label": "IRVM: manual anti-glare",
+       "cells": [
+        "S",
+        "-",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 43
+      },
+      {
+       "cat": null,
+       "label": "IRVM: auto dimming",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 43
+      },
+      {
+       "cat": null,
+       "label": "Rear Defogger",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 43
+      }
+     ]
+    },
+    {
+     "section": "Connected car key features (i-SMART)",
+     "page": 43,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Advanced UI with Widget Customisation of Homescreen with Multiple Homepages",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 43
+      },
+      {
+       "cat": null,
+       "label": "Customisable Widget Colour with 7 Colour Palette",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 43
+      },
+      {
+       "cat": null,
+       "label": "Customisable Lock Screen Wallpaper",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 43
+      },
+      {
+       "cat": null,
+       "label": "Voice Commands to Control Car Functions, AC On/Off, Radio, etc.",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 43
+      },
+      {
+       "cat": null,
+       "label": "Chit Chat Voice Interaction",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 43
+      },
+      {
+       "cat": null,
+       "label": "30+ Hinglish Voice Commands",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 43
+      },
+      {
+       "cat": null,
+       "label": "Voice Commands for Weather, Cricket, Calculator, Clock, Date/day, Horoscope, Stock Market, Dictionary, News & Knowledge",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 43
+      },
+      {
+       "cat": null,
+       "label": "Voice Commands in 6 Languages (Tamil, Telugu, Marathi, Gujarati, English, Hindi)",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 43
+      },
+      {
+       "cat": null,
+       "label": "Infotainment Theme Store with Downloadable Themes",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 43
+      },
+      {
+       "cat": null,
+       "label": "Valet Mode",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 43
+      },
+      {
+       "cat": null,
+       "label": "Quiet Mode",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 43
+      },
+      {
+       "cat": null,
+       "label": "MG App Store on Infotainment",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 43
+      },
+      {
+       "cat": null,
+       "label": "Jio Games on Infotainment",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 43
+      },
+      {
+       "cat": null,
+       "label": "Home 2 Car - Using JioFiber",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 43
+      },
+      {
+       "cat": null,
+       "label": "Rear View Monitor (RVM)",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 43
+      },
+      {
+       "cat": null,
+       "label": "Scheduled Dark Mode on Infotainment",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 43
+      },
+      {
+       "cat": null,
+       "label": "Scheduled Charging from Infotainment & i-SMART app",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 43
+      },
+      {
+       "cat": null,
+       "label": "Online Music App - JioSaavn",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 43
+      },
+      {
+       "cat": null,
+       "label": "Digital Bluetooth Key with Key Sharing Function",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 43
+      },
+      {
+       "cat": null,
+       "label": "Birthday Wish on Head Unit (with Customisable Date Option)",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 43
+      },
+      {
+       "cat": null,
+       "label": "Anti-Theft Immobilisation",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 43
+      },
+      {
+       "cat": null,
+       "label": "Remote Control for AC ON/OFF using i-Smart App",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 43
+      },
+      {
+       "cat": null,
+       "label": "Live Location Sharing & Tracking",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 43
+      },
+      {
+       "cat": null,
+       "label": "Remote Car Lock/Unlock",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 43
+      },
+      {
+       "cat": null,
+       "label": "Find My Car",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 43
+      },
+      {
+       "cat": null,
+       "label": "Creating Profile for Regular Users & Guests using i-SMART app",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 43
+      },
+      {
+       "cat": null,
+       "label": "Vehicle Status Check on the app",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 43
+      },
+      {
+       "cat": null,
+       "label": "Vehicle Start Alarm",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 43
+      },
+      {
+       "cat": null,
+       "label": "Geo-Fence",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 43
+      },
+      {
+       "cat": null,
+       "label": "Vehicle Speeding Alert with Customisable Speed Limit",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 43
+      },
+      {
+       "cat": null,
+       "label": "Smart Drive Information",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 43
+      },
+      {
+       "cat": null,
+       "label": "Charging Station Search on i-SMART app",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 43
+      },
+      {
+       "cat": null,
+       "label": "100% Charging Notification on i-SMART app",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 43
+      },
+      {
+       "cat": null,
+       "label": "i-SMART app for Smartwatch",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 43
+      },
+      {
+       "cat": null,
+       "label": "Critical Tyre Pressure Voice Alert",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 43
+      },
+      {
+       "cat": null,
+       "label": "Low Battery Alert at Ignition On",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 43
+      },
+      {
+       "cat": null,
+       "label": "E-Call (Safety)",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 43
+      },
+      {
+       "cat": null,
+       "label": "I-Call (Convenience)",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 43
+      },
+      {
+       "cat": null,
+       "label": "Wi-fi Connectivity (Home Wi-Fi/Mobile Hotspot)",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 43
+      },
+      {
+       "cat": null,
+       "label": "Over The Air (OTA ) Updates",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 43
+      },
+      {
+       "cat": null,
+       "label": "Preloaded Greeting Message on Entry (With Customised Message Option)",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 43
+      },
+      {
+       "cat": null,
+       "label": "Departure \"Good Bye\" Message on Exit",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 43
+      },
+      {
+       "cat": null,
+       "label": "Ecotree - CO2 Saved Data on Infotainment & i-SMART app",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 43
+      },
+      {
+       "cat": null,
+       "label": "In-Car Remote Control for Audio in i-SMART app",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 43
+      },
+      {
+       "cat": null,
+       "label": "In-Car Remote Control for AC in i-SMART app",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 43
+      },
+      {
+       "cat": null,
+       "label": "In-Car Remote Control for Ambient Lights in i-SMART app",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "-",
+        "S"
+       ],
+       "page": 43
+      }
+     ]
+    },
+    {
+     "section": "ADAS (Autonomous Level 2)",
+     "page": 44,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Traffic Jam Assist (TJA)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Vehicle Safe Stop",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Adaptive Cruise Control (ACC)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Bend Cruise Assistance (BCA)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Lane Departure Warning (LDW)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Lane Departure Prevention (LDP)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Lane Keep Assist (LKA)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Intelligent Headlamp Control (IHC)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Front Collision Warning (FCW)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Automatic Emergency Braking (AEB)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Automatic Emergency Braking-Pedestrian (AEB-P)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "Intelligent Hydraulic Braking Assistance (IHBA)",
+       "cells": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 44
+      }
+     ]
+    },
+    {
+     "section": "Charger",
+     "page": 44,
+     "rows": [
+      {
+       "cat": null,
+       "label": "3.3 kW Portable Charging Cable",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "3.3 kW AC Home Charging Box",
+       "cells": [
+        "S",
+        "-",
+        "-",
+        "-",
+        "-"
+       ],
+       "page": 44
+      },
+      {
+       "cat": null,
+       "label": "7.4 kW AC Fast Charger",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 44
+      }
+     ]
+    }
+   ],
+   "footnotes": [
+    "The brochure does not print a seat count.",
+    "V2L and V2V need a compatible adapter (page 42).",
+    "A Commute fleet version (Rs 14,39,000 all-India, page 39) is not covered by the feature table, so it is left out."
+   ],
+   "colours": {
+    "page": 38,
+    "note": "The brochure does not say which colours each trim gets.",
+    "groups": [
+     {
+      "name": "All trims",
+      "page": 38,
+      "items": [
+       {
+        "name": "Celadon Blue",
+        "hex": "#3c5a73",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Turquoise Green",
+        "hex": "#2f6f6a",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Aurora Silver",
+        "hex": "#b9bcc0",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Pearl White",
+        "hex": "#ecebe6",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Glaze Red",
+        "hex": "#9b1c24",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Starry Black",
+        "hex": "#141518",
+        "matte": false,
+        "roof": null,
+        "new": false
+       }
+      ],
+      "interior": null
+     }
+    ]
+   },
+   "warranty": {
+    "page": 37,
+    "items": [
+     {
+      "label": "Standard warranty",
+      "text": "3 years, unlimited kilometres (vehicle, other than the HV battery)"
+     },
+     {
+      "label": "HV battery warranty",
+      "text": "Lifetime for the first private owner; otherwise 8 years or 1,60,000 km"
+     },
+     {
+      "label": "Roadside assistance",
+      "text": "3 years"
+     },
+     {
+      "label": "Free labour services",
+      "text": "First 2 scheduled services"
+     }
+    ]
+   },
+   "flags": [],
+   "price": {
+    "cities": [
+     "Jaipur"
+    ],
+    "noCity": false,
+    "status": "checked",
+    "checked": "19 Dec 2026",
+    "source": "CarDekho Jaipur price page (www.cardekho.com/mg/windsor-ev/price-in-jaipur)",
+    "brochure": null,
+    "byTrim": {
+     "Excite": {
+      "Jaipur": 1484800
+     },
+     "Exclusive": {
+      "Jaipur": 1614800
+     },
+     "Essence": {
+      "Jaipur": 1714800
+     },
+     "Exclusive Pro": {
+      "Jaipur": 1804800
+     },
+     "Essence Pro": {
+      "Jaipur": 1914800
+     }
+    },
+    "jaipur": {
+     "rows": [
+      {
+       "variant": "Excite (38 kWh)",
+       "price": 1484800,
+       "trim": "Excite",
+       "dualTone": false
+      },
+      {
+       "variant": "Exclusive (38 kWh)",
+       "price": 1614800,
+       "trim": "Exclusive",
+       "dualTone": false
+      },
+      {
+       "variant": "Essence (38 kWh)",
+       "price": 1714800,
+       "trim": "Essence",
+       "dualTone": false
+      },
+      {
+       "variant": "Exclusive Pro (52.9 kWh)",
+       "price": 1804800,
+       "trim": "Exclusive Pro",
+       "dualTone": false
+      },
+      {
+       "variant": "Essence Pro (52.9 kWh)",
+       "price": 1914800,
+       "trim": "Essence Pro",
+       "dualTone": false
+      }
+     ],
+     "from": 1484800,
+     "note": "Full prices with the battery; they match MG's brochure list (page 39). CarDekho also lists an Indulge version the brochure does not cover."
+    }
+   }
+  }
+ ]
+}

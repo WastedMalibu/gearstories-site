@@ -1,0 +1,173 @@
+{
+ "schema": 1,
+ "brand": "mg",
+ "name": "MG",
+ "asOf": "2026-12-19",
+ "source": "JSW MG Motor India brochures supplied to GearStories India",
+ "models": [
+  {
+   "id": "astor",
+   "name": "Astor",
+   "body": "SUV",
+   "file": "data/mg/astor.json",
+   "families": [
+    {
+     "id": "astor",
+     "name": "Astor",
+     "kind": "base",
+     "trims": 5
+    }
+   ],
+   "trims": 5,
+   "psMin": 110,
+   "psMax": 110,
+   "fuels": [
+    "Petrol"
+   ],
+   "length": "4323",
+   "brochurePrice": null,
+   "fromJaipur": 979100,
+   "priceNoCity": false
+  },
+  {
+   "id": "comet-ev",
+   "name": "Comet EV",
+   "body": "Electric",
+   "file": "data/mg/comet-ev.json",
+   "families": [
+    {
+     "id": "comet-ev",
+     "name": "Comet EV",
+     "kind": "base",
+     "trims": 5
+    }
+   ],
+   "trims": 5,
+   "psMin": 42,
+   "psMax": 42,
+   "fuels": [
+    "Electric"
+   ],
+   "length": "2974",
+   "brochurePrice": null,
+   "fromJaipur": 789800,
+   "priceNoCity": false
+  },
+  {
+   "id": "hector",
+   "name": "Hector",
+   "body": "SUV",
+   "file": "data/mg/hector.json",
+   "families": [
+    {
+     "id": "hector",
+     "name": "Hector",
+     "kind": "base",
+     "trims": 5
+    },
+    {
+     "id": "hector-plus",
+     "name": "Hector Plus",
+     "kind": "base",
+     "trims": 2
+    },
+    {
+     "id": "hector-tomahawk-ev",
+     "name": "Hector Tomahawk EV",
+     "kind": "ev",
+     "trims": 3
+    },
+    {
+     "id": "hector-tomahawk-phev",
+     "name": "Hector Tomahawk PHEV",
+     "kind": "phev",
+     "trims": 2
+    }
+   ],
+   "trims": 12,
+   "psMin": 143,
+   "psMax": 203.9,
+   "fuels": [
+    "Electric",
+    "Hybrid",
+    "Petrol"
+   ],
+   "length": "4699",
+   "brochurePrice": null,
+   "fromJaipur": 1214000,
+   "priceNoCity": false
+  },
+  {
+   "id": "majestor",
+   "name": "Majestor",
+   "body": "SUV",
+   "file": "data/mg/majestor.json",
+   "families": [
+    {
+     "id": "majestor",
+     "name": "Majestor",
+     "kind": "base",
+     "trims": 2
+    }
+   ],
+   "trims": 2,
+   "psMin": 215,
+   "psMax": 215,
+   "fuels": [
+    "Diesel"
+   ],
+   "length": "5046",
+   "brochurePrice": null,
+   "fromJaipur": 4349000,
+   "priceNoCity": false
+  },
+  {
+   "id": "windsor-ev",
+   "name": "Windsor EV",
+   "body": "Electric",
+   "file": "data/mg/windsor-ev.json",
+   "families": [
+    {
+     "id": "windsor-ev",
+     "name": "Windsor EV",
+     "kind": "base",
+     "trims": 5
+    }
+   ],
+   "trims": 5,
+   "psMin": 136,
+   "psMax": 136,
+   "fuels": [
+    "Electric"
+   ],
+   "length": "4295",
+   "brochurePrice": null,
+   "fromJaipur": 1484800,
+   "priceNoCity": false
+  },
+  {
+   "id": "zs-ev",
+   "name": "ZS EV",
+   "body": "Electric",
+   "file": "data/mg/zs-ev.json",
+   "families": [
+    {
+     "id": "zs-ev",
+     "name": "ZS EV",
+     "kind": "base",
+     "trims": 4
+    }
+   ],
+   "trims": 4,
+   "psMin": 176.8,
+   "psMax": 176.8,
+   "fuels": [
+    "Electric"
+   ],
+   "length": "4323",
+   "brochurePrice": null,
+   "fromJaipur": 1799000,
+   "priceNoCity": false
+  }
+ ]
+}

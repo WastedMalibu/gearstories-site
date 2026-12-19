@@ -555,9 +555,11 @@
    ],
    "note": "First three services are free labour.",
    "src": "Spinny's 5-year running cost guide for this car (updated November to December 2026)",
-   "match": [],
+   "match": [
+    "hector"
+   ],
    "total": 35067,
-   "inShowroom": false
+   "inShowroom": true
   },
   {
    "key": "hyryder",
