@@ -1,0 +1,777 @@
+{
+ "schema": 1,
+ "brand": "vinfast",
+ "id": "vf7",
+ "name": "VF7",
+ "body": "Electric",
+ "asOf": "2026-12-19",
+ "families": [
+  {
+   "id": "vf7",
+   "name": "VF7",
+   "kind": "base",
+   "source": {
+    "file": "VF7.pdf",
+    "label": "VinFast VF7 brochure"
+   },
+   "trims": [
+    "Earth",
+    "Wind",
+    "Wind Infinity",
+    "Sky",
+    "Sky Infinity"
+   ],
+   "plan": [
+    {
+     "label": "59.6 kWh battery, 130 kW (177 PS), front-wheel drive",
+     "cells": [
+      "Yes",
+      "-",
+      "-",
+      "-",
+      "-"
+     ]
+    },
+    {
+     "label": "70 kWh battery, 150 kW (204 PS), front-wheel drive",
+     "cells": [
+      "-",
+      "Yes",
+      "Yes",
+      "-",
+      "-"
+     ]
+    },
+    {
+     "label": "70 kWh battery, 260 kW (353 PS) dual motor, all-wheel drive",
+     "cells": [
+      "-",
+      "-",
+      "-",
+      "Yes",
+      "Yes"
+     ]
+    },
+    {
+     "label": "Panoramic glass roof",
+     "cells": [
+      "-",
+      "-",
+      "Yes",
+      "-",
+      "Yes"
+     ]
+    }
+   ],
+   "specCols": [
+    "Earth",
+    "Wind",
+    "Wind Infinity",
+    "Sky",
+    "Sky Infinity"
+   ],
+   "specPage": 8,
+   "specs": [
+    {
+     "group": "Motor & battery",
+     "rows": [
+      {
+       "label": "Max power",
+       "unit": "",
+       "values": [
+        "177 PS (130 kW)",
+        "204 PS (150 kW)",
+        "204 PS (150 kW)",
+        "353 PS (260 kW)",
+        "353 PS (260 kW)"
+       ],
+       "note": null,
+       "page": 8
+      },
+      {
+       "label": "Max torque",
+       "unit": "Nm",
+       "values": [
+        "250",
+        "310",
+        "310",
+        "500",
+        "500"
+       ],
+       "note": null,
+       "page": 8
+      },
+      {
+       "label": "Drive",
+       "unit": "",
+       "values": [
+        "Front-wheel drive",
+        "Front-wheel drive",
+        "Front-wheel drive",
+        "All-wheel drive",
+        "All-wheel drive"
+       ],
+       "note": null,
+       "page": 8
+      },
+      {
+       "label": "Gearbox",
+       "unit": "",
+       "values": [
+        "Automatic (single speed)",
+        "Automatic (single speed)",
+        "Automatic (single speed)",
+        "Automatic (single speed)",
+        "Automatic (single speed)"
+       ],
+       "note": null,
+       "page": 8
+      },
+      {
+       "label": "Battery",
+       "unit": "kWh",
+       "values": [
+        "59.6",
+        "70",
+        "70",
+        "70",
+        "70"
+       ],
+       "note": null,
+       "page": 8
+      },
+      {
+       "label": "0-100 km/h",
+       "unit": "s",
+       "values": [
+        "9.1",
+        "8.5",
+        "8.5",
+        "5.8",
+        "5.8"
+       ],
+       "note": null,
+       "page": 8
+      }
+     ]
+    },
+    {
+     "group": "Range",
+     "rows": [
+      {
+       "label": "Range",
+       "unit": "",
+       "values": [
+        "438 km",
+        "532 km",
+        "532 km",
+        "510 km",
+        "510 km"
+       ],
+       "note": null,
+       "page": 8
+      }
+     ]
+    },
+    {
+     "group": "Charging",
+     "rows": [
+      {
+       "label": "AC charging",
+       "unit": "",
+       "values": [
+        "Up to 7.2 kW",
+        "Up to 7.2 kW",
+        "Up to 7.2 kW",
+        "Up to 7.2 kW",
+        "Up to 7.2 kW"
+       ],
+       "note": null,
+       "page": 8
+      },
+      {
+       "label": "DC fast charging",
+       "unit": "",
+       "values": [
+        "Up to 100 kW; about 24 minutes for 10-70%",
+        "Up to 110 kW; about 28 minutes for 10-70%",
+        "Up to 110 kW; about 28 minutes for 10-70%",
+        "Up to 110 kW; about 28 minutes for 10-70%",
+        "Up to 110 kW; about 28 minutes for 10-70%"
+       ],
+       "note": null,
+       "page": 8
+      },
+      {
+       "label": "Portable charger",
+       "unit": "",
+       "values": [
+        "3.3 kW (16 A)",
+        "3.3 kW (16 A)",
+        "3.3 kW (16 A)",
+        "3.3 kW (16 A)",
+        "3.3 kW (16 A)"
+       ],
+       "note": null,
+       "page": 8
+      }
+     ]
+    },
+    {
+     "group": "Dimensions & weight",
+     "rows": [
+      {
+       "label": "Overall length",
+       "unit": "mm",
+       "values": [
+        "4550",
+        "4550",
+        "4550",
+        "4550",
+        "4550"
+       ],
+       "note": null,
+       "page": 8
+      },
+      {
+       "label": "Overall width",
+       "unit": "mm",
+       "values": [
+        "1893",
+        "1893",
+        "1893",
+        "1893",
+        "1893"
+       ],
+       "note": null,
+       "page": 8
+      },
+      {
+       "label": "Overall height",
+       "unit": "mm",
+       "values": [
+        "1596",
+        "1596",
+        "1596",
+        "1596",
+        "1596"
+       ],
+       "note": null,
+       "page": 8
+      },
+      {
+       "label": "Wheelbase",
+       "unit": "mm",
+       "values": [
+        "2840",
+        "2840",
+        "2840",
+        "2840",
+        "2840"
+       ],
+       "note": null,
+       "page": 8
+      },
+      {
+       "label": "Ground clearance",
+       "unit": "mm",
+       "values": [
+        "190",
+        "190",
+        "190",
+        "190",
+        "190"
+       ],
+       "note": null,
+       "page": 8
+      },
+      {
+       "label": "Boot space",
+       "unit": "L",
+       "values": [
+        "537",
+        "537",
+        "537",
+        "537",
+        "537"
+       ],
+       "note": null,
+       "page": 8
+      },
+      {
+       "label": "Seating",
+       "unit": "",
+       "values": [
+        "5",
+        "5",
+        "5",
+        "5",
+        "5"
+       ],
+       "note": null,
+       "page": 8
+      },
+      {
+       "label": "Kerb weight",
+       "unit": "kg",
+       "values": [
+        "2085",
+        "2127",
+        "2127",
+        "2218",
+        "2218"
+       ],
+       "note": null,
+       "page": 8
+      }
+     ]
+    },
+    {
+     "group": "Brakes, suspension & tyres",
+     "rows": [
+      {
+       "label": "Brakes",
+       "unit": "",
+       "values": [
+        "Disc, all wheels",
+        "Disc, all wheels",
+        "Disc, all wheels",
+        "Disc, all wheels",
+        "Disc, all wheels"
+       ],
+       "note": null,
+       "page": 8
+      },
+      {
+       "label": "Tyres",
+       "unit": "",
+       "values": [
+        "245/50 R19",
+        "245/50 R19",
+        "245/50 R19",
+        "245/50 R19",
+        "245/50 R19"
+       ],
+       "note": null,
+       "page": 8
+      }
+     ]
+    }
+   ],
+   "features": [
+    {
+     "section": "Safety",
+     "page": 8,
+     "rows": [
+      {
+       "cat": null,
+       "label": "7 airbags",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "360° camera",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Blind spot detection",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Electronic parking brake with auto hold",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Cruise control",
+       "cells": [
+        "Cruise",
+        "Adaptive cruise",
+        "Adaptive cruise",
+        "Adaptive cruise",
+        "Adaptive cruise"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Level 2 ADAS (lane keeping, collision warnings, emergency braking)",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Advanced driver distraction warning",
+       "cells": [
+        "-",
+        "Yes, with DMS camera",
+        "Yes, with DMS camera",
+        "Yes, with DMS camera",
+        "Yes, with DMS camera"
+       ],
+       "page": 8
+      }
+     ]
+    },
+    {
+     "section": "Exterior",
+     "page": 8,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Alloy wheels",
+       "cells": [
+        "Silver",
+        "Black",
+        "Black",
+        "Black",
+        "Black"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Tailgate",
+       "cells": [
+        "Electric release",
+        "Powered",
+        "Powered",
+        "Powered",
+        "Powered"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Roof rails",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Heated, auto-dimming outside mirrors with memory",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Panoramic glass roof",
+       "cells": [
+        "-",
+        "-",
+        "S",
+        "-",
+        "S"
+       ],
+       "page": 8
+      }
+     ]
+    },
+    {
+     "section": "Interior & comfort",
+     "page": 8,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Vegan leather upholstery",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Driver seat power adjustment",
+       "cells": [
+        "6-way",
+        "8-way",
+        "8-way",
+        "8-way",
+        "8-way"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Ventilated front seats",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Dual zone climate control",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Cabin air filter",
+       "cells": [
+        "Yes",
+        "PM1.0",
+        "PM1.0",
+        "PM1.0",
+        "PM1.0"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Air ionizer",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Head-up display",
+       "cells": [
+        "S",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      },
+      {
+       "cat": null,
+       "label": "Wireless phone charger",
+       "cells": [
+        "-",
+        "S",
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 8
+      }
+     ]
+    },
+    {
+     "section": "Infotainment",
+     "page": 8,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Speakers",
+       "cells": [
+        "6",
+        "8",
+        "8",
+        "8",
+        "8"
+       ],
+       "page": 8
+      }
+     ]
+    }
+   ],
+   "footnotes": [
+    "The brochure prints no warranty terms for the VF7.",
+    "5-star Bharat NCAP rating, as the brochure states (page 1).",
+    "The brochure lists the ADAS items one by one; we group them in one line here. All are missing on the Earth."
+   ],
+   "colours": {
+    "page": 8,
+    "note": "Interiors: black or dual tone.",
+    "groups": [
+     {
+      "name": "Colours",
+      "page": 8,
+      "interior": null,
+      "items": [
+       {
+        "name": "Infinity Blanc",
+        "hex": "#f1f0ec",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Jet Black",
+        "hex": "#121314",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Zenith Grey",
+        "hex": "#6d7074",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Solar Ruby",
+        "hex": "#8b1d2c",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Desat Silver",
+        "hex": "#b8babd",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Moonlit Ocean",
+        "hex": "#1f3558",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Ivy Green",
+        "hex": "#4a5e45",
+        "matte": false,
+        "roof": null,
+        "new": false
+       }
+      ]
+     }
+    ]
+   },
+   "warranty": {
+    "page": null,
+    "items": []
+   },
+   "flags": [],
+   "price": {
+    "cities": [
+     "Jaipur"
+    ],
+    "noCity": false,
+    "status": "checked",
+    "checked": "19 Dec 2026",
+    "source": "CarDekho Jaipur price page (www.cardekho.com/vinfast/vf7/price-in-jaipur)",
+    "brochure": null,
+    "byTrim": {
+     "Earth": {
+      "Jaipur": 2299000
+     },
+     "Wind": {
+      "Jaipur": 2589000
+     },
+     "Wind Infinity": {
+      "Jaipur": 2639000
+     },
+     "Sky": {
+      "Jaipur": 2749000
+     },
+     "Sky Infinity": {
+      "Jaipur": 2809000
+     }
+    },
+    "jaipur": {
+     "rows": [
+      {
+       "variant": "Earth",
+       "price": 2299000,
+       "trim": "Earth",
+       "dualTone": false
+      },
+      {
+       "variant": "Wind",
+       "price": 2589000,
+       "trim": "Wind",
+       "dualTone": false
+      },
+      {
+       "variant": "Wind Infinity",
+       "price": 2639000,
+       "trim": "Wind Infinity",
+       "dualTone": false
+      },
+      {
+       "variant": "Sky",
+       "price": 2749000,
+       "trim": "Sky",
+       "dualTone": false
+      },
+      {
+       "variant": "Sky Infinity",
+       "price": 2809000,
+       "trim": "Sky Infinity",
+       "dualTone": false
+      }
+     ],
+     "from": 2299000,
+     "note": "From CarDekho's Jaipur list (prices updated October 2026); CarDekho's live Jaipur page today shows the same on-road figures, so the prices still hold."
+    }
+   },
+   "specByTrim": true
+  }
+ ]
+}

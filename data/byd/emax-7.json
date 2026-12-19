@@ -1,0 +1,844 @@
+{
+ "schema": 1,
+ "brand": "byd",
+ "id": "emax-7",
+ "name": "eMax 7",
+ "body": "Electric",
+ "asOf": "2026-12-19",
+ "families": [
+  {
+   "id": "emax-7",
+   "name": "eMax 7",
+   "kind": "base",
+   "source": {
+    "file": "eMax7.pdf",
+    "label": "BYD eMAX 7 brochure"
+   },
+   "trims": [
+    "Premium",
+    "Superior"
+   ],
+   "plan": [
+    {
+     "label": "55.4 kWh battery, 120 kW (163 PS)",
+     "cells": [
+      "Yes",
+      "-"
+     ]
+    },
+    {
+     "label": "71.8 kWh battery, 150 kW (204 PS)",
+     "cells": [
+      "-",
+      "Yes"
+     ]
+    },
+    {
+     "label": "6 seats (2+2+2) or 7 seats (2+3+2)",
+     "cells": [
+      "Yes",
+      "Yes"
+     ]
+    }
+   ],
+   "specCols": [
+    "Premium",
+    "Superior"
+   ],
+   "specPage": 14,
+   "specs": [
+    {
+     "group": "Motor & battery",
+     "rows": [
+      {
+       "label": "Motor type",
+       "unit": "",
+       "values": [
+        "AC permanent magnet synchronous motor",
+        "AC permanent magnet synchronous motor"
+       ],
+       "note": null,
+       "page": 14
+      },
+      {
+       "label": "Max power",
+       "unit": "",
+       "values": [
+        "163.2 PS (120 kW)",
+        "203.9 PS (150 kW)"
+       ],
+       "note": null,
+       "page": 14
+      },
+      {
+       "label": "Max torque",
+       "unit": "Nm",
+       "values": [
+        "310",
+        "310"
+       ],
+       "note": null,
+       "page": 14
+      },
+      {
+       "label": "Drive",
+       "unit": "",
+       "values": [
+        "Front-wheel drive",
+        "Front-wheel drive"
+       ],
+       "note": null,
+       "page": 14
+      },
+      {
+       "label": "Battery",
+       "unit": "",
+       "values": [
+        "55.4 kWh BYD Blade battery",
+        "71.8 kWh BYD Blade battery"
+       ],
+       "note": null,
+       "page": 14
+      },
+      {
+       "label": "0-100 km/h",
+       "unit": "s",
+       "values": [
+        "10.1",
+        "8.6"
+       ],
+       "note": null,
+       "page": 14
+      },
+      {
+       "label": "Top speed",
+       "unit": "km/h",
+       "values": [
+        "180",
+        "180"
+       ],
+       "note": null,
+       "page": 14
+      }
+     ]
+    },
+    {
+     "group": "Range",
+     "rows": [
+      {
+       "label": "Range",
+       "unit": "",
+       "values": [
+        "420 km NEDC",
+        "530 km NEDC"
+       ],
+       "note": null,
+       "page": 14
+      }
+     ]
+    },
+    {
+     "group": "Charging",
+     "rows": [
+      {
+       "label": "DC charging power",
+       "unit": "",
+       "values": [
+        "89",
+        "115"
+       ],
+       "note": null,
+       "page": 14
+      },
+      {
+       "label": "AC charging power",
+       "unit": "",
+       "values": [
+        "7",
+        "7"
+       ],
+       "note": null,
+       "page": 14
+      }
+     ]
+    },
+    {
+     "group": "Dimensions & weight",
+     "rows": [
+      {
+       "label": "Overall length",
+       "unit": "mm",
+       "values": [
+        "4710",
+        "4710"
+       ],
+       "note": null,
+       "page": 14
+      },
+      {
+       "label": "Overall width",
+       "unit": "mm",
+       "values": [
+        "1810",
+        "1810"
+       ],
+       "note": null,
+       "page": 14
+      },
+      {
+       "label": "Overall height",
+       "unit": "mm",
+       "values": [
+        "1690",
+        "1690"
+       ],
+       "note": null,
+       "page": 14
+      },
+      {
+       "label": "Wheelbase",
+       "unit": "mm",
+       "values": [
+        "2800",
+        "2800"
+       ],
+       "note": null,
+       "page": 14
+      },
+      {
+       "label": "Ground clearance",
+       "unit": "mm",
+       "values": [
+        "170",
+        "170"
+       ],
+       "note": null,
+       "page": 14
+      },
+      {
+       "label": "Seating",
+       "unit": "",
+       "values": [
+        "6 or 7",
+        "6 or 7"
+       ],
+       "note": null,
+       "page": 14
+      },
+      {
+       "label": "Boot space",
+       "unit": "",
+       "values": [
+        "180 L; 580 L with the 3rd row folded",
+        "180 L; 580 L with the 3rd row folded"
+       ],
+       "note": null,
+       "page": 14
+      },
+      {
+       "label": "Kerb weight",
+       "unit": "",
+       "values": [
+        "1780 kg (6 seats); 1800 kg (7 seats)",
+        "1895 kg (6 seats); 1915 kg (7 seats)"
+       ],
+       "note": null,
+       "page": 14
+      }
+     ]
+    },
+    {
+     "group": "Brakes, suspension & tyres",
+     "rows": [
+      {
+       "label": "Front brakes",
+       "unit": "",
+       "values": [
+        "Ventilated disc",
+        "Ventilated disc"
+       ],
+       "note": null,
+       "page": 14
+      },
+      {
+       "label": "Rear brakes",
+       "unit": "",
+       "values": [
+        "Disc",
+        "Disc"
+       ],
+       "note": null,
+       "page": 14
+      },
+      {
+       "label": "Front suspension",
+       "unit": "",
+       "values": [
+        "MacPherson strut",
+        "MacPherson strut"
+       ],
+       "note": null,
+       "page": 14
+      },
+      {
+       "label": "Rear suspension",
+       "unit": "",
+       "values": [
+        "Multi-link",
+        "Multi-link"
+       ],
+       "note": null,
+       "page": 14
+      },
+      {
+       "label": "Tyres",
+       "unit": "",
+       "values": [
+        "225/55 R17 alloy",
+        "225/55 R17 alloy"
+       ],
+       "note": null,
+       "page": 14
+      }
+     ]
+    }
+   ],
+   "features": [
+    {
+     "section": "Safety",
+     "page": 14,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Front, side and curtain airbags",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "TPMS",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "ISOFIX",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "ABS, ESC, TCS, EBD",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Hill hold control",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Auto hold",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Electric parking brake",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "360° view monitor",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Rear 4 radars",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Cruise control",
+       "cells": [
+        "Cruise",
+        "Adaptive cruise"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Autonomous emergency braking",
+       "cells": [
+        "-",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Predictive and rear collision warning",
+       "cells": [
+        "-",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Blind spot detection",
+       "cells": [
+        "-",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Door open warning",
+       "cells": [
+        "-",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Rear cross traffic alert and brake",
+       "cells": [
+        "-",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Lane departure assist",
+       "cells": [
+        "-",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Emergency lane keeping assist",
+       "cells": [
+        "-",
+        "S"
+       ],
+       "page": 14
+      }
+     ]
+    },
+    {
+     "section": "Exterior & lights",
+     "page": 14,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Electrically adjustable and folding outside mirrors",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Rear wiper",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Panoramic glass roof with electric sunshade",
+       "cells": [
+        "-",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Front frameless wipers",
+       "cells": [
+        "-",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Roof rails",
+       "cells": [
+        "-",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "LED headlamps, DRLs and taillight bar",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Follow me home headlamps",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Rear dynamic turn signal",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Intelligent high beam control",
+       "cells": [
+        "-",
+        "S"
+       ],
+       "page": 14
+      }
+     ]
+    },
+    {
+     "section": "Interior & comfort",
+     "page": 14,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Synthetic leather seats",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "5\" (12.7 cm) TFT instrument cluster",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Driver seat adjustment",
+       "cells": [
+        "6-way manual",
+        "6-way electric"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Front passenger seat adjustment",
+       "cells": [
+        "6-way manual",
+        "4-way electric"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Ventilated front seats",
+       "cells": [
+        "-",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Metal welcome plate",
+       "cells": [
+        "-",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Keyless entry & start",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "NFC card key",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Wireless phone charging",
+       "cells": [
+        "-",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Automatic air conditioning",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Upper AC vents",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "PM2.5 filter",
+       "cells": [
+        "Filter (no display)",
+        "Full filtration system"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Tailgate",
+       "cells": [
+        "Manual",
+        "Electric, with remote opening"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "VTOL (vehicle to load)",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Portable charging cable",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 14
+      }
+     ]
+    },
+    {
+     "section": "Infotainment",
+     "page": 14,
+     "rows": [
+      {
+       "cat": null,
+       "label": "12.8\" (32.5 cm) rotating touchscreen",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "6 speakers",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Satellite navigation",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Apple CarPlay & Android Auto",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "Voice assistant",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 14
+      },
+      {
+       "cat": null,
+       "label": "2 USB (Type A + Type C) front and 2 in the middle row",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 14
+      }
+     ]
+    }
+   ],
+   "footnotes": [
+    "Each version comes with 6 seats (2+2+2, independent middle seats) or 7 seats (2+3+2, 6/4 split middle row).",
+    "The brochure refers to BYD India's website for warranty terms.",
+    "CarDekho's live Jaipur page lists Comfort and Superior versions today. The Comfort is not in this brochure, so it is left out; the Premium has no Jaipur price today."
+   ],
+   "colours": {
+    "page": 14,
+    "note": "Interior: black and brown.",
+    "groups": [
+     {
+      "name": "Colours",
+      "page": 14,
+      "interior": null,
+      "items": [
+       {
+        "name": "Cosmos Black",
+        "hex": "#141516",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Crystal White",
+        "hex": "#f0f0ee",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Quartz Blue",
+        "hex": "#3a5a7a",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Harbour Grey",
+        "hex": "#6a6e73",
+        "matte": false,
+        "roof": null,
+        "new": false
+       }
+      ]
+     }
+    ]
+   },
+   "warranty": {
+    "page": null,
+    "items": []
+   },
+   "flags": [
+    "Power in PS is worked out from the brochure's kW figure (1 kW = 1.36 PS); the brochure's own kW figure is shown in brackets."
+   ],
+   "price": {
+    "cities": [
+     "Jaipur"
+    ],
+    "noCity": false,
+    "status": "checked",
+    "checked": "19 Dec 2026",
+    "source": "CarDekho Jaipur price page (www.cardekho.com/byd/emax-7/price-in-jaipur)",
+    "brochure": null,
+    "byTrim": {
+     "Superior": {
+      "Jaipur": 2930000
+     }
+    },
+    "jaipur": {
+     "rows": [
+      {
+       "variant": "Superior 6 Seater",
+       "price": 2930000,
+       "trim": "Superior",
+       "dualTone": false
+      },
+      {
+       "variant": "Superior 7 Seater",
+       "price": 2990000,
+       "trim": "Superior",
+       "dualTone": false
+      }
+     ],
+     "from": 2930000,
+     "note": "From CarDekho's Jaipur list (prices updated October 2026); CarDekho's live Jaipur page today shows the same on-road figures for these. The Premium is no longer listed for Jaipur, and the Comfort is not in the brochure."
+    }
+   },
+   "specByTrim": true
+  }
+ ]
+}

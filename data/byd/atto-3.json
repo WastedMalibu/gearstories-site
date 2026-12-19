@@ -1,0 +1,702 @@
+{
+ "schema": 1,
+ "brand": "byd",
+ "id": "atto-3",
+ "name": "Atto 3",
+ "body": "Electric",
+ "asOf": "2026-12-19",
+ "families": [
+  {
+   "id": "atto-3",
+   "name": "Atto 3",
+   "kind": "base",
+   "source": {
+    "file": "Atto3.pdf",
+    "label": "BYD Atto 3 brochure (launch edition)"
+   },
+   "trims": [
+    "Premium",
+    "Superior"
+   ],
+   "plan": [
+    {
+     "label": "60.48 kWh Blade battery, 150 kW (204 PS)",
+     "cells": [
+      "Yes",
+      "Yes"
+     ]
+    }
+   ],
+   "specCols": [
+    "60.48 kWh"
+   ],
+   "specPage": 6,
+   "specs": [
+    {
+     "group": "Motor & battery",
+     "rows": [
+      {
+       "label": "Motor type",
+       "unit": "",
+       "values": [
+        "Permanent magnet synchronous motor"
+       ],
+       "note": null,
+       "page": 6
+      },
+      {
+       "label": "Max power",
+       "unit": "",
+       "values": [
+        "203.9 PS (150 kW)"
+       ],
+       "note": null,
+       "page": 6
+      },
+      {
+       "label": "Max torque",
+       "unit": "Nm",
+       "values": [
+        "310"
+       ],
+       "note": null,
+       "page": 6
+      },
+      {
+       "label": "Battery",
+       "unit": "",
+       "values": [
+        "60.48 kWh BYD Blade battery"
+       ],
+       "note": null,
+       "page": 6
+      },
+      {
+       "label": "0-100 km/h",
+       "unit": "s",
+       "values": [
+        "7.3"
+       ],
+       "note": null,
+       "page": 6
+      }
+     ]
+    },
+    {
+     "group": "Range",
+     "rows": [
+      {
+       "label": "Range",
+       "unit": "",
+       "values": [
+        "521 km (ARAI, 100% to 5%); 480 km NEDC"
+       ],
+       "note": null,
+       "page": 6
+      }
+     ]
+    },
+    {
+     "group": "Charging",
+     "rows": [
+      {
+       "label": "DC fast charging",
+       "unit": "",
+       "values": [
+        "0-80% in 50 minutes (CCS2, 80 kW)"
+       ],
+       "note": null,
+       "page": 6
+      },
+      {
+       "label": "AC charging",
+       "unit": "",
+       "values": [
+        "9.5 to 10 hours (Type 2, 7 kW)"
+       ],
+       "note": null,
+       "page": 6
+      }
+     ]
+    },
+    {
+     "group": "Dimensions & weight",
+     "rows": [
+      {
+       "label": "Overall length",
+       "unit": "mm",
+       "values": [
+        "4455"
+       ],
+       "note": null,
+       "page": 6
+      },
+      {
+       "label": "Overall width",
+       "unit": "mm",
+       "values": [
+        "1875"
+       ],
+       "note": null,
+       "page": 6
+      },
+      {
+       "label": "Overall height",
+       "unit": "mm",
+       "values": [
+        "1615"
+       ],
+       "note": null,
+       "page": 6
+      },
+      {
+       "label": "Wheelbase",
+       "unit": "mm",
+       "values": [
+        "2720"
+       ],
+       "note": null,
+       "page": 6
+      },
+      {
+       "label": "Ground clearance",
+       "unit": "mm",
+       "values": [
+        "175"
+       ],
+       "note": null,
+       "page": 6
+      },
+      {
+       "label": "Boot space",
+       "unit": "",
+       "values": [
+        "440 L; 1340 L max"
+       ],
+       "note": null,
+       "page": 6
+      },
+      {
+       "label": "Seating",
+       "unit": "",
+       "values": [
+        "5"
+       ],
+       "note": null,
+       "page": 6
+      },
+      {
+       "label": "Kerb weight",
+       "unit": "kg",
+       "values": [
+        "1750"
+       ],
+       "note": null,
+       "page": 6
+      },
+      {
+       "label": "Gross vehicle weight",
+       "unit": "kg",
+       "values": [
+        "2160"
+       ],
+       "note": null,
+       "page": 6
+      }
+     ]
+    },
+    {
+     "group": "Brakes, suspension & tyres",
+     "rows": [
+      {
+       "label": "Front brakes",
+       "unit": "",
+       "values": [
+        "Ventilated disc"
+       ],
+       "note": null,
+       "page": 6
+      },
+      {
+       "label": "Rear brakes",
+       "unit": "",
+       "values": [
+        "Disc"
+       ],
+       "note": null,
+       "page": 6
+      },
+      {
+       "label": "Front suspension",
+       "unit": "",
+       "values": [
+        "MacPherson strut"
+       ],
+       "note": null,
+       "page": 6
+      },
+      {
+       "label": "Rear suspension",
+       "unit": "",
+       "values": [
+        "Multi-link"
+       ],
+       "note": null,
+       "page": 6
+      },
+      {
+       "label": "Tyres",
+       "unit": "",
+       "values": [
+        "215/55 R18 alloy"
+       ],
+       "note": null,
+       "page": 6
+      }
+     ]
+    }
+   ],
+   "features": [
+    {
+     "section": "Safety",
+     "page": 6,
+     "rows": [
+      {
+       "cat": null,
+       "label": "7 airbags: front, side, curtain and driver far-side",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 6
+      },
+      {
+       "cat": null,
+       "label": "360° view monitor",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 6
+      },
+      {
+       "cat": null,
+       "label": "TPMS",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 6
+      },
+      {
+       "cat": null,
+       "label": "Front 2 radars and rear 4 radars",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 6
+      },
+      {
+       "cat": null,
+       "label": "Auto hold",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 6
+      },
+      {
+       "cat": null,
+       "label": "Electric parking brake",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 6
+      },
+      {
+       "cat": null,
+       "label": "ABS, ESP, TCS, EBD",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 6
+      },
+      {
+       "cat": null,
+       "label": "Hill descent control",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 6
+      },
+      {
+       "cat": null,
+       "label": "Stop & go adaptive cruise control",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 6
+      },
+      {
+       "cat": null,
+       "label": "Automatic emergency braking",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 6
+      },
+      {
+       "cat": null,
+       "label": "Front and rear collision warning",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 6
+      },
+      {
+       "cat": null,
+       "label": "Blind spot detection",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 6
+      },
+      {
+       "cat": null,
+       "label": "Door open warning",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 6
+      },
+      {
+       "cat": null,
+       "label": "Lane departure warning",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 6
+      },
+      {
+       "cat": null,
+       "label": "Lane keeping assist",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 6
+      },
+      {
+       "cat": null,
+       "label": "Rear cross traffic alert and brake",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 6
+      },
+      {
+       "cat": null,
+       "label": "ISOFIX on outer rear seats",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 6
+      }
+     ]
+    },
+    {
+     "section": "Exterior & lights",
+     "page": 6,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Panoramic sunroof with electric slide",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 6
+      },
+      {
+       "cat": null,
+       "label": "Electric and one-touch tailgate",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 6
+      },
+      {
+       "cat": null,
+       "label": "Roof rails",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 6
+      },
+      {
+       "cat": null,
+       "label": "Heated, electrically retractable outside mirrors",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 6
+      },
+      {
+       "cat": null,
+       "label": "LED headlamps with follow me home and adaptive front lighting",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 6
+      },
+      {
+       "cat": null,
+       "label": "LED daytime running lights and rear lights",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 6
+      },
+      {
+       "cat": null,
+       "label": "Multi-colour ambient lighting with music rhythm",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 6
+      }
+     ]
+    },
+    {
+     "section": "Interior & comfort",
+     "page": 6,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Synthetic leather seats",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 6
+      },
+      {
+       "cat": null,
+       "label": "6-way power driver seat",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 6
+      },
+      {
+       "cat": null,
+       "label": "4-way power front passenger seat",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 6
+      },
+      {
+       "cat": null,
+       "label": "60/40 split rear seats",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 6
+      },
+      {
+       "cat": null,
+       "label": "5\" digital instrument panel",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 6
+      },
+      {
+       "cat": null,
+       "label": "Wireless phone charger",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 6
+      },
+      {
+       "cat": null,
+       "label": "Keyless entry & start",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 6
+      },
+      {
+       "cat": null,
+       "label": "NFC card key",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 6
+      },
+      {
+       "cat": null,
+       "label": "Automatic air conditioning with heat pump",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 6
+      },
+      {
+       "cat": null,
+       "label": "CN95 and PM 2.5 air filters",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 6
+      },
+      {
+       "cat": null,
+       "label": "VTOL mobile power supply (vehicle to load)",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 6
+      }
+     ]
+    },
+    {
+     "section": "Infotainment",
+     "page": 6,
+     "rows": [
+      {
+       "cat": null,
+       "label": "12.8\" rotating touchscreen",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 6
+      },
+      {
+       "cat": null,
+       "label": "8 speakers",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 6
+      },
+      {
+       "cat": null,
+       "label": "Apple CarPlay & Android Auto",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 6
+      },
+      {
+       "cat": null,
+       "label": "English voice assistant",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 6
+      },
+      {
+       "cat": null,
+       "label": "USB-C and USB-A, front and rear",
+       "cells": [
+        "S",
+        "S"
+       ],
+       "page": 6
+      }
+     ]
+    }
+   ],
+   "footnotes": [
+    "This is the launch-edition brochure. It shows one 60.48 kWh version and does not split it into Premium and Superior, so both show the same specs and features here; the two may differ on some features.",
+    "CarDekho also lists a Dynamic version with a smaller 49.92 kWh battery. It is not in this brochure, so it is left out.",
+    "The brochure says Apple CarPlay and Android Auto were due in early 2023.",
+    "The brochure prints no warranty terms or exterior colour names."
+   ],
+   "colours": {
+    "page": 2,
+    "note": "The brochure names no exterior colours. Its interior themes are Eclipse Blue, Hazy Grey and Vermilion Red.",
+    "groups": [],
+    "none": true
+   },
+   "warranty": {
+    "page": null,
+    "items": []
+   },
+   "flags": [
+    "Power in PS is worked out from the brochure's kW figure (1 kW = 1.36 PS); the brochure's own kW figure is shown in brackets."
+   ],
+   "price": {
+    "cities": [
+     "Jaipur"
+    ],
+    "noCity": false,
+    "status": "checked",
+    "checked": "19 Dec 2026",
+    "source": "CarDekho Jaipur price page (www.cardekho.com/byd/atto-3/price-in-jaipur)",
+    "brochure": null,
+    "byTrim": {
+     "Premium": {
+      "Jaipur": 3035000
+     },
+     "Superior": {
+      "Jaipur": 3449000
+     }
+    },
+    "jaipur": {
+     "rows": [
+      {
+       "variant": "Premium",
+       "price": 3035000,
+       "trim": "Premium",
+       "dualTone": false
+      },
+      {
+       "variant": "Superior",
+       "price": 3449000,
+       "trim": "Superior",
+       "dualTone": false
+      }
+     ],
+     "from": 3035000,
+     "note": "From CarDekho's Jaipur list (prices updated September 2026); CarDekho's live Jaipur page today shows the same on-road figures. The 49.92 kWh Dynamic (Rs 24.99 lakh) is left out."
+    }
+   }
+  }
+ ]
+}

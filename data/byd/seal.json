@@ -1,0 +1,1012 @@
+{
+ "schema": 1,
+ "brand": "byd",
+ "id": "seal",
+ "name": "Seal",
+ "body": "Electric",
+ "asOf": "2026-12-19",
+ "families": [
+  {
+   "id": "seal",
+   "name": "Seal",
+   "kind": "base",
+   "source": {
+    "file": "Seal.pdf",
+    "label": "BYD Seal brochure"
+   },
+   "trims": [
+    "Dynamic",
+    "Premium",
+    "Performance"
+   ],
+   "plan": [
+    {
+     "label": "61.44 kWh battery, rear motor, rear-wheel drive",
+     "cells": [
+      "Yes",
+      "-",
+      "-"
+     ]
+    },
+    {
+     "label": "82.56 kWh battery, rear motor, rear-wheel drive",
+     "cells": [
+      "-",
+      "Yes",
+      "-"
+     ]
+    },
+    {
+     "label": "82.56 kWh battery, dual motor, all-wheel drive",
+     "cells": [
+      "-",
+      "-",
+      "Yes"
+     ]
+    }
+   ],
+   "specCols": [
+    "Dynamic",
+    "Premium",
+    "Performance"
+   ],
+   "specPage": 1,
+   "specs": [
+    {
+     "group": "Motor & battery",
+     "rows": [
+      {
+       "label": "Max power",
+       "unit": "",
+       "values": [
+        "203.9 PS (150 kW)",
+        "312.7 PS (230 kW)",
+        "530.3 PS (390 kW)"
+       ],
+       "note": null,
+       "page": 1
+      },
+      {
+       "label": "Max torque",
+       "unit": "Nm",
+       "values": [
+        "310",
+        "360",
+        "670"
+       ],
+       "note": null,
+       "page": 1
+      },
+      {
+       "label": "Drive",
+       "unit": "",
+       "values": [
+        "Rear-wheel drive",
+        "Rear-wheel drive",
+        "All-wheel drive"
+       ],
+       "note": null,
+       "page": 1
+      },
+      {
+       "label": "Motors",
+       "unit": "",
+       "values": [
+        "Rear: permanent magnet synchronous",
+        "Rear: permanent magnet synchronous",
+        "Front: 217.5 PS (160 kW) / 310 Nm induction; rear: 312.7 PS (230 kW) / 360 Nm permanent magnet"
+       ],
+       "note": null,
+       "page": 1
+      },
+      {
+       "label": "Battery",
+       "unit": "kWh",
+       "values": [
+        "61.44",
+        "82.56",
+        "82.56"
+       ],
+       "note": null,
+       "page": 1
+      },
+      {
+       "label": "0-100 km/h",
+       "unit": "s",
+       "values": [
+        "7.5",
+        "5.9",
+        "3.8"
+       ],
+       "note": null,
+       "page": 1
+      }
+     ]
+    },
+    {
+     "group": "Range",
+     "rows": [
+      {
+       "label": "Range",
+       "unit": "",
+       "values": [
+        "510 km NEDC",
+        "650 km NEDC",
+        "580 km NEDC"
+       ],
+       "note": null,
+       "page": 1
+      }
+     ]
+    },
+    {
+     "group": "Charging",
+     "rows": [
+      {
+       "label": "AC charging",
+       "unit": "",
+       "values": [
+        "Type 2, 7 kW",
+        "Type 2, 7 kW",
+        "Type 2, 7 kW"
+       ],
+       "note": null,
+       "page": 1
+      },
+      {
+       "label": "DC charging",
+       "unit": "",
+       "values": [
+        "CCS2, 110 kW",
+        "CCS2, 150 kW",
+        "CCS2, 150 kW"
+       ],
+       "note": null,
+       "page": 1
+      },
+      {
+       "label": "DC fast charging time",
+       "unit": "",
+       "values": [
+        "-",
+        "26 minutes, 30-80% at 150 kW",
+        "26 minutes, 30-80% at 150 kW"
+       ],
+       "note": null,
+       "page": 1
+      }
+     ]
+    },
+    {
+     "group": "Dimensions & weight",
+     "rows": [
+      {
+       "label": "Overall length",
+       "unit": "mm",
+       "values": [
+        "4800",
+        "4800",
+        "4800"
+       ],
+       "note": null,
+       "page": 1
+      },
+      {
+       "label": "Overall width",
+       "unit": "mm",
+       "values": [
+        "1875",
+        "1875",
+        "1875"
+       ],
+       "note": null,
+       "page": 1
+      },
+      {
+       "label": "Overall height",
+       "unit": "mm",
+       "values": [
+        "1460",
+        "1460",
+        "1460"
+       ],
+       "note": null,
+       "page": 1
+      },
+      {
+       "label": "Wheelbase",
+       "unit": "mm",
+       "values": [
+        "2920",
+        "2920",
+        "2920"
+       ],
+       "note": null,
+       "page": 1
+      },
+      {
+       "label": "Turning radius",
+       "unit": "m",
+       "values": [
+        "5.7",
+        "5.7",
+        "5.7"
+       ],
+       "note": null,
+       "page": 1
+      },
+      {
+       "label": "Boot space",
+       "unit": "",
+       "values": [
+        "400 L rear; 50 L front",
+        "400 L rear; 50 L front",
+        "400 L rear; 50 L front"
+       ],
+       "note": null,
+       "page": 1
+      },
+      {
+       "label": "Seating",
+       "unit": "",
+       "values": [
+        "5",
+        "5",
+        "5"
+       ],
+       "note": null,
+       "page": 1
+      },
+      {
+       "label": "Kerb weight",
+       "unit": "kg",
+       "values": [
+        "1922",
+        "2055",
+        "2185"
+       ],
+       "note": null,
+       "page": 1
+      },
+      {
+       "label": "Gross vehicle weight",
+       "unit": "kg",
+       "values": [
+        "2344",
+        "2501",
+        "2631"
+       ],
+       "note": null,
+       "page": 1
+      }
+     ]
+    },
+    {
+     "group": "Brakes, suspension & tyres",
+     "rows": [
+      {
+       "label": "Front brakes",
+       "unit": "",
+       "values": [
+        "Ventilated disc",
+        "Ventilated & drilled disc, fixed caliper",
+        "Ventilated & drilled disc, fixed caliper"
+       ],
+       "note": null,
+       "page": 1
+      },
+      {
+       "label": "Rear brakes",
+       "unit": "",
+       "values": [
+        "Ventilated disc",
+        "Ventilated disc",
+        "Ventilated disc"
+       ],
+       "note": null,
+       "page": 1
+      },
+      {
+       "label": "Front suspension",
+       "unit": "",
+       "values": [
+        "Double wishbone",
+        "Double wishbone",
+        "Double wishbone"
+       ],
+       "note": null,
+       "page": 1
+      },
+      {
+       "label": "Rear suspension",
+       "unit": "",
+       "values": [
+        "Multi-link",
+        "Multi-link",
+        "Multi-link"
+       ],
+       "note": null,
+       "page": 1
+      },
+      {
+       "label": "Dampers",
+       "unit": "",
+       "values": [
+        "-",
+        "-",
+        "Frequency selective damping, front & rear"
+       ],
+       "note": null,
+       "page": 1
+      },
+      {
+       "label": "Tyres",
+       "unit": "",
+       "values": [
+        "225/50 R18 alloy",
+        "235/45 R19 alloy",
+        "235/45 R19 alloy"
+       ],
+       "note": null,
+       "page": 1
+      }
+     ]
+    }
+   ],
+   "features": [
+    {
+     "section": "Safety",
+     "page": 1,
+     "rows": [
+      {
+       "cat": null,
+       "label": "9 airbags: front, side, curtain, driver far-side and rear side",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "360° camera",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Front (2 zones) and rear (4 zones) parking sensors",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "ISOFIX",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Electronic child lock",
+       "cells": [
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Intelligent power brake system",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "TCS, EBD, hill hold, auto-hold",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Adaptive cruise control",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Automatic emergency braking",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Lane departure warning and prevention",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Emergency lane keeping",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Predictive collision warning",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Traffic sign recognition and speed limit control",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Front and rear cross traffic alert and brake",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Blind spot detection",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Door open warning",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "High beam assist",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Driver attention warning",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Head-up display",
+       "cells": [
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Intelligent torque adaption control",
+       "cells": [
+        "-",
+        "-",
+        "S"
+       ],
+       "page": 1
+      }
+     ]
+    },
+    {
+     "section": "Exterior & lights",
+     "page": 1,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Silver-plated panoramic glass roof",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Hidden door handles",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "One-touch tailgate",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Heated, electrically retractable outside mirrors",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Mirror auto-tilt and memory",
+       "cells": [
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Double glazed windshield and front doors",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "LED headlights, DRLs and taillights",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Sequential rear indicators",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Rear fog light",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "RGB mood lights with rhythm function",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Rain sensing frameless wipers",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      }
+     ]
+    },
+    {
+     "section": "Interior & comfort",
+     "page": 1,
+     "rows": [
+      {
+       "cat": null,
+       "label": "Steering wheel",
+       "cells": [
+        "Imitation leather",
+        "Genuine leather",
+        "Genuine leather"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Seats",
+       "cells": [
+        "Imitation leather",
+        "Genuine leather",
+        "Genuine leather"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "10.25\" LCD instrument cluster",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "8-way power driver seat",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "6-way power passenger seat",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Driver 4-way power lumbar",
+       "cells": [
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Ventilated and heated front seats",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Driver seat memory",
+       "cells": [
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Courtesy seating",
+       "cells": [
+        "-",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Auto-dimming inside mirror",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Keyless entry & start",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "NFC card key",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "2 wireless phone chargers",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Dual zone heat pump air conditioning",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Rear AC vents",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "PM2.5 filtration with CN95 filter",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Negative ion air purifier",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "V2L (vehicle to load) with adapter",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      }
+     ]
+    },
+    {
+     "section": "Infotainment",
+     "page": 1,
+     "rows": [
+      {
+       "cat": null,
+       "label": "15.6\" rotating touchscreen",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "Dynaudio, 12 speakers",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "English voice assistant",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      },
+      {
+       "cat": null,
+       "label": "USB-C and USB-A, front and rear",
+       "cells": [
+        "S",
+        "S",
+        "S"
+       ],
+       "page": 1
+      }
+     ]
+    }
+   ],
+   "footnotes": [
+    "The brochure prints no warranty terms.",
+    "Power in the brochure is in kW; the Performance figure is the two motors combined (390 kW)."
+   ],
+   "colours": {
+    "page": 1,
+    "note": null,
+    "groups": [
+     {
+      "name": "Colours",
+      "page": 1,
+      "interior": null,
+      "items": [
+       {
+        "name": "Cosmos Black",
+        "hex": "#141516",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Atlantis Grey",
+        "hex": "#5e6770",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Aurora White",
+        "hex": "#ecedeb",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Arctic Blue",
+        "hex": "#9fb8cf",
+        "matte": false,
+        "roof": null,
+        "new": false
+       }
+      ]
+     }
+    ]
+   },
+   "warranty": {
+    "page": null,
+    "items": []
+   },
+   "flags": [
+    "Power in PS is worked out from the brochure's kW figure (1 kW = 1.36 PS); the brochure's own kW figure is shown in brackets."
+   ],
+   "price": {
+    "cities": [
+     "Jaipur"
+    ],
+    "noCity": false,
+    "status": "checked",
+    "checked": "19 Dec 2026",
+    "source": "CarDekho Jaipur price page (www.cardekho.com/byd/seal/price-in-jaipur)",
+    "brochure": null,
+    "byTrim": {
+     "Dynamic": {
+      "Jaipur": 4150000
+     },
+     "Premium": {
+      "Jaipur": 4620000
+     },
+     "Performance": {
+      "Jaipur": 5365000
+     }
+    },
+    "jaipur": {
+     "rows": [
+      {
+       "variant": "Dynamic Range",
+       "price": 4150000,
+       "trim": "Dynamic",
+       "dualTone": false
+      },
+      {
+       "variant": "Premium Range",
+       "price": 4620000,
+       "trim": "Premium",
+       "dualTone": false
+      },
+      {
+       "variant": "Performance",
+       "price": 5365000,
+       "trim": "Performance",
+       "dualTone": false
+      }
+     ],
+     "from": 4150000,
+     "note": "CarDekho shows these ex-showroom prices live today."
+    }
+   },
+   "specByTrim": true
+  }
+ ]
+}

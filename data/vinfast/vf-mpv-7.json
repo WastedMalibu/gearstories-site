@@ -1,0 +1,439 @@
+{
+ "schema": 1,
+ "brand": "vinfast",
+ "id": "vf-mpv-7",
+ "name": "VF MPV 7",
+ "body": "Electric",
+ "asOf": "2026-12-19",
+ "families": [
+  {
+   "id": "vf-mpv-7",
+   "name": "VF MPV 7",
+   "kind": "base",
+   "source": {
+    "file": "MPV7.pdf",
+    "label": "VinFast VF MPV 7 brochure"
+   },
+   "trims": [
+    "Standard"
+   ],
+   "plan": [
+    {
+     "label": "60.13 kWh battery, 150 kW (204 PS), 7 seats",
+     "cells": [
+      "Yes"
+     ]
+    }
+   ],
+   "specCols": [
+    "60.13 kWh FWD"
+   ],
+   "specPage": 11,
+   "specs": [
+    {
+     "group": "Motor & battery",
+     "rows": [
+      {
+       "label": "Max power",
+       "unit": "",
+       "values": [
+        "204 PS (150 kW)"
+       ],
+       "note": null,
+       "page": 11
+      },
+      {
+       "label": "Max torque",
+       "unit": "Nm",
+       "values": [
+        "280"
+       ],
+       "note": null,
+       "page": 11
+      },
+      {
+       "label": "Drive",
+       "unit": "",
+       "values": [
+        "Front-wheel drive"
+       ],
+       "note": null,
+       "page": 11
+      },
+      {
+       "label": "Gearbox",
+       "unit": "",
+       "values": [
+        "Automatic (single speed)"
+       ],
+       "note": null,
+       "page": 11
+      },
+      {
+       "label": "Battery",
+       "unit": "kWh",
+       "values": [
+        "60.13"
+       ],
+       "note": null,
+       "page": 11
+      },
+      {
+       "label": "Top speed",
+       "unit": "km/h",
+       "values": [
+        "140"
+       ],
+       "note": null,
+       "page": 11
+      },
+      {
+       "label": "Drive modes",
+       "unit": "",
+       "values": [
+        "Eco, Normal, Sport"
+       ],
+       "note": null,
+       "page": 11
+      }
+     ]
+    },
+    {
+     "group": "Range",
+     "rows": [
+      {
+       "label": "Range",
+       "unit": "",
+       "values": [
+        "517 km"
+       ],
+       "note": null,
+       "page": 11
+      }
+     ]
+    },
+    {
+     "group": "Charging",
+     "rows": [
+      {
+       "label": "AC charging",
+       "unit": "",
+       "values": [
+        "6.9 kW"
+       ],
+       "note": null,
+       "page": 11
+      },
+      {
+       "label": "DC fast charging",
+       "unit": "",
+       "values": [
+        "80 kW; about 30 minutes for 10-70%"
+       ],
+       "note": null,
+       "page": 11
+      },
+      {
+       "label": "Portable charger",
+       "unit": "",
+       "values": [
+        "3.5 kW"
+       ],
+       "note": null,
+       "page": 11
+      }
+     ]
+    },
+    {
+     "group": "Dimensions & weight",
+     "rows": [
+      {
+       "label": "Overall length",
+       "unit": "mm",
+       "values": [
+        "4740"
+       ],
+       "note": null,
+       "page": 11
+      },
+      {
+       "label": "Overall width",
+       "unit": "mm",
+       "values": [
+        "1872"
+       ],
+       "note": null,
+       "page": 11
+      },
+      {
+       "label": "Overall height",
+       "unit": "mm",
+       "values": [
+        "1734"
+       ],
+       "note": null,
+       "page": 11
+      },
+      {
+       "label": "Wheelbase",
+       "unit": "mm",
+       "values": [
+        "2840"
+       ],
+       "note": null,
+       "page": 11
+      },
+      {
+       "label": "Ground clearance",
+       "unit": "mm",
+       "values": [
+        "185"
+       ],
+       "note": null,
+       "page": 11
+      },
+      {
+       "label": "Turning radius",
+       "unit": "m",
+       "values": [
+        "5.8"
+       ],
+       "note": null,
+       "page": 11
+      },
+      {
+       "label": "Seating",
+       "unit": "",
+       "values": [
+        "7"
+       ],
+       "note": null,
+       "page": 11
+      },
+      {
+       "label": "Boot space",
+       "unit": "",
+       "values": [
+        "126 L behind the 3rd row; 606 L behind the 2nd row; 1240 L with rows folded"
+       ],
+       "note": null,
+       "page": 11
+      },
+      {
+       "label": "Kerb weight",
+       "unit": "kg",
+       "values": [
+        "1875"
+       ],
+       "note": null,
+       "page": 11
+      }
+     ]
+    },
+    {
+     "group": "Brakes, suspension & tyres",
+     "rows": [
+      {
+       "label": "Front brakes",
+       "unit": "",
+       "values": [
+        "Ventilated disc"
+       ],
+       "note": null,
+       "page": 11
+      },
+      {
+       "label": "Rear brakes",
+       "unit": "",
+       "values": [
+        "Disc"
+       ],
+       "note": null,
+       "page": 11
+      },
+      {
+       "label": "Rear suspension",
+       "unit": "",
+       "values": [
+        "Multi-link"
+       ],
+       "note": null,
+       "page": 11
+      },
+      {
+       "label": "Tyres",
+       "unit": "",
+       "values": [
+        "235/50 R19 black alloy"
+       ],
+       "note": null,
+       "page": 11
+      }
+     ]
+    }
+   ],
+   "features": [
+    {
+     "section": "Features",
+     "page": 11,
+     "rows": [
+      {
+       "cat": null,
+       "label": "4 airbags",
+       "cells": [
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Leatherette seats",
+       "cells": [
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "25.65 cm (10.1\") touchscreen",
+       "cells": [
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "Wired Android Auto & Apple CarPlay",
+       "cells": [
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "ViVi virtual assistant",
+       "cells": [
+        "S"
+       ],
+       "page": 11
+      },
+      {
+       "cat": null,
+       "label": "4 speakers",
+       "cells": [
+        "S"
+       ],
+       "page": 11
+      }
+     ]
+    }
+   ],
+   "footnotes": [
+    "The brochure lists one version, so it is shown here as Standard.",
+    "CarDekho gives no Jaipur price for the VF MPV 7 today (it lists New Delhi only), so no price is shown."
+   ],
+   "colours": {
+    "page": 11,
+    "note": "Interiors: black or dual tone.",
+    "groups": [
+     {
+      "name": "Colours",
+      "page": 11,
+      "interior": null,
+      "items": [
+       {
+        "name": "Jet Black",
+        "hex": "#121314",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Introspective Brown",
+        "hex": "#5b4636",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Solar Ruby",
+        "hex": "#8b1d2c",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Moonlit Ocean",
+        "hex": "#1f3558",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Zenith Grey",
+        "hex": "#6d7074",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Infinity Blanc",
+        "hex": "#f1f0ec",
+        "matte": false,
+        "roof": null,
+        "new": false
+       }
+      ]
+     }
+    ]
+   },
+   "warranty": {
+    "page": 11,
+    "items": [
+     {
+      "label": "Standard warranty",
+      "text": "7 years or 1,60,000 km, whichever comes first"
+     },
+     {
+      "label": "Battery warranty",
+      "text": "10 years or 2,00,000 km, whichever comes first"
+     },
+     {
+      "label": "Paint",
+      "text": "7 years"
+     },
+     {
+      "label": "Suspension",
+      "text": "5 years"
+     },
+     {
+      "label": "Roadside assistance",
+      "text": "Free, 7 years"
+     },
+     {
+      "label": "Free maintenance",
+      "text": "3 years or 36,000 km"
+     },
+     {
+      "label": "Free VGreen charging",
+      "text": "Till 31 March 2029"
+     }
+    ]
+   },
+   "flags": [],
+   "price": {
+    "cities": [
+     "Jaipur"
+    ],
+    "noCity": false,
+    "status": "pending",
+    "checked": null,
+    "source": null,
+    "brochure": null,
+    "byTrim": {},
+    "jaipur": null,
+    "note": "CarDekho has no Jaipur price for the VF MPV 7 yet (checked 19 Dec 2026); it lists New Delhi only."
+   }
+  }
+ ]
+}

@@ -1,0 +1,320 @@
+{
+ "schema": 1,
+ "brand": "byd",
+ "id": "sealion-7",
+ "name": "Sealion 7",
+ "body": "Electric",
+ "asOf": "2026-12-19",
+ "families": [
+  {
+   "id": "sealion-7",
+   "name": "Sealion 7",
+   "kind": "base",
+   "source": {
+    "file": "Sealion7.pdf",
+    "label": "BYD Sealion 7 brochure"
+   },
+   "trims": [
+    "Dynamic",
+    "Premium",
+    "Performance"
+   ],
+   "plan": [
+    {
+     "label": "71.8 kWh battery, rear-wheel drive",
+     "cells": [
+      "Yes",
+      "-",
+      "-"
+     ]
+    },
+    {
+     "label": "Larger battery, rear-wheel drive",
+     "cells": [
+      "-",
+      "Yes",
+      "-"
+     ]
+    },
+    {
+     "label": "Larger battery, dual motor, all-wheel drive",
+     "cells": [
+      "-",
+      "-",
+      "Yes"
+     ]
+    }
+   ],
+   "specCols": [
+    "Dynamic",
+    "Premium",
+    "Performance"
+   ],
+   "specPage": 13,
+   "specs": [
+    {
+     "group": "Motor & battery",
+     "rows": [
+      {
+       "label": "Drive",
+       "unit": "",
+       "values": [
+        "Rear-wheel drive",
+        "Rear-wheel drive",
+        "All-wheel drive"
+       ],
+       "note": null,
+       "page": 13
+      },
+      {
+       "label": "Motors",
+       "unit": "",
+       "values": [
+        "Rear: permanent magnet synchronous",
+        "Rear: permanent magnet synchronous",
+        "Front: induction; rear: permanent magnet synchronous"
+       ],
+       "note": null,
+       "page": 13
+      },
+      {
+       "label": "Battery",
+       "unit": "",
+       "values": [
+        "71.8 kWh BYD Blade battery",
+        "BYD Blade battery",
+        "BYD Blade battery"
+       ],
+       "note": "The Dynamic figure is from page 4.",
+       "page": 4
+      },
+      {
+       "label": "0-100 km/h",
+       "unit": "s",
+       "values": [
+        "7.3",
+        "-",
+        "4.5"
+       ],
+       "note": "Dynamic from page 4; Performance from page 8.",
+       "page": 4
+      },
+      {
+       "label": "Top speed",
+       "unit": "km/h",
+       "values": [
+        "-",
+        "-",
+        "215"
+       ],
+       "note": null,
+       "page": 8
+      }
+     ]
+    },
+    {
+     "group": "Range",
+     "rows": [
+      {
+       "label": "Range",
+       "unit": "",
+       "values": [
+        "520 km NEDC",
+        "-",
+        "-"
+       ],
+       "note": null,
+       "page": 4
+      }
+     ]
+    },
+    {
+     "group": "Dimensions & weight",
+     "rows": [
+      {
+       "label": "Seating",
+       "unit": "",
+       "values": [
+        "5",
+        "5",
+        "5"
+       ],
+       "note": null,
+       "page": 13
+      }
+     ]
+    },
+    {
+     "group": "Brakes, suspension & tyres",
+     "rows": [
+      {
+       "label": "Front suspension",
+       "unit": "",
+       "values": [
+        "Double wishbone",
+        "Double wishbone",
+        "Double wishbone"
+       ],
+       "note": null,
+       "page": 13
+      },
+      {
+       "label": "Rear suspension",
+       "unit": "",
+       "values": [
+        "Multi-link",
+        "Multi-link",
+        "Multi-link"
+       ],
+       "note": null,
+       "page": 13
+      },
+      {
+       "label": "Dampers",
+       "unit": "",
+       "values": [
+        "Frequency selective damping, front & rear",
+        "Frequency selective damping, front & rear",
+        "Frequency selective damping, front & rear"
+       ],
+       "note": null,
+       "page": 13
+      },
+      {
+       "label": "Front brakes",
+       "unit": "",
+       "values": [
+        "Ventilated disc",
+        "Ventilated & drilled disc",
+        "Ventilated & drilled disc"
+       ],
+       "note": null,
+       "page": 13
+      },
+      {
+       "label": "Rear brakes",
+       "unit": "",
+       "values": [
+        "Ventilated disc",
+        "Ventilated disc",
+        "Ventilated disc"
+       ],
+       "note": null,
+       "page": 13
+      },
+      {
+       "label": "Coloured brake calipers",
+       "unit": "",
+       "values": [
+        "-",
+        "-",
+        "Yes"
+       ],
+       "note": null,
+       "page": 13
+      }
+     ]
+    }
+   ],
+   "features": [],
+   "footnotes": [
+    "The spec page in this brochure is a low-resolution picture. Only figures we could read clearly are shown; the rest are left out rather than guessed.",
+    "The feature table on the same page is just as blurry, so features are not listed yet. A sharper copy of the brochure would fill this in.",
+    "CarDekho also lists a Premium Festive Edition. It is not in this brochure, so it is left out.",
+    "The brochure prints no warranty terms."
+   ],
+   "colours": {
+    "page": 13,
+    "note": null,
+    "groups": [
+     {
+      "name": "Colours",
+      "page": 13,
+      "interior": null,
+      "items": [
+       {
+        "name": "Shark Gray",
+        "hex": "#7a7f85",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Aurora White",
+        "hex": "#ecedeb",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Cosmos Black",
+        "hex": "#141516",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Atlantis Gray",
+        "hex": "#5e6770",
+        "matte": false,
+        "roof": null,
+        "new": false
+       }
+      ]
+     }
+    ]
+   },
+   "warranty": {
+    "page": null,
+    "items": []
+   },
+   "flags": [],
+   "price": {
+    "cities": [
+     "Jaipur"
+    ],
+    "noCity": false,
+    "status": "checked",
+    "checked": "19 Dec 2026",
+    "source": "CarDekho Jaipur price page (www.cardekho.com/byd/sealion-7/price-in-jaipur)",
+    "brochure": null,
+    "byTrim": {
+     "Dynamic": {
+      "Jaipur": 4190000
+     },
+     "Premium": {
+      "Jaipur": 4990000
+     },
+     "Performance": {
+      "Jaipur": 5590000
+     }
+    },
+    "jaipur": {
+     "rows": [
+      {
+       "variant": "Dynamic",
+       "price": 4190000,
+       "trim": "Dynamic",
+       "dualTone": false
+      },
+      {
+       "variant": "Premium",
+       "price": 4990000,
+       "trim": "Premium",
+       "dualTone": false
+      },
+      {
+       "variant": "Performance",
+       "price": 5590000,
+       "trim": "Performance",
+       "dualTone": false
+      }
+     ],
+     "from": 4190000,
+     "note": "CarDekho shows these ex-showroom prices live today."
+    }
+   },
+   "specByTrim": true
+  }
+ ]
+}

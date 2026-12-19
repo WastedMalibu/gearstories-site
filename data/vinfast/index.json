@@ -1,0 +1,105 @@
+{
+ "schema": 1,
+ "brand": "vinfast",
+ "name": "VinFast",
+ "asOf": "2026-12-19",
+ "source": "VinFast India brochures supplied to GearStories India",
+ "models": [
+  {
+   "id": "vf6",
+   "name": "VF6",
+   "body": "Electric",
+   "file": "data/vinfast/vf6.json",
+   "families": [
+    {
+     "id": "vf6",
+     "name": "VF6",
+     "kind": "base",
+     "trims": 3
+    }
+   ],
+   "trims": 3,
+   "psMin": 177,
+   "psMax": 204,
+   "fuels": [
+    "Electric"
+   ],
+   "length": "4241",
+   "brochurePrice": null,
+   "fromJaipur": 1819000,
+   "priceNoCity": false
+  },
+  {
+   "id": "vf7",
+   "name": "VF7",
+   "body": "Electric",
+   "file": "data/vinfast/vf7.json",
+   "families": [
+    {
+     "id": "vf7",
+     "name": "VF7",
+     "kind": "base",
+     "trims": 5
+    }
+   ],
+   "trims": 5,
+   "psMin": 177,
+   "psMax": 353,
+   "fuels": [
+    "Electric"
+   ],
+   "length": "4550",
+   "brochurePrice": null,
+   "fromJaipur": 2299000,
+   "priceNoCity": false
+  },
+  {
+   "id": "vf-mpv-7",
+   "name": "VF MPV 7",
+   "body": "Electric",
+   "file": "data/vinfast/vf-mpv-7.json",
+   "families": [
+    {
+     "id": "vf-mpv-7",
+     "name": "VF MPV 7",
+     "kind": "base",
+     "trims": 1
+    }
+   ],
+   "trims": 1,
+   "psMin": 204,
+   "psMax": 204,
+   "fuels": [
+    "Electric"
+   ],
+   "length": "4740",
+   "brochurePrice": null,
+   "fromJaipur": null,
+   "priceNoCity": false
+  },
+  {
+   "id": "limo-green",
+   "name": "Limo Green",
+   "body": "Electric",
+   "file": "data/vinfast/limo-green.json",
+   "families": [
+    {
+     "id": "limo-green",
+     "name": "Limo Green",
+     "kind": "base",
+     "trims": 1
+    }
+   ],
+   "trims": 1,
+   "psMin": 204,
+   "psMax": 204,
+   "fuels": [
+    "Electric"
+   ],
+   "length": "4740",
+   "brochurePrice": null,
+   "fromJaipur": null,
+   "priceNoCity": false
+  }
+ ]
+}

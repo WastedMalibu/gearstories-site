@@ -1,0 +1,426 @@
+{
+ "schema": 1,
+ "brand": "vinfast",
+ "id": "limo-green",
+ "name": "Limo Green",
+ "body": "Electric",
+ "asOf": "2026-12-19",
+ "families": [
+  {
+   "id": "limo-green",
+   "name": "Limo Green",
+   "kind": "base",
+   "source": {
+    "file": "LimoGreen.pdf",
+    "label": "VinFast Limo Green brochure"
+   },
+   "trims": [
+    "Standard"
+   ],
+   "plan": [
+    {
+     "label": "60.13 kWh battery, 150 kW (204 PS), 7 seats",
+     "cells": [
+      "Yes"
+     ]
+    }
+   ],
+   "specCols": [
+    "60.13 kWh FWD"
+   ],
+   "specPage": 4,
+   "specs": [
+    {
+     "group": "Motor & battery",
+     "rows": [
+      {
+       "label": "Max power",
+       "unit": "",
+       "values": [
+        "204 PS (150 kW)"
+       ],
+       "note": null,
+       "page": 4
+      },
+      {
+       "label": "Max torque",
+       "unit": "Nm",
+       "values": [
+        "280"
+       ],
+       "note": null,
+       "page": 4
+      },
+      {
+       "label": "Drive",
+       "unit": "",
+       "values": [
+        "Front-wheel drive"
+       ],
+       "note": null,
+       "page": 4
+      },
+      {
+       "label": "Gearbox",
+       "unit": "",
+       "values": [
+        "Automatic (single speed)"
+       ],
+       "note": null,
+       "page": 4
+      },
+      {
+       "label": "Battery",
+       "unit": "kWh",
+       "values": [
+        "60.13"
+       ],
+       "note": null,
+       "page": 4
+      },
+      {
+       "label": "Top speed",
+       "unit": "km/h",
+       "values": [
+        "140"
+       ],
+       "note": null,
+       "page": 4
+      },
+      {
+       "label": "Drive modes",
+       "unit": "",
+       "values": [
+        "Eco, Normal"
+       ],
+       "note": null,
+       "page": 4
+      }
+     ]
+    },
+    {
+     "group": "Range",
+     "rows": [
+      {
+       "label": "Range",
+       "unit": "",
+       "values": [
+        "512 km"
+       ],
+       "note": null,
+       "page": 4
+      }
+     ]
+    },
+    {
+     "group": "Charging",
+     "rows": [
+      {
+       "label": "AC charging",
+       "unit": "",
+       "values": [
+        "6.9 kW"
+       ],
+       "note": null,
+       "page": 4
+      },
+      {
+       "label": "DC fast charging",
+       "unit": "",
+       "values": [
+        "80 kW; about 30 minutes for 10-70%"
+       ],
+       "note": null,
+       "page": 4
+      },
+      {
+       "label": "Portable charger",
+       "unit": "",
+       "values": [
+        "3.5 kW"
+       ],
+       "note": null,
+       "page": 4
+      }
+     ]
+    },
+    {
+     "group": "Dimensions & weight",
+     "rows": [
+      {
+       "label": "Overall length",
+       "unit": "mm",
+       "values": [
+        "4740"
+       ],
+       "note": null,
+       "page": 4
+      },
+      {
+       "label": "Overall width",
+       "unit": "mm",
+       "values": [
+        "1872"
+       ],
+       "note": null,
+       "page": 4
+      },
+      {
+       "label": "Overall height",
+       "unit": "mm",
+       "values": [
+        "1729"
+       ],
+       "note": null,
+       "page": 4
+      },
+      {
+       "label": "Wheelbase",
+       "unit": "mm",
+       "values": [
+        "2840"
+       ],
+       "note": null,
+       "page": 4
+      },
+      {
+       "label": "Ground clearance",
+       "unit": "mm",
+       "values": [
+        "180"
+       ],
+       "note": null,
+       "page": 4
+      },
+      {
+       "label": "Turning radius",
+       "unit": "m",
+       "values": [
+        "5.8"
+       ],
+       "note": null,
+       "page": 4
+      },
+      {
+       "label": "Seating",
+       "unit": "",
+       "values": [
+        "7"
+       ],
+       "note": null,
+       "page": 4
+      },
+      {
+       "label": "Boot space",
+       "unit": "",
+       "values": [
+        "126 L behind the 3rd row; 606 L behind the 2nd row; 1240 L with rows folded"
+       ],
+       "note": null,
+       "page": 4
+      },
+      {
+       "label": "Kerb weight",
+       "unit": "kg",
+       "values": [
+        "1875"
+       ],
+       "note": null,
+       "page": 4
+      }
+     ]
+    },
+    {
+     "group": "Brakes, suspension & tyres",
+     "rows": [
+      {
+       "label": "Front brakes",
+       "unit": "",
+       "values": [
+        "Ventilated disc"
+       ],
+       "note": null,
+       "page": 4
+      },
+      {
+       "label": "Rear brakes",
+       "unit": "",
+       "values": [
+        "Disc"
+       ],
+       "note": null,
+       "page": 4
+      },
+      {
+       "label": "Rear suspension",
+       "unit": "",
+       "values": [
+        "Multi-link"
+       ],
+       "note": null,
+       "page": 4
+      },
+      {
+       "label": "Tyres",
+       "unit": "",
+       "values": [
+        "235/55 R18 steel wheels with full covers"
+       ],
+       "note": null,
+       "page": 4
+      }
+     ]
+    }
+   ],
+   "features": [
+    {
+     "section": "Features",
+     "page": 4,
+     "rows": [
+      {
+       "cat": null,
+       "label": "4 airbags",
+       "cells": [
+        "S"
+       ],
+       "page": 4
+      },
+      {
+       "cat": null,
+       "label": "Rear view camera",
+       "cells": [
+        "S"
+       ],
+       "page": 4
+      },
+      {
+       "cat": null,
+       "label": "Fabric seats",
+       "cells": [
+        "S"
+       ],
+       "page": 4
+      },
+      {
+       "cat": null,
+       "label": "Rotary gear selector",
+       "cells": [
+        "S"
+       ],
+       "page": 4
+      },
+      {
+       "cat": null,
+       "label": "Power-adjustable outside mirrors",
+       "cells": [
+        "S"
+       ],
+       "page": 4
+      },
+      {
+       "cat": null,
+       "label": "4 speakers",
+       "cells": [
+        "S"
+       ],
+       "page": 4
+      }
+     ]
+    }
+   ],
+   "footnotes": [
+    "VinFast sells the Limo Green as a car for business and fleet use (\"Built for your business\").",
+    "The brochure lists one version, so it is shown here as Standard.",
+    "CarDekho gives no Jaipur price for the Limo Green today (it lists New Delhi only), so no price is shown."
+   ],
+   "colours": {
+    "page": 4,
+    "note": "Interior: black.",
+    "groups": [
+     {
+      "name": "Colours",
+      "page": 4,
+      "interior": null,
+      "items": [
+       {
+        "name": "Jet Black",
+        "hex": "#121314",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Solar Ruby",
+        "hex": "#8b1d2c",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Desat Silver",
+        "hex": "#b8babd",
+        "matte": false,
+        "roof": null,
+        "new": false
+       },
+       {
+        "name": "Infinity Blanc",
+        "hex": "#f1f0ec",
+        "matte": false,
+        "roof": null,
+        "new": false
+       }
+      ]
+     }
+    ]
+   },
+   "warranty": {
+    "page": 4,
+    "items": [
+     {
+      "label": "Standard warranty",
+      "text": "7 years or 1,60,000 km, whichever comes first"
+     },
+     {
+      "label": "Battery warranty",
+      "text": "10 years or 2,00,000 km, whichever comes first"
+     },
+     {
+      "label": "Paint",
+      "text": "7 years"
+     },
+     {
+      "label": "Suspension",
+      "text": "5 years"
+     },
+     {
+      "label": "Roadside assistance",
+      "text": "Free, 7 years"
+     },
+     {
+      "label": "Free maintenance",
+      "text": "3 years or 36,000 km"
+     },
+     {
+      "label": "Free VGreen charging",
+      "text": "Till 31 March 2029"
+     }
+    ]
+   },
+   "flags": [],
+   "price": {
+    "cities": [
+     "Jaipur"
+    ],
+    "noCity": false,
+    "status": "pending",
+    "checked": null,
+    "source": null,
+    "brochure": null,
+    "byTrim": {},
+    "jaipur": null,
+    "note": "CarDekho has no Jaipur price for the Limo Green yet (checked 19 Dec 2026); it lists New Delhi only."
+   }
+  }
+ ]
+}

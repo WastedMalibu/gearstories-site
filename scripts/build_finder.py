@@ -269,6 +269,7 @@ def main():
                     ti = trims.index(trim) if trim in trims else None
                     tplan = ' '.join(p['label'] for p in plan if ti is not None and ti < len(p.get('cells') or []) and cell_state(p['cells'][ti]))
                     ci = pick_col(fam, v, '')
+                    if fam.get('specByTrim') and ti is not None and ti < len(fam.get('specCols') or []): ci = ti
                     colname = (fam.get('specCols') or [''])[ci] if fam.get('specCols') else ''
                     fuel = ('Electric' if fam.get('kind') == 'ev' else None) or fuel_of(v) or fuel_of(col_profile(colname, fam, ci)) or (m['fuels'][0] if len(m.get('fuels') or []) == 1 else None)
                     if fuel is None and m.get('fuels') and set(m['fuels']) <= {'Petrol', 'CNG'}: fuel = 'Petrol'

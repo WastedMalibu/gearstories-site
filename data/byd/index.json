@@ -1,0 +1,105 @@
+{
+ "schema": 1,
+ "brand": "byd",
+ "name": "BYD",
+ "asOf": "2026-12-19",
+ "source": "BYD India brochures supplied to GearStories India",
+ "models": [
+  {
+   "id": "atto-3",
+   "name": "Atto 3",
+   "body": "Electric",
+   "file": "data/byd/atto-3.json",
+   "families": [
+    {
+     "id": "atto-3",
+     "name": "Atto 3",
+     "kind": "base",
+     "trims": 2
+    }
+   ],
+   "trims": 2,
+   "psMin": 203.9,
+   "psMax": 203.9,
+   "fuels": [
+    "Electric"
+   ],
+   "length": "4455",
+   "brochurePrice": null,
+   "fromJaipur": 3035000,
+   "priceNoCity": false
+  },
+  {
+   "id": "emax-7",
+   "name": "eMax 7",
+   "body": "Electric",
+   "file": "data/byd/emax-7.json",
+   "families": [
+    {
+     "id": "emax-7",
+     "name": "eMax 7",
+     "kind": "base",
+     "trims": 2
+    }
+   ],
+   "trims": 2,
+   "psMin": 163.2,
+   "psMax": 203.9,
+   "fuels": [
+    "Electric"
+   ],
+   "length": "4710",
+   "brochurePrice": null,
+   "fromJaipur": 2930000,
+   "priceNoCity": false
+  },
+  {
+   "id": "seal",
+   "name": "Seal",
+   "body": "Electric",
+   "file": "data/byd/seal.json",
+   "families": [
+    {
+     "id": "seal",
+     "name": "Seal",
+     "kind": "base",
+     "trims": 3
+    }
+   ],
+   "trims": 3,
+   "psMin": 203.9,
+   "psMax": 530.3,
+   "fuels": [
+    "Electric"
+   ],
+   "length": "4800",
+   "brochurePrice": null,
+   "fromJaipur": 4150000,
+   "priceNoCity": false
+  },
+  {
+   "id": "sealion-7",
+   "name": "Sealion 7",
+   "body": "Electric",
+   "file": "data/byd/sealion-7.json",
+   "families": [
+    {
+     "id": "sealion-7",
+     "name": "Sealion 7",
+     "kind": "base",
+     "trims": 3
+    }
+   ],
+   "trims": 3,
+   "psMin": null,
+   "psMax": null,
+   "fuels": [
+    "Electric"
+   ],
+   "length": null,
+   "brochurePrice": null,
+   "fromJaipur": 4190000,
+   "priceNoCity": false
+  }
+ ]
+}
