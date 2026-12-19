@@ -91,12 +91,12 @@
     }
    ],
    "trims": 3,
-   "psMin": null,
-   "psMax": null,
+   "psMin": 231.1,
+   "psMax": 530.3,
    "fuels": [
     "Electric"
    ],
-   "length": null,
+   "length": "4830",
    "brochurePrice": null,
    "fromJaipur": 4190000,
    "priceNoCity": false
