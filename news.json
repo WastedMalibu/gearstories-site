@@ -3,6 +3,14 @@
   "items": [
     {
       "tag": "News",
+      "title": "Volkswagen Virtus facelift pros and cons explained",
+      "summary": "",
+      "publisher": "Autocar India",
+      "date": "19 Dec 2026",
+      "url": "https://www.autocarindia.com/auto-features/volkswagen-virtus-facelift-pros-and-cons-explained-441433"
+    },
+    {
+      "tag": "News",
       "title": "6 things to know about the Tromox MC10",
       "summary": "",
       "publisher": "Autocar India",
@@ -35,19 +43,19 @@
     },
     {
       "tag": "News",
-      "title": "Mercedes-Benz Classic Car Rally 2026: All the stars",
-      "summary": "",
-      "publisher": "Autocar India",
-      "date": "19 Dec 2026",
-      "url": "https://www.autocarindia.com/auto-features/mercedes-benz-classic-car-rally-2026-all-the-stars-441435"
-    },
-    {
-      "tag": "News",
       "title": "Mahindra Beacon eSUV Launching Jan 11: All You Need To Know",
       "summary": "",
       "publisher": "CarTOQ",
       "date": "19 Dec 2026",
       "url": "https://www.cartoq.com/car-news/mahindra-beacon-electric-suv-details/"
+    },
+    {
+      "tag": "News",
+      "title": "Mercedes-Benz Classic Car Rally 2026: All the stars",
+      "summary": "",
+      "publisher": "Autocar India",
+      "date": "19 Dec 2026",
+      "url": "https://www.autocarindia.com/auto-features/mercedes-benz-classic-car-rally-2026-all-the-stars-441435"
     },
     {
       "tag": "EV",
@@ -58,28 +66,20 @@
       "url": "https://www.cartoq.com/car-news/best-electric-cars-city-driving-price-brackets/"
     },
     {
-      "tag": "EV",
-      "title": "4 New MG Hybrid and Electric Cars Confirmed For 2027",
-      "summary": "",
-      "publisher": "CarTOQ",
+      "tag": "Spy shots",
+      "title": "Mahindra Scorpio Lifestyler Spied Near Pune Plant – Massive Road Presence",
+      "summary": "To be manufactured in India, the Scorpio Lifestyler pickup will cater to both domestic and export markets",
+      "publisher": "Rushlane",
       "date": "19 Dec 2026",
-      "url": "https://www.cartoq.com/car-news/upcoming-mg-electric-hybrid-cars-india/"
+      "url": "https://www.rushlane.com/mahindra-scorpio-lifestyler-spied-near-pune-plant-massive-road-presence-12563662.html"
     },
     {
-      "tag": "EV",
-      "title": "3 Electric SUVs Launching In January 2027",
-      "summary": "",
-      "publisher": "CarTOQ",
+      "tag": "Price change",
+      "title": "Mercedes CBU Model Price Cut Up To Rs 65 Lakh – Here’s Why",
+      "summary": "Backed by a strengthening rupee and expected FTA gains, Mercedes-Benz has decided to pass on the benefits to customers at an early stage",
+      "publisher": "Rushlane",
       "date": "19 Dec 2026",
-      "url": "https://www.cartoq.com/car-news/confirmed-electric-suvs-india-2027/"
-    },
-    {
-      "tag": "Launch",
-      "title": "Upcoming Kia launches and debuts in 2027",
-      "summary": "",
-      "publisher": "Autocar India",
-      "date": "19 Dec 2026",
-      "url": "https://www.autocarindia.com/car-news/upcoming-kia-launches-and-debuts-in-2027-441628"
+      "url": "https://www.rushlane.com/mercedes-cbu-model-price-cut-up-to-rs-65-lakh-heres-why-12563660.html"
     },
     {
       "tag": "Launch",
@@ -90,20 +90,20 @@
       "url": "https://www.motorbeam.com/mahindra-beacon-electric-suv-to-be-unveiled-on-11-january-2027/"
     },
     {
-      "tag": "Launch",
-      "title": "Upcoming Audi launches and debuts in 2027",
-      "summary": "",
-      "publisher": "Autocar India",
+      "tag": "Sales",
+      "title": "Sub 4m SUV Sales Nov 2026 – Brezza, Nexon, Fronx, Punch, Venue, XUV3XO, Exter, Sonet, Thar OG",
+      "summary": "Maruti Brezza leads the segment, while Kia Syros was the only SUV among the 16 models listed to register month-on-month growth.",
+      "publisher": "Rushlane",
       "date": "18 Dec 2026",
-      "url": "https://www.autocarindia.com/car-news/upcoming-audi-launches-and-debuts-in-2027-441627"
+      "url": "https://www.rushlane.com/sub-4m-suv-sales-nov-2026-brezza-nexon-fronx-punch-venue-12563655.html"
     },
     {
-      "tag": "News",
-      "title": "Mahindra Beacon name revealed for production-spec BE 07 eSUV",
-      "summary": "",
-      "publisher": "Autocar India",
+      "tag": "Launch",
+      "title": "New Mahindra Beacon Electric SUV Teased – Premium Flagship Over 4.7m, Launch 11 Jan 2027",
+      "summary": "Ahead of its 11th January 2027 launch, Mahindra has just teased their Beacon electric SUV, based on the BE.07 concept, powered by INGLO",
+      "publisher": "Rushlane",
       "date": "18 Dec 2026",
-      "url": "https://www.autocarindia.com/car-news/mahindra-beacon-name-revealed-for-production-spec-be-07-suv-441625"
+      "url": "https://www.rushlane.com/new-mahindra-beacon-electric-suv-teased-premium-flagship-over-4-7m-launch-11-jan-2027-12563647.html"
     },
     {
       "tag": "Price change",
