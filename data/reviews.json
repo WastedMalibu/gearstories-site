@@ -1,4 +1,14 @@
 {
- "updated": "19 Dec 2026",
- "cars": {}
+ "updated": "20 Dec 2026",
+ "cars": {
+  "mahindra|xev-9e": [
+   {
+    "t": "Mahindra XEV 9e long-term review, 6,500km report",
+    "p": "Autocar India",
+    "d": "2026-12-20",
+    "u": "https://www.autocarindia.com/car-long-termer/mahindra-xev-9e-long-term-review-6500km-report-440672",
+    "k": "Long-term"
+   }
+  ]
+ }
 }
