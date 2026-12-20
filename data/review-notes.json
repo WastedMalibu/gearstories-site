@@ -1,5 +1,26 @@
 {
  "about": "Reviewer points shown on finder cards as 'Reviewers say'. Written in GearStories' own words, never copied. Each point: t (one short sentence), src (publisher), u (https link to the review), d (YYYY-MM-DD the review was published). Keys are brand|family ids from data/finder.json, e.g. maruti-suzuki|swift. Keep at most 3 points per car. Never used for scores, specs or prices.",
- "updated": "",
- "cars": {}
+ "updated": "2026-12-20",
+ "cars": {
+  "mahindra|xev-9e": [
+   {
+    "t": "Range isn't a worry in mostly city use: the 79 kWh battery lasts weeks between charges, at about 5.5 km/kWh in Autocar's long-term car.",
+    "src": "Autocar India",
+    "u": "https://www.autocarindia.com/car-long-termer/mahindra-xev-9e-long-term-review-6500km-report-440672",
+    "d": "2026-12-20"
+   },
+   {
+    "t": "Outward visibility is poor front, side and rear, with a small rear window partly blocked by the headrests, so tight parking takes care.",
+    "src": "Autocar India",
+    "u": "https://www.autocarindia.com/car-long-termer/mahindra-xev-9e-long-term-review-6500km-report-440672",
+    "d": "2026-12-20"
+   },
+   {
+    "t": "Composed at highway speeds, but a pause before power comes in after you release the brake makes it roll on slopes and jerk in tight spots.",
+    "src": "Autocar India",
+    "u": "https://www.autocarindia.com/car-long-termer/mahindra-xev-9e-long-term-review-6500km-report-440672",
+    "d": "2026-12-20"
+   }
+  ]
+ }
 }
