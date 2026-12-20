@@ -3,6 +3,14 @@
   "items": [
     {
       "tag": "News",
+      "title": "Driving Too Slow? This City Will Fine You",
+      "summary": "",
+      "publisher": "CarTOQ",
+      "date": "20 Dec 2026",
+      "url": "https://www.cartoq.com/car-news/hyderabad-orr-minimum-speed-limit-fine/"
+    },
+    {
+      "tag": "News",
       "title": "Best year-end discounts on hatchbacks",
       "summary": "",
       "publisher": "Autocar India",
@@ -58,6 +66,14 @@
       "url": "https://www.cartoq.com/car-news/ceer-exobot-electric-suv-design-patent-india/"
     },
     {
+      "tag": "News",
+      "title": "5 New Mahindra SUVs Launching Next Year: Beacon To Vision S",
+      "summary": "",
+      "publisher": "CarTOQ",
+      "date": "20 Dec 2026",
+      "url": "https://www.cartoq.com/car-news/upcoming-mahindra-suvs-beacon-vision-s-scorpio-lifestyler/"
+    },
+    {
       "tag": "Launch",
       "title": "Upcoming Hyundai launches and debuts in 2027",
       "summary": "",
@@ -66,12 +82,12 @@
       "url": "https://www.autocarindia.com/car-news/upcoming-hyundai-launches-and-debuts-in-2027-441632"
     },
     {
-      "tag": "Sales",
-      "title": "4.2m to 4.5m SUV Sales Nov 2026 – Creta, Victoris, Seltos, Vitara, Sierra, Hyryder, ROXX, Elevate, Bayon",
-      "summary": "Under 4.5m Mid-size SUV sales grew 19.20% YoY in November, with Hyundai Creta leading Maruti Victoris by just 862 units.",
-      "publisher": "Rushlane",
-      "date": "19 Dec 2026",
-      "url": "https://www.rushlane.com/4-2m-to-4-5m-suv-sales-nov-2026-creta-victoris-seltos-vitara-sierra-12563680.html"
+      "tag": "EV",
+      "title": "Safari EV Launching In January: What To Expect From Tata's 1st 7-Seat Electric Car",
+      "summary": "",
+      "publisher": "CarTOQ",
+      "date": "20 Dec 2026",
+      "url": "https://www.cartoq.com/car-news/tata-safari-ev-launch-january-2027/"
     },
     {
       "tag": "Launch",
@@ -82,20 +98,20 @@
       "url": "https://www.autocarindia.com/car-news/upcoming-land-rover-launches-and-debuts-in-2027-441631"
     },
     {
-      "tag": "Spy shots",
-      "title": "Mahindra Scorpio Lifestyler Spied Near Pune Plant – Massive Road Presence",
-      "summary": "To be manufactured in India, the Scorpio Lifestyler pickup will cater to both domestic and export markets",
-      "publisher": "Rushlane",
+      "tag": "News",
+      "title": "Best value for money cars under Rs 10 lakh",
+      "summary": "",
+      "publisher": "Autocar India",
       "date": "19 Dec 2026",
-      "url": "https://www.rushlane.com/mahindra-scorpio-lifestyler-spied-near-pune-plant-massive-road-presence-12563662.html"
+      "url": "https://www.autocarindia.com/auto-features/best-value-for-money-cars-under-rs-10-lakh-441438"
     },
     {
-      "tag": "Price change",
-      "title": "Mercedes CBU Model Price Cut Up To Rs 65 Lakh – Here’s Why",
-      "summary": "Backed by a strengthening rupee and expected FTA gains, Mercedes-Benz has decided to pass on the benefits to customers at an early stage",
-      "publisher": "Rushlane",
+      "tag": "News",
+      "title": "Top year-end discounts on mass-market sedans",
+      "summary": "",
+      "publisher": "Autocar India",
       "date": "19 Dec 2026",
-      "url": "https://www.rushlane.com/mercedes-cbu-model-price-cut-up-to-rs-65-lakh-heres-why-12563660.html"
+      "url": "https://www.autocarindia.com/car-news/top-year-end-discounts-on-mass-market-sedans-441629"
     },
     {
       "tag": "Launch",
@@ -104,22 +120,6 @@
       "publisher": "MotorBeam",
       "date": "18 Dec 2026",
       "url": "https://www.motorbeam.com/mahindra-beacon-electric-suv-to-be-unveiled-on-11-january-2027/"
-    },
-    {
-      "tag": "Sales",
-      "title": "Sub 4m SUV Sales Nov 2026 – Brezza, Nexon, Fronx, Punch, Venue, XUV3XO, Exter, Sonet, Thar OG",
-      "summary": "Maruti Brezza leads the segment, while Kia Syros was the only SUV among the 16 models listed to register month-on-month growth.",
-      "publisher": "Rushlane",
-      "date": "18 Dec 2026",
-      "url": "https://www.rushlane.com/sub-4m-suv-sales-nov-2026-brezza-nexon-fronx-punch-venue-12563655.html"
-    },
-    {
-      "tag": "Price change",
-      "title": "Mercedes-Benz Cars Get Cheaper In India By Up To Rs 65 Lakh Following India-EU FTA",
-      "summary": "Mercedes-Benz India has announced significant price reductions across its eligible imported models following the signing of the India–European Union Free Trade…",
-      "publisher": "MotorBeam",
-      "date": "18 Dec 2026",
-      "url": "https://www.motorbeam.com/mercedes-benz-cars-get-cheaper-in-india-by-up-to-rs-65-lakh-following-india-eu-fta/"
     }
   ]
 }
