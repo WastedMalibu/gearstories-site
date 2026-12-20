@@ -2076,7 +2076,7 @@
     ],
     "noCity": false,
     "status": "checked",
-    "checked": "19 Dec 2026",
+    "checked": "20 Dec 2026",
     "source": "CarDekho Jaipur price page (www.cardekho.com/kia/syros/price-in-jaipur)",
     "brochure": null,
     "byTrim": {
@@ -2099,7 +2099,7 @@
       "Jaipur": 1401900
      },
      "HTX (O)": {
-      "Jaipur": 1499899
+      "Jaipur": 1499900
      }
     },
     "jaipur": {
@@ -2196,7 +2196,7 @@
       },
       {
        "variant": "HTX (O) 1.0 turbo petrol DCT",
-       "price": 1499899,
+       "price": 1499900,
        "trim": "HTX (O)",
        "dualTone": false
       },

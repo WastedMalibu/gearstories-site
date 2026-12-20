@@ -3049,7 +3049,7 @@
     ],
     "noCity": false,
     "status": "checked",
-    "checked": "19 Dec 2026",
+    "checked": "20 Dec 2026",
     "source": "CarDekho Jaipur price page (www.cardekho.com/kia/seltos/price-in-jaipur)",
     "brochure": null,
     "byTrim": {
@@ -3121,7 +3121,7 @@
       },
       {
        "variant": "HTE (O) 1.5 diesel MT",
-       "price": 1403899,
+       "price": 1403900,
        "trim": "HTE (O)",
        "dualTone": false
       },
@@ -3163,7 +3163,7 @@
       },
       {
        "variant": "HTK (O) 1.5 diesel MT",
-       "price": 1613899,
+       "price": 1613900,
        "trim": "HTK (O)",
        "dualTone": false
       },
@@ -3199,7 +3199,7 @@
       },
       {
        "variant": "HTX 1.5 diesel MT",
-       "price": 1753899,
+       "price": 1753900,
        "trim": "HTX",
        "dualTone": false
       },
