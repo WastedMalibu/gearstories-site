@@ -164,6 +164,7 @@ def pick_col(fam, variant, trim_plan):
         ck = re.findall(r'(\d+\.?\d*)\s?kwh', ct)
         if vkwh and ck: s += 3 if set(vkwh) & set(ck) else -2
         if re.search(r'long range|\blr\b', v) and re.search(r'long range|\blr\b', ct): s += 2
+        if re.search(r'medium range|\bmr\b', v) and re.search(r'medium range|\bmr\b', ct): s += 2
         g = gear_of(v); cg = gear_of(ct)
         if g and cg: s += 1 if g == cg else -1
         if s > best[0]: best = (s, i)

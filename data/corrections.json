@@ -2,6 +2,10 @@
  "about": "Corrections and changes to how GearStories shows figures, newest first. Each line says what changed and why.",
  "items": [
   {
+   "d": "2026-12-21",
+   "t": "The variant finder now scores the Nexon.ev medium range versions (Creative + MR and Fearless MR) on their own brochure figures: 129.2 PS, 275 km range and 205 mm ground clearance. It had been using the 45 kWh car's 144.1 PS and 489 km. Their car page was already right. A price's checked date now also moves forward when we see the same price again on its source page, not only when it changes; Hyundai's prices were all seen unchanged on Hyundai's own Jaipur pages on 21 Dec 2026."
+  },
+  {
    "d": "2026-12-19",
    "t": "The Ioniq 5's price is now shown against the 84 kWh car it belongs to. Hyundai's Jaipur list had named it the old 72.6 kWh version, but the ₹55,70,600 price is the 84 kWh car's, the only Ioniq 5 on sale. The XUV 3XO EV's ground clearance now reads \"Min 190 mm\"."
   },
