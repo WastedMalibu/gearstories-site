@@ -432,7 +432,6 @@ footer.s-dark{background:linear-gradient(to bottom,#06110D calc(var(--blend-h)*0
 @media(max-width:640px){#newsGrid .news.lead{grid-column:auto;grid-row:auto;padding:20px 18px 16px}.news.lead h3{font-size:22px;-webkit-line-clamp:4;line-clamp:4}.news.lead p{font-size:14px;-webkit-line-clamp:3;line-clamp:3}}
 
 /* FAQ and corrections (compact, with Show more, 18 Dec) */
-.faq{max-width:860px}
 .faq h2{font-size:clamp(28px,3.2vw,40px);margin-bottom:18px}
 .qa{border-bottom:1px solid var(--line)}
 .qa details{border-top:1px solid var(--line)}
