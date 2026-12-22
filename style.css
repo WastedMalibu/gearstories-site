@@ -112,8 +112,8 @@ h2{font-size:clamp(34px,5vw,56px)}
 /* Sections */
 section.band{padding:var(--pad-y) 0}
 /* showroom and FAQ are both white: one shared gap, not two (22 Dec) */
-#showroom{padding-bottom:calc(var(--pad-y)/2)}
-#faq{padding-top:calc(var(--pad-y)/2)}
+#showroom{padding-bottom:calc(var(--pad-y)*.35)}
+#faq{padding-top:calc(var(--pad-y)*.35)}
 .head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px 24px;margin-bottom:40px}
 .head p{margin:16px 0 0;color:var(--muted);max-width:640px;font-size:19px}
 .chip{display:inline-flex;align-items:center;font-size:14px;font-weight:500;padding:8px 16px;border-radius:999px;color:var(--muted);border:1px solid var(--line);white-space:nowrap}
