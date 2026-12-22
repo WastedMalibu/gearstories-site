@@ -327,6 +327,7 @@ def main():
                         'wy': wy, 'wkm': wkm, 'feat': {k: v2 for k, v2 in feats.items() if v2}, 'featKnown': known,
                         'len': m.get('length'), 'ch': m.get('channel'),
                         'pd': (fam.get('price') or {}).get('checked'), 'nc': bool((fam.get('price') or {}).get('noCity')),
+                        'pso': re.split(r' \(|, which', (fam.get('price') or {}).get('source') or '')[0] or None,
                         'ps2': None
                     }
                     if ex.get('eff') and not e:
@@ -344,7 +345,7 @@ def main():
                         if row[k] is None: warn.append((m['id'], v, k))
     keys = [k for k, _, _ in KEY] + ['discs4']
     fams = []; fidx = {}; rows = []; esrc = []
-    FAMF = ['b', 'm', 'mn', 'f', 'fn', 'seg', 'len', 'ch', 'pd', 'nc', 'wy', 'wkm']
+    FAMF = ['b', 'm', 'mn', 'f', 'fn', 'seg', 'len', 'ch', 'pd', 'nc', 'wy', 'wkm', 'pso']
     ROWF = ['fi', 'v', 't', 'p', 'fuel', 'gear', 'ps', 'eff', 'effU', 'seats', 'seatsSrc', 'boot', 'gc', 'kerb', 'feat', 'featKnown', 'effX']
     for r in out:
         fk = tuple(r[k] for k in FAMF)

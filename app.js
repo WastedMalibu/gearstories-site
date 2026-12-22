@@ -304,7 +304,7 @@
   function moreWrap(html,n,what){return n?'<button class="vshowmore" type="button" data-more aria-expanded="false"><span>Show '+n+' more '+what+'</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="vmorebox" hidden>'+html+'</div>':'';}
   document.addEventListener('click',function(e){var b=e.target.closest('[data-more]'); if(!b)return; var box=b.nextElementSibling, op=box.hidden; box.hidden=!op; b.setAttribute('aria-expanded',op); var s=b.querySelector('span'); if(!b.dataset.t)b.dataset.t=s.textContent; s.textContent=op?'Show fewer':b.dataset.t; if(!op)b.scrollIntoView({block:'nearest',behavior:reduce?'auto':'smooth'});});
   function vcard(r,cls,label,sub,body){
-    return '<div class="vcard'+(cls?' '+cls:'')+'"><div class="vmain">'+(label?(/^<span class="trophy/.test(label)?label:'<span class="best">'+label+'</span>'):'')+'<h4>'+esc(famName(r))+'</h4><div class="v">'+esc(r.v)+' · '+esc(r.fuel||'')+(r.gear?' '+esc(r.gear):'')+(r.ps?' · '+r.ps+' PS':'')+(r.seats?' · '+r.seats+' seats':'')+'</div>'+
+    return '<div class="vcard'+(cls?' '+cls:'')+'" data-flip-id="'+esc(r.m+'|'+r.f+'|'+r.v)+'"><div class="vmain">'+(label?(/^<span class="trophy/.test(label)?label:'<span class="best">'+label+'</span>'):'')+'<h4>'+esc(famName(r))+'</h4><div class="v">'+esc(r.v)+' · '+esc(r.fuel||'')+(r.gear?' '+esc(r.gear):'')+(r.ps?' · '+r.ps+' PS':'')+(r.seats?' · '+r.seats+' seats':'')+'</div>'+
       '<div class="vtags"><span class="vsc" title="GearStories score out of 100">Score '+Math.round(r.u)+'</span>'+reasons(r).map(function(w){return '<span>'+esc(w)+'</span>';}).join('')+'</div>'+body+revHTML(r)+
       '</div><div class="price">'+priceTxt(r.p)+(sub?'<span class="psub">'+sub+'</span>':'')+'</div></div>';
   }
@@ -349,7 +349,9 @@
       return vcard(r,'','','saves '+moneyTxt(lead.p-r.p),'<dl class="vmen"><dt>Next to our pick</dt><dd>'+esc('You save '+moneyTxt(lead.p-r.p)+(d.minus.length?'. Trade-off: '+said(d.minus.slice(0,2)).join('; '):'')+'.')+'</dd></dl>');}).join('');
     if(P.str.length)x+='<p class="vsplit">Stretch a little</p>'+P.str.map(function(r){var d=diffs(lead,r);
       return vcard(r,'','',moneyTxt(r.p-bud)+' over budget','<dl class="vmen"><dt>Worth the wait?</dt><dd>'+esc('Save '+moneyTxt(r.p-bud)+' more and you get '+famName(r)+' '+r.v+(d.plus.length?': '+said(d.plus.slice(0,3)).join('; '):'')+'.'+(d.minus.length?' The catch: '+said(d.minus.slice(0,1)).join('')+'.':''))+'</dd></dl>');}).join('');
-    el.innerHTML=h+moreWrap(x,xn,xn===1?'option':'options');
+    var html=h+moreWrap(x,xn,xn===1?'option':'options');
+    (window.gsFlip||function(a,b,f){f();})(el,'.vcard[data-flip-id]',function(){el.innerHTML=html;});
+    F.lastPicks=P.picks.slice(0,3); if(window.gsRadarPodium)window.gsRadarPodium();
     F.last={bud:budget(),fuel:fuel,tr:tr,picks:P.picks.map(function(r){return r.bn+' '+famName(r)+' '+r.v;})}; if(window.gsConsultFill)window.gsConsultFill();
     if(fresh){el.classList.remove('vin'); void el.offsetWidth; el.classList.add('vin');}
     sumDraw(); drawEye();
@@ -569,10 +571,268 @@
     prep(); drawEyeModels();
     var ek=store.get('eye'); if(ek&&[].some.call($('eModel').options,function(o){return o.value===ek;})){$('eModel').value=ek; $('eModel').dispatchEvent(new Event('change')); var ev=store.get('eyeV'); if(ev&&[].some.call($('eVer').options,function(o){return o.value===ev;}))$('eVer').value=ev;}
     showBudget(); pick();
-    tilesDraw();
+    tilesDraw(); rdInit();
     var cars=0; ((br&&br.brands)||[]).forEach(function(b){cars+=b.models||0;}); if(cars)fig('fgCars',String(cars),'from '+br.brands.length+' brands');
     var lo=F.rows.reduce(function(a,r){return !a||r.p<a.p?r:a;},null); if(lo)fig('fgLow',lakhTxt(Math.floor(lo.p/1e3)/100),famName(lo));
   }).catch(function(){$('vOut').innerHTML='<p class="note">Prices couldn\'t load. Please refresh the page.</p>';});
+
+
+  /* ---------- Motion: results glide to their new places (GSAP core + Flip only, loaded after the page is idle).
+     Off when Reduce Motion is on; if GSAP doesn't load, lists simply redraw in place. ---------- */
+  var gsLoad=function(list){return new Promise(function(res,rej){var i=0;(function next(){if(i>=list.length)return rej(new Error('load failed')); var it=list[i++], s=document.createElement('script'); s.src=it[0]; if(it[1]){s.integrity=it[1]; s.crossOrigin='anonymous';} s.onload=function(){res();}; s.onerror=function(){s.remove(); next();}; document.head.appendChild(s);})();});};
+  var GS={ready:false};
+  (function(){
+    if(reduce||!window.Promise)return;
+    var V='3.13.0', H={'gsap.min.js':'sha384-HOvlOYPIs/zjoIkWUGXkVmXsjr8GuZLV+Q+rcPwmJOVZVpvTSXQChiN4t9Euv9Vc','Flip.min.js':'sha384-lg3+EgIwmxYq9YD4ix279pdUEasqmOS17fF+2mI/NEg6JHkawYaWYpJ6nKZenPOy'};
+    var src=function(f){return [['https://cdn.jsdelivr.net/npm/gsap@'+V+'/dist/'+f,H[f]],['https://cdnjs.cloudflare.com/ajax/libs/gsap/'+V+'/'+f,H[f]]];};
+    var go=function(){gsLoad(src('gsap.min.js')).then(function(){return gsLoad(src('Flip.min.js'));}).then(function(){if(window.gsap&&window.Flip){gsap.registerPlugin(Flip); GS.ready=true;}}).catch(function(){});};
+    var later=function(){(window.requestIdleCallback||function(f){setTimeout(f,600);})(go,{timeout:3000});};
+    if(document.readyState==='complete')later(); else window.addEventListener('load',later);
+  })();
+  /* Redraw a list; cards that carry the same data-flip-id before and after glide from their old place, new ones fade in */
+  window.gsFlipOn=function(){return GS.ready;};
+  window.gsFlip=function(box,sel,draw){
+    if(!GS.ready||!box){draw(); return;}
+    var old=[].slice.call(box.querySelectorAll(sel)), ids=old.map(function(e){return e.getAttribute('data-flip-id');}).join('|');
+    if(!old.length){draw(); return;}
+    var st=Flip.getState(old); draw();
+    var nu=[].slice.call(box.querySelectorAll(sel));
+    if(!nu.length||nu.map(function(e){return e.getAttribute('data-flip-id');}).join('|')===ids)return;
+    nu.forEach(function(e){e.style.transition='none';});
+    Flip.from(st,{targets:nu,duration:.55,ease:'power3.inOut',stagger:.025,absolute:false,
+      onEnter:function(els){return gsap.fromTo(els,{opacity:0,y:12},{opacity:1,y:0,duration:.35,ease:'power2.out'});},
+      onComplete:function(){nu.forEach(function(e){e.style.transition='';});}});
+  };
+
+  /* ---------- Spec explainers: a small "i" beside a spec word opens what it means. Only the i opens it.
+     Uses the browser's own popover; older browsers get the same behaviour from the fallback below. ---------- */
+  var TIP={
+    exshow:['Ex-showroom price','The car\'s price at the showroom. It includes GST, but not road tax, registration or insurance.'],
+    onroad:['On-road price','What you actually pay to drive home: ex-showroom plus road tax and registration (set by each state), insurance and small charges like FASTag. Ask the dealer for an itemised quote.'],
+    ps:['PS','Metric horsepower, the way most Indian brochures quote power. 1 PS is about 0.986 hp, so the two are nearly the same. Where a brochure gives only kW, we convert at 1 kW = 1.36 PS and show the kW figure in brackets.'],
+    sys:['Hybrid system power','The combined output of the engine and the electric motor working together. It is less than the two peak figures added up, because they rarely peak at the same moment.'],
+    nm:['Torque (Nm)','The engine\'s pulling force, in newton-metres. Strong torque from low rpm means easy pickup in traffic without changing down a gear.'],
+    cc:['cc','Engine size in cubic centimetres. 1199 cc is a 1.2 litre engine. On its own it says little about how quick or thirsty a car is.'],
+    gear:['Gearbox types','MT: manual, with a clutch pedal.\nAMT: a manual gearbox that a motor shifts for you. Affordable, but shifts can feel like a slight nod.\niMT: you move the gear lever, but there is no clutch pedal.\nCVT: belt and pulleys instead of fixed gears, so no shift jerks.\nDCT or DCA: a dual-clutch automatic with quick, smooth shifts.\nAT: the traditional torque-converter automatic, smooth in stop-go traffic.'],
+    mileage:['Mileage and range','kmpl for petrol, diesel and hybrids, km per kg for CNG, and range in km for EVs. These are certified lab figures, so real driving usually gives less. Use them to compare cars, not to plan fuel costs.'],
+    arai:['ARAI mileage','The official figure from a lab test on rollers over a fixed drive cycle, run by test agencies such as ARAI in Pune. Real traffic, heat and a full car usually give less. Where a brochure gives no mileage, we show the ARAI figure Autocar India lists and mark it with a star.'],
+    kmkg:['km/kg','CNG is sold by the kilogram, so its mileage is in km per kg. You can\'t compare km/kg with kmpl directly. Compare running cost per km using your local fuel prices.'],
+    range:['Certified range','The EV\'s range from a lab drive cycle (MIDC in India). Expect less in real driving, especially on the highway or with the AC on.'],
+    kwh:['kWh','Battery size in kilowatt-hours, the EV\'s version of fuel tank size. A bigger battery usually means more range, and more weight and cost.'],
+    dc:['DC fast charging','Time on a public fast charger, usually quoted from 10% to 80% battery, because charging slows down a lot near full.'],
+    gc:['Ground clearance','The gap between the road and the lowest point under the car, usually measured with the car empty. With five people and luggage it drops, so keep a margin for speed breakers.'],
+    boot:['Boot space','Luggage room in litres. Brands don\'t all measure it the same way, so treat small gaps between brands as noise. CNG versions often lose boot space to the gas cylinders.'],
+    kerb:['Kerb weight','The car\'s weight when empty but ready to drive, with its fluids and fuel, without people or luggage.'],
+    wb:['Wheelbase','The distance between the front and rear wheel centres. A longer wheelbase usually means more rear legroom and a steadier ride at speed.'],
+    tyre:['Tyre size','In a size like 215/60 R16, 215 is the tyre\'s width in mm, 60 means the sidewall is 60% as tall as that width, R means radial and 16 is the wheel size in inches.']
+  };
+  /* Which explainer fits a spec-table label (used by the showroom) */
+  window.gsTipKey=function(label,group){
+    var l=String(label||''), g=String(group||'');
+    if(/total system|system (max )?power|combined power/i.test(l))return 'sys';
+    if(/^max(imum)?\.? power|^power output|^peak power/i.test(l))return 'ps';
+    if(/torque/i.test(l))return 'nm';
+    if(/^(displacement|engine capacity|cubic capacity|engine displacement)/i.test(l))return 'cc';
+    if(/ground clearance/i.test(l))return 'gc';
+    if(/boot|luggage|cargo/i.test(l))return 'boot';
+    if(/kerb weight/i.test(l))return 'kerb';
+    if(/^wheelbase/i.test(l))return 'wb';
+    if(/^tyres?( size)?$|^tyre size/i.test(l))return 'tyre';
+    if(/^range\b/i.test(l))return 'range';
+    if(/battery( capacity)?$|^battery/i.test(l)&&!/warranty/i.test(l))return 'kwh';
+    if(/dc fast|fast charg|dc charg/i.test(l))return 'dc';
+    if(/arai/i.test(l))return 'arai';
+    if(/fuel efficiency|fuel economy|^mileage/i.test(l))return 'mileage';
+    if(/transmission|gearbox/i.test(g)&&/^type$|^transmission( type)?$|^gearbox/i.test(l))return 'gear';
+    if(/^transmission( type)?$|^gearbox( type)?$/i.test(l))return 'gear';
+    return '';
+  };
+  (function(){
+    var pop=HTMLElement.prototype.hasOwnProperty('popover');
+    if(!pop)document.documentElement.classList.add('nopop');
+    var phone=window.matchMedia?matchMedia('(max-width:640px)'):{matches:false};
+    var X='<svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M4 4l10 10M14 4L4 14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
+    var open=null,lastScroll=0,bdT=0,lastShut=null,shutAt=0,n=0;
+    var now=function(){return (window.performance&&performance.now)?performance.now():Date.now();};
+    /* A see-through layer under an open meaning: the tap that closes it lands here, not on a link or another i */
+    var bd=document.createElement('div'); bd.className='tipbd'; bd.hidden=true; bd.setAttribute('aria-hidden','true'); document.body.appendChild(bd);
+    function live(){if(open&&!open[0].isConnected)open=null; return open;}
+    function sync(){clearTimeout(bdT); if(live())bd.hidden=false; else bdT=setTimeout(function(){if(!live())bd.hidden=true;},400);}
+    function tapAt(x,y){
+      var els=document.elementsFromPoint?document.elementsFromPoint(x,y):[], b=null;
+      for(var i=0;i<els.length;i++){if(els[i].classList&&els[i].classList.contains('tipi')){b=els[i];break;}}
+      var cur=live()?open[1]:(now()-shutAt<600?lastShut:null);
+      if(open)hide(open[0]);
+      if(b&&b!==cur)show(b);
+    }
+    function show(b){
+      var t=document.getElementById(b.getAttribute('aria-controls')); if(!t)return;
+      if(pop){try{t.showPopover();}catch(e){}}
+      else{closeAll(); place(t,b); t.classList.add('open'); b.setAttribute('aria-expanded','true'); open=[t,b]; sync();}
+    }
+    bd.addEventListener('click',function(e){e.preventDefault(); e.stopPropagation(); tapAt(e.clientX,e.clientY);});
+    var bx=0,by=0;
+    bd.addEventListener('touchstart',function(e){var t=e.touches[0]; bx=t.clientX; by=t.clientY;},{passive:true});
+    bd.addEventListener('touchend',function(e){var t=e.changedTouches[0]; if(Math.abs(t.clientX-bx)>10||Math.abs(t.clientY-by)>10)return; if(e.cancelable)e.preventDefault(); tapAt(t.clientX,t.clientY);});
+    /* A tap that ends a scroll or fling is not a request to open */
+    window.addEventListener('scroll',function(){lastScroll=now();},{passive:true,capture:true});
+    var scrolling=function(){return now()-lastScroll<350;};
+    function place(tip,btn){
+      tip.style.left=tip.style.top=tip.style.bottom=tip.style.transform='';
+      if(phone.matches){tip.classList.add('sheet'); return;}
+      tip.classList.remove('sheet');
+      var r=btn.getBoundingClientRect(), w=Math.min(340,innerWidth-24);
+      tip.style.left=Math.min(Math.max(12,r.left+r.width/2-w/2),innerWidth-w-12)+'px';
+      if(innerHeight-r.bottom>200||r.top<200)tip.style.top=(r.bottom+10)+'px'; else tip.style.bottom=(innerHeight-r.top+10)+'px';
+    }
+    function hide(tip){if(pop){try{tip.hidePopover();}catch(e){}} else closeAll();}
+    function closeAll(){if(!live())return; var t=open[0],b=open[1]; lastShut=b; shutAt=now(); t.classList.remove('open'); t.style.transform=''; b.setAttribute('aria-expanded','false'); open=null; sync();}
+    /* Swipe the bottom sheet down to close it */
+    function swipe(tip){
+      var y0=null,dy=0;
+      tip.addEventListener('touchstart',function(e){if(!tip.classList.contains('sheet')||tip.scrollTop>0||e.touches.length>1){y0=null;return;} y0=e.touches[0].clientY; dy=0; tip.classList.remove('back');},{passive:true});
+      tip.addEventListener('touchmove',function(e){if(y0===null)return; dy=e.touches[0].clientY-y0; if(dy>0){e.preventDefault(); tip.classList.add('drag'); tip.style.transform='translateY('+dy+'px)';}},{passive:false});
+      var end=function(){if(y0===null)return; y0=null; tip.classList.remove('drag'); if(dy>60){tip.style.transform=''; hide(tip);} else {tip.classList.add('back'); tip.style.transform='';}};
+      tip.addEventListener('touchend',end); tip.addEventListener('touchcancel',end);
+    }
+    var txt=function(s){return esc(s).replace(/\n/g,'<br>');};
+    window.gsTips=function(root){
+      [].forEach.call((root||document).querySelectorAll('.term:not([data-tipped])'),function(term){
+        var d=TIP[term.getAttribute('data-t')]; if(!d)return;
+        term.setAttribute('data-tipped','');
+        var id='gstip'+(n++), btn=document.createElement('button'), tip=document.createElement('span');
+        btn.type='button'; btn.className='tipi'; btn.textContent='i';
+        btn.setAttribute('aria-label','What does '+d[0]+' mean?'); btn.setAttribute('aria-expanded','false'); btn.setAttribute('aria-controls',id);
+        tip.id=id; tip.className='tipbox'; tip.setAttribute('role','note'); tip.setAttribute('aria-labelledby',id+'h');
+        tip.innerHTML='<span class="grab" aria-hidden="true"></span><span class="hd"><strong id="'+id+'h">'+esc(d[0])+'</strong><button type="button" aria-label="Close">'+X+'</button></span><span class="tx">'+txt(d[1])+'</span>';
+        term.appendChild(btn); term.parentNode.insertBefore(tip,term.nextSibling);
+        var shut=tip.querySelector('button');
+        /* Cancelling the click also cancels the built-in popover opening */
+        btn.addEventListener('click',function(e){if(scrolling()&&e.detail!==0){e.preventDefault(); e.stopImmediatePropagation();}},true);
+        swipe(tip);
+        if(pop){
+          tip.popover='auto'; btn.setAttribute('popovertarget',id);
+          shut.setAttribute('popovertarget',id); shut.setAttribute('popovertargetaction','hide');
+          tip.addEventListener('beforetoggle',function(e){if(e.newState==='open')place(tip,btn);});
+          tip.addEventListener('toggle',function(e){var o=e.newState==='open'; btn.setAttribute('aria-expanded',o); open=o?[tip,btn]:(open&&open[0]===tip?null:open); sync(); if(!o){lastShut=btn; shutAt=now(); tip.style.transform=''; if(tip.contains(document.activeElement))btn.focus();}});
+        } else {
+          btn.addEventListener('click',function(e){e.stopPropagation(); var was=live()&&open[0]===tip; closeAll(); if(!was){place(tip,btn); tip.classList.add('open'); btn.setAttribute('aria-expanded','true'); open=[tip,btn]; sync();}});
+          shut.addEventListener('click',function(e){e.stopPropagation(); closeAll(); btn.focus();});
+          tip.addEventListener('click',function(e){e.stopPropagation();});
+        }
+      });
+    };
+    if(!pop){document.addEventListener('click',closeAll); document.addEventListener('keydown',function(e){if(e.key==='Escape'&&live()){var b=open[1]; closeAll(); b.focus();}});}
+    var raf=0, re=function(){if(raf||!live())return; raf=requestAnimationFrame(function(){raf=0; if(live()&&!open[0].classList.contains('drag'))place(open[0],open[1]);});};
+    window.addEventListener('scroll',re,{passive:true,capture:true}); window.addEventListener('resize',re);
+    gsTips(document);
+  })();
+
+  /* ---------- Radar compare: two or three versions on one chart (Chart.js, loaded when the section comes near).
+     Each axis runs from the lowest to the highest figure among every version of the same body type in our data;
+     price is flipped so the cheapest reaches furthest out. Missing figures are left off, never drawn as zero. ---------- */
+  var rdInit=function(){};
+  (function(){
+    var box=$('radar'); if(!box)return;
+    var COL=['#0F2A22','#B08A2E','#A3380B'], SHAPE=['circle','rectRot','triangle'], picks=[null,null,null], chart=null, lib=null;
+    var AX=[
+      {k:'ps',n:'Power',t:'ps',f:function(r){return r.ps+' PS';}},
+      {k:'eff',n:'Mileage',t:'mileage',f:function(r){return effTxt(r)+(r.effA?'*':'');}},
+      {k:'boot',n:'Boot',t:'boot',f:function(r){return r.boot+' litres';}},
+      {k:'gc',n:'Ground clearance',lab:['Ground','clearance'],t:'gc',f:function(r){return r.gc+' mm';}},
+      {k:'p',n:'Price',lab:['Price','(cheaper = out)'],t:'exshow',flip:true,f:function(r){return priceTxt(r.p);}}
+    ];
+    function rows(){return F.rows||[];}
+    function fill(i){
+      var m=$('rdM'+i), v=$('rdV'+i), k=m.value, vs=rows().filter(function(r){return r.m+'|'+r.f===k;}).sort(function(a,b){return a.p-b.p;});
+      v.disabled=!vs.length;
+      v.innerHTML=vs.length?vs.map(function(r){return '<option value="'+rows().indexOf(r)+'">'+esc(r.v)+' · '+priceTxt(r.p)+'</option>';}).join(''):'<option value="">'+(i<2?'Choose a car first':'Optional')+'</option>';
+    }
+    function read(){picks=[0,1,2].map(function(i){var v=$('rdV'+i).value; return v===''||$('rdV'+i).disabled?null:rows()[+v]||null;}); store.set('rd',JSON.stringify(picks.map(function(r){return r?r.m+'|'+r.f+'|'+r.v:'';})));}
+    function chosen(){return picks.filter(Boolean);}
+    function range(list,ax,unit){
+      var segs={}; list.forEach(function(r){segs[r.seg]=1;});
+      var vals=rows().filter(function(r){return segs[r.seg]&&r[ax.k]!=null&&(ax.k!=='eff'||r.effU===unit);}).map(function(r){return r[ax.k];});
+      return vals.length?[Math.min.apply(null,vals),Math.max.apply(null,vals)]:null;
+    }
+    function score(list,ax,r){
+      var v=r[ax.k]; if(v==null)return null;
+      var rg=range(list,ax,r.effU); if(!rg)return null;
+      var t=rg[1]===rg[0]?.5:(v-rg[0])/(rg[1]-rg[0]); if(ax.flip)t=1-t;
+      return Math.round(20+80*t);
+    }
+    function table(list){
+      var head='<thead><tr><th scope="col"><span class="sr">Spec</span></th>'+list.map(function(r,i){return '<th scope="col"><span class="rd-sw" style="background:'+COL[i]+'"></span>'+esc(r.bn+' '+famName(r))+'<small>'+esc(r.v)+'</small></th>';}).join('')+'</tr></thead>';
+      var body=AX.map(function(ax){
+        var have=list.filter(function(r){return r[ax.k]!=null;}), same=ax.k!=='eff'||have.every(function(r){return r.effU===have[0].effU;});
+        var best=have.length>1&&same?(ax.flip?Math.min:Math.max).apply(null,have.map(function(r){return r[ax.k];})):null;
+        return '<tr><th scope="row"><span class="term" data-t="'+(ax.k==='eff'&&have.length&&have.every(function(r){return r.effA;})?'arai':ax.t)+'">'+esc(ax.n)+'</span></th>'+list.map(function(r){
+          if(r[ax.k]==null)return '<td class="na">Not published</td>';
+          var b=best!=null&&r[ax.k]===best; return '<td'+(b?' class="best"':'')+'>'+esc(ax.f(r))+(b?'<span class="sr"> (best of these)</span>':'')+'</td>';}).join('')+'</tr>';
+      }).join('');
+      $('rdTbl').innerHTML=head+'<tbody>'+body+'</tbody>';
+      var units={}; list.forEach(function(r){if(r.eff!=null)units[r.effU]=1;});
+      $('rdFoot').innerHTML='<p>Bold marks the best of these cars on each row.'+(Object.keys(units).length>1?' Mileage in different units (kmpl, km/kg or km of range) isn\'t compared, so that row has no best.':'')+'</p>'+
+        list.map(function(r){return '<p>'+esc(r.bn+' '+famName(r))+' price: ex-showroom '+(r.nc?'(no city named)':'Jaipur')+', from '+esc(r.pso||'our price list')+(r.pd?', checked '+esc(r.pd):'')+'.</p>';}).join('')+
+        (list.some(function(r){return r.effA&&r.eff!=null;})?'<p>* Not from the brochure: the ARAI-certified figure that Autocar India lists, because the brochure gives none.</p>':'')+
+        '<p>Power, boot and ground clearance are the brochure figures. "Not published" means we have no figure for that version yet.</p>';
+      gsTips($('rdTbl'));
+    }
+    function scaleTxt(list){
+      if(list.length<2)return '';
+      var segs=[]; list.forEach(function(r){if(segs.indexOf(r.seg)<0)segs.push(r.seg);});
+      return 'Compared against every '+segs.join(' and ')+' version in our data ('+rows().filter(function(r){return segs.indexOf(r.seg)>=0;}).length.toLocaleString('en-IN')+' versions). Each car\'s mileage is placed among cars with the same unit.';
+    }
+    function draw(){
+      var list=chosen();
+      $('rdHint').textContent=list.length<2?'Pick at least two cars to draw the chart.':'';
+      $('rdOut').hidden=list.length<2;
+      if(list.length<2){if(chart){chart.destroy(); chart=null;} return;}
+      table(list);
+      $('rdScale').textContent=scaleTxt(list);
+      $('rdLeg').innerHTML=list.map(function(r,i){return '<span><i style="background:'+COL[i]+'"></i>'+esc(r.bn+' '+famName(r))+'</span>';}).join('');
+      $('rdCan').setAttribute('aria-label','Radar chart comparing '+list.map(function(r){return r.bn+' '+famName(r)+' '+r.v;}).join(', ')+'. The table beside it gives every figure.');
+      if(!window.Chart)return need();
+      var ds=list.map(function(r,i){return {label:r.bn+' '+famName(r),data:AX.map(function(ax){return score(list,ax,r);}),raw:AX.map(function(ax){return r[ax.k]==null?'not published':ax.f(r);}),
+        borderColor:COL[i],backgroundColor:COL[i]+'1F',pointBackgroundColor:COL[i],pointBorderColor:'#FFFFFF',pointStyle:SHAPE[i],pointRadius:5,pointHoverRadius:7,borderWidth:2.5,spanGaps:false};});
+      if(chart){chart.data.datasets=ds; chart.update(reduce?'none':undefined); return;}
+      var narrow=innerWidth<420;
+      chart=new Chart($('rdCan'),{type:'radar',data:{labels:AX.map(function(a){return a.lab||a.n;}),datasets:ds},
+        options:{responsive:true,maintainAspectRatio:true,aspectRatio:1,animation:reduce?false:{duration:450,easing:'easeOutCubic'},layout:{padding:4},
+          plugins:{legend:{display:false},tooltip:{backgroundColor:'#0F2A22',titleColor:'#F4EFE4',bodyColor:'#F4EFE4',padding:10,
+            callbacks:{title:function(it){return AX[it[0].dataIndex].n;},label:function(it){return it.dataset.label+': '+it.dataset.raw[it.dataIndex];}}}},
+          scales:{r:{min:0,max:100,ticks:{display:false,stepSize:20},grid:{color:'#E2DACA'},angleLines:{color:'#E2DACA'},
+            pointLabels:{color:'#17201C',font:{family:'Inter',size:narrow?12:14,weight:'600'},padding:narrow?6:10}}}}});
+    }
+    function need(){
+      if(lib)return;
+      $('rdLoad').hidden=false; $('rdLoad').textContent='Loading the chart…';
+      var H='sha384-dug+JxfBvklEQdJ4AYuBBAIScUz0bVN73xpy273gcAwHjb3qI0fXmuYNaNfdyYJG';
+      lib=gsLoad([['https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.js',H],['https://unpkg.com/chart.js@4.4.1/dist/chart.umd.js',H]])
+        .then(function(){$('rdLoad').hidden=true; draw();})
+        .catch(function(){$('rdLoad').textContent='The chart didn\'t load on this visit. The table of figures still works.';});
+    }
+    rdInit=function(){
+      var opts={}, order=[];
+      rows().forEach(function(r){var k=r.m+'|'+r.f; if(!opts[r.b]){opts[r.b]={n:r.bn,l:{}}; order.push(r.b);} if(!opts[r.b].l[k])opts[r.b].l[k]=famName(r);});
+      var html=order.map(function(b){var l=opts[b].l; return '<optgroup label="'+esc(opts[b].n)+'">'+Object.keys(l).sort(function(x,y){return l[x].localeCompare(l[y]);}).map(function(k){return '<option value="'+esc(k)+'">'+esc(l[k])+'</option>';}).join('')+'</optgroup>';}).join('');
+      [0,1,2].forEach(function(i){
+        $('rdM'+i).innerHTML='<option value="">'+(i<2?'Choose a car':'Add a third car (optional)')+'</option>'+html; fill(i);
+        $('rdM'+i).addEventListener('change',function(){fill(i); read(); draw();});
+        $('rdV'+i).addEventListener('change',function(){read(); draw();});
+      });
+      var saved=[]; try{saved=JSON.parse(store.get('rd')||'[]')||[];}catch(e){}
+      saved.forEach(function(s,i){if(!s||i>2)return; var r=rows().filter(function(x){return x.m+'|'+x.f+'|'+x.v===s;})[0]; if(!r)return; $('rdM'+i).value=r.m+'|'+r.f; fill(i); $('rdV'+i).value=String(rows().indexOf(r));});
+      read(); draw();
+      var podium=$('rdPod'); podium.addEventListener('click',function(){
+        var P=F.lastPicks||[]; if(P.length<2)return;
+        [0,1,2].forEach(function(i){var r=P[i]; $('rdM'+i).value=r?r.m+'|'+r.f:''; fill(i); if(r)$('rdV'+i).value=String(rows().indexOf(r));});
+        read(); draw();
+      });
+      if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){if(es.some(function(e){return e.isIntersecting;})){io.disconnect(); if(chosen().length>=2)need();}},{rootMargin:'600px 0px'}); io.observe(box);}
+    };
+    window.gsRadarPodium=function(){var b=$('rdPod'); if(b)b.hidden=!(F.lastPicks&&F.lastPicks.length>=2);};
+  })();
 
   /* Free 15-minute call: builds a WhatsApp click-to-chat message from the form. Nothing is sent to or kept by this site.
      The number and the free-slot count live in data/consult.json and are changed by hand. */
