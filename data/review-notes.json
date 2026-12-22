@@ -1,6 +1,6 @@
 {
  "about": "Reviewer points shown on finder cards as 'Reviewers say'. Written in GearStories' own words, never copied. Each point: t (one short sentence), src (publisher), u (https link to the review), d (YYYY-MM-DD the review was published). Keys are brand|family ids from data/finder.json, e.g. maruti-suzuki|swift. Keep at most 3 points per car. Never used for scores, specs or prices.",
- "updated": "2026-12-20",
+ "updated": "2026-12-22",
  "cars": {
   "mahindra|xev-9e": [
    {
@@ -20,6 +20,34 @@
     "src": "Autocar India",
     "u": "https://www.autocarindia.com/car-long-termer/mahindra-xev-9e-long-term-review-6500km-report-440672",
     "d": "2026-12-20"
+   }
+  ],
+  "honda|alpha": [
+   {
+    "t": "Ride is its strongest point: it soaks up broken roads well, stays composed in corners and keeps road and wind noise low.",
+    "src": "CarWale",
+    "u": "https://www.carwale.com/honda-cars/alpha/expert-reviews/honda-alpha-first-drive-review/",
+    "d": "2026-12-22"
+   },
+   {
+    "t": "The rear seat is a weak point, with a short base, average thigh support and a high floor, though the boot is big.",
+    "src": "CarWale",
+    "u": "https://www.carwale.com/honda-cars/alpha/expert-reviews/honda-alpha-first-drive-review/",
+    "d": "2026-12-22"
+   },
+   {
+    "t": "Even the top version has manual front seats and no sunroof, and some cabin plastics feel scratchy.",
+    "src": "CarWale",
+    "u": "https://www.carwale.com/honda-cars/alpha/expert-reviews/honda-alpha-first-drive-review/",
+    "d": "2026-12-22"
+   }
+  ],
+  "tata|punch-ev": [
+   {
+    "t": "The 40 kWh Punch.ev feels quick, and its regen is strong enough for one-pedal driving, in CarWale's first weeks with it.",
+    "src": "CarWale",
+    "u": "https://www.carwale.com/tata-cars/punch-ev/expert-reviews/tata-punch-ev-long-term-review-introduction/",
+    "d": "2026-12-21"
    }
   ]
  }
