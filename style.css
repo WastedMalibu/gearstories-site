@@ -432,7 +432,7 @@ footer.s-dark{background:linear-gradient(to bottom,#06110D calc(var(--blend-h)*0
 @media(max-width:640px){#newsGrid .news.lead{grid-column:auto;grid-row:auto;padding:20px 18px 16px}.news.lead h3{font-size:22px;-webkit-line-clamp:4;line-clamp:4}.news.lead p{font-size:14px;-webkit-line-clamp:3;line-clamp:3}}
 
 /* FAQ and corrections (compact, with Show more, 18 Dec) */
-.faq{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:48px;align-items:start}
+.faq{max-width:860px}
 .faq h2{font-size:clamp(28px,3.2vw,40px);margin-bottom:18px}
 .qa{border-bottom:1px solid var(--line)}
 .qa details{border-top:1px solid var(--line)}
@@ -445,16 +445,19 @@ footer.s-dark{background:linear-gradient(to bottom,#06110D calc(var(--blend-h)*0
 .qa.all .qx{display:block}
 .faq .vshowmore{width:auto;display:inline-flex;margin-top:14px;padding:0 20px;min-height:44px;border:1px solid var(--line);border-radius:999px;background:transparent;font-size:14px}
 .faq .vshowmore:hover{background:#F4EFE4}
-.fixes{background:#F4EFE4;border:1px solid var(--line);border-radius:20px;padding:22px 22px 18px}
-.fixes h3{font-size:20px}
-.fixes>p{margin:6px 0 12px;color:var(--muted);font-size:13.5px}
-.fixes ol{list-style:none;margin:0;padding:0;font-size:13.5px;line-height:1.5}
+.fixes{margin-top:22px;max-width:720px;font-size:13.5px}
+.fixes summary{list-style:none;display:inline-flex;align-items:center;gap:6px;cursor:pointer;color:var(--muted);font-size:13.5px;text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--line)}
+.fixes summary::-webkit-details-marker{display:none}
+.fixes summary::after{content:'';width:7px;height:7px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:translateY(-2px) rotate(45deg);transition:transform .2s}
+.fixes[open] summary::after{transform:translateY(1px) rotate(225deg)}
+.fixes summary:hover{color:var(--ink)}
+.fixes>p{margin:12px 0 6px;color:var(--muted)}
+.fixes ol{list-style:none;margin:0;padding:0;line-height:1.5}
 .fixes li{padding:10px 0;border-top:1px solid var(--line)}
 .fixes time{display:block;font-size:10.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#7A5A12;margin-bottom:3px}
-.fixes .vshowmore{width:100%;justify-content:center;background:#FBF7EE}
 .fixes .vmorebox{margin-top:6px}
-@media(max-width:900px){.faq{grid-template-columns:minmax(0,1fr);gap:28px}.qa summary{font-size:15.5px}}
-@media(prefers-reduced-motion:reduce){.qa summary::after{transition:none}}
+@media(max-width:900px){.qa summary{font-size:15.5px}}
+@media(prefers-reduced-motion:reduce){.qa summary::after,.fixes summary::after{transition:none}}
 
 /* Variant finder: waiting gauge, podium trophies, show more (18 Dec) */
 .vwait{padding:40px 32px 34px;text-align:center;background:radial-gradient(120% 90% at 50% 0%,#FBF7EE 0%,#fff 62%)}
