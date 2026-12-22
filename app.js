@@ -28,7 +28,7 @@
   /* Scroll reveal: script adds the class, so nothing hides if the script fails */
   var rvIO=(!reduce&&hasIO)?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');rvIO.unobserve(e.target);}});},{rootMargin:'0px 0px -40px'}):null;
   function reveal(els,stagger){if(!rvIO)return; [].forEach.call(els,function(el,i){el.classList.add('rv'); if(stagger)el.style.transitionDelay=Math.min(i,7)*40+'ms'; rvIO.observe(el);});}
-  reveal(document.querySelectorAll('.band .head,.sr-head,.reels h2,.about>div:first-child,.pillar,.dial'));
+  reveal(document.querySelectorAll('.band .head,.sr-head,.about>div:first-child,.pillar,.dial'));
 
   /* Service cost estimator: the car list is built from the data file, grouped by brand, so new cars appear without code changes */
   var sSel=$('sModel');
@@ -114,10 +114,6 @@
     news=(j&&j.items)||[];
     if($('statNews'))$('statNews').textContent=news.length;
     if(j.updated){$('newsDate').textContent='Updated '+j.updated; var nd=new Date(String(j.updated).replace(/(\d+) (\w+) (\d+)/,'$2 $1, $3')); $('newsDay').textContent=isNaN(nd)?j.updated:nd.toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long',year:'numeric'});}
-    var pubs={}; news.forEach(function(i){pubs[i.publisher]=1;});
-    fig('fgNews',String(news.length),'from '+Object.keys(pubs).length+' publishers');
-    var pm=news.filter(function(i){return i.tag==='Price change';}).length; fig('fgPrice',String(pm),pm===1?'story on prices':'stories on prices');
-    if(news.length)$('figs').hidden=false;
     drawFilters(); drawNews();
   }).catch(function(){$('newsGrid').innerHTML='<p class="note">Today\'s news couldn\'t load. Please refresh the page.</p>';});
 
@@ -512,19 +508,8 @@
   })();
   F.ready=!!store.get('guided')||/^#variant\?/.test(location.hash);
   guideShow(!F.ready);
-  /* Budget tiles: how many priced versions and cars sit in each range (grows as brands are added) */
-  function tilesDraw(){
-    [].forEach.call(document.querySelectorAll('#bTiles .tile'),function(t){
-      var lo=+t.getAttribute('data-lo')*1e5, hi=+t.getAttribute('data-hi')*1e5, n=0, cs={};
-      F.rows.forEach(function(r){if(r.p>lo&&r.p<=hi){n++; cs[r.m]=1;}});
-      var c=Object.keys(cs).length;
-      t.querySelector('.tl-n').textContent=n?c+(c===1?' car':' cars')+' · '+n+(n===1?' version':' versions'):'Nothing here yet';
-      t.classList.toggle('none',!n);
-    });
-  }
   /* A link to the hash already in the address bar fires no hashchange, so fire it by hand */
   function goHash(h){if(location.hash===h)window.dispatchEvent(new Event('hashchange')); else location.hash=h;}
-  $('bTiles').addEventListener('click',function(e){var a=e.target.closest('a.tile'); if(!a)return; e.preventDefault(); goHash(a.getAttribute('href'));});
   $('hFind').addEventListener('submit',function(e){
     e.preventDefault();
     goHash('#variant?b='+$('hBud').value+'&body='+encodeURIComponent($('hBody').value)+'&fuel=any&tr=any&ppl='+$('hPpl').value);
@@ -571,9 +556,7 @@
     prep(); drawEyeModels();
     var ek=store.get('eye'); if(ek&&[].some.call($('eModel').options,function(o){return o.value===ek;})){$('eModel').value=ek; $('eModel').dispatchEvent(new Event('change')); var ev=store.get('eyeV'); if(ev&&[].some.call($('eVer').options,function(o){return o.value===ev;}))$('eVer').value=ev;}
     showBudget(); pick();
-    tilesDraw(); rdInit();
-    var cars=0; ((br&&br.brands)||[]).forEach(function(b){cars+=b.models||0;}); if(cars)fig('fgCars',String(cars),'from '+br.brands.length+' brands');
-    var lo=F.rows.reduce(function(a,r){return !a||r.p<a.p?r:a;},null); if(lo)fig('fgLow',lakhTxt(Math.floor(lo.p/1e3)/100),famName(lo));
+    rdInit();
   }).catch(function(){$('vOut').innerHTML='<p class="note">Prices couldn\'t load. Please refresh the page.</p>';});
 
 

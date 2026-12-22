@@ -24,7 +24,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600&family=Inter:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,600&family=Exo+2:ital,wght@1,800&text=Content%2C%20without%20the%20confusion.GearStories%20The%20Daily&display=swap">
-<link rel="stylesheet" href="style.css?v=f25">
+<link rel="stylesheet" href="style.css?v=f26">
 <link rel="stylesheet" href="showroom.css?v=hd3">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"WebSite","name":"GearStories","url":"https://gearstories.in/","description":"Honest, buyer-first car advice for India: daily auto news, 5-year service costs, variant finder and brochure-based spec sheets.","sameAs":["https://www.instagram.com/gearstories.in/"]}
@@ -86,19 +86,6 @@
     </ul>
   </div>
 </section>
-<section class="tiles s-white" id="budgets" aria-labelledby="budH">
-  <div class="wrap">
-    <div class="tl-head"><h2 id="budH">Start with your budget</h2><p>Tap a range to see the best variants in it. Ex-showroom prices.</p></div>
-    <div class="tl-grid" id="bTiles">
-      <a class="tile" href="#variant?b=6&amp;body=any&amp;fuel=any&amp;tr=any" data-lo="0" data-hi="6"><span class="tl-r">Under ₹6 lakh</span><span class="tl-n">&nbsp;</span><span class="tl-go">See the picks</span></a>
-      <a class="tile" href="#variant?b=10&amp;body=any&amp;fuel=any&amp;tr=any" data-lo="6" data-hi="10"><span class="tl-r">₹6 to 10 lakh</span><span class="tl-n">&nbsp;</span><span class="tl-go">See the picks</span></a>
-      <a class="tile" href="#variant?b=15&amp;body=any&amp;fuel=any&amp;tr=any" data-lo="10" data-hi="15"><span class="tl-r">₹10 to 15 lakh</span><span class="tl-n">&nbsp;</span><span class="tl-go">See the picks</span></a>
-      <a class="tile" href="#variant?b=25&amp;body=any&amp;fuel=any&amp;tr=any" data-lo="15" data-hi="25"><span class="tl-r">₹15 to 25 lakh</span><span class="tl-n">&nbsp;</span><span class="tl-go">See the picks</span></a>
-      <a class="tile" href="#variant?b=50&amp;body=any&amp;fuel=any&amp;tr=any" data-lo="25" data-hi="50"><span class="tl-r">₹25 to 50 lakh</span><span class="tl-n">&nbsp;</span><span class="tl-go">See the picks</span></a>
-      <a class="tile" href="#variant?b=9999&amp;body=any&amp;fuel=any&amp;tr=any" data-lo="50" data-hi="99999"><span class="tl-r">Above ₹50 lakh</span><span class="tl-n">&nbsp;</span><span class="tl-go">See the picks</span></a>
-    </div>
-  </div>
-</section>
 <section class="band s-white" id="news">
   <div class="wrap">
     <div class="head">
@@ -106,12 +93,6 @@
       <span class="chip" id="newsDate">Updated daily</span>
     </div>
     <div class="mast" aria-label="Today's edition"><span class="mast-name">The GearStories Daily</span><span class="mast-date" id="newsDay"></span></div>
-    <dl class="figs" id="figs" hidden>
-      <div><dt>Stories today</dt><dd id="fgNews">–</dd></div>
-      <div><dt>Price moves in the news</dt><dd id="fgPrice">–</dd></div>
-      <div><dt>Cars in our showroom</dt><dd id="fgCars">–</dd></div>
-      <div><dt>Cheapest new car here</dt><dd id="fgLow">–</dd></div>
-    </dl>
     <div class="filters" id="newsFilters" role="group" aria-label="Filter news"></div>
     <div class="grid" id="newsGrid"><p class="sr">Loading today's stories…</p><div class="skel" aria-hidden="true"></div><div class="skel" aria-hidden="true"></div><div class="skel" aria-hidden="true"></div><div class="skel" aria-hidden="true"></div><div class="skel" aria-hidden="true"></div></div>
     <p class="swipe" aria-hidden="true">Swipe for more stories →</p>
@@ -199,7 +180,7 @@
         </details>
         <button class="btn ghost sm share" type="button" id="vShare">Share this search</button>
         <details class="vhow" id="vHow"><summary>How we score</summary><div id="vHowBody"></div></details>
-        <p class="src" id="vSrc">Prices: ex-showroom, from the same price lists as our showroom, each dated on its car's page. Specs come from the brochures; where a brochure gives no mileage, we use the ARAI figure that Autocar India lists and say so on the card. Insurance, registration and other on-road costs are extra. Always confirm the final price with a dealer.</p>
+        <p class="src" id="vSrc">Prices are ex-showroom, each dated (<a href="#faq">where they come from</a>). Specs come from the brochures; where a brochure gives no mileage, we use the ARAI figure that Autocar India lists and say so on the card. Insurance, registration and other on-road costs are extra. Always confirm the final price with a dealer.</p>
       </div>
       <div>
         <div class="vlist" id="vOut" aria-live="polite" aria-atomic="false"><p class="sr">Loading prices…</p><div class="skel" aria-hidden="true"></div><div class="skel" aria-hidden="true"></div><div class="skel" aria-hidden="true"></div></div>
@@ -284,23 +265,13 @@
     <div class="sr-bar"><div class="sr-find"><label class="sr-only" for="srQ">Search every car in the showroom</label><input type="search" id="srQ" placeholder="Search any car, e.g. Creta" autocomplete="off" enterkeyhint="search"></div><div class="sr-chips" id="srBodies" role="group" aria-label="Body type"></div><span class="sr-end"><span class="chip" id="srAsOf">Loading…</span><button class="btn ghost sm vreset" type="button" id="srReset" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg>Start over</button></span></div>
     <div class="sr-grid" id="srGrid"><p class="sr">Loading the showroom…</p><div class="skel" aria-hidden="true"></div><div class="skel" aria-hidden="true"></div><div class="skel" aria-hidden="true"></div><div class="skel" aria-hidden="true"></div></div>
     <p class="sr-note" id="srStar" hidden>* Mileage marked with a star is the ARAI figure that Autocar India lists, because the brochure gives none.</p>
-    <p class="sr-note">More brands are on the way. Prices are tentative ex-showroom figures: Jaipur from the maker's own Jaipur page where it has one, otherwise the maker's national price with no city named; Tata, Toyota, Maruti Suzuki, Volkswagen, Škoda, MG, Kia, Honda, Renault, Nissan, BYD and VinFast prices come from CarDekho's Jaipur price pages, each dated.</p>
+    <p class="sr-note">More brands are on the way. Prices are tentative ex-showroom figures, each dated (<a href="#faq">where they come from</a>).</p>
   </div>
 </section>
 <div class="sr-sheet" id="srSheet" role="dialog" aria-modal="true" aria-label="Car details" tabindex="-1"></div>
 <button class="sr-cmpbtn" id="srCmpBtn" type="button">Compare (0)</button>
 <div class="sr-toast" id="srToast" role="status" aria-live="polite"></div>
 
-<section class="reels s-dark" id="reels">
-  <div class="wrap">
-    <div>
-      <h2>Watch the reels on Instagram</h2>
-      <p>Short, buyer-first car guides in Hinglish. No information overload, just what you need to choose the right car and the right variant.</p>
-      <div class="cta" style="margin-top:22px"><a class="btn" href="https://www.instagram.com/gearstories.in/" target="_blank" rel="noopener"><svg width="20" height="20" aria-hidden="true"><use href="#insta"/></svg>Follow @gearstories.in</a></div>
-    </div>
-    <div class="phone" aria-hidden="true"><img src="img/studio-tall-600.webp" width="600" height="1069" alt="" loading="lazy"></div>
-  </div>
-</section>
 
 <section class="band s-white" id="faq">
   <div class="wrap faq">
@@ -384,7 +355,7 @@
         <h4>Where our numbers come from</h4>
         <dl>
           <div><dt>News</dt><dd>Headlines belong to their publishers.</dd></div>
-          <div><dt>Prices</dt><dd>Each maker's own website (Hyundai's Jaipur page; Mahindra's site names no city) or, for Tata, Toyota, Maruti Suzuki, Volkswagen, Škoda, MG, Kia, Honda, Renault, Nissan, BYD and VinFast, CarDekho's Jaipur price pages.</dd></div>
+          <div><dt>Prices</dt><dd>Ex-showroom, each dated. <a href="#faq">Where they come from</a>.</dd></div>
           <div><dt>Specs</dt><dd>Brochure specs, with mileage the brochure leaves out taken from the ARAI figures that Autocar India lists.</dd></div>
           <div><dt>Service</dt><dd>Spinny estimates (V3Cars for the XUV 7XO), each dated.</dd></div>
         </dl>
@@ -398,7 +369,7 @@
   </div>
 </footer>
 
-<script src="app.js?v=f25"></script>
+<script src="app.js?v=f26"></script>
 <script src="showroom.js?v=hz5"></script>
 </body>
 </html>
