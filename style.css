@@ -631,7 +631,7 @@ body.sr-car .c-pill{display:none}
 .rd-tbl thead th small{display:block;font:400 12.5px/1.35 var(--body);color:var(--muted);margin-top:4px}
 .rd-tbl tbody th{font-weight:500;color:var(--muted);width:30%}
 .rd-tbl td{font-variant-numeric:tabular-nums}
-.rd-tbl td.best{font-weight:700;color:var(--ink);background:rgba(201,162,75,.14)}
+.rd-tbl td.rd-best{font-weight:700;color:var(--ink);background:rgba(201,162,75,.14)}
 .rd-tbl td.na{color:var(--muted);font-style:italic}
 .rd-foot p{margin:0 0 6px}
 @media(max-width:900px){.rd-out{grid-template-columns:minmax(0,1fr)}.rd-slots{grid-template-columns:minmax(0,1fr)}}

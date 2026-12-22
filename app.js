@@ -768,7 +768,7 @@
         var best=have.length>1&&same?(ax.flip?Math.min:Math.max).apply(null,have.map(function(r){return r[ax.k];})):null;
         return '<tr><th scope="row"><span class="term" data-t="'+(ax.k==='eff'&&have.length&&have.every(function(r){return r.effA;})?'arai':ax.t)+'">'+esc(ax.n)+'</span></th>'+list.map(function(r){
           if(r[ax.k]==null)return '<td class="na">Not published</td>';
-          var b=best!=null&&r[ax.k]===best; return '<td'+(b?' class="best"':'')+'>'+esc(ax.f(r))+(b?'<span class="sr"> (best of these)</span>':'')+'</td>';}).join('')+'</tr>';
+          var b=best!=null&&r[ax.k]===best; return '<td'+(b?' class="rd-best"':'')+'>'+esc(ax.f(r))+(b?'<span class="sr"> (best of these)</span>':'')+'</td>';}).join('')+'</tr>';
       }).join('');
       $('rdTbl').innerHTML=head+'<tbody>'+body+'</tbody>';
       var units={}; list.forEach(function(r){if(r.eff!=null)units[r.effU]=1;});
