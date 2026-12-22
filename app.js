@@ -304,7 +304,7 @@
   function moreWrap(html,n,what){return n?'<button class="vshowmore" type="button" data-more aria-expanded="false"><span>Show '+n+' more '+what+'</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="vmorebox" hidden>'+html+'</div>':'';}
   document.addEventListener('click',function(e){var b=e.target.closest('[data-more]'); if(!b)return; var box=b.nextElementSibling, op=box.hidden; box.hidden=!op; b.setAttribute('aria-expanded',op); var s=b.querySelector('span'); if(!b.dataset.t)b.dataset.t=s.textContent; s.textContent=op?'Show fewer':b.dataset.t; if(!op)b.scrollIntoView({block:'nearest',behavior:reduce?'auto':'smooth'});});
   function vcard(r,cls,label,sub,body){
-    return '<div class="vcard'+(cls?' '+cls:'')+'"><div class="vmain">'+(label?(/^<span class="trophy/.test(label)?label:'<span class="best">'+label+'</span>'):'')+'<h4>'+esc(famName(r))+'</h4><div class="v">'+esc(r.v)+' · '+esc(r.fuel||'')+(r.gear?' '+esc(r.gear):'')+(r.ps?' · '+r.ps+' PS':'')+(r.seats?' · '+r.seats+' seats':'')+'</div>'+
+    return '<div class="vcard'+(cls?' '+cls:'')+'" data-flip-id="'+esc(r.m+'|'+r.f+'|'+r.v)+'"><div class="vmain">'+(label?(/^<span class="trophy/.test(label)?label:'<span class="best">'+label+'</span>'):'')+'<h4>'+esc(famName(r))+'</h4><div class="v">'+esc(r.v)+' · '+esc(r.fuel||'')+(r.gear?' '+esc(r.gear):'')+(r.ps?' · '+r.ps+' PS':'')+(r.seats?' · '+r.seats+' seats':'')+'</div>'+
       '<div class="vtags"><span class="vsc" title="GearStories score out of 100">Score '+Math.round(r.u)+'</span>'+reasons(r).map(function(w){return '<span>'+esc(w)+'</span>';}).join('')+'</div>'+body+revHTML(r)+
       '</div><div class="price">'+priceTxt(r.p)+(sub?'<span class="psub">'+sub+'</span>':'')+'</div></div>';
   }
@@ -349,7 +349,8 @@
       return vcard(r,'','','saves '+moneyTxt(lead.p-r.p),'<dl class="vmen"><dt>Next to our pick</dt><dd>'+esc('You save '+moneyTxt(lead.p-r.p)+(d.minus.length?'. Trade-off: '+said(d.minus.slice(0,2)).join('; '):'')+'.')+'</dd></dl>');}).join('');
     if(P.str.length)x+='<p class="vsplit">Stretch a little</p>'+P.str.map(function(r){var d=diffs(lead,r);
       return vcard(r,'','',moneyTxt(r.p-bud)+' over budget','<dl class="vmen"><dt>Worth the wait?</dt><dd>'+esc('Save '+moneyTxt(r.p-bud)+' more and you get '+famName(r)+' '+r.v+(d.plus.length?': '+said(d.plus.slice(0,3)).join('; '):'')+'.'+(d.minus.length?' The catch: '+said(d.minus.slice(0,1)).join('')+'.':''))+'</dd></dl>');}).join('');
-    el.innerHTML=h+moreWrap(x,xn,xn===1?'option':'options');
+    var html=h+moreWrap(x,xn,xn===1?'option':'options');
+    (window.gsFlip||function(a,b,f){f();})(el,'.vcard[data-flip-id]',function(){el.innerHTML=html;});
     F.last={bud:budget(),fuel:fuel,tr:tr,picks:P.picks.map(function(r){return r.bn+' '+famName(r)+' '+r.v;})}; if(window.gsConsultFill)window.gsConsultFill();
     if(fresh){el.classList.remove('vin'); void el.offsetWidth; el.classList.add('vin');}
     sumDraw(); drawEye();
@@ -573,6 +574,34 @@
     var cars=0; ((br&&br.brands)||[]).forEach(function(b){cars+=b.models||0;}); if(cars)fig('fgCars',String(cars),'from '+br.brands.length+' brands');
     var lo=F.rows.reduce(function(a,r){return !a||r.p<a.p?r:a;},null); if(lo)fig('fgLow',lakhTxt(Math.floor(lo.p/1e3)/100),famName(lo));
   }).catch(function(){$('vOut').innerHTML='<p class="note">Prices couldn\'t load. Please refresh the page.</p>';});
+
+
+  /* ---------- Motion: results glide to their new places (GSAP core + Flip only, loaded after the page is idle).
+     Off when Reduce Motion is on; if GSAP doesn't load, lists simply redraw in place. ---------- */
+  var gsLoad=function(list){return new Promise(function(res,rej){var i=0;(function next(){if(i>=list.length)return rej(new Error('load failed')); var it=list[i++], s=document.createElement('script'); s.src=it[0]; if(it[1]){s.integrity=it[1]; s.crossOrigin='anonymous';} s.onload=function(){res();}; s.onerror=function(){s.remove(); next();}; document.head.appendChild(s);})();});};
+  var GS={ready:false};
+  (function(){
+    if(reduce||!window.Promise)return;
+    var V='3.13.0', H={'gsap.min.js':'sha384-HOvlOYPIs/zjoIkWUGXkVmXsjr8GuZLV+Q+rcPwmJOVZVpvTSXQChiN4t9Euv9Vc','Flip.min.js':'sha384-lg3+EgIwmxYq9YD4ix279pdUEasqmOS17fF+2mI/NEg6JHkawYaWYpJ6nKZenPOy'};
+    var src=function(f){return [['https://cdn.jsdelivr.net/npm/gsap@'+V+'/dist/'+f,H[f]],['https://cdnjs.cloudflare.com/ajax/libs/gsap/'+V+'/'+f,H[f]]];};
+    var go=function(){gsLoad(src('gsap.min.js')).then(function(){return gsLoad(src('Flip.min.js'));}).then(function(){if(window.gsap&&window.Flip){gsap.registerPlugin(Flip); GS.ready=true;}}).catch(function(){});};
+    var later=function(){(window.requestIdleCallback||function(f){setTimeout(f,600);})(go,{timeout:3000});};
+    if(document.readyState==='complete')later(); else window.addEventListener('load',later);
+  })();
+  /* Redraw a list; cards that carry the same data-flip-id before and after glide from their old place, new ones fade in */
+  window.gsFlipOn=function(){return GS.ready;};
+  window.gsFlip=function(box,sel,draw){
+    if(!GS.ready||!box){draw(); return;}
+    var old=[].slice.call(box.querySelectorAll(sel)), ids=old.map(function(e){return e.getAttribute('data-flip-id');}).join('|');
+    if(!old.length){draw(); return;}
+    var st=Flip.getState(old); draw();
+    var nu=[].slice.call(box.querySelectorAll(sel));
+    if(!nu.length||nu.map(function(e){return e.getAttribute('data-flip-id');}).join('|')===ids)return;
+    nu.forEach(function(e){e.style.transition='none';});
+    Flip.from(st,{targets:nu,duration:.55,ease:'power3.inOut',stagger:.025,absolute:false,
+      onEnter:function(els){return gsap.fromTo(els,{opacity:0,y:12},{opacity:1,y:0,duration:.35,ease:'power2.out'});},
+      onComplete:function(){nu.forEach(function(e){e.style.transition='';});}});
+  };
 
   /* Free 15-minute call: builds a WhatsApp click-to-chat message from the form. Nothing is sent to or kept by this site.
      The number and the free-slot count live in data/consult.json and are changed by hand. */

@@ -88,7 +88,7 @@
   function card(m,bid,bname){
     var fam=m.families.filter(function(f){return f.kind!=='base'}).map(function(f){return f.name}).join(' · ');
     var pu=m.psMin?'PS':(m.kwMin?'kW':'PS'), lo=m.psMin||m.kwMin, hi=m.psMin?m.psMax:m.kwMax; var ps=lo?(lo===hi?lo:lo+'–'+hi):'—';
-    return '<button type="button" class="sr-card" data-b="'+esc(bid)+'" data-m="'+esc(m.id)+'"><span class="body">'+(bname?esc(bname)+' · ':'')+(m.channel?esc(m.channel)+' · ':'')+esc(m.body)+' · '+esc(m.fuels.join(', '))+'</span><h3>'+esc(m.name)+'</h3><span class="fams">'+(fam?'Also: '+esc(fam):'&nbsp;')+'</span>'+
+    return '<button type="button" class="sr-card" data-b="'+esc(bid)+'" data-m="'+esc(m.id)+'" data-flip-id="'+esc(bid+'|'+m.id)+'"><span class="body">'+(bname?esc(bname)+' · ':'')+(m.channel?esc(m.channel)+' · ':'')+esc(m.body)+' · '+esc(m.fuels.join(', '))+'</span><h3>'+esc(m.name)+'</h3><span class="fams">'+(fam?'Also: '+esc(fam):'&nbsp;')+'</span>'+
       '<span class="rows"><span class="row"><span>Power</span><b>'+(ps==='—'?'—':esc(String(ps).replace('.0',''))+' '+pu)+'</b></span>'+effRow(bid,m)+'<span class="row"><span>Length</span><b>'+(m.length?esc(m.length)+' mm':'—')+'</b></span><span class="row"><span>Trims</span><b>'+esc(trimTxt(m))+'</b></span></span>'+
       '<span class="pfoot">'+(m.fromJaipur?'<span class="pl">From</span><b>'+lakh(m.fromJaipur)+'</b><span class="pc">ex-showroom '+(m.priceNoCity?'(no city named)':'Jaipur')+'</span>':'<span class="pl">Price</span><b class="na">Not listed yet</b>')+'</span></button>';
   }
@@ -104,15 +104,16 @@
         if(!search.on||norm(search.q)!==q)return;
         var hits=[]; all.forEach(function(x){x.ix.models.forEach(function(m){var hay=norm(x.b.name+' '+m.name+' '+m.families.map(function(f){return f.name}).join(' ')); if(hay.indexOf(q)>=0||norm(m.name+x.b.name).indexOf(q)>=0)hits.push({m:m,b:x.b})})});
         $('#srAsOf').textContent=hits.length+(hits.length===1?' car matches':' cars match');
-        $('#srGrid').innerHTML=hits.map(function(h){return card(h.m,h.b.id,h.b.name)}).join('')||'<p class="sr-note">No car in our showroom matches "'+esc(search.q)+'" yet. Try a shorter name, like Creta or Thar.</p>';
-        cardsIn(now);
+        var ht=hits.map(function(h){return card(h.m,h.b.id,h.b.name)}).join('')||'<p class="sr-note">No car in our showroom matches "'+esc(search.q)+'" yet. Try a shorter name, like Creta or Thar.</p>';
+        cardsIn(redraw(ht)||now);
       });
     }
     var ms=brandIdx.models.filter(function(m){return body==='All'||m.body===body||(body==='Electric'&&isEV(m))});
     $('#srAsOf').textContent=brandIdx.models.length+' models · from '+brandIdx.name+' brochures';
-    $('#srGrid').innerHTML=ms.map(function(m){return card(m,curBrand.id,'')}).join('');
-    cardsIn(now);
+    cardsIn(redraw(ms.map(function(m){return card(m,curBrand.id,'')}).join(''))||now);
   }
+  /* Redraw the grid; cars already on screen glide to their new places (see gsFlip in app.js). True when they did. */
+  function redraw(html){var g=$('#srGrid'), fl=!!g.querySelector('.sr-card')&&!!window.gsFlipOn&&window.gsFlipOn(); (window.gsFlip||function(a,b,f){f()})(g,'.sr-card[data-flip-id]',function(){g.innerHTML=html}); return fl}
   function cardsIn(now){
     var cards=$$('#srGrid .sr-card');
     if(now){cards.forEach(function(c){c.classList.add('in')}); return;}
