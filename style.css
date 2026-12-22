@@ -607,3 +607,32 @@ body.sr-car .c-pill{display:none}
 @media(max-width:720px){.c-pill{right:12px}.c-pill .cp-l{display:none}.c-pill .cp-s{display:inline}.c-pill a{font-size:13px;padding-left:14px}}
 @media(prefers-reduced-motion:reduce){.c-pill{transition:none}.c-pill a i{animation:none}}
 
+
+/* Radar compare */
+.rd-pick{padding:28px}
+.rd-slots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.rd-slot select+select{margin-top:10px}
+.rd-sw{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:8px;vertical-align:0}
+.rd-acts{display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin-top:18px}
+.rd-acts .note{margin:0;color:var(--muted);font-size:15px}
+.rd-out{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:24px;margin-top:24px;align-items:start}
+.rd-chart,.rd-fig{padding:28px}
+.rd-box{position:relative;width:100%;max-width:520px;margin:0 auto;aspect-ratio:1/1}
+.rd-box canvas{width:100%!important;height:100%!important}
+.rd-load{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:20px;margin:0;color:var(--muted);font-size:15px}
+.rd-leg{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 18px;margin:10px 0 0;font-size:14px;font-weight:600}
+.rd-leg span{display:inline-flex;align-items:center;gap:8px}
+.rd-leg i{display:inline-block;width:22px;height:3px;border-radius:2px}
+.rd-fig h3{font-size:24px;letter-spacing:-.02em;margin-bottom:14px}
+.rd-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.rd-tbl{width:100%;border-collapse:collapse;font-size:15px}
+.rd-tbl th,.rd-tbl td{padding:12px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.rd-tbl thead th{font-family:var(--head);font-weight:600;font-size:15px;border-bottom:2px solid var(--label)}
+.rd-tbl thead th small{display:block;font:400 12.5px/1.35 var(--body);color:var(--muted);margin-top:4px}
+.rd-tbl tbody th{font-weight:500;color:var(--muted);width:30%}
+.rd-tbl td{font-variant-numeric:tabular-nums}
+.rd-tbl td.rd-best{font-weight:700;color:var(--ink);background:rgba(201,162,75,.14)}
+.rd-tbl td.na{color:var(--muted);font-style:italic}
+.rd-foot p{margin:0 0 6px}
+@media(max-width:900px){.rd-out{grid-template-columns:minmax(0,1fr)}.rd-slots{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:720px){.rd-pick,.rd-chart,.rd-fig{padding:20px}.rd-tbl{font-size:14px}.rd-tbl th,.rd-tbl td{padding:10px 5px}}

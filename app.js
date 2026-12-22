@@ -351,6 +351,7 @@
       return vcard(r,'','',moneyTxt(r.p-bud)+' over budget','<dl class="vmen"><dt>Worth the wait?</dt><dd>'+esc('Save '+moneyTxt(r.p-bud)+' more and you get '+famName(r)+' '+r.v+(d.plus.length?': '+said(d.plus.slice(0,3)).join('; '):'')+'.'+(d.minus.length?' The catch: '+said(d.minus.slice(0,1)).join('')+'.':''))+'</dd></dl>');}).join('');
     var html=h+moreWrap(x,xn,xn===1?'option':'options');
     (window.gsFlip||function(a,b,f){f();})(el,'.vcard[data-flip-id]',function(){el.innerHTML=html;});
+    F.lastPicks=P.picks.slice(0,3); if(window.gsRadarPodium)window.gsRadarPodium();
     F.last={bud:budget(),fuel:fuel,tr:tr,picks:P.picks.map(function(r){return r.bn+' '+famName(r)+' '+r.v;})}; if(window.gsConsultFill)window.gsConsultFill();
     if(fresh){el.classList.remove('vin'); void el.offsetWidth; el.classList.add('vin');}
     sumDraw(); drawEye();
@@ -570,7 +571,7 @@
     prep(); drawEyeModels();
     var ek=store.get('eye'); if(ek&&[].some.call($('eModel').options,function(o){return o.value===ek;})){$('eModel').value=ek; $('eModel').dispatchEvent(new Event('change')); var ev=store.get('eyeV'); if(ev&&[].some.call($('eVer').options,function(o){return o.value===ev;}))$('eVer').value=ev;}
     showBudget(); pick();
-    tilesDraw();
+    tilesDraw(); rdInit();
     var cars=0; ((br&&br.brands)||[]).forEach(function(b){cars+=b.models||0;}); if(cars)fig('fgCars',String(cars),'from '+br.brands.length+' brands');
     var lo=F.rows.reduce(function(a,r){return !a||r.p<a.p?r:a;},null); if(lo)fig('fgLow',lakhTxt(Math.floor(lo.p/1e3)/100),famName(lo));
   }).catch(function(){$('vOut').innerHTML='<p class="note">Prices couldn\'t load. Please refresh the page.</p>';});
@@ -602,6 +603,117 @@
       onEnter:function(els){return gsap.fromTo(els,{opacity:0,y:12},{opacity:1,y:0,duration:.35,ease:'power2.out'});},
       onComplete:function(){nu.forEach(function(e){e.style.transition='';});}});
   };
+
+  /* ---------- Radar compare: two or three versions on one chart (Chart.js, loaded when the section comes near).
+     Each axis runs from the lowest to the highest figure among every version of the same body type in our data;
+     price is flipped so the cheapest reaches furthest out. Missing figures are left off, never drawn as zero. ---------- */
+  var rdInit=function(){};
+  (function(){
+    var box=$('radar'); if(!box)return;
+    var COL=['#0F2A22','#B08A2E','#A3380B'], SHAPE=['circle','rectRot','triangle'], picks=[null,null,null], chart=null, lib=null;
+    var AX=[
+      {k:'ps',n:'Power',t:'ps',f:function(r){return r.ps+' PS';}},
+      {k:'eff',n:'Mileage',t:'mileage',f:function(r){return effTxt(r)+(r.effA?'*':'');}},
+      {k:'boot',n:'Boot',t:'boot',f:function(r){return r.boot+' litres';}},
+      {k:'gc',n:'Ground clearance',lab:['Ground','clearance'],t:'gc',f:function(r){return r.gc+' mm';}},
+      {k:'p',n:'Price',lab:['Price','(cheaper = out)'],t:'exshow',flip:true,f:function(r){return priceTxt(r.p);}}
+    ];
+    function rows(){return F.rows||[];}
+    function fill(i){
+      var m=$('rdM'+i), v=$('rdV'+i), k=m.value, vs=rows().filter(function(r){return r.m+'|'+r.f===k;}).sort(function(a,b){return a.p-b.p;});
+      v.disabled=!vs.length;
+      v.innerHTML=vs.length?vs.map(function(r){return '<option value="'+rows().indexOf(r)+'">'+esc(r.v)+' · '+priceTxt(r.p)+'</option>';}).join(''):'<option value="">'+(i<2?'Choose a car first':'Optional')+'</option>';
+    }
+    function read(){picks=[0,1,2].map(function(i){var v=$('rdV'+i).value; return v===''||$('rdV'+i).disabled?null:rows()[+v]||null;}); store.set('rd',JSON.stringify(picks.map(function(r){return r?r.m+'|'+r.f+'|'+r.v:'';})));}
+    function chosen(){return picks.filter(Boolean);}
+    function range(list,ax,unit){
+      var segs={}; list.forEach(function(r){segs[r.seg]=1;});
+      var vals=rows().filter(function(r){return segs[r.seg]&&r[ax.k]!=null&&(ax.k!=='eff'||r.effU===unit);}).map(function(r){return r[ax.k];});
+      return vals.length?[Math.min.apply(null,vals),Math.max.apply(null,vals)]:null;
+    }
+    function score(list,ax,r){
+      var v=r[ax.k]; if(v==null)return null;
+      var rg=range(list,ax,r.effU); if(!rg)return null;
+      var t=rg[1]===rg[0]?.5:(v-rg[0])/(rg[1]-rg[0]); if(ax.flip)t=1-t;
+      return Math.round(20+80*t);
+    }
+    function table(list){
+      var head='<thead><tr><th scope="col"><span class="sr">Spec</span></th>'+list.map(function(r,i){return '<th scope="col"><span class="rd-sw" style="background:'+COL[i]+'"></span>'+esc(r.bn+' '+famName(r))+'<small>'+esc(r.v)+'</small></th>';}).join('')+'</tr></thead>';
+      var body=AX.map(function(ax){
+        var have=list.filter(function(r){return r[ax.k]!=null;}), same=ax.k!=='eff'||have.every(function(r){return r.effU===have[0].effU;});
+        var best=have.length>1&&same?(ax.flip?Math.min:Math.max).apply(null,have.map(function(r){return r[ax.k];})):null;
+        return '<tr><th scope="row">'+esc(ax.n)+'</th>'+list.map(function(r){
+          if(r[ax.k]==null)return '<td class="na">Not published</td>';
+          var b=best!=null&&r[ax.k]===best; return '<td'+(b?' class="rd-best"':'')+'>'+esc(ax.f(r))+(b?'<span class="sr"> (best of these)</span>':'')+'</td>';}).join('')+'</tr>';
+      }).join('');
+      $('rdTbl').innerHTML=head+'<tbody>'+body+'</tbody>';
+      var units={}; list.forEach(function(r){if(r.eff!=null)units[r.effU]=1;});
+      $('rdFoot').innerHTML='<p>Bold marks the best of these cars on each row.'+(Object.keys(units).length>1?' Mileage in different units (kmpl, km/kg or km of range) isn\'t compared, so that row has no best.':'')+'</p>'+
+        list.map(function(r){return '<p>'+esc(r.bn+' '+famName(r))+' price: ex-showroom '+(r.nc?'(no city named)':'Jaipur')+', from '+esc(r.pso||'our price list')+(r.pd?', checked '+esc(r.pd):'')+'.</p>';}).join('')+
+        (list.some(function(r){return r.effA&&r.eff!=null;})?'<p>* Not from the brochure: the ARAI-certified figure that Autocar India lists, because the brochure gives none.</p>':'')+
+        '<p>Power, boot and ground clearance are the brochure figures. "Not published" means we have no figure for that version yet.</p>';
+    }
+    function scaleTxt(list){
+      if(list.length<2)return '';
+      var segs=[]; list.forEach(function(r){if(segs.indexOf(r.seg)<0)segs.push(r.seg);});
+      return 'Compared against every '+segs.join(' and ')+' version in our data ('+rows().filter(function(r){return segs.indexOf(r.seg)>=0;}).length.toLocaleString('en-IN')+' versions). Each car\'s mileage is placed among cars with the same unit.';
+    }
+    function draw(){
+      var list=chosen();
+      $('rdReset').hidden=!picks.some(Boolean)&&![0,1,2].some(function(i){return $('rdM'+i).value;});
+      $('rdHint').textContent=list.length<2?'Pick at least two cars to draw the chart.':'';
+      $('rdOut').hidden=list.length<2;
+      if(list.length<2){if(chart){chart.destroy(); chart=null;} return;}
+      table(list);
+      $('rdScale').textContent=scaleTxt(list);
+      $('rdLeg').innerHTML=list.map(function(r,i){return '<span><i style="background:'+COL[i]+'"></i>'+esc(r.bn+' '+famName(r))+'</span>';}).join('');
+      $('rdCan').setAttribute('aria-label','Radar chart comparing '+list.map(function(r){return r.bn+' '+famName(r)+' '+r.v;}).join(', ')+'. The table beside it gives every figure.');
+      if(!window.Chart)return need();
+      var ds=list.map(function(r,i){return {label:r.bn+' '+famName(r),data:AX.map(function(ax){return score(list,ax,r);}),raw:AX.map(function(ax){return r[ax.k]==null?'not published':ax.f(r);}),
+        borderColor:COL[i],backgroundColor:COL[i]+'1F',pointBackgroundColor:COL[i],pointBorderColor:'#FFFFFF',pointStyle:SHAPE[i],pointRadius:5,pointHoverRadius:7,borderWidth:2.5,spanGaps:false};});
+      if(chart){chart.data.datasets=ds; chart.update(reduce?'none':undefined); return;}
+      var narrow=innerWidth<420;
+      chart=new Chart($('rdCan'),{type:'radar',data:{labels:AX.map(function(a){return a.lab||a.n;}),datasets:ds},
+        options:{responsive:true,maintainAspectRatio:true,aspectRatio:1,animation:reduce?false:{duration:450,easing:'easeOutCubic'},layout:{padding:4},
+          plugins:{legend:{display:false},tooltip:{backgroundColor:'#0F2A22',titleColor:'#F4EFE4',bodyColor:'#F4EFE4',padding:10,
+            callbacks:{title:function(it){return AX[it[0].dataIndex].n;},label:function(it){return it.dataset.label+': '+it.dataset.raw[it.dataIndex];}}}},
+          scales:{r:{min:0,max:100,ticks:{display:false,stepSize:20},grid:{color:'#E2DACA'},angleLines:{color:'#E2DACA'},
+            pointLabels:{color:'#17201C',font:{family:'Inter',size:narrow?12:14,weight:'600'},padding:narrow?6:10}}}}});
+    }
+    function need(){
+      if(lib)return;
+      $('rdLoad').hidden=false; $('rdLoad').textContent='Loading the chart…';
+      var H='sha384-dug+JxfBvklEQdJ4AYuBBAIScUz0bVN73xpy273gcAwHjb3qI0fXmuYNaNfdyYJG';
+      lib=gsLoad([['https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.js',H],['https://unpkg.com/chart.js@4.4.1/dist/chart.umd.js',H]])
+        .then(function(){$('rdLoad').hidden=true; draw();})
+        .catch(function(){$('rdLoad').textContent='The chart didn\'t load on this visit. The table of figures still works.';});
+    }
+    rdInit=function(){
+      var opts={}, order=[];
+      rows().forEach(function(r){var k=r.m+'|'+r.f; if(!opts[r.b]){opts[r.b]={n:r.bn,l:{}}; order.push(r.b);} if(!opts[r.b].l[k])opts[r.b].l[k]=famName(r);});
+      var html=order.map(function(b){var l=opts[b].l; return '<optgroup label="'+esc(opts[b].n)+'">'+Object.keys(l).sort(function(x,y){return l[x].localeCompare(l[y]);}).map(function(k){return '<option value="'+esc(k)+'">'+esc(l[k])+'</option>';}).join('')+'</optgroup>';}).join('');
+      [0,1,2].forEach(function(i){
+        $('rdM'+i).innerHTML='<option value="">'+(i<2?'Choose a car':'Add a third car (optional)')+'</option>'+html; fill(i);
+        $('rdM'+i).addEventListener('change',function(){fill(i); read(); draw();});
+        $('rdV'+i).addEventListener('change',function(){read(); draw();});
+      });
+      var saved=[]; try{saved=JSON.parse(store.get('rd')||'[]')||[];}catch(e){}
+      saved.forEach(function(s,i){if(!s||i>2)return; var r=rows().filter(function(x){return x.m+'|'+x.f+'|'+x.v===s;})[0]; if(!r)return; $('rdM'+i).value=r.m+'|'+r.f; fill(i); $('rdV'+i).value=String(rows().indexOf(r));});
+      read(); draw();
+      $('rdReset').addEventListener('click',function(){
+        [0,1,2].forEach(function(i){$('rdM'+i).value=''; fill(i);});
+        read(); store.del('rd'); draw();
+        $('rdM0').focus();
+      });
+      var podium=$('rdPod'); podium.addEventListener('click',function(){
+        var P=F.lastPicks||[]; if(P.length<2)return;
+        [0,1,2].forEach(function(i){var r=P[i]; $('rdM'+i).value=r?r.m+'|'+r.f:''; fill(i); if(r)$('rdV'+i).value=String(rows().indexOf(r));});
+        read(); draw();
+      });
+      if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){if(es.some(function(e){return e.isIntersecting;})){io.disconnect(); if(chosen().length>=2)need();}},{rootMargin:'600px 0px'}); io.observe(box);}
+    };
+    window.gsRadarPodium=function(){var b=$('rdPod'); if(b)b.hidden=!(F.lastPicks&&F.lastPicks.length>=2);};
+  })();
 
   /* Free 15-minute call: builds a WhatsApp click-to-chat message from the form. Nothing is sent to or kept by this site.
      The number and the free-slot count live in data/consult.json and are changed by hand. */
