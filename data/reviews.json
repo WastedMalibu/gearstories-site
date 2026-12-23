@@ -1,5 +1,5 @@
 {
- "updated": "22 Dec 2026",
+ "updated": "23 Dec 2026",
  "cars": {
   "byd|sealion-7": [
    {
@@ -28,12 +28,39 @@
     "k": "Long-term"
    }
   ],
+  "renault|duster": [
+   {
+    "t": "Renault Duster Hybrid vs Toyota Hyryder Hybrid performance compared",
+    "p": "Autocar India",
+    "d": "2026-12-22",
+    "u": "https://www.autocarindia.com/auto-features/renault-duster-hybrid-vs-toyota-hyryder-hybrid-performance-compared-441453",
+    "k": "Comparison"
+   }
+  ],
   "toyota|fortuner-legender": [
    {
     "t": "JSW Combat PHEV vs Toyota Fortuner Legender: Which One Has Better Road Presence [Video]",
     "p": "CarTOQ",
     "d": "2026-12-22",
     "u": "https://www.cartoq.com/car-news/jsw-combat-vs-fortuner-legender-road-presence/",
+    "k": "Comparison"
+   }
+  ],
+  "toyota|hyryder": [
+   {
+    "t": "Renault Duster Hybrid vs Toyota Hyryder Hybrid performance compared",
+    "p": "Autocar India",
+    "d": "2026-12-22",
+    "u": "https://www.autocarindia.com/auto-features/renault-duster-hybrid-vs-toyota-hyryder-hybrid-performance-compared-441453",
+    "k": "Comparison"
+   }
+  ],
+  "volkswagen|virtus": [
+   {
+    "t": "India-made VW Virtus vs Polo Sedan: GNCAP results compared",
+    "p": "Autocar India",
+    "d": "2026-12-22",
+    "u": "https://www.autocarindia.com/auto-features/india-made-vw-virtus-vs-polo-sedan-gncap-results-compared-441454",
     "k": "Comparison"
    }
   ]
