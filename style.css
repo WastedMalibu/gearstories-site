@@ -614,3 +614,6 @@ body.sr-car .c-pill{display:none}
 .rd-foot p{margin:0 0 6px}
 @media(max-width:900px){.rd-out{grid-template-columns:minmax(0,1fr)}.rd-slots{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:720px){.rd-pick,.rd-chart,.rd-fig{padding:20px}.rd-tbl{font-size:14px}.rd-tbl th,.rd-tbl td{padding:10px 5px}}
+/* tidier line breaks: no lonely last word (24 Dec; older browsers ignore it) */
+h1,h2,h3,h4{text-wrap:pretty}
+p,li,dd,summary{text-wrap:pretty}

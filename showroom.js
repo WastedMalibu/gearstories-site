@@ -93,7 +93,15 @@
       '<span class="pfoot">'+(m.fromJaipur?'<span class="pl">From</span><b>'+lakh(m.fromJaipur)+'</b><span class="pc">ex-showroom '+(m.priceNoCity?'(no city named)':'Jaipur')+'</span>':'<span class="pl">Price</span><b class="na">Not listed yet</b>')+'</span></button>';
   }
   // Search every brand at once (the brand indexes are small and load on the first search)
-  var search={on:false,q:'',all:null};
+  var search={on:false,q:'',all:null,fz:null};
+  var fuseP=null, FH='sha384-jW+hAkzhRRnc5jsAFxsLkIxjcDi21dLsLrfJOwxbINN+4X6AwpIalvHkzDpniL28';
+  function fuseLoad(){
+    if(window.Fuse)return Promise.resolve();
+    if(fuseP)return fuseP;
+    var list=['https://cdn.jsdelivr.net/npm/fuse.js@7.1.0/dist/fuse.basic.min.js','https://unpkg.com/fuse.js@7.1.0/dist/fuse.basic.min.js'];
+    fuseP=new Promise(function(res,rej){var i=0;(function next(){if(i>=list.length){fuseP=null;return rej(new Error('fuse'));} var el=document.createElement('script'); el.src=list[i++]; el.integrity=FH; el.crossOrigin='anonymous'; el.onload=function(){window.Fuse?res():next()}; el.onerror=function(){el.remove();next()}; document.head.appendChild(el);})();});
+    return fuseP;
+  }
   function allIdx(){ if(!search.all) search.all=Promise.all(brands.map(function(b){return get(b.file).then(function(ix){return {b:b,ix:ix}})})); return search.all; }
   function norm(t){t=String(t||''); if(t.normalize)t=t.normalize('NFD').replace(/[\u0300-\u036f]/g,''); return t.toLowerCase().replace(/[^a-z0-9]+/g,'')}
   function grid(now){
@@ -103,9 +111,20 @@
       return allIdx().then(function(all){
         if(!search.on||norm(search.q)!==q)return;
         var hits=[]; all.forEach(function(x){x.ix.models.forEach(function(m){var hay=norm(x.b.name+' '+m.name+' '+m.families.map(function(f){return f.name}).join(' ')); if(hay.indexOf(q)>=0||norm(m.name+x.b.name).indexOf(q)>=0)hits.push({m:m,b:x.b})})});
-        $('#srAsOf').textContent=hits.length+(hits.length===1?' car matches':' cars match');
-        var ht=hits.map(function(h){return card(h.m,h.b.id,h.b.name)}).join('')||'<p class="sr-note">No car in our showroom matches "'+esc(search.q)+'" yet. Try a shorter name, like Creta or Thar.</p>';
-        cardsIn(redraw(ht)||now);
+        var show=function(hits,close){
+          if(!search.on||norm(search.q)!==q)return;
+          $('#srAsOf').textContent=close?(hits.length===1?'1 close match':hits.length+' close matches'):hits.length+(hits.length===1?' car matches':' cars match');
+          var ht=hits.map(function(h){return card(h.m,h.b.id,h.b.name)}).join('')||'<p class="sr-note">No car in our showroom matches "'+esc(search.q)+'" yet. Try a shorter name, like Creta or Thar.</p>';
+          if(close&&hits.length)ht='<p class="sr-note sr-close">No exact match for "'+esc(search.q)+'", so here are the closest names.</p>'+ht;
+          cardsIn(redraw(ht)||now);
+        };
+        if(hits.length||q.length<4)return show(hits,false);
+        // Typo-tolerant fallback (Fuse.js, loaded on the first search that finds nothing exact)
+        fuseLoad().then(function(){
+          if(!search.fz){var items=[]; all.forEach(function(x){x.ix.models.forEach(function(m){items.push({m:m,b:x.b,k:[norm(m.name),norm(x.b.name+m.name)].concat(m.families.map(function(f){return norm(f.name)}))})})}); search.fz=new window.Fuse(items,{keys:['k'],threshold:0.4,ignoreLocation:true,minMatchCharLength:2,includeScore:true});}
+          var r=search.fz.search(q), best=r.length?r[0].score:0;
+          show(r.filter(function(x){return x.score<=best+0.1}).slice(0,6).map(function(x){return x.item}),true);
+        }).catch(function(){show([],false)});
       });
     }
     var ms=brandIdx.models.filter(function(m){return body==='All'||m.body===body||(body==='Electric'&&isEV(m))});
