@@ -1,6 +1,6 @@
 {
  "about": "Reviewer points shown on finder cards as 'Reviewers say'. Written in GearStories' own words, never copied. Each point: t (one short sentence), src (publisher), u (https link to the review), d (YYYY-MM-DD the review was published). Keys are brand|family ids from data/finder.json, e.g. maruti-suzuki|swift. Keep at most 3 points per car. Never used for scores, specs or prices.",
- "updated": "2026-12-22",
+ "updated": "2026-12-24",
  "cars": {
   "mahindra|xev-9e": [
    {
@@ -48,6 +48,96 @@
     "src": "CarWale",
     "u": "https://www.carwale.com/tata-cars/punch-ev/expert-reviews/tata-punch-ev-long-term-review-introduction/",
     "d": "2026-12-21"
+   }
+  ],
+  "toyota|innova-hycross": [
+   {
+    "t": "The hybrid feels smooth, switching between electric and engine power without fuss, though the facelift's extra power is hard to notice.",
+    "src": "Autocar India",
+    "u": "https://www.autocarindia.com/car-reviews/toyota-innova-hycross-review-what-a-flex-440668",
+    "d": "2026-12-14"
+   },
+   {
+    "t": "All three rows are roomy and the boot stays usable with the third row up, but the flex-fuel version's fire extinguisher, in the front passenger footwell, takes away some footroom.",
+    "src": "Autocar India",
+    "u": "https://www.autocarindia.com/car-reviews/toyota-innova-hycross-review-what-a-flex-440668",
+    "d": "2026-12-14"
+   },
+   {
+    "t": "The top version's 18-inch tyres let sharp bumps into the cabin, and in a rough trip-computer test it went over 20% less far per litre on E85 than on E20. It also misses wireless charging and ventilated rear seats.",
+    "src": "Autocar India",
+    "u": "https://www.autocarindia.com/car-reviews/toyota-innova-hycross-review-what-a-flex-440668",
+    "d": "2026-12-14"
+   }
+  ],
+  "maruti-suzuki|e-vitara": [
+   {
+    "t": "In its first month in Mumbai, CarWale's long-term car covered 600 km at 7.1 km/kWh and gives about 300 to 400 km a charge in the city, with regen used often.",
+    "src": "CarWale",
+    "u": "https://www.carwale.com/maruti-suzuki-cars/e-vitara/expert-reviews/maruti-suzuki-e-vitara-long-term-city-report/",
+    "d": "2026-12-19"
+   },
+   {
+    "t": "Light steering makes it easy to drive in town, but the ride is firm, and the car moves around a lot over speed breakers and broken roads.",
+    "src": "CarWale",
+    "u": "https://www.carwale.com/maruti-suzuki-cars/e-vitara/expert-reviews/maruti-suzuki-e-vitara-long-term-city-report/",
+    "d": "2026-12-19"
+   },
+   {
+    "t": "A few cabin gaps: seat ventilation is buried in the touchscreen menus, the rear seats don't recline, the writer found rear headroom tight, and there's no front boot.",
+    "src": "CarWale",
+    "u": "https://www.carwale.com/maruti-suzuki-cars/e-vitara/expert-reviews/maruti-suzuki-e-vitara-long-term-city-report/",
+    "d": "2026-12-19"
+   }
+  ],
+  "kia|seltos": [
+   {
+    "t": "On running costs, the petrol manual is the better buy unless you'll drive well over 1 lakh km. At 15,000 km a year, the diesel manual takes about 9 years to earn back its extra price (claimed mileage, Delhi fuel prices).",
+    "src": "V3Cars",
+    "u": "https://www.v3cars.com/reviews/kia-seltos-petrol-vs-diesel-mileage-running-cost-which-is-better",
+    "d": "2026-12-22"
+   },
+   {
+    "t": "In the GTX (A) and X-Line (A), the diesel earns back its extra price over the petrol CVT in about 4.4 years at 15,000 km a year. If you mostly do short trips, check that a modern diesel's particulate filter suits you.",
+    "src": "V3Cars",
+    "u": "https://www.v3cars.com/reviews/kia-seltos-petrol-vs-diesel-mileage-running-cost-which-is-better",
+    "d": "2026-12-22"
+   }
+  ],
+  "maruti-suzuki|brezza": [
+   {
+    "t": "In CarWale's real-world test, the 1.0 turbo manual returned about 14.9 kmpl on a Navi Mumbai city loop and 17.3 kmpl on the Mumbai-Pune Expressway, around 16 kmpl overall.",
+    "src": "CarWale",
+    "u": "https://www.carwale.com/news/maruti-suzuki-brezza-10-turbo-manual-real-world-mileage-tested/",
+    "d": "2026-12-24"
+   },
+   {
+    "t": "Its trip computer read low, at 11.1 kmpl in the city and 15 kmpl on the highway, so the real figures were about 4 and 2 kmpl better.",
+    "src": "CarWale",
+    "u": "https://www.carwale.com/news/maruti-suzuki-brezza-10-turbo-manual-real-world-mileage-tested/",
+    "d": "2026-12-24"
+   }
+  ],
+  "renault|duster-hybrid": [
+   {
+    "t": "Autocar's timing put the Duster Hybrid at 0-100 kph in about 10 seconds, roughly 2 seconds quicker than the Hyryder Hybrid.",
+    "src": "Autocar India",
+    "u": "https://www.autocarindia.com/auto-features/renault-duster-hybrid-vs-toyota-hyryder-hybrid-performance-compared-441453",
+    "d": "2026-12-22"
+   },
+   {
+    "t": "It overtakes more easily than the Hyryder Hybrid, about 2.4 seconds faster from 40 to 100 kph, and its lead widens the faster you go.",
+    "src": "Autocar India",
+    "u": "https://www.autocarindia.com/auto-features/renault-duster-hybrid-vs-toyota-hyryder-hybrid-performance-compared-441453",
+    "d": "2026-12-22"
+   }
+  ],
+  "toyota|hyryder": [
+   {
+    "t": "Against the Duster Hybrid, the Hyryder Hybrid matched it up to about 40 kph but fell behind from 60 kph, taking about 12 seconds to 100 kph.",
+    "src": "Autocar India",
+    "u": "https://www.autocarindia.com/auto-features/renault-duster-hybrid-vs-toyota-hyryder-hybrid-performance-compared-441453",
+    "d": "2026-12-22"
    }
   ]
  }
