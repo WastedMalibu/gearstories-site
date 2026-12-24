@@ -411,7 +411,7 @@ footer.s-dark{background:linear-gradient(to bottom,#06110D calc(var(--blend-h)*0
   --field:#161d19;--field-line:rgba(226,194,122,.38);
   --arrow:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%23F4EFE4' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
 .hfind label{font:600 11px/1.2 var(--body);letter-spacing:.1em;text-transform:uppercase;color:#E2C27A;margin:0 0 6px 4px}
-.hfind select{color:#F4EFE4;min-height:46px;font-size:15px;padding-left:16px;background-color:var(--field)}
+.hfind select{color:#F4EFE4;min-height:46px;font-size:16px;padding-left:16px;background-color:var(--field)}
 .hfind select option{background:#161d19;color:#F4EFE4}
 .hfind .btn{min-height:46px;white-space:nowrap;padding:0 24px}
 .trust{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:8px 22px;margin:20px auto 0;padding:0;font-size:14px;color:var(--muted)}
@@ -617,3 +617,15 @@ body.sr-car .c-pill{display:none}
 /* tidier line breaks: no lonely last word (24 Dec; older browsers ignore it) */
 h1,h2,h3,h4{text-wrap:pretty}
 p,li,dd,summary{text-wrap:pretty}
+/* touch: pressed state, so a tap shows it landed (24 Dec) */
+button:not(:disabled):not(.sr-dr):active,a.btn:active,.qa summary:active,.fixes summary:active{transform:scale(.97);filter:brightness(.92);transition:transform .08s,filter .08s}
+.sr-dr:active{filter:brightness(.92)}
+@media(prefers-reduced-motion:reduce){button:not(:disabled):active,a.btn:active{transform:none}}
+/* grey placeholders while something loads; the words stay for screen readers (24 Dec) */
+[data-ld]{color:transparent!important;background-image:linear-gradient(90deg,rgba(23,32,28,.06) 25%,rgba(23,32,28,.11) 37%,rgba(23,32,28,.06) 63%)!important;background-size:400% 100%!important;animation:shimmer 1.4s ease infinite}
+.s-dark [data-ld],.hfind [data-ld]{background-image:linear-gradient(90deg,rgba(244,239,228,.07) 25%,rgba(244,239,228,.14) 37%,rgba(244,239,228,.07) 63%)!important}
+select[data-ld]{pointer-events:none}
+#srAsOf[data-ld]{min-width:132px;border-color:transparent}
+li[data-ld]{list-style:none;height:18px;border-radius:8px;margin:10px 0;max-width:420px}
+.rd-ph{display:block;width:72%;aspect-ratio:1/1;border-radius:50%;background:linear-gradient(90deg,rgba(23,32,28,.06) 25%,rgba(23,32,28,.11) 37%,rgba(23,32,28,.06) 63%);background-size:400% 100%;animation:shimmer 1.4s ease infinite}
+@media(prefers-reduced-motion:reduce){[data-ld],.rd-ph{animation:none}}

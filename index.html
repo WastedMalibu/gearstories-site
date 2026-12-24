@@ -24,8 +24,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600&family=Inter:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,600&family=Exo+2:ital,wght@1,800&text=Content%2C%20without%20the%20confusion.GearStories%20The%20Daily&display=swap">
-<link rel="stylesheet" href="style.css?v=f30">
-<link rel="stylesheet" href="showroom.css?v=hd4">
+<link rel="stylesheet" href="style.css?v=f31">
+<link rel="stylesheet" href="showroom.css?v=hd5">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"WebSite","name":"GearStories","url":"https://gearstories.in/","description":"Honest, buyer-first car advice for India: daily auto news, 5-year service costs, variant finder and brochure-based spec sheets.","sameAs":["https://www.instagram.com/gearstories.in/"]}
 </script>
@@ -111,7 +111,7 @@
         <div class="form">
           <div>
             <label for="sModel">Your car</label>
-            <select id="sModel">
+            <select id="sModel" data-ld>
               <option>Loading cars…</option>
             </select>
           </div>
@@ -203,9 +203,9 @@
     <div class="head"><div><h2 id="rdH">Compare on one chart</h2><p>Pick two or three cars. Each draws a shape, and the further a corner reaches, the better that car is on that point. Price is flipped, so the cheaper car reaches further out.</p></div></div>
     <div class="card rd-pick">
       <div class="rd-slots">
-        <div class="rd-slot"><span class="vlab"><i class="rd-sw" style="background:#0F2A22"></i>Car 1</span><label class="sr" for="rdM0">Car 1</label><select id="rdM0"><option value="">Loading cars…</option></select><label class="sr" for="rdV0">Car 1 version</label><select id="rdV0" disabled><option value="">Choose a car first</option></select></div>
-        <div class="rd-slot"><span class="vlab"><i class="rd-sw" style="background:#B08A2E"></i>Car 2</span><label class="sr" for="rdM1">Car 2</label><select id="rdM1"><option value="">Loading cars…</option></select><label class="sr" for="rdV1">Car 2 version</label><select id="rdV1" disabled><option value="">Choose a car first</option></select></div>
-        <div class="rd-slot"><span class="vlab"><i class="rd-sw" style="background:#A3380B"></i>Car 3 <span class="optl">(optional)</span></span><label class="sr" for="rdM2">Car 3</label><select id="rdM2"><option value="">Loading cars…</option></select><label class="sr" for="rdV2">Car 3 version</label><select id="rdV2" disabled><option value="">Optional</option></select></div>
+        <div class="rd-slot"><span class="vlab"><i class="rd-sw" style="background:#0F2A22"></i>Car 1</span><label class="sr" for="rdM0">Car 1</label><select id="rdM0" data-ld><option value="">Loading cars…</option></select><label class="sr" for="rdV0">Car 1 version</label><select id="rdV0" disabled><option value="">Choose a car first</option></select></div>
+        <div class="rd-slot"><span class="vlab"><i class="rd-sw" style="background:#B08A2E"></i>Car 2</span><label class="sr" for="rdM1">Car 2</label><select id="rdM1" data-ld><option value="">Loading cars…</option></select><label class="sr" for="rdV1">Car 2 version</label><select id="rdV1" disabled><option value="">Choose a car first</option></select></div>
+        <div class="rd-slot"><span class="vlab"><i class="rd-sw" style="background:#A3380B"></i>Car 3 <span class="optl">(optional)</span></span><label class="sr" for="rdM2">Car 3</label><select id="rdM2" data-ld><option value="">Loading cars…</option></select><label class="sr" for="rdV2">Car 3 version</label><select id="rdV2" disabled><option value="">Optional</option></select></div>
       </div>
       <div class="rd-acts"><button class="btn ghost sm" type="button" id="rdPod" hidden>Use my finder podium</button><button class="btn ghost sm" type="button" id="rdReset" hidden>Reset</button><p class="note" id="rdHint" aria-live="polite">Pick at least two cars to draw the chart.</p></div>
     </div>
@@ -262,7 +262,7 @@
       <div><p class="sr-kicker">Showroom</p><h2>Every trim. Every spec.</h2><p>Spec sheets, features, colours and warranty for each car, taken line by line from the maker's own brochures. Pick a car, choose a trim, and compare up to four.</p></div>
       <div class="sr-brands" id="srBrands" role="group" aria-label="Brand"></div>
     </div>
-    <div class="sr-bar"><div class="sr-find"><label class="sr-only" for="srQ">Search every car in the showroom</label><input type="search" id="srQ" placeholder="Search any car, e.g. Creta" autocomplete="off" enterkeyhint="search"></div><div class="sr-chips" id="srBodies" role="group" aria-label="Body type"></div><span class="sr-end"><span class="chip" id="srAsOf">Loading…</span><button class="btn ghost sm vreset" type="button" id="srReset" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg>Start over</button></span></div>
+    <div class="sr-bar"><div class="sr-find"><label class="sr-only" for="srQ">Search every car in the showroom</label><input type="search" id="srQ" placeholder="Search any car, e.g. Creta" autocomplete="off" enterkeyhint="search"></div><div class="sr-chips" id="srBodies" role="group" aria-label="Body type"></div><span class="sr-end"><span class="chip" id="srAsOf" data-ld>Loading…</span><button class="btn ghost sm vreset" type="button" id="srReset" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg>Start over</button></span></div>
     <div class="sr-grid" id="srGrid"><p class="sr">Loading the showroom…</p><div class="skel" aria-hidden="true"></div><div class="skel" aria-hidden="true"></div><div class="skel" aria-hidden="true"></div><div class="skel" aria-hidden="true"></div></div>
     <p class="sr-note" id="srStar" hidden>* Mileage marked with a star is the ARAI figure that Autocar India lists, because the brochure gives none.</p>
     <p class="sr-note">More brands are on the way. Prices are tentative ex-showroom figures, each dated (<a href="#faq">where they come from</a>).</p>
@@ -288,7 +288,7 @@
       <button class="vshowmore" type="button" id="qaMore" aria-expanded="false"><span>Show 2 more questions</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
       <details class="fixes"><summary>Corrections and changes</summary>
         <p>When we fix a figure or change how we show one, it goes here.</p>
-        <ol id="fixList"><li class="note">Loading…</li></ol>
+        <ol id="fixList"><li class="note" data-ld>Loading…</li></ol>
       </details>
     </div>
   </div>
@@ -368,7 +368,7 @@
   </div>
 </footer>
 
-<script src="app.js?v=f26"></script>
+<script src="app.js?v=f27"></script>
 <script src="showroom.js?v=hz6"></script>
 </body>
 </html>

@@ -1,5 +1,11 @@
 /* GearStories India site script */
 {
+  /* Grey placeholders: an element marked data-ld drops the mark the first time its content changes (24 Dec) */
+  Array.prototype.forEach.call(document.querySelectorAll('[data-ld]'),function(el){
+    if(!window.MutationObserver){el.removeAttribute('data-ld');return;}
+    var o=new MutationObserver(function(){el.removeAttribute('data-ld');o.disconnect();});
+    o.observe(el,{childList:true,subtree:true,characterData:true});
+  });
   /* 5-year scheduled service costs (₹) load from data/service.json: one entry per car, each with its own source and date.
      Each year is [low, high]; equal values mean the source gives one figure. */
   var svc={}, svcOrder=[];
@@ -665,7 +671,7 @@
     }
     function need(){
       if(lib)return;
-      $('rdLoad').hidden=false; $('rdLoad').textContent='Loading the chart…';
+      $('rdLoad').hidden=false; $('rdLoad').innerHTML='<span class="sr">Loading the chart…</span><span class="rd-ph" aria-hidden="true"></span>';
       var H='sha384-dug+JxfBvklEQdJ4AYuBBAIScUz0bVN73xpy273gcAwHjb3qI0fXmuYNaNfdyYJG';
       lib=gsLoad([['https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.js',H],['https://unpkg.com/chart.js@4.4.1/dist/chart.umd.js',H]])
         .then(function(){$('rdLoad').hidden=true; draw();})
