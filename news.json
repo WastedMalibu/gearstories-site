@@ -1,61 +1,93 @@
 {
-  "updated": "23 Dec 2026",
+  "updated": "24 Dec 2026",
   "items": [
     {
+      "tag": "News",
+      "title": "3 reasons to buy the JSW Combat, 3 not to",
+      "summary": "",
+      "publisher": "Autocar India",
+      "date": "24 Dec 2026",
+      "url": "https://www.autocarindia.com/auto-features/3-reasons-to-buy-the-jsw-combat-3-not-to-441456"
+    },
+    {
+      "tag": "Launch",
+      "title": "Mercedes GLE, GLS Facelifts India Launch On Jan 7th, 2027 – Details",
+      "summary": "Updated GLE and GLS SUVs are being introduced in India, around nine months after their global debut",
+      "publisher": "Rushlane",
+      "date": "24 Dec 2026",
+      "url": "https://www.rushlane.com/mercedes-gle-gls-facelifts-india-launch-on-jan-7th-2027-details-12563882.html"
+    },
+    {
+      "tag": "Launch",
+      "title": "Renault Boreal Scores 5 Stars In Latin NCAP: India Launch In Early 2027",
+      "summary": "",
+      "publisher": "CarTOQ",
+      "date": "24 Dec 2026",
+      "url": "https://www.cartoq.com/car-news/renault-boreal-five-star-latin-ncap/"
+    },
+    {
+      "tag": "EV",
+      "title": "3 All-New Tata EVs Confirmed For 2027: Safari.EV To Avinya X",
+      "summary": "",
+      "publisher": "CarTOQ",
+      "date": "24 Dec 2026",
+      "url": "https://www.cartoq.com/car-news/tata-evs-2027-safari-ev-nexon-ev-avinya/"
+    },
+    {
+      "tag": "Launch",
+      "title": "Upcoming Toyota launches and debuts in India in 2027",
+      "summary": "",
+      "publisher": "Autocar India",
+      "date": "24 Dec 2026",
+      "url": "https://www.autocarindia.com/car-news/upcoming-toyota-launches-and-debuts-in-india-in-2027-441661"
+    },
+    {
+      "tag": "News",
+      "title": "All-New Toyota Fortuner Ready For Official Reveal In 2027: What It'll Look Like",
+      "summary": "",
+      "publisher": "CarTOQ",
+      "date": "24 Dec 2026",
+      "url": "https://www.cartoq.com/car-news/toyota-fortuner-next-gen-2027-renders-features/"
+    },
+    {
+      "tag": "News",
+      "title": "India’s Ethanol Makers To Govt: Unable To Produce Enough Ethanol For E20 Petrol",
+      "summary": "",
+      "publisher": "CarTOQ",
+      "date": "23 Dec 2026",
+      "url": "https://www.cartoq.com/car-news/india-ethanol-makers-maize-imports-e20-petrol/"
+    },
+    {
+      "tag": "EV",
+      "title": "7 Lakh Discount On Toyota eBella: India's Most Discounted Mass Market EV",
+      "summary": "",
+      "publisher": "CarTOQ",
+      "date": "23 Dec 2026",
+      "url": "https://www.cartoq.com/car-news/toyota-ebella-rs-7-lakh-discount/"
+    },
+    {
+      "tag": "Spy shots",
+      "title": "Maruti Fronx facelift spied with new details",
+      "summary": "",
+      "publisher": "Autocar India",
+      "date": "23 Dec 2026",
+      "url": "https://www.autocarindia.com/car-news/maruti-fronx-facelift-spied-with-new-details-441662"
+    },
+    {
+      "tag": "Spy shots",
+      "title": "2027 Tata Nexon interior spied with bigger touchscreen",
+      "summary": "",
+      "publisher": "Autocar India",
+      "date": "23 Dec 2026",
+      "url": "https://www.autocarindia.com/car-news/2027-tata-nexon-interior-spied-with-bigger-touchscreen-441659"
+    },
+    {
       "tag": "Sales",
-      "title": "Kia Seltos accounts for 40 percent of brand's CY2026 sales",
+      "title": "Kia Seltos accounts for 40 percent of brand’s 2026 sales so far",
       "summary": "",
       "publisher": "Autocar India",
       "date": "23 Dec 2026",
       "url": "https://www.autocarindia.com/car-news/kia-seltos-accounts-for-40-percent-of-brands-cy2026-sales-441658"
-    },
-    {
-      "tag": "Sales",
-      "title": "Fleet-spec Limo Green makes up over 50 percent of Vinfast India sales in FY27",
-      "summary": "",
-      "publisher": "Autocar India",
-      "date": "23 Dec 2026",
-      "url": "https://www.autocarindia.com/car-news/fleet-spec-limo-green-makes-up-over-50-percent-of-vinfast-india-sales-in-fy27-441656"
-    },
-    {
-      "tag": "News",
-      "title": "New Mahindra Beacon teaser reveals fresh design details",
-      "summary": "",
-      "publisher": "Autocar India",
-      "date": "23 Dec 2026",
-      "url": "https://www.autocarindia.com/car-news/new-mahindra-beacon-teaser-reveals-fresh-design-details-441657"
-    },
-    {
-      "tag": "News",
-      "title": "Indian YouTuber Builds Bugatti La Voiture Noire Replica Using BMW 3 Series [Video]",
-      "summary": "",
-      "publisher": "CarTOQ",
-      "date": "23 Dec 2026",
-      "url": "https://www.cartoq.com/car-life/indian-youtuber-builds-bugatti-la-voiture-noire-replica-bmw-3-series/"
-    },
-    {
-      "tag": "Launch",
-      "title": "Mercedes-Benz GLE, GLS facelifts India launch on January 7",
-      "summary": "",
-      "publisher": "Autocar India",
-      "date": "23 Dec 2026",
-      "url": "https://www.autocarindia.com/car-news/mercedes-benz-gle-gls-facelifts-india-launch-on-january-7-441655"
-    },
-    {
-      "tag": "Launch",
-      "title": "Upcoming Jeep launches and debuts in India in 2027",
-      "summary": "",
-      "publisher": "Autocar India",
-      "date": "23 Dec 2026",
-      "url": "https://www.autocarindia.com/car-news/upcoming-jeep-launches-and-debuts-in-india-in-2027-441654"
-    },
-    {
-      "tag": "Spy shots",
-      "title": "Maruti YMC 7-Seat Electric Car Spied On TVC Shoot At CapeTown: Launching At Bharat Mobility Expo In February",
-      "summary": "",
-      "publisher": "CarTOQ",
-      "date": "23 Dec 2026",
-      "url": "https://www.cartoq.com/car-news/maruti-ymc-samurai-electric-mpv-spied-cape-town/"
     },
     {
       "tag": "Launch",
@@ -64,22 +96,6 @@
       "publisher": "Rushlane",
       "date": "23 Dec 2026",
       "url": "https://www.rushlane.com/maruti-fronx-cng-facelift-spied-with-new-alloy-wheel-design-before-launch-12563833.html"
-    },
-    {
-      "tag": "EV",
-      "title": "Brand New Toyota eBella Electric SUV Available At A HUGE Rs 6 Lakh Discount",
-      "summary": "",
-      "publisher": "CarTOQ",
-      "date": "23 Dec 2026",
-      "url": "https://www.cartoq.com/car-news/toyota-ebella-rs-6-lakh-discount/"
-    },
-    {
-      "tag": "News",
-      "title": "Tata Sierra With 260 BHP Fortuner Diesel Engine On Video",
-      "summary": "",
-      "publisher": "CarTOQ",
-      "date": "23 Dec 2026",
-      "url": "https://www.cartoq.com/car-life/260-bhp-tata-sierra-toyota-fortuner-engine-restomod/"
     },
     {
       "tag": "Spy shots",
@@ -104,22 +120,6 @@
       "publisher": "MotorBeam",
       "date": "22 Dec 2026",
       "url": "https://www.motorbeam.com/toyota-innova-hycross-limo-launched-price/"
-    },
-    {
-      "tag": "Launch",
-      "title": "Toyota Innova HyCross Limo Launch Price Rs 19.99 L – For Taxi Segment",
-      "summary": "After launching Innova Crysta Limo for Rs 19.95 lakh, Toyota has just launched Innova Hycross Limo for Rs 19.99 lakh with Flex Hybrid engine",
-      "publisher": "Rushlane",
-      "date": "22 Dec 2026",
-      "url": "https://www.rushlane.com/toyota-innova-hycross-limo-launch-price-rs-19-99-l-for-taxi-segment-12563798.html"
-    },
-    {
-      "tag": "Launch",
-      "title": "New Midsize SUV Launches In 2027 – Hyundai, Maruti, JSW, Kia, Jeep-Tata",
-      "summary": "The mid-size segment will see some action in 2027, as manufacturers like Hyundai, Maruti, Kia and Jaecoo plan new launches",
-      "publisher": "Rushlane",
-      "date": "22 Dec 2026",
-      "url": "https://www.rushlane.com/new-midsize-suv-launches-in-2027-hyundai-maruti-jsw-kia-jeep-tata-12563451.html"
     }
   ]
 }
