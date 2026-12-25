@@ -4,7 +4,9 @@ on:
   push:
     branches: [main]
   schedule:
-    - cron: "17 2 * * *"  # every day at 7:47 AM IST (2:17 AM UTC), off the busy top of the hour
+    - cron: "31 2 * * *"  # every day at 8:01 AM IST (2:31 AM UTC), off the busy top of the hour
+    - cron: "43 3 * * *"  # backup at 9:13 AM IST, in case GitHub runs the first one late or skips it
+    - cron: "37 4 * * *"  # second backup at 10:07 AM IST; a repeat run only refreshes the same 15 stories
   workflow_dispatch:       # lets you run it by hand from the Actions tab
 
 concurrency:
