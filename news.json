@@ -1,29 +1,101 @@
 {
-  "updated": "25 Dec 2026",
+  "updated": "26 Dec 2026",
   "items": [
     {
       "tag": "EV",
-      "title": "Rajasthan CM Checks Out All-New Honda Alpha EV",
+      "title": "Tesla Model Y L vs Mercedes-Benz GLC Electric: Real-world range compared",
       "summary": "",
-      "publisher": "CarTOQ",
-      "date": "25 Dec 2026",
-      "url": "https://www.cartoq.com/car-news/honda-alpha-ev-launched-price-india/"
-    },
-    {
-      "tag": "Launch",
-      "title": "Hyundai Bayon CNG Spied Ahead Of January 2027 Launch",
-      "summary": "",
-      "publisher": "CarTOQ",
-      "date": "25 Dec 2026",
-      "url": "https://www.cartoq.com/car-news/hyundai-bayon-cng-spied-january-2027-launch/"
+      "publisher": "Autocar India",
+      "date": "26 Dec 2026",
+      "url": "https://www.autocarindia.com/auto-features/tesla-model-y-l-vs-mercedes-benz-glc-electric-real-world-range-compared-441458"
     },
     {
       "tag": "EV",
-      "title": "3 New Electric SUVs Confirmed For January 2027",
+      "title": "Mahindra Beacon Flagship Electric SUV: What It Will Look Like",
       "summary": "",
       "publisher": "CarTOQ",
-      "date": "25 Dec 2026",
-      "url": "https://www.cartoq.com/car-news/electric-suvs-january-beacon-safari-ev-ioniq-p/"
+      "date": "26 Dec 2026",
+      "url": "https://www.cartoq.com/car-news/mahindra-beacon-expected-design-features/"
+    },
+    {
+      "tag": "News",
+      "title": "EVs, CNG lead growth as petrol and diesel lose share in 2026",
+      "summary": "",
+      "publisher": "Autocar India",
+      "date": "26 Dec 2026",
+      "url": "https://www.autocarindia.com/industry/evs-cng-lead-growth-as-petrol-and-diesel-lose-share-in-2026-441688"
+    },
+    {
+      "tag": "Upcoming",
+      "title": "4 Upcoming Kia Cars Of 2027: Carnival Hybrid To All New Sonet",
+      "summary": "",
+      "publisher": "CarTOQ",
+      "date": "26 Dec 2026",
+      "url": "https://www.cartoq.com/car-news/upcoming-kia-cars-launching-2027/"
+    },
+    {
+      "tag": "Sales",
+      "title": "India PV sales set to hit record 5 million units in 2026",
+      "summary": "",
+      "publisher": "Autocar India",
+      "date": "26 Dec 2026",
+      "url": "https://www.autocarindia.com/industry/india-pv-sales-set-to-hit-record-5-million-units-in-2026-441684"
+    },
+    {
+      "tag": "EV",
+      "title": "Maruti Samurai (YMC) 7-Seat Electric Car: Fresh Renders Out",
+      "summary": "",
+      "publisher": "CarTOQ",
+      "date": "26 Dec 2026",
+      "url": "https://www.cartoq.com/car-news/maruti-samurai-ymc-electric-mpv-renders/"
+    },
+    {
+      "tag": "News",
+      "title": "Top 20 CNG Cars Nov 2026 – Ertiga, Brezza, Nexon, Aura, Exter, Clavis, Vitara, Aeris, XUV 3XO",
+      "summary": "Maruti Suzuki swept the top five positions in November 2026, while Hyundai Aura recorded the highest CNG share",
+      "publisher": "Rushlane",
+      "date": "26 Dec 2026",
+      "url": "https://www.rushlane.com/top-20-cng-cars-nov-2026-ertiga-brezza-nexon-aura-exter-12564002.html"
+    },
+    {
+      "tag": "Launch",
+      "title": "2027 Maruti Car Launches – Fronx, WagonR, YMC, Y43, G Vitara, Jimny",
+      "summary": "Maruti Suzuki is set to further strengthen its SUV portfolio with the Fronx facelift, Grand Vitara facelift and new Y43 compact SUV planned for launch",
+      "publisher": "Rushlane",
+      "date": "26 Dec 2026",
+      "url": "https://www.rushlane.com/2027-maruti-car-launches-fronx-wagonr-ymc-y43-g-vitara-jimny-12563582.html"
+    },
+    {
+      "tag": "Launch",
+      "title": "Upcoming Nissan launches in 2027",
+      "summary": "",
+      "publisher": "Autocar India",
+      "date": "26 Dec 2026",
+      "url": "https://www.autocarindia.com/car-news/upcoming-nissan-launches-in-2027-441667"
+    },
+    {
+      "tag": "News",
+      "title": "India's First Honda ALPHA Delivered Even Before 'Official Deliveries' Begin",
+      "summary": "",
+      "publisher": "CarTOQ",
+      "date": "26 Dec 2026",
+      "url": "https://www.cartoq.com/car-news/honda-alpha-first-delivery-india/"
+    },
+    {
+      "tag": "Launch",
+      "title": "Hyundai Ioniq P Testing Continues Ahead Of Launch – New Details",
+      "summary": "In addition to the advanced Pleos setup, Ioniq P will also get other premium features including Level 2 ADAS",
+      "publisher": "Rushlane",
+      "date": "26 Dec 2026",
+      "url": "https://www.rushlane.com/hyundai-ioniq-p-testing-continues-ahead-of-launch-new-details-12563982.html"
+    },
+    {
+      "tag": "EV",
+      "title": "12 Upcoming Electric Cars Launching In India In 2027: Mahindra Beacon To Maruti YMC",
+      "summary": "",
+      "publisher": "CarTOQ",
+      "date": "26 Dec 2026",
+      "url": "https://www.cartoq.com/car-news/upcoming-electric-cars-india-2027/"
     },
     {
       "tag": "Comparison",
@@ -32,14 +104,6 @@
       "publisher": "Autocar India",
       "date": "25 Dec 2026",
       "url": "https://www.autocarindia.com/auto-features/jsw-combat-vs-toyota-fortuner-whose-top-spec-trim-offers-more-441462"
-    },
-    {
-      "tag": "Price change",
-      "title": "Flex-Fuel Vehicles Get Up To Rs 1 Lakh Subsidy In This State: WagonR, Innova Hycross Get 1 Lakh Cheaper!",
-      "summary": "",
-      "publisher": "CarTOQ",
-      "date": "25 Dec 2026",
-      "url": "https://www.cartoq.com/car-news/bihar-flex-fuel-vehicle-subsidy-explained/"
     },
     {
       "tag": "Launch",
@@ -51,75 +115,11 @@
     },
     {
       "tag": "News",
-      "title": "Toyota Urban Cruiser Hyryder Hybrid Gets Rs. 4 Lakh Discount",
-      "summary": "",
-      "publisher": "CarTOQ",
-      "date": "25 Dec 2026",
-      "url": "https://www.cartoq.com/car-news/toyota-urban-cruiser-hyryder-discounts-rs-4-lakh/"
-    },
-    {
-      "tag": "News",
       "title": "Top Five 7-seater EVs under Rs 30 lakh",
       "summary": "",
       "publisher": "Autocar India",
       "date": "25 Dec 2026",
       "url": "https://www.autocarindia.com/auto-features/top-five-7-seater-evs-under-rs-30-lakh-441466"
-    },
-    {
-      "tag": "News",
-      "title": "3 reasons to buy the Jeep Wrangler, 2 reasons not to",
-      "summary": "",
-      "publisher": "Autocar India",
-      "date": "25 Dec 2026",
-      "url": "https://www.autocarindia.com/auto-features/3-reasons-to-buy-the-jeep-wrangler-2-reasons-not-to-441448"
-    },
-    {
-      "tag": "News",
-      "title": "Form over Function: Building a tribute to the Ferrari 375 F1",
-      "summary": "",
-      "publisher": "Autocar India",
-      "date": "25 Dec 2026",
-      "url": "https://www.autocarindia.com/auto-features/form-over-function-building-a-tribute-to-the-ferrari-375-f1-441464"
-    },
-    {
-      "tag": "News",
-      "title": "Tata Mulling Arena-Nexa Style Showrooms – Focus On Retail, Service",
-      "summary": "Having separate outlets will help boost customer satisfaction and improve the positioning of its premium models, including the upcoming Avinya range",
-      "publisher": "Rushlane",
-      "date": "25 Dec 2026",
-      "url": "https://www.rushlane.com/tata-mulling-arena-nexa-style-showrooms-focus-on-retail-service-12563917.html"
-    },
-    {
-      "tag": "Launch",
-      "title": "Kia Sonet Achieves 6 Lakh Sales Milestone Before New-Gen Launch",
-      "summary": "Sonet is Kia's second-largest sales driver, contributing over 25% to the brand's overall monthly sales",
-      "publisher": "Rushlane",
-      "date": "25 Dec 2026",
-      "url": "https://www.rushlane.com/kia-sonet-achieves-6-lakh-sales-milestone-before-new-gen-launch-12563915.html"
-    },
-    {
-      "tag": "Launch",
-      "title": "Upcoming Renault launches and debuts in 2027",
-      "summary": "",
-      "publisher": "Autocar India",
-      "date": "25 Dec 2026",
-      "url": "https://www.autocarindia.com/car-news/upcoming-renault-launches-and-debuts-in-2027-441673"
-    },
-    {
-      "tag": "Launch",
-      "title": "Skoda Peaq EV Spied Testing In India For The First Time – 2027 Launch?",
-      "summary": "In Europe, Skoda Peaq is priced starting from EUR 55K (Rs 55.5 Lakh) and it could be brought into the country via CBU route",
-      "publisher": "Rushlane",
-      "date": "24 Dec 2026",
-      "url": "https://www.rushlane.com/skoda-peaq-ev-spied-testing-in-india-for-the-first-time-2027-launch-12563902.html"
-    },
-    {
-      "tag": "Spy shots",
-      "title": "2027 Tata Nexon Spied With Larger TFT Cluster – 12.3″ Likely",
-      "summary": "Upcoming 2027 Tata Nexon update is spied with a TFT cluster that looks larger than the current 10.25-inch unit, suggesting 12.3-inch size",
-      "publisher": "Rushlane",
-      "date": "24 Dec 2026",
-      "url": "https://www.rushlane.com/2027-tata-nexon-spied-with-larger-tft-cluster-12-3-likely-12563896.html"
     }
   ]
 }
