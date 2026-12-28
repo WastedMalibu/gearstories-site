@@ -629,3 +629,8 @@ select[data-ld]{pointer-events:none}
 li[data-ld]{list-style:none;height:18px;border-radius:8px;margin:10px 0;max-width:420px}
 .rd-ph{display:block;width:72%;aspect-ratio:1/1;border-radius:50%;background:linear-gradient(90deg,rgba(23,32,28,.06) 25%,rgba(23,32,28,.11) 37%,rgba(23,32,28,.06) 63%);background-size:400% 100%;animation:shimmer 1.4s ease infinite}
 @media(prefers-reduced-motion:reduce){[data-ld],.rd-ph{animation:none}}
+/* Show a + on the finder's "More filters" and "How we score" rows, like the FAQ, so they read as tappable */
+.vmore>summary,.vhow>summary{list-style:none;justify-content:space-between;gap:12px}
+.vmore>summary::-webkit-details-marker,.vhow>summary::-webkit-details-marker{display:none}
+.vmore>summary::after,.vhow>summary::after{content:'+';flex:none;width:24px;height:24px;display:grid;place-items:center;border-radius:50%;border:1px solid var(--line);font:400 17px/1 var(--body);color:#7A5A12;transition:transform .2s}
+.vmore[open]>summary::after,.vhow[open]>summary::after{transform:rotate(45deg)}
