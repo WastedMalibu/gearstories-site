@@ -2,44 +2,100 @@
   "updated": "28 Dec 2026",
   "items": [
     {
+      "tag": "Spy shots",
+      "title": "Mahindra Beacon spied with camera-based ORVMs",
+      "summary": "",
+      "publisher": "Autocar India",
+      "date": "28 Dec 2026",
+      "url": "https://www.autocarindia.com/car-news/mahindra-beacon-spied-with-camera-based-orvms-441696"
+    },
+    {
+      "tag": "News",
+      "title": "Here's How You Can Make Sure That The DPF Of Your Diesel Car Never Gets Clogged",
+      "summary": "",
+      "publisher": "CarTOQ",
+      "date": "28 Dec 2026",
+      "url": "https://www.cartoq.com/car-life/prevent-dpf-clogging-diesel-cars-guide/"
+    },
+    {
+      "tag": "Launch",
+      "title": "New 7 Seater Launches 2027 – Mahindra, Tata, Maruti, Renault",
+      "summary": "The 3-row, SUV and MPV segments will get a boost in 2027 with several new launches particularly in electric and hybrid segments",
+      "publisher": "Rushlane",
+      "date": "28 Dec 2026",
+      "url": "https://www.rushlane.com/new-7-seater-launches-2027-mahindra-tata-maruti-renault-12563514.html"
+    },
+    {
+      "tag": "Sales",
+      "title": "Punch, Nexon, Fronx, Brezza make up over half of FY27 compact SUV sales",
+      "summary": "",
+      "publisher": "Autocar India",
+      "date": "28 Dec 2026",
+      "url": "https://www.autocarindia.com/industry/punch-nexon-fronx-brezza-make-up-over-half-of-fy27-compact-suv-sales-441695"
+    },
+    {
+      "tag": "News",
+      "title": "Thinking of Buying a Mahindra Scorpio-N? Twelve Questions To Help You Pick The Right Variant",
+      "summary": "",
+      "publisher": "CarTOQ",
+      "date": "28 Dec 2026",
+      "url": "https://www.cartoq.com/car-news/mahindra-scorpio-n-variant-buying-guide/"
+    },
+    {
+      "tag": "News",
+      "title": "JSW Motors Hints At Second Car With Cryptic Tweet: What Could It Be?",
+      "summary": "",
+      "publisher": "CarTOQ",
+      "date": "28 Dec 2026",
+      "url": "https://www.cartoq.com/car-news/jsw-motors-second-launch-icaur-v23-electric-suv/"
+    },
+    {
+      "tag": "Launch",
+      "title": "Production-Ready Mahindra Vision S Spied On Video Ahead Of February Launch",
+      "summary": "",
+      "publisher": "CarTOQ",
+      "date": "28 Dec 2026",
+      "url": "https://www.cartoq.com/car-news/mahindra-vision-s-sub-4m-suv-spied/"
+    },
+    {
+      "tag": "News",
+      "title": "5,000 Petrol Bunks Will Sell E85 Petrol By End Of Next Year: Details",
+      "summary": "",
+      "publisher": "CarTOQ",
+      "date": "28 Dec 2026",
+      "url": "https://www.cartoq.com/car-news/e85-petrol-pumps-5000-december-2027/"
+    },
+    {
+      "tag": "News",
+      "title": "Barrier-free tolling operational across nine national highway plazas",
+      "summary": "",
+      "publisher": "Autocar India",
+      "date": "28 Dec 2026",
+      "url": "https://www.autocarindia.com/industry/barrier-free-tolling-operational-across-nine-national-highway-plazas-441693"
+    },
+    {
+      "tag": "News",
+      "title": "Mahindra Scorpio Classic's MTV-CL Explained: How Suspension Design Affects Ride",
+      "summary": "",
+      "publisher": "Autocar India",
+      "date": "28 Dec 2026",
+      "url": "https://www.autocarindia.com/auto-features/mahindra-scorpio-classics-mtv-cl-explained-how-suspension-design-affects-ride-comfort-441450"
+    },
+    {
+      "tag": "News",
+      "title": "Hyundai Boulder Production Version Rendered – 4.9m SUV",
+      "summary": "It is likely that a body-on-frame pickup based on the Boulder concept will be launched first, followed by a derivative SUV",
+      "publisher": "Rushlane",
+      "date": "28 Dec 2026",
+      "url": "https://www.rushlane.com/hyundai-boulder-production-version-rendered-4-9m-suv-12564027.html"
+    },
+    {
       "tag": "Comparison",
       "title": "Maruti Brezza vs Kia Syros turbo-petrol MT: Real-world mileage compared",
       "summary": "",
       "publisher": "Autocar India",
       "date": "28 Dec 2026",
       "url": "https://www.autocarindia.com/auto-features/maruti-brezza-vs-kia-syros-turbo-petrol-mt-real-world-mileage-compared-441460"
-    },
-    {
-      "tag": "News",
-      "title": "Gadkari Says India Will Lead The World’s Auto Industry In Five Years: How Realistic Is That?",
-      "summary": "",
-      "publisher": "CarTOQ",
-      "date": "27 Dec 2026",
-      "url": "https://www.cartoq.com/car-news/india-global-auto-industry-leader-gadkari-analysis/"
-    },
-    {
-      "tag": "News",
-      "title": "What's Legal And Illegal If Someone Attacks Your Car",
-      "summary": "",
-      "publisher": "CarTOQ",
-      "date": "27 Dec 2026",
-      "url": "https://www.cartoq.com/car-life/legal-rights-road-rage-incidents-india/"
-    },
-    {
-      "tag": "EV",
-      "title": "Solar For Charging EV To Save Money: What Nobody Tells You",
-      "summary": "",
-      "publisher": "CarTOQ",
-      "date": "27 Dec 2026",
-      "url": "https://www.cartoq.com/car-life/tata-punch-ev-owner-solar-panels-investment-recovery/"
-    },
-    {
-      "tag": "News",
-      "title": "40 Kmpl Maruti Cars Coming Next Year: Fronx To Be First Car To Get Series Hybrid Tech",
-      "summary": "",
-      "publisher": "CarTOQ",
-      "date": "27 Dec 2026",
-      "url": "https://www.cartoq.com/car-news/maruti-fronx-series-hybrid-40-kmpl-2027/"
     },
     {
       "tag": "Launch",
@@ -64,62 +120,6 @@
       "publisher": "Rushlane",
       "date": "27 Dec 2026",
       "url": "https://www.rushlane.com/toyota-sales-breakup-nov-2026-hyryder-leads-innova-crysta-12564029.html"
-    },
-    {
-      "tag": "Industry",
-      "title": "Court To Hyundai Dealer: Fix Wrong Chassis Number Or Give Customer Brand New Creta",
-      "summary": "",
-      "publisher": "CarTOQ",
-      "date": "27 Dec 2026",
-      "url": "https://www.cartoq.com/car-life/hyundai-creta-documentation-mix-up-consumer-case/"
-    },
-    {
-      "tag": "EV",
-      "title": "Honda Alpha vs Hyundai Creta Electric: Whose top-spec trim offers more?",
-      "summary": "",
-      "publisher": "Autocar India",
-      "date": "27 Dec 2026",
-      "url": "https://www.autocarindia.com/auto-features/honda-alpha-vs-hyundai-creta-electric-whose-top-spec-trim-offers-more-441465"
-    },
-    {
-      "tag": "Comparison",
-      "title": "Tesla Model Y L vs Model Y RWD: Real-world range compared",
-      "summary": "",
-      "publisher": "Autocar India",
-      "date": "27 Dec 2026",
-      "url": "https://www.autocarindia.com/auto-features/tesla-model-y-l-vs-model-y-rwd-real-world-range-compared-441461"
-    },
-    {
-      "tag": "EV",
-      "title": "Top Five electric SUVs between Rs 40-60 lakh",
-      "summary": "",
-      "publisher": "Autocar India",
-      "date": "27 Dec 2026",
-      "url": "https://www.autocarindia.com/auto-features/top-five-electric-suvs-between-rs-40-60-lakh-441467"
-    },
-    {
-      "tag": "News",
-      "title": "4 reasons to buy the Toyota Land Cruiser and 4 reasons not to",
-      "summary": "",
-      "publisher": "Autocar India",
-      "date": "27 Dec 2026",
-      "url": "https://www.autocarindia.com/auto-features/4-reasons-to-buy-the-toyota-land-cruiser-and-4-reasons-not-to-441449"
-    },
-    {
-      "tag": "EV",
-      "title": "Mahindra EV Can Slow Down For Potholes – Says Anand Mahindra In New Year Address",
-      "summary": "Pothole-related crashes claimed 2,011 lives in India in 2025. Anand Mahindra says the company’s SixthSense Drive technology can help cars anticipate rough…",
-      "publisher": "Rushlane",
-      "date": "26 Dec 2026",
-      "url": "https://www.rushlane.com/mahindra-ev-can-slow-down-for-potholes-says-anand-mahindra-12564021.html"
-    },
-    {
-      "tag": "News",
-      "title": "New Chery SUV Patented In India – Likely To Be Based On Tivoli",
-      "summary": "Ahead of its debut, Tivoli based Chery SUV has been patented in India sparking speculations whether it could be JSW's next offering",
-      "publisher": "Rushlane",
-      "date": "26 Dec 2026",
-      "url": "https://www.rushlane.com/new-chery-suv-patented-in-india-likely-to-be-based-on-tivoli-12564009.html"
     }
   ]
 }
