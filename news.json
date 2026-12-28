@@ -3,6 +3,22 @@
   "items": [
     {
       "tag": "News",
+      "title": "Moving To A Different State? No Need To Pay Road Tax For 5 Years!",
+      "summary": "",
+      "publisher": "CarTOQ",
+      "date": "28 Dec 2026",
+      "url": "https://www.cartoq.com/car-news/motor-vehicles-amendment-bill-five-year-re-registration/"
+    },
+    {
+      "tag": "EV",
+      "title": "Honda partners with Spinny to simplify EV exchanges",
+      "summary": "",
+      "publisher": "Autocar India",
+      "date": "28 Dec 2026",
+      "url": "https://www.autocarindia.com/car-news/honda-partners-with-spinny-to-simplify-ev-exchanges-441702"
+    },
+    {
+      "tag": "News",
       "title": "67-Year Old Woman Learns To Drive On Thar Roxx: Anand Mahindra Delighted [Video]",
       "summary": "",
       "publisher": "CarTOQ",
@@ -40,14 +56,6 @@
       "publisher": "CarTOQ",
       "date": "28 Dec 2026",
       "url": "https://www.cartoq.com/car-news/mg-m9-3000-sales-india-luxury-electric-mpv/"
-    },
-    {
-      "tag": "News",
-      "title": "Your Office Can Wait. Your Car Has Become Your New Business Lounge.",
-      "summary": "",
-      "publisher": "CarTOQ",
-      "date": "28 Dec 2026",
-      "url": "https://www.cartoq.com/car-news/mg-m9-electric-luxury-mpv-price/"
     },
     {
       "tag": "Sales",
@@ -112,14 +120,6 @@
       "publisher": "Rushlane",
       "date": "27 Dec 2026",
       "url": "https://www.rushlane.com/jsw-combat-review-has-jsw-got-its-first-suv-right-12563924.html"
-    },
-    {
-      "tag": "Sales",
-      "title": "Toyota Sales Breakup Nov 2026 – Hyryder Leads, Innova Crysta Overtakes Hycross",
-      "summary": "Innova Crysta sales grew 61.15% YoY in November 2026, putting it 459 units ahead of Hycross. Together, the two MPVs accounted for nearly a third of Toyota’s…",
-      "publisher": "Rushlane",
-      "date": "27 Dec 2026",
-      "url": "https://www.rushlane.com/toyota-sales-breakup-nov-2026-hyryder-leads-innova-crysta-12564029.html"
     }
   ]
 }
