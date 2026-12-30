@@ -2,6 +2,70 @@
   "updated": "30 Dec 2026",
   "items": [
     {
+      "tag": "EV",
+      "title": "Volkswagen ID. Up announced as brand’s new entry-level EV",
+      "summary": "",
+      "publisher": "Autocar India",
+      "date": "30 Dec 2026",
+      "url": "https://www.autocarindia.com/car-news/volkswagen-id-up-announced-as-brands-new-entry-level-ev-441717"
+    },
+    {
+      "tag": "EV",
+      "title": "Toyota’s Game-Changing Move In Electric Cars Coming Soon: Details",
+      "summary": "",
+      "publisher": "CarTOQ",
+      "date": "30 Dec 2026",
+      "url": "https://www.cartoq.com/car-news/toyota-solid-state-battery-ev-2028/"
+    },
+    {
+      "tag": "Launch",
+      "title": "Renault Triber Turbo CNG Launch Confirmed For January 2027",
+      "summary": "",
+      "publisher": "CarTOQ",
+      "date": "30 Dec 2026",
+      "url": "https://www.cartoq.com/car-news/renault-triber-cng-underbody-tank-launch-january-2027/"
+    },
+    {
+      "tag": "Upcoming",
+      "title": "Upcoming Hyundai Kia Cars 2027 – New Creta, Sonet, Seltos Hybrid And More",
+      "summary": "For the calendar year 2027, Hyundai and Kia have been working on multiple products spanning across SUVs and even hatchbacks",
+      "publisher": "Rushlane",
+      "date": "30 Dec 2026",
+      "url": "https://www.rushlane.com/upcoming-hyundai-kia-cars-2027-new-creta-sonet-seltos-hybrid-and-more-12564162.html"
+    },
+    {
+      "tag": "Spy shots",
+      "title": "Tata Safari EV spied sans camouflage for the first time",
+      "summary": "",
+      "publisher": "Autocar India",
+      "date": "30 Dec 2026",
+      "url": "https://www.autocarindia.com/car-news/tata-safari-ev-spied-sans-camouflage-for-the-first-time-441716"
+    },
+    {
+      "tag": "News",
+      "title": "Mahindra Scorpio Classic Commanding Driving Position – See More, React Earlier",
+      "summary": "Indian roads are full of surprises. Just when I thought I had seen everything, I came across a pothole inside a speed breaker. Let that sink in.",
+      "publisher": "Rushlane",
+      "date": "30 Dec 2026",
+      "url": "https://www.rushlane.com/mahindra-scorpio-classic-commanding-driving-position-12564157.html"
+    },
+    {
+      "tag": "News",
+      "title": "Honda CEO: We Won't Miss The Bus With EVs",
+      "summary": "",
+      "publisher": "CarTOQ",
+      "date": "30 Dec 2026",
+      "url": "https://www.cartoq.com/car-news/honda-india-suv-comeback-plan/"
+    },
+    {
+      "tag": "News",
+      "title": "2 New Sub-4 Meter SUVs From Skoda And Volkswagen: What To Expect",
+      "summary": "",
+      "publisher": "CarTOQ",
+      "date": "30 Dec 2026",
+      "url": "https://www.cartoq.com/car-news/skoda-kylaq-facelift-volkswagen-sub-4m-suv/"
+    },
+    {
       "tag": "Launch",
       "title": "RE 650 Twins Tripper Navigation Accessory Launched For Rs 4,750",
       "summary": "While the service centre option is always available for installing the Tripper Navigation pod, DIY enthusiasts can do it on their own as well",
@@ -11,7 +75,7 @@
     },
     {
       "tag": "Sales",
-      "title": "MG's EV market share falls despite Windsor retaining sales lead in 2026",
+      "title": "MG’s EV market share falls despite Windsor retaining sales lead in 2026",
       "summary": "",
       "publisher": "Autocar India",
       "date": "30 Dec 2026",
@@ -24,46 +88,6 @@
       "publisher": "CarTOQ",
       "date": "30 Dec 2026",
       "url": "https://www.cartoq.com/car-news/mahindra-beacon-premium-features-revealed/"
-    },
-    {
-      "tag": "News",
-      "title": "5 All-New Toyota SUVs For India: Next-Generation Fortuner To Corolla Cross",
-      "summary": "",
-      "publisher": "CarTOQ",
-      "date": "30 Dec 2026",
-      "url": "https://www.cartoq.com/car-news/toyota-upcoming-suvs-india-fortuner-corolla-cross/"
-    },
-    {
-      "tag": "EV",
-      "title": "3 Electric SUVs Confirmed For January 2027 From Mahindra, Tata And Hyundai",
-      "summary": "",
-      "publisher": "CarTOQ",
-      "date": "30 Dec 2026",
-      "url": "https://www.cartoq.com/car-news/electric-suvs-january-beacon-safari-ev-ioniq-p-confirmed-2027/"
-    },
-    {
-      "tag": "News",
-      "title": "Transport Minister: No Petrol, Diesel Vehicles In Hyderabad By 2028",
-      "summary": "",
-      "publisher": "CarTOQ",
-      "date": "29 Dec 2026",
-      "url": "https://www.cartoq.com/car-news/telangana-hyderabad-ev-only-2028-plan/"
-    },
-    {
-      "tag": "News",
-      "title": "Maharashtra's Famous VVIP's Range Rover Now On Sale As Used - 1/6th New Car Price!",
-      "summary": "",
-      "publisher": "CarTOQ",
-      "date": "29 Dec 2026",
-      "url": "https://www.cartoq.com/car-life/aaditya-thackeray-range-rover-vogue-sale-45-lakh/"
-    },
-    {
-      "tag": "Spy shots",
-      "title": "Tata Safari EV Spied During TVC Shoot Without Camouflage",
-      "summary": "Ahead of its launch, Tata Safari EV looks like it is undergoing TVC Shoot and the launch is expected to happen in January 2027",
-      "publisher": "Rushlane",
-      "date": "29 Dec 2026",
-      "url": "https://www.rushlane.com/tata-safari-ev-spied-during-tvc-shoot-without-camouflage-12564134.html"
     },
     {
       "tag": "News",
@@ -82,22 +106,6 @@
       "url": "https://www.autocarindia.com/car-news/mahindra-beacon-teased-with-frameless-windows-and-soft-close-doors-441710"
     },
     {
-      "tag": "Spy shots",
-      "title": "Hyundai Ni1i three-row SUV spied in India for the first time",
-      "summary": "",
-      "publisher": "Autocar India",
-      "date": "29 Dec 2026",
-      "url": "https://www.autocarindia.com/car-news/hyundai-ni1i-three-row-suv-spied-in-india-for-the-first-time-441711"
-    },
-    {
-      "tag": "Sales",
-      "title": "Tata Sierra makes up 11 percent of brand's total sales in 2026",
-      "summary": "",
-      "publisher": "Autocar India",
-      "date": "29 Dec 2026",
-      "url": "https://www.autocarindia.com/industry/tata-sierra-makes-up-11-percent-of-brands-total-sales-in-2026-441705"
-    },
-    {
       "tag": "EV",
       "title": "Mercedes Benz At Bharat Mobility 2027 – New GLB, Electric AMG GT 63, GT 53",
       "summary": "New-generation Mercedes-Benz GLB will make its India debut in five- and seven-seater configurations, alongside two all-electric AMG GT 4-Door Coupes.",
@@ -112,14 +120,6 @@
       "publisher": "Rushlane",
       "date": "29 Dec 2026",
       "url": "https://www.rushlane.com/upcoming-ev-launches-2027-hyundai-mahindra-tata-mg-renault-jsw-12563585.html"
-    },
-    {
-      "tag": "Spy shots",
-      "title": "Hyundai 7 Seater SUV Fortuner Rival Spied Again – Diesel, Hybrid Likely",
-      "summary": "With a monocoque chassis, Hyundai Ni1i can deliver smoother rides, better handling and enhanced efficiency",
-      "publisher": "Rushlane",
-      "date": "29 Dec 2026",
-      "url": "https://www.rushlane.com/hyundai-7-seater-suv-fortuner-rival-spied-again-diesel-hybrid-likely-12564083.html"
     }
   ]
 }
