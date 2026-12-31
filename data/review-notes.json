@@ -1,6 +1,6 @@
 {
  "about": "Reviewer points shown on finder cards as 'Reviewers say'. Written in GearStories' own words, never copied. Each point: t (one short sentence), src (publisher), u (https link to the review), d (YYYY-MM-DD the review was published). Keys are brand|family ids from data/finder.json, e.g. maruti-suzuki|swift. Keep at most 3 points per car. Never used for scores, specs or prices.",
- "updated": "2026-12-24",
+ "updated": "2026-12-31",
  "cars": {
   "mahindra|xev-9e": [
    {
@@ -138,6 +138,78 @@
     "src": "Autocar India",
     "u": "https://www.autocarindia.com/auto-features/renault-duster-hybrid-vs-toyota-hyryder-hybrid-performance-compared-441453",
     "d": "2026-12-22"
+   }
+  ],
+  "renault|triber": [
+   {
+    "t": "In V3Cars' real-world test, the 1.0 turbo manual did about 14.1 kmpl in the city and 17.5 kmpl on the highway, around 15.6 kmpl overall, the best city figure of the 1.0 turbo cars in that test.",
+    "src": "V3Cars",
+    "u": "https://www.v3cars.com/reviews/do-downsized-turbo-petrol-engines-deliver-better-mileage-2026",
+    "d": "2026-12-30"
+   }
+  ],
+  "renault|kiger": [
+   {
+    "t": "In V3Cars' real-world test, the 1.0 turbo CVT did only about 7.1 kmpl in the city and 15.0 kmpl on the highway, around 9.6 kmpl overall, roughly half the city figure of the Triber's 1.0 turbo manual.",
+    "src": "V3Cars",
+    "u": "https://www.v3cars.com/reviews/do-downsized-turbo-petrol-engines-deliver-better-mileage-2026",
+    "d": "2026-12-30"
+   }
+  ],
+  "volkswagen|taigun": [
+   {
+    "t": "In V3Cars' real-world tests, the 1.0 TSI automatic did about 11.2 kmpl in the city and 18.8 kmpl on the highway (14.1 overall), while the 1.5 TSI DSG did about 8.7 and 17.0 (11.5 overall).",
+    "src": "V3Cars",
+    "u": "https://www.v3cars.com/reviews/do-downsized-turbo-petrol-engines-deliver-better-mileage-2026",
+    "d": "2026-12-30"
+   }
+  ],
+  "nissan|tekton": [
+   {
+    "t": "In V3Cars' real-world test, the 1.0 turbo manual did about 9.4 kmpl in the city and 19.1 kmpl on the highway, around 12.6 kmpl overall.",
+    "src": "V3Cars",
+    "u": "https://www.v3cars.com/reviews/do-downsized-turbo-petrol-engines-deliver-better-mileage-2026",
+    "d": "2026-12-30"
+   }
+  ],
+  "skoda|kylaq": [
+   {
+    "t": "In V3Cars' real-world test, the 1.0 TSI automatic did about 9.0 kmpl in the city and 18.2 kmpl on the highway, around 12.1 kmpl overall.",
+    "src": "V3Cars",
+    "u": "https://www.v3cars.com/reviews/do-downsized-turbo-petrol-engines-deliver-better-mileage-2026",
+    "d": "2026-12-30"
+   }
+  ],
+  "hyundai|venue": [
+   {
+    "t": "In V3Cars' real-world test, the 1.0 turbo manual did about 8.1 kmpl in the city but 18.6 kmpl on the highway, around 11.3 kmpl overall.",
+    "src": "V3Cars",
+    "u": "https://www.v3cars.com/reviews/do-downsized-turbo-petrol-engines-deliver-better-mileage-2026",
+    "d": "2026-12-30"
+   }
+  ],
+  "maruti-suzuki|dzire": [
+   {
+    "t": "In V3Cars' real-world test, the 1.2 petrol manual did about 13.3 kmpl in the city and 21.8 kmpl on the highway, around 16.5 kmpl overall, more than any 1.0 turbo car listed in the same test.",
+    "src": "V3Cars",
+    "u": "https://www.v3cars.com/reviews/do-downsized-turbo-petrol-engines-deliver-better-mileage-2026",
+    "d": "2026-12-30"
+   }
+  ],
+  "maruti-suzuki|baleno": [
+   {
+    "t": "In V3Cars' real-world test, the 1.2 petrol AMT did about 11.8 kmpl in the city and 22.1 kmpl on the highway, around 15.4 kmpl overall.",
+    "src": "V3Cars",
+    "u": "https://www.v3cars.com/reviews/do-downsized-turbo-petrol-engines-deliver-better-mileage-2026",
+    "d": "2026-12-30"
+   }
+  ],
+  "toyota|rumion": [
+   {
+    "t": "In V3Cars' real-world test, the 1.5 petrol manual did about 11.1 kmpl in the city and 20.2 kmpl on the highway, around 14.4 kmpl overall.",
+    "src": "V3Cars",
+    "u": "https://www.v3cars.com/reviews/do-downsized-turbo-petrol-engines-deliver-better-mileage-2026",
+    "d": "2026-12-30"
    }
   ]
  }
