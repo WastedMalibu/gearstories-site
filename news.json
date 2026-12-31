@@ -1,29 +1,61 @@
 {
-  "updated": "30 Dec 2026",
+  "updated": "31 Dec 2026",
   "items": [
     {
-      "tag": "News",
-      "title": "Indian Army Rescues People From Cars Buried In Snow [Video]",
+      "tag": "Launch",
+      "title": "Renault's Five Big Car Launches Of 2027 Starting January",
       "summary": "",
       "publisher": "CarTOQ",
-      "date": "30 Dec 2026",
-      "url": "https://www.cartoq.com/car-news/indian-army-rescues-tourists-snow-buried-cars/"
+      "date": "31 Dec 2026",
+      "url": "https://www.cartoq.com/car-news/upcoming-renault-cars-2027-india/"
     },
     {
       "tag": "News",
-      "title": "Karnataka Transport Minister’s Vehicle Jumps Divider To Skip Traffic Jam: Netizens Angry",
+      "title": "How BYD Plans To Sell Cars At Prices European Car Makers Simply Can't Match Even In Europe",
       "summary": "",
       "publisher": "CarTOQ",
       "date": "30 Dec 2026",
-      "url": "https://www.cartoq.com/car-news/karnataka-transport-minister-convoy-wrong-side-driving/"
+      "url": "https://www.cartoq.com/car-news/byd-europe-factory-cost-challenges/"
+    },
+    {
+      "tag": "Launch",
+      "title": "Mahindra Vision S Production Version Interior Spied Ahead Of Launch",
+      "summary": "",
+      "publisher": "CarTOQ",
+      "date": "30 Dec 2026",
+      "url": "https://www.cartoq.com/car-news/mahindra-vision-s-interior-spied/"
     },
     {
       "tag": "News",
-      "title": "India's Diamond King Savji Dholakia Gifts Employees 76 Cars Including 6 BMWs",
+      "title": "Bihar Govt To Buy 118 Black SUVs For MLAs, Ministers And 4 Range Rovers For The CM",
       "summary": "",
       "publisher": "CarTOQ",
       "date": "30 Dec 2026",
-      "url": "https://www.cartoq.com/car-life/hk-designs-gifts-luxury-cars-employees-25-year-celebration/"
+      "url": "https://www.cartoq.com/car-news/bihar-government-118-suvs-4-range-rovers-cm/"
+    },
+    {
+      "tag": "Sales",
+      "title": "Skoda, VW Sales Breakup Nov 2026 – Kylaq, Slavia, Kushaq, Taigun, Virtus, Kodiaq",
+      "summary": "Skoda Kylaq alone outsold Volkswagen’s entire India lineup by 1,177 units in November 2026, accounting for nearly 60% of Skoda’s monthly sales.",
+      "publisher": "Rushlane",
+      "date": "30 Dec 2026",
+      "url": "https://www.rushlane.com/skoda-vw-sales-breakup-nov-2026-kylaq-slavia-kushaq-12564169.html"
+    },
+    {
+      "tag": "News",
+      "title": "FTA Effect: Used Luxury Car Prices Crash By Up To 30%",
+      "summary": "",
+      "publisher": "CarTOQ",
+      "date": "30 Dec 2026",
+      "url": "https://www.cartoq.com/car-news/india-eu-fta-used-luxury-car-prices-drop/"
+    },
+    {
+      "tag": "Launch",
+      "title": "Renault Triber Turbo CNG Launch In January 2027 – Details",
+      "summary": "Renault is launching their first-ever factory-fitted CNG kit in the form of Triber Turbo CNG and the launch is happening in January 2027",
+      "publisher": "Rushlane",
+      "date": "30 Dec 2026",
+      "url": "https://www.rushlane.com/renault-triber-turbo-cng-launch-in-january-2027-details-12564166.html"
     },
     {
       "tag": "EV",
@@ -32,22 +64,6 @@
       "publisher": "Autocar India",
       "date": "30 Dec 2026",
       "url": "https://www.autocarindia.com/car-news/volkswagen-id-up-announced-as-brands-new-entry-level-ev-441717"
-    },
-    {
-      "tag": "EV",
-      "title": "Toyota’s Game-Changing Move In Electric Cars Coming Soon: Details",
-      "summary": "",
-      "publisher": "CarTOQ",
-      "date": "30 Dec 2026",
-      "url": "https://www.cartoq.com/car-news/toyota-solid-state-battery-ev-2028/"
-    },
-    {
-      "tag": "Launch",
-      "title": "Renault Triber Turbo CNG Launch Confirmed For January 2027",
-      "summary": "",
-      "publisher": "CarTOQ",
-      "date": "30 Dec 2026",
-      "url": "https://www.cartoq.com/car-news/renault-triber-cng-underbody-tank-launch-january-2027/"
     },
     {
       "tag": "Upcoming",
@@ -104,22 +120,6 @@
       "publisher": "Autocar India",
       "date": "29 Dec 2026",
       "url": "https://www.autocarindia.com/car-news/mahindra-beacon-teased-with-frameless-windows-and-soft-close-doors-441710"
-    },
-    {
-      "tag": "EV",
-      "title": "Mercedes Benz At Bharat Mobility 2027 – New GLB, Electric AMG GT 63, GT 53",
-      "summary": "New-generation Mercedes-Benz GLB will make its India debut in five- and seven-seater configurations, alongside two all-electric AMG GT 4-Door Coupes.",
-      "publisher": "Rushlane",
-      "date": "29 Dec 2026",
-      "url": "https://www.rushlane.com/mercedes-at-bharat-mobility-2027-new-glb-electric-amg-12564117.html"
-    },
-    {
-      "tag": "Launch",
-      "title": "Upcoming EV Launches 2027 – Hyundai, Mahindra, Tata, MG, Renault, JSW",
-      "summary": "India's 2027 EV lineup will span compact SUVs, three-row electric vehicles and premium models",
-      "publisher": "Rushlane",
-      "date": "29 Dec 2026",
-      "url": "https://www.rushlane.com/upcoming-ev-launches-2027-hyundai-mahindra-tata-mg-renault-jsw-12563585.html"
     }
   ]
 }
