@@ -2,12 +2,60 @@
   "updated": "1 Jan 2027",
   "items": [
     {
+      "tag": "Spy shots",
+      "title": "Mahindra Beacon Digital ORVMs Spied Up Close – 19 Inch Alloys",
+      "summary": "Latest spy shots of Mahindra Beacon show greater details about the Digital ORVMs, hidden rear wiper, wheel size, tyre size and more",
+      "publisher": "Rushlane",
+      "date": "1 Jan 2027",
+      "url": "https://www.rushlane.com/mahindra-beacon-digital-orvms-spied-up-close-19-inch-alloys-12564284.html"
+    },
+    {
+      "tag": "Price change",
+      "title": "CNG Now Cheaper Than Private DC Charging As EV Fast Charging Sees BIG New Year Price Hike",
+      "summary": "",
+      "publisher": "CarTOQ",
+      "date": "1 Jan 2027",
+      "url": "https://www.cartoq.com/car-news/ev-charging-price-hike-cng-cheaper/"
+    },
+    {
+      "tag": "Sales",
+      "title": "Toyota India Sales Dec 2026 Nears 35k – Annual Sales 3.59 Lakh",
+      "summary": "Toyota Kirloskar Motor closed 2026 with total sales of 3.91 lakh units. A 14.25% drop in exports offset nearly two-thirds of the company’s domestic sales gains…",
+      "publisher": "Rushlane",
+      "date": "1 Jan 2027",
+      "url": "https://www.rushlane.com/toyota-india-sales-dec-2026-nears-35k-annual-sales-3-59-lakh-12564279.html"
+    },
+    {
+      "tag": "Sales",
+      "title": "Honda Car Sales Dec 2026 Up 8.42% – Alpha Electric SUV Gets Encouraging Initial Response",
+      "summary": "Honda exported 6,267 cars in December, just 29 units short of its domestic tally. Overseas shipments accounted for nearly 89% of the company’s year-on-year…",
+      "publisher": "Rushlane",
+      "date": "1 Jan 2027",
+      "url": "https://www.rushlane.com/honda-car-sales-dec-2026-up-8-42-alpha-electric-suv-gets-encouraging-initial-response-12564271.html"
+    },
+    {
+      "tag": "Sales",
+      "title": "Tata Car Sales Dec 2026 Up 17% – Nexon, Punch Cross 2.3 Lakh Each In 2026",
+      "summary": "Tata Motors recorded its sixth consecutive year of record passenger vehicle sales, closing 2026 at 7.84 lakh units including exports. EVs accounted for nearly…",
+      "publisher": "Rushlane",
+      "date": "1 Jan 2027",
+      "url": "https://www.rushlane.com/tata-car-sales-dec-2026-up-17-nexon-punch-cross-2-3-lakh-each-in-2026-12564258.html"
+    },
+    {
       "tag": "News",
       "title": "10 most fuel efficient petrol cars under Rs 10 lakh",
       "summary": "",
       "publisher": "Autocar India",
       "date": "1 Jan 2027",
       "url": "https://www.autocarindia.com/auto-features/10-most-fuel-efficient-petrol-cars-under-rs-10-lakh-441452"
+    },
+    {
+      "tag": "Sales",
+      "title": "Maruti Sales Dec 2026 Down 27% After Supplier Fire – Annual Domestic Sales Cross 20 Lakh For First Time",
+      "summary": "Maruti Suzuki closed 2026 with record total sales of 27.43 lakh units. Exports rose 24.50% to an all-time high of 4.93 lakh units.",
+      "publisher": "Rushlane",
+      "date": "1 Jan 2027",
+      "url": "https://www.rushlane.com/maruti-sales-dec-2026-down-27-after-supplier-fire-12564251.html"
     },
     {
       "tag": "Launch",
@@ -72,54 +120,6 @@
       "publisher": "CarTOQ",
       "date": "1 Jan 2027",
       "url": "https://www.cartoq.com/car-life/tata-sierra-ev-owner-37000-km-six-months-review/"
-    },
-    {
-      "tag": "News",
-      "title": "Why Mercedes-Benz Took Apart A Chinese Luxury SUV - Li Auto L9 - To Develop Its Next Car",
-      "summary": "",
-      "publisher": "CarTOQ",
-      "date": "1 Jan 2027",
-      "url": "https://www.cartoq.com/car-news/mercedes-benz-chinese-luxury-suv-hybrid/"
-    },
-    {
-      "tag": "Launch",
-      "title": "Upcoming car launches and debuts in January 2027",
-      "summary": "",
-      "publisher": "Autocar India",
-      "date": "1 Jan 2027",
-      "url": "https://www.autocarindia.com/car-news/upcoming-car-launches-and-debuts-in-january-2027-441719"
-    },
-    {
-      "tag": "News",
-      "title": "3 New Hatchbacks Launching Next Year: All You Need To Know",
-      "summary": "",
-      "publisher": "CarTOQ",
-      "date": "1 Jan 2027",
-      "url": "https://www.cartoq.com/car-news/new-hatchbacks-india-2027/"
-    },
-    {
-      "tag": "News",
-      "title": "2 New Affordable CNG Cars Launching This Month",
-      "summary": "",
-      "publisher": "CarTOQ",
-      "date": "1 Jan 2027",
-      "url": "https://www.cartoq.com/car-news/hyundai-bayon-cng-renault-triber-turbo-cng-launch/"
-    },
-    {
-      "tag": "News",
-      "title": "2026 records nearly 4,500 car price revisions",
-      "summary": "",
-      "publisher": "Autocar India",
-      "date": "31 Dec 2026",
-      "url": "https://www.autocarindia.com/industry/2026-records-nearly-4500-car-price-revisions-441729"
-    },
-    {
-      "tag": "News",
-      "title": "BYD Sealion 7 base price rises by Rs 1 lakh from January 1",
-      "summary": "",
-      "publisher": "Autocar India",
-      "date": "31 Dec 2026",
-      "url": "https://www.autocarindia.com/car-news/byd-sealion-7-base-price-rises-by-rs-1-lakh-from-january-1-441731"
     }
   ]
 }
