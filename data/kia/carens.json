@@ -3299,103 +3299,103 @@
     ],
     "noCity": false,
     "status": "checked",
-    "checked": "31 Dec 2026",
+    "checked": "1 Jan 2027",
     "source": "CarDekho Jaipur price page (www.cardekho.com/kia/carens-clavis 7 Seater/price-in-jaipur)",
     "brochure": null,
     "byTrim": {
      "HTE": {
-      "Jaipur": 1138900
+      "Jaipur": 1148900
      },
      "HTE (O)": {
-      "Jaipur": 1234900
+      "Jaipur": 1244900
      },
      "HTE EX": {
-      "Jaipur": 1285900
+      "Jaipur": 1295900
      },
      "HTK+ (O)": {
-      "Jaipur": 1641900
+      "Jaipur": 1651900
      },
      "HTK+": {
-      "Jaipur": 1643900
+      "Jaipur": 1658900
      },
      "HTX": {
-      "Jaipur": 1900900
+      "Jaipur": 1915900
      },
      "HTX+": {
       "Jaipur": 1903900
      },
      "HTX (O)": {
-      "Jaipur": 1961900
+      "Jaipur": 1971900
      },
      "GTX": {
-      "Jaipur": 1999900
+      "Jaipur": 2009900
      },
      "GTX+": {
-      "Jaipur": 2178900
+      "Jaipur": 2188900
      },
      "X-Line": {
-      "Jaipur": 2178900
+      "Jaipur": 2188900
      }
     },
     "jaipur": {
      "rows": [
       {
        "variant": "HTE 1.5 petrol MT 7 Seater",
-       "price": 1138900,
+       "price": 1148900,
        "trim": "HTE",
        "dualTone": false
       },
       {
        "variant": "HTE (O) 1.5 petrol MT 7 Seater",
-       "price": 1234900,
+       "price": 1244900,
        "trim": "HTE (O)",
        "dualTone": false
       },
       {
        "variant": "HTE 1.5 CNG MT 7 Seater",
-       "price": 1238800,
+       "price": 1248800,
        "trim": "HTE",
        "dualTone": false
       },
       {
        "variant": "HTE EX 1.5 petrol MT 7 Seater",
-       "price": 1285900,
+       "price": 1295900,
        "trim": "HTE EX",
        "dualTone": false
       },
       {
        "variant": "HTE (O) 1.5 turbo petrol MT 7 Seater",
-       "price": 1321900,
+       "price": 1331900,
        "trim": "HTE (O)",
        "dualTone": false
       },
       {
        "variant": "HTE (O) 1.5 CNG MT 7 Seater",
-       "price": 1334800,
+       "price": 1344800,
        "trim": "HTE (O)",
        "dualTone": false
       },
       {
        "variant": "HTE EX 1.5 turbo petrol MT 7 Seater",
-       "price": 1376900,
+       "price": 1386900,
        "trim": "HTE EX",
        "dualTone": false
       },
       {
        "variant": "HTE (O) 1.5 diesel MT 7 Seater",
-       "price": 1436900,
+       "price": 1451900,
        "trim": "HTE (O)",
        "dualTone": false
       },
       {
        "variant": "HTE (O) 1.5 turbo petrol DCT 7 Seater",
-       "price": 1466899,
+       "price": 1476900,
        "trim": "HTE (O)",
        "dualTone": false
       },
       {
        "variant": "HTE EX 1.5 diesel MT 7 Seater",
-       "price": 1487900,
+       "price": 1502900,
        "trim": "HTE EX",
        "dualTone": false
       },
@@ -3407,31 +3407,31 @@
       },
       {
        "variant": "HTE (O) 1.5 diesel AT 7 Seater",
-       "price": 1581900,
+       "price": 1596900,
        "trim": "HTE (O)",
        "dualTone": false
       },
       {
        "variant": "HTK+ (O) 1.5 turbo petrol MT 7 Seater",
-       "price": 1641900,
+       "price": 1651900,
        "trim": "HTK+ (O)",
        "dualTone": false
       },
       {
        "variant": "HTK+ 1.5 diesel MT 7 Seater",
-       "price": 1643900,
+       "price": 1658900,
        "trim": "HTK+",
        "dualTone": false
       },
       {
        "variant": "HTK+ 1.5 turbo petrol DCT 7 Seater",
-       "price": 1684900,
+       "price": 1694900,
        "trim": "HTK+",
        "dualTone": false
       },
       {
        "variant": "HTK+ (O) 1.5 diesel MT 7 Seater",
-       "price": 1721900,
+       "price": 1736900,
        "trim": "HTK+ (O)",
        "dualTone": false
       },
@@ -3443,13 +3443,13 @@
       },
       {
        "variant": "HTK+ (O) 1.5 turbo petrol DCT 7 Seater",
-       "price": 1785900,
+       "price": 1795900,
        "trim": "HTK+ (O)",
        "dualTone": false
       },
       {
        "variant": "HTX 1.5 diesel MT 7 Seater",
-       "price": 1900900,
+       "price": 1915900,
        "trim": "HTX",
        "dualTone": false
       },
@@ -3461,48 +3461,48 @@
       },
       {
        "variant": "HTX+ 1.5 turbo petrol iMT 7 Seater",
-       "price": 1932900,
+       "price": 1942900,
        "trim": "HTX+",
        "dualTone": false
       },
       {
        "variant": "HTX (O) 1.5 turbo petrol DCT 7 Seater",
-       "price": 1961900,
+       "price": 1971900,
        "trim": "HTX (O)",
        "dualTone": false
       },
       {
        "variant": "GTX 1.5 turbo petrol DCT 7 Seater",
-       "price": 1999900,
+       "price": 2009900,
        "trim": "GTX",
        "dualTone": false
       },
       {
        "variant": "HTX+ 1.5 turbo petrol DCT 7 Seater",
-       "price": 2106900,
+       "price": 2116900,
        "trim": "HTX+",
        "dualTone": false
       },
       {
        "variant": "HTX+ 1.5 turbo petrol DCT 6 Seater",
-       "price": 2106900,
+       "price": 2116900,
        "trim": "HTX+",
        "dualTone": false
       },
       {
        "variant": "GTX+ 1.5 turbo petrol DCT 7 Seater",
-       "price": 2178900,
+       "price": 2188900,
        "trim": "GTX+",
        "dualTone": false
       },
       {
        "variant": "X-Line 1.5 turbo petrol DCT 7 Seater",
-       "price": 2178900,
+       "price": 2188900,
        "trim": "X-Line",
        "dualTone": false
       }
      ],
-     "from": 1138900,
+     "from": 1148900,
      "note": "CarDekho shows these ex-showroom prices live, but its list does not match the brochure's powertrain table: it also lists an HTE diesel, an HTK+ turbo manual, HTX turbo manual and iMT versions, 6-seat HTK+, HTX (O), GTX, GTX+ and X-Line versions, an HTX+ 6-seat manual and an \"HTX (O) A\". The brochure does not offer those, so they are left out until a newer brochure shows them. CarDekho calls HTK+ \"HTK Plus\"."
     }
    }
@@ -5954,7 +5954,7 @@
     ],
     "noCity": false,
     "status": "checked",
-    "checked": "31 Dec 2026",
+    "checked": "1 Jan 2027",
     "source": "CarDekho Jaipur price page (www.cardekho.com/kia/carens-clavis-ev/price-in-jaipur)",
     "brochure": null,
     "byTrim": {
@@ -6740,36 +6740,36 @@
     ],
     "noCity": false,
     "status": "checked",
-    "checked": "31 Dec 2026",
+    "checked": "1 Jan 2027",
     "source": "CarDekho Jaipur price page (www.cardekho.com/kia/carens/price-in-jaipur)",
     "brochure": null,
     "byTrim": {
      "Premium (O)": {
-      "Jaipur": 1111900
+      "Jaipur": 1121900
      }
     },
     "jaipur": {
      "rows": [
       {
        "variant": "Premium (O) 1.5 petrol MT",
-       "price": 1111900,
+       "price": 1121900,
        "trim": "Premium (O)",
        "dualTone": false
       },
       {
        "variant": "Premium (O) 1.5 CNG MT",
-       "price": 1211800,
+       "price": 1218800,
        "trim": "Premium (O)",
        "dualTone": false
       },
       {
        "variant": "Premium (O) 1.5 diesel MT",
-       "price": 1297900,
+       "price": 1312900,
        "trim": "Premium (O)",
        "dualTone": false
       }
      ],
-     "from": 1111900,
+     "from": 1121900,
      "note": "CarDekho shows these ex-showroom prices live."
     }
    }

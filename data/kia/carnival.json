@@ -813,24 +813,24 @@
     ],
     "noCity": false,
     "status": "checked",
-    "checked": "31 Dec 2026",
+    "checked": "1 Jan 2027",
     "source": "CarDekho Jaipur price page (www.cardekho.com/kia/carnival/price-in-jaipur)",
     "brochure": null,
     "byTrim": {
      "Limousine Plus": {
-      "Jaipur": 5964900
+      "Jaipur": 6064900
      }
     },
     "jaipur": {
      "rows": [
       {
        "variant": "Limousine Plus 2.2 diesel AT",
-       "price": 5964900,
+       "price": 6064900,
        "trim": "Limousine Plus",
        "dualTone": false
       }
      ],
-     "from": 5964900,
+     "from": 6064900,
      "note": "CarDekho shows this ex-showroom price live."
     }
    }

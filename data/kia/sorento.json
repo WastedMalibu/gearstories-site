@@ -2456,234 +2456,234 @@
     ],
     "noCity": false,
     "status": "checked",
-    "checked": "31 Dec 2026",
+    "checked": "1 Jan 2027",
     "source": "CarDekho Jaipur price page (www.cardekho.com/kia/sorento/price-in-jaipur)",
     "brochure": null,
     "byTrim": {
      "HTE": {
-      "Jaipur": 2799000
+      "Jaipur": 2809000
      },
      "HTE (O)": {
-      "Jaipur": 2949000
+      "Jaipur": 2959000
      },
      "HTK": {
-      "Jaipur": 3249000
+      "Jaipur": 3259000
      },
      "HTK (A)": {
-      "Jaipur": 3349000
+      "Jaipur": 3359000
      },
      "HTK (A) Black Line": {
-      "Jaipur": 3369000
+      "Jaipur": 3379000
      },
      "HTX": {
-      "Jaipur": 3749000
+      "Jaipur": 3759000
      },
      "HTX Black Line": {
-      "Jaipur": 3769000
+      "Jaipur": 3779000
      },
      "HTX (A)": {
-      "Jaipur": 3849000
+      "Jaipur": 3859000
      },
      "HTX (A) Black Line": {
-      "Jaipur": 3869000
+      "Jaipur": 3879000
      }
     },
     "jaipur": {
      "rows": [
       {
        "variant": "HTE 2.2 diesel DCT 7 Seater",
-       "price": 2799000,
+       "price": 2809000,
        "trim": "HTE",
        "dualTone": false
       },
       {
        "variant": "HTE 1.6 turbo hybrid AT 7 Seater",
-       "price": 2949000,
+       "price": 2959000,
        "trim": "HTE",
        "dualTone": false
       },
       {
        "variant": "HTE (O) 2.2 diesel DCT 7 Seater",
-       "price": 2949000,
+       "price": 2959000,
        "trim": "HTE (O)",
        "dualTone": false
       },
       {
        "variant": "HTE (O) 1.6 turbo hybrid AT 7 Seater",
-       "price": 3099000,
+       "price": 3109000,
        "trim": "HTE (O)",
        "dualTone": false
       },
       {
        "variant": "HTK 2.2 diesel DCT 7 Seater",
-       "price": 3249000,
+       "price": 3259000,
        "trim": "HTK",
        "dualTone": false
       },
       {
        "variant": "HTK 2.2 diesel DCT 6 Seater",
-       "price": 3269000,
+       "price": 3279000,
        "trim": "HTK",
        "dualTone": false
       },
       {
        "variant": "HTK 1.6 turbo hybrid AT 7 Seater",
-       "price": 3399000,
+       "price": 3409000,
        "trim": "HTK",
        "dualTone": false
       },
       {
        "variant": "HTK 1.6 turbo hybrid AT 6 Seater",
-       "price": 3419000,
+       "price": 3429000,
        "trim": "HTK",
        "dualTone": false
       },
       {
        "variant": "HTK (A) 2.2 diesel DCT 7 Seater",
-       "price": 3349000,
+       "price": 3359000,
        "trim": "HTK (A)",
        "dualTone": false
       },
       {
        "variant": "HTK (A) 2.2 diesel DCT 6 Seater",
-       "price": 3369000,
+       "price": 3379000,
        "trim": "HTK (A)",
        "dualTone": false
       },
       {
        "variant": "HTK (A) 1.6 turbo hybrid AT 7 Seater",
-       "price": 3499000,
+       "price": 3509000,
        "trim": "HTK (A)",
        "dualTone": false
       },
       {
        "variant": "HTK (A) 1.6 turbo hybrid AT 6 Seater",
-       "price": 3519000,
+       "price": 3529000,
        "trim": "HTK (A)",
        "dualTone": false
       },
       {
        "variant": "HTK (A) Black Line 2.2 diesel DCT 7 Seater",
-       "price": 3369000,
+       "price": 3379000,
        "trim": "HTK (A) Black Line",
        "dualTone": false
       },
       {
        "variant": "HTK (A) Black Line 2.2 diesel DCT 6 Seater",
-       "price": 3389000,
+       "price": 3399000,
        "trim": "HTK (A) Black Line",
        "dualTone": false
       },
       {
        "variant": "HTK (A) Black Line 1.6 turbo hybrid AT 7 Seater",
-       "price": 3519000,
+       "price": 3529000,
        "trim": "HTK (A) Black Line",
        "dualTone": false
       },
       {
        "variant": "HTK (A) Black Line 1.6 turbo hybrid AT 6 Seater",
-       "price": 3539000,
+       "price": 3549000,
        "trim": "HTK (A) Black Line",
        "dualTone": false
       },
       {
        "variant": "HTX 2.2 diesel DCT 7 Seater AWD",
-       "price": 3749000,
+       "price": 3759000,
        "trim": "HTX",
        "dualTone": false
       },
       {
        "variant": "HTX 2.2 diesel DCT 6 Seater AWD",
-       "price": 3769000,
+       "price": 3779000,
        "trim": "HTX",
        "dualTone": false
       },
       {
        "variant": "HTX 1.6 turbo hybrid AT 7 Seater AWD",
-       "price": 3899000,
+       "price": 3909000,
        "trim": "HTX",
        "dualTone": false
       },
       {
        "variant": "HTX 1.6 turbo hybrid AT 6 Seater AWD",
-       "price": 3919000,
+       "price": 3929000,
        "trim": "HTX",
        "dualTone": false
       },
       {
        "variant": "HTX Black Line 2.2 diesel DCT 7 Seater AWD",
-       "price": 3769000,
+       "price": 3779000,
        "trim": "HTX Black Line",
        "dualTone": false
       },
       {
        "variant": "HTX Black Line 2.2 diesel DCT 6 Seater AWD",
-       "price": 3789000,
+       "price": 3799000,
        "trim": "HTX Black Line",
        "dualTone": false
       },
       {
        "variant": "HTX Black Line 1.6 turbo hybrid AT 7 Seater AWD",
-       "price": 3919000,
+       "price": 3929000,
        "trim": "HTX Black Line",
        "dualTone": false
       },
       {
        "variant": "HTX Black Line 1.6 turbo hybrid AT 6 Seater AWD",
-       "price": 3939000,
+       "price": 3949000,
        "trim": "HTX Black Line",
        "dualTone": false
       },
       {
        "variant": "HTX (A) 2.2 diesel DCT 7 Seater AWD",
-       "price": 3849000,
+       "price": 3859000,
        "trim": "HTX (A)",
        "dualTone": false
       },
       {
        "variant": "HTX (A) 2.2 diesel DCT 6 Seater AWD",
-       "price": 3869000,
+       "price": 3879000,
        "trim": "HTX (A)",
        "dualTone": false
       },
       {
        "variant": "HTX (A) 1.6 turbo hybrid AT 7 Seater AWD",
-       "price": 3999000,
+       "price": 4009000,
        "trim": "HTX (A)",
        "dualTone": false
       },
       {
        "variant": "HTX (A) 1.6 turbo hybrid AT 6 Seater AWD",
-       "price": 4019000,
+       "price": 4029000,
        "trim": "HTX (A)",
        "dualTone": false
       },
       {
        "variant": "HTX (A) Black Line 2.2 diesel DCT 7 Seater AWD",
-       "price": 3869000,
+       "price": 3879000,
        "trim": "HTX (A) Black Line",
        "dualTone": false
       },
       {
        "variant": "HTX (A) Black Line 2.2 diesel DCT 6 Seater AWD",
-       "price": 3889000,
+       "price": 3899000,
        "trim": "HTX (A) Black Line",
        "dualTone": false
       },
       {
        "variant": "HTX (A) Black Line 1.6 turbo hybrid AT 7 Seater AWD",
-       "price": 4019000,
+       "price": 4029000,
        "trim": "HTX (A) Black Line",
        "dualTone": false
       },
       {
        "variant": "HTX (A) Black Line 1.6 turbo hybrid AT 6 Seater AWD",
-       "price": 4039000,
+       "price": 4049000,
        "trim": "HTX (A) Black Line",
        "dualTone": false
       }
      ],
-     "from": 2799000,
+     "from": 2809000,
      "note": "CarDekho shows these ex-showroom prices live."
     }
    }
