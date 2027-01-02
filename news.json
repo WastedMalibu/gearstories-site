@@ -1,6 +1,30 @@
 {
-  "updated": "1 Jan 2027",
+  "updated": "2 Jan 2027",
   "items": [
+    {
+      "tag": "EV",
+      "title": "4 New Renaults With 4 New Powertrains Launching This Year: Triber Turbo CNG To Bridger EV",
+      "summary": "",
+      "publisher": "CarTOQ",
+      "date": "2 Jan 2027",
+      "url": "https://www.cartoq.com/car-news/upcoming-renault-cars-2027-powertrains/"
+    },
+    {
+      "tag": "News",
+      "title": "BMW Sells More Than Mercedes But Merc Makes 17 Times More Money",
+      "summary": "",
+      "publisher": "CarTOQ",
+      "date": "1 Jan 2027",
+      "url": "https://www.cartoq.com/car-news/bmw-mercedes-benz-india-sales-profit-comparison/"
+    },
+    {
+      "tag": "News",
+      "title": "Donald Trump Signs Law To Keep Chinese Cars Out Of The US For 15 Years",
+      "summary": "",
+      "publisher": "CarTOQ",
+      "date": "1 Jan 2027",
+      "url": "https://www.cartoq.com/car-news/trump-law-chinese-cars-us-ban-india-impact/"
+    },
     {
       "tag": "Spy shots",
       "title": "Mahindra Beacon Digital ORVMs Spied Up Close – 19 Inch Alloys",
@@ -75,14 +99,6 @@
     },
     {
       "tag": "News",
-      "title": "Two New Fuel Techs Indian Mass Market Cars Got In 2026",
-      "summary": "",
-      "publisher": "CarTOQ",
-      "date": "1 Jan 2027",
-      "url": "https://www.cartoq.com/car-news/new-fuel-tech-indian-cars-2026/"
-    },
-    {
-      "tag": "News",
       "title": "4 reasons to buy Kia EV6 and 2 reasons not to",
       "summary": "",
       "publisher": "Autocar India",
@@ -98,28 +114,12 @@
       "url": "https://www.autocarindia.com/car-news/bmw-alpina-genesis-and-avinya-new-brands-entering-india-in-2027-441728"
     },
     {
-      "tag": "News",
-      "title": "Mahindra Scorpio N Rescues Indian Army’s Tata Safari After It Slips Off Snowy Road [Video]",
-      "summary": "",
-      "publisher": "CarTOQ",
-      "date": "1 Jan 2027",
-      "url": "https://www.cartoq.com/car-life/mahindra-scorpio-n-rescues-tata-safari-snowy-ladakh/"
-    },
-    {
       "tag": "Review",
       "title": "Mercedes-Benz S450e PHEV review: Classier and Techier",
       "summary": "",
       "publisher": "Autocar India",
       "date": "1 Jan 2027",
       "url": "https://www.autocarindia.com/car-reviews/mercedes-benz-s450e-phev-review-classier-and-techier-440688"
-    },
-    {
-      "tag": "EV",
-      "title": "Tata Sierra.ev Owner Drives 37,000 Km In Just 6 Months: Reveals What Went Wrong [Video]",
-      "summary": "",
-      "publisher": "CarTOQ",
-      "date": "1 Jan 2027",
-      "url": "https://www.cartoq.com/car-life/tata-sierra-ev-owner-37000-km-six-months-review/"
     }
   ]
 }
