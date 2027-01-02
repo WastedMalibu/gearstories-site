@@ -2,6 +2,22 @@
   "updated": "2 Jan 2027",
   "items": [
     {
+      "tag": "News",
+      "title": "How Its Big Bet On India Saved Suzuki While Honda, Nissan Struggle",
+      "summary": "",
+      "publisher": "CarTOQ",
+      "date": "2 Jan 2027",
+      "url": "https://www.cartoq.com/car-news/suzuki-india-growth-japanese-automakers-struggle/"
+    },
+    {
+      "tag": "Sales",
+      "title": "EV retail sales jump 110 percent YoY in December 2026",
+      "summary": "",
+      "publisher": "Autocar India",
+      "date": "2 Jan 2027",
+      "url": "https://www.autocarindia.com/industry/ev-retail-sales-jump-110-percent-yoy-in-december-2026-441735"
+    },
+    {
       "tag": "Sales",
       "title": "Tata and Mahindra power EV sales to 3.7 lakh units in CY2026",
       "summary": "",
@@ -74,14 +90,6 @@
       "url": "https://www.autocarindia.com/auto-features/3-reasons-to-buy-the-force-gurkha-and-3-to-skip-it-441472"
     },
     {
-      "tag": "Launch",
-      "title": "6 New 7 Seat SUVs Confirmed For Launch/Unveil In The Next 3 Months: Mahindra Beacon To Renault Boreal",
-      "summary": "",
-      "publisher": "CarTOQ",
-      "date": "2 Jan 2027",
-      "url": "https://www.cartoq.com/car-news/upcoming-seven-seater-suvs-india-2027-3-months/"
-    },
-    {
       "tag": "Spy shots",
       "title": "Mahindra Beacon Digital ORVMs Spied Up Close – 19 Inch Alloys",
       "summary": "Latest spy shots of Mahindra Beacon show greater details about the Digital ORVMs, hidden rear wiper, wheel size, tyre size and more",
@@ -112,14 +120,6 @@
       "publisher": "Autocar India",
       "date": "1 Jan 2027",
       "url": "https://www.autocarindia.com/auto-features/mahindra-xuv-7xo-vs-mg-hector-tomahawk-phev-awd-diesel-or-plug-in-hybrid-441482"
-    },
-    {
-      "tag": "News",
-      "title": "4 reasons to buy Kia EV6 and 2 reasons not to",
-      "summary": "",
-      "publisher": "Autocar India",
-      "date": "1 Jan 2027",
-      "url": "https://www.autocarindia.com/auto-features/4-reasons-to-buy-kia-ev6-and-2-reasons-not-to-441480"
     }
   ]
 }
