@@ -2,6 +2,22 @@
   "updated": "2 Jan 2027",
   "items": [
     {
+      "tag": "Sales",
+      "title": "December 2026 car sales: Mahindra overtakes Tata, Maruti sales fall",
+      "summary": "",
+      "publisher": "Autocar India",
+      "date": "2 Jan 2027",
+      "url": "https://www.autocarindia.com/industry/december-2026-car-sales-mahindra-overtakes-tata-maruti-sales-fall-441736"
+    },
+    {
+      "tag": "Spy shots",
+      "title": "Mahindra Scorpio-N Facelift With Lifestyler Grille Spied Testing",
+      "summary": "",
+      "publisher": "CarTOQ",
+      "date": "2 Jan 2027",
+      "url": "https://www.cartoq.com/car-news/mahindra-scorpio-n-facelift-spied-lifestyler-grille/"
+    },
+    {
       "tag": "News",
       "title": "How Its Big Bet On India Saved Suzuki While Honda, Nissan Struggle",
       "summary": "",
@@ -75,14 +91,6 @@
     },
     {
       "tag": "News",
-      "title": "Range Rover And Audi Q7 Get Stuck On Goa Beach [Video]",
-      "summary": "",
-      "publisher": "CarTOQ",
-      "date": "2 Jan 2027",
-      "url": "https://www.cartoq.com/car-life/range-rover-audi-q7-stuck-goa-beach-loose-sand/"
-    },
-    {
-      "tag": "News",
       "title": "3 reasons to buy the Force Gurkha and 3 to skip it",
       "summary": "",
       "publisher": "Autocar India",
@@ -112,14 +120,6 @@
       "publisher": "Autocar India",
       "date": "1 Jan 2027",
       "url": "https://www.autocarindia.com/auto-features/10-most-fuel-efficient-petrol-cars-under-rs-10-lakh-441452"
-    },
-    {
-      "tag": "Comparison",
-      "title": "Mahindra XUV 7XO vs MG Hector Tomahawk PHEV: AWD diesel or plug-in hybrid?",
-      "summary": "",
-      "publisher": "Autocar India",
-      "date": "1 Jan 2027",
-      "url": "https://www.autocarindia.com/auto-features/mahindra-xuv-7xo-vs-mg-hector-tomahawk-phev-awd-diesel-or-plug-in-hybrid-441482"
     }
   ]
 }
