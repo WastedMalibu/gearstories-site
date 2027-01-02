@@ -258,7 +258,7 @@
       if(q>=.7&&r.c[k]>=.35)pos.push([imp*(q-.5),k]); if(q<=.3)neg.push([imp*(.5-q),k]);}
     pos.sort(function(a,b){return b[0]-a[0];}); neg.sort(function(a,b){return b[0]-a[0];});
     var SAY={
-      own:function(){return 'Bigger than most cars at this money: '+(r.len/1000).toFixed(2)+' m long'+(r.seg!=='Hatchback'?', a '+SEGN[r.seg]:'')+'.';},
+      own:function(){return 'Bigger than most cars at this price: '+(r.len/1000).toFixed(2)+' m long'+(r.seg!=='Hatchback'?', a '+SEGN[r.seg]:'')+'.';},
       comf:function(){var l=featList(r,COMF,3); return 'Well kitted for the price'+(l.length?': '+l.join(', '):'')+'.';},
       safe:function(){var l=featList(r,SAFE,3); return 'Strong safety kit for the money'+(l.length?': '+l.join(', '):'')+'.';},
       perf:function(){return r.ps+' PS, '+(hard?'enough for the way you drive.':'so highway overtakes come easy.');},
@@ -273,7 +273,7 @@
     var LOSE={
       own:function(){return 'A little smaller than most cars at this price.';},
       comf:function(){return 'A few fewer comfort features than others at this price.';},
-      safe:function(){var l=missList(r,SAFE,3); return 'Lighter safety kit than others here'+(l.length?'. Not in the brochure: '+l.join(', '):'')+'.';},
+      safe:function(){var l=missList(r,SAFE,3); return l.length?'The brochure doesn\'t list '+l.join(', ')+', so on paper it is lighter on safety than others here.':'Lighter on safety kit than others here.';},
       perf:function(){return 'Modest power ('+r.ps+' PS)'+(hard||city<50?', so highway overtakes need a little planning.':'.');},
       eff:function(){return r.eff==null?null:'Mileage is on the lower side ('+effTxt(r)+').';},
       boot:function(){return r.boot?'The boot is on the small side ('+r.boot+' litres).':null;},
