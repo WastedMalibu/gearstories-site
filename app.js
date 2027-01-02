@@ -151,12 +151,12 @@
   }
   /* How "grown-up" a car feels to own: its length (3.4 m counts 0, 5 m counts full) and its class. A bigger, better-equipped car you can afford ranks above a fully loaded smaller one. */
   var OWNSEG={'Hatchback':0,'Sedan':.3,'Compact SUV':.4,'Pickup':.6,'Mid-size SUV':.65,'MPV / van':.75,'Large SUV':1};
-  var PICKBAND=.8, STRETCH=1.15, CLEAR=5;
+  var PICKBAND=.8, STRETCH=1.15, CLEAR=5, SAMEBRAND=3;
   /* Everyday kit that almost every car at a given price has; only these can count as "typical for its price" */
   var BASICKIT={wireless:1,autoac:1,cruise:1,ledhead:1,alloys:1,connected:1,push:1,touch:1,rearcam:1,rearsens:1};
   function pool(r){return r.fuel==='Electric'?'ev':(r.fuel==='CNG'?'cng':'liq');}
   function prep(){
-    var R=F.rows, pPS=pctl(R,function(r){return r.ps;}), pPT=pctl(R,function(r){return r.kerb&&r.ps?r.ps/r.kerb*1000:null;});
+    var R=F.rows, pPS=pctl(R,function(r){return r.ps;}), pPT=pctl(R,function(r){return r.kerb&&r.ps?r.ps/r.kerb*1000:null;}), pNm=pctl(R,function(r){return r.nm;});
     var pEff={}; ['ev','cng','liq'].forEach(function(k){pEff[k]=pctl(R.filter(function(r){return pool(r)===k;}),function(r){return r.eff;});});
     var pBoot=pctl(R.filter(function(r){return (r.seats||5)<=5;}),function(r){return r.boot;}), pGC=pctl(R,function(r){return r.gc;}), pRun=pctl(R,function(r){return r.svc?-r.svc:null;});
     /* A comfort item that no trim of a car lists may simply be left out of its brochure (big-money brochures list little).
@@ -178,19 +178,23 @@
     R.forEach(function(r){
       var known=r.featKnown>0, f=r.fx, lp=r.len?Math.max(0,Math.min(1,(r.len-3400)/1600)):null, sg=OWNSEG[r.seg];
       function grp(W){var s=0,w=0; for(var k in W){if(k==='discs4'&&f.discs4==null)continue; if(!known&&k!=='discs4')continue; s+=W[k]*(f[k]||0); w+=W[k];} return w?s/w:null;}
-      r.c={safe:grp(SAFE),comf:known?grp(COMF):null,perf:r.ps==null?null:(r.kerb?(pPS(r.ps)+pPT(r.ps/r.kerb*1000))/2:pPS(r.ps)),
+      r.c={safe:grp(SAFE),comf:known?grp(COMF):null,perf:r.ps==null?null:avg([pPS(r.ps),r.kerb?pPT(r.ps/r.kerb*1000):null,r.nm?pNm(r.nm):null]),
         eff:r.eff==null?(pool(r)==='ev'?null:.4):pEff[pool(r)](r.eff),boot:(r.seats||5)>5?null:pBoot(r.boot),gc:pGC(r.gc),
         war:r.wy==null?null:(r.wy>=5?1:(r.wy>=3?(r.wkm===0?.75:.5):.2)),run:r.svc?pRun(-r.svc):null,
         drive:((f.paddles||0)*.4+({DCT:.35,AT:.2,CVT:.1,MT:.25,AMT:0})[r.gear||'MT']+(f.discs4||0)*.25),
         fam:known?(f.rearac||0)*.6+((r.seats||5)>5||pBoot(r.boot)==null?.4:pBoot(r.boot))*.4:null,
-        own:sg==null&&lp==null?null:(lp==null?sg:(sg==null?lp:.7*lp+.3*sg))};
+        own:sg==null&&lp==null?null:(lp==null?sg:(sg==null?lp:.7*lp+.3*sg)),
+        tough:(r.awd?.65:0)+(r.nm?pNm(r.nm)*.35:.1)};
     });
   }
+  function avg(a){var s=0,n=0; a.forEach(function(x){if(x!=null&&isFinite(x)){s+=x;n++;}}); return n?s/n:null;}
+  /* Go-anywhere ability (4x4 and pulling power) counts only when you are shopping for the cars it matters in */
+  var TOUGH={'Large SUV':10,'Pickup':12,suv:4,'Mid-size SUV':3};
   function weights(){
     var c=+cityR.value/100, st=STY[style], ppl=+$('vPeople').value, pr=PRI[$('vPri').value]||PRI.any;
     var W={comf:26*(1+.15*c),safe:(22+8*(1-c))*(st.safe||1),perf:(12+8*(1-c))*st.perf,eff:(12+8*c)*st.eff,boot:8*(ppl>=5?1.5:1),gc:0,war:4,run:6*st.run,drive:st.drive,fam:0,own:16*(ppl>=5?1.15:1)};
     for(var k in W){if(pr[k])W[k]*=pr[k];}
-    W.drive+=pr.driveAdd||0; W.fam+=pr.famAdd||0;
+    W.drive+=pr.driveAdd||0; W.fam+=pr.famAdd||0; W.tough=TOUGH[$('vBody').value]||0;
     return W;
   }
   function score(r,W){var s=0,w=0; for(var k in W){var x=r.c[k]; if(x==null||!W[k])continue; s+=W[k]*x; w+=W[k];} return w?Math.round(s/w*1000)/10:0;}
@@ -208,11 +212,18 @@
     var top=Math.max.apply(null,list.map(function(r){return r.p;})), band=PICKBAND*top;
     list.forEach(function(r){r.val=r.u*(1-.15*r.p/top); r.cheap=r.u*(1-.4*r.p/top);});
     var inBand=uniq(list.filter(function(r){return r.p>=band;}).sort(function(a,b){return b.val-a.val||a.p-b.p;})), bl=inBand[0];
-    /* Up to two cheaper cars that score clearly higher (CLEAR points or more) than the best in the band join the podium, so Spend less never hides a better car */
-    var clear=uniq(list.filter(function(r){return r.p<band&&r.u>=bl.u+CLEAR;}).sort(function(a,b){return b.u-a.u||a.p-b.p;}));
-    var picks=uniq(clear.slice(0,2).concat(inBand)).slice(0,3); /* at most two: the best car in the band keeps a place */
+    /* Up to two cheaper cars (from 60% of the top price) that score clearly higher (CLEAR points or more) than the best in the band join the podium */
+    var cb={}, clear=uniq(list.filter(function(r){return r.p<band&&r.p>=.6*top&&r.u>=bl.u+CLEAR;}).sort(function(a,b){return b.u-a.u||a.p-b.p;})).filter(function(r){if(cb[r.b])return false; cb[r.b]=1; return true;}).slice(0,2);
+    /* Pick the podium one place at a time, so the three picks are real choices: one model never shows twice (Fortuner and Legender count as one),
+       a car from a brand already on it needs to be SAMEBRAND points better, and unless you asked for an EV only one electric car makes the podium */
+    var pool=clear.map(function(r){return {r:r,k:r.u+100};}).concat(inBand.map(function(r){return {r:r,k:r.val};})), picks=[], brands={}, models={}, evs=0;
+    while(picks.length<3&&pool.length){
+      var bi=-1,bk=-1e9; pool.forEach(function(x,i){if(models[x.r.b+'|'+x.r.m]||(fuel!=='Electric'&&evs&&x.r.fuel==='Electric'))return; var k=x.k-(brands[x.r.b]?SAMEBRAND:0); if(k>bk){bk=k;bi=i;}});
+      if(bi<0)break; var x=pool.splice(bi,1)[0]; picks.push(x.r); brands[x.r.b]=1; models[x.r.b+'|'+x.r.m]=1; if(x.r.fuel==='Electric')evs++;
+    }
+    if(!picks.length)picks=inBand.slice(0,1);
     var lead=picks[0], used={}; picks.forEach(function(r){used[fkey(r)]=1;});
-    var less=uniq(list.filter(function(r){return r.p<band&&r.p<lead.p&&r.u>=lead.u*.75&&r.u<lead.u+CLEAR&&!used[fkey(r)];}).sort(function(a,b){return b.cheap-a.cheap||a.p-b.p;})).slice(0,3);
+    var less=uniq(list.filter(function(r){return r.p<band&&r.p<lead.p&&r.u>=lead.u*.75&&!used[fkey(r)]&&!models[r.b+'|'+r.m];}).sort(function(a,b){return b.cheap-a.cheap||a.p-b.p;})).slice(0,3);
     less.forEach(function(r){used[fkey(r)]=1;});
     var cap=bud*STRETCH, str=uniq(ok.filter(function(r){return r.p>bud&&r.p<=cap&&r.u>=lead.u+3;}).sort(function(a,b){return b.u*(1-.15*b.p/cap)-a.u*(1-.15*a.p/cap)||a.p-b.p;})).slice(0,2);
     var big=list.filter(function(r){return !used[fkey(r)]&&r.c.own!=null&&lead.c.own!=null&&(r.len&&lead.len?(r.len>=lead.len+150||(OWNSEG[r.seg]>OWNSEG[lead.seg]&&r.len>=lead.len)):OWNSEG[r.seg]>OWNSEG[lead.seg])&&r.u>=lead.u-8;})
@@ -225,7 +236,7 @@
     if(f.airbags6>=1)t.push('6+ airbags'); if(f.adas>=1)t.push('ADAS'); if(f.esc>=1&&t.length<1)t.push('ESC');
     if(f.sunroof>=1)t.push('sunroof'); if(f.vent>=1)t.push('ventilated seats'); if(f.cam360>=1)t.push('360° camera');
     if(r.c.eff!=null&&r.c.eff>.7)t.push(effTxt(r)); if(r.c.perf!=null&&r.c.perf>.75)t.push(r.ps+' PS');
-    if(r.c.boot!=null&&r.c.boot>.75)t.push(r.boot+' L boot');
+    if(r.c.boot!=null&&r.c.boot>.75)t.push(r.boot+' L boot'); if(r.awd)t.unshift(/awd|qwd|all.wheel|dual motor/i.test(r.v)||r.fuel==='Electric'?'AWD':'4x4');
     return t.slice(0,4);
   }
   function effTxt(r){return r.eff==null?'':(r.effU==='km'?r.eff+' km range':r.eff+' '+r.effU);}
@@ -257,18 +268,19 @@
       war:function(){return r.wy+'-year standard warranty'+(r.wkm===0?' with no km limit.':'.');},
       run:function(){return 'Cheaper to service than most: about '+moneyTxt(r.svc)+' over 5 years.';},
       drive:function(){var l=[]; if((r.fm.paddles||0)>=1)l.push('paddle shifters'); if(r.gear==='DCT')l.push('a quick dual-clutch gearbox'); if((r.fm.discs4||0)>=1)l.push('disc brakes all round'); return l.length?'Fun to drive: '+l.join(', ')+'.':null;},
-      fam:function(){return (r.fm.rearac||0)>=1?'Rear AC vents'+(r.boot?' and a '+r.boot+' litre boot':'')+' for the family.':null;}};
+      fam:function(){return (r.fm.rearac||0)>=1?'Rear AC vents'+(r.boot?' and a '+r.boot+' litre boot':'')+' for the family.':null;},
+      tough:function(){return r.awd?'Four-wheel drive'+(r.nm?' and '+r.nm+' Nm of torque':'')+', so rough roads and steep climbs are no trouble.':(r.nm?r.nm+' Nm of torque for easy pulling with a full load.':null);}};
     var LOSE={
-      own:function(){return 'Smaller than most cars at this money.';},
-      comf:function(){return 'Fewer comfort features than others at this price.';},
+      own:function(){return 'A little smaller than most cars at this price.';},
+      comf:function(){return 'A few fewer comfort features than others at this price.';},
       safe:function(){var l=missList(r,SAFE,3); return 'Lighter safety kit than others here'+(l.length?'. Not in the brochure: '+l.join(', '):'')+'.';},
-      perf:function(){return 'Modest power ('+r.ps+' PS)'+(hard||city<50?', so plan highway overtakes.':'.');},
-      eff:function(){return r.eff==null?null:'Mileage is on the low side ('+effTxt(r)+').';},
-      boot:function(){return r.boot?'Small boot ('+r.boot+' litres).':null;},
+      perf:function(){return 'Modest power ('+r.ps+' PS)'+(hard||city<50?', so highway overtakes need a little planning.':'.');},
+      eff:function(){return r.eff==null?null:'Mileage is on the lower side ('+effTxt(r)+').';},
+      boot:function(){return r.boot?'The boot is on the small side ('+r.boot+' litres).':null;},
       gc:function(){return r.gc?'Lowish ground clearance ('+r.gc+' mm), so take speed breakers slowly.':null;},
-      war:function(){return 'Shorter standard warranty than most.';},
-      run:function(){return 'Servicing costs more than most (about '+moneyTxt(r.svc)+' over 5 years).';},
-      drive:function(){return null;}, fam:function(){return 'Less room and comfort for the family than others here.';}};
+      war:function(){return 'Its standard warranty is shorter than most.';},
+      run:function(){return 'Servicing costs a bit more than most (about '+moneyTxt(r.svc)+' over 5 years).';},
+      drive:function(){return null;}, tough:function(){return null;}, fam:function(){return 'A little less room and comfort for the family than some others here.';}};
     var n=full?2:1, why=[], lose=[];
     pos.forEach(function(x){if(why.length<n){var t=SAY[x[1]](); if(t)why.push(t);}});
     neg.forEach(function(x){if(lose.length<n){var t=LOSE[x[1]](); if(t)lose.push(t);}});
@@ -278,6 +290,7 @@
     if(r.typ&&r.typ.length)know.push('The brochure doesn\'t list '+nice(r.typ.slice(0,3).join(', '))+(r.typ.length>3?' and more':'')+'. Most cars at this price have '+(r.typ.length>1?'them':'it')+', so we count '+(r.typ.length>1?'them':'it')+' as likely, not confirmed.');
     if(r.featKnown===0)know.push('Its brochure has no trim-wise feature list, so features aren\'t counted.');
     if(r.nc)know.push('Price is from the maker\'s site, which names no city.');
+    if(r.fuel==='Electric')know.push('Easiest to live with if you can charge at home or at work.');
     return '<dl class="vmen">'+(why.length?'<dt>Why this suits you</dt><dd>'+esc(why.join(' '))+'</dd>':'')+
       (full||lose.length?'<dt>What you give up</dt><dd>'+esc(lose.length?lose.join(' '):'Nothing major next to the others here.')+'</dd>':'')+
       (know.length&&full?'<dt>Worth knowing</dt><dd>'+esc(know.join(' '))+'</dd>':'')+'</dl>'+(!full&&know.length?'<div class="vgap">'+esc(know.join(' '))+'</div>':'');
@@ -351,7 +364,7 @@
         '<dl class="vmen"><dt>Next to '+esc(famName(lead))+'</dt><dd>'+esc((d.plus.length?'Gives you '+said(d.plus).join('; ')+'. ':'')+(d.minus.length?'But '+said(d.minus).join('; ')+'.':''))+'</dd></dl>');}
     xn+=P.less.length+P.str.length;
     if(P.less.length)x+='<p class="vsplit">Spend less</p>'+P.less.map(function(r){var d=diffs(lead,r);
-      return vcard(r,'','','saves '+moneyTxt(lead.p-r.p),'<dl class="vmen"><dt>Next to our pick</dt><dd>'+esc('You save '+moneyTxt(lead.p-r.p)+(d.minus.length?'. Trade-off: '+said(d.minus.slice(0,2)).join('; '):'')+'.')+'</dd></dl>');}).join('');
+      return vcard(r,'','','saves '+moneyTxt(lead.p-r.p),'<dl class="vmen"><dt>Next to our pick</dt><dd>'+esc((r.u>=lead.u+1?'It scores '+Math.round(r.u-lead.u)+' points higher and saves '+moneyTxt(lead.p-r.p):'You save '+moneyTxt(lead.p-r.p))+(d.minus.length?'. Trade-off: '+said(d.minus.slice(0,2)).join('; '):'')+'.')+'</dd></dl>');}).join('');
     if(P.str.length)x+='<p class="vsplit">Stretch a little</p>'+P.str.map(function(r){var d=diffs(lead,r);
       return vcard(r,'','',moneyTxt(r.p-bud)+' over budget','<dl class="vmen"><dt>Worth the wait?</dt><dd>'+esc('Save '+moneyTxt(r.p-bud)+' more and you get '+famName(r)+' '+r.v+(d.plus.length?': '+said(d.plus.slice(0,3)).join('; '):'')+'.'+(d.minus.length?' The catch: '+said(d.minus.slice(0,1)).join('')+'.':''))+'</dd></dl>');}).join('');
     var html=h+moreWrap(x,xn,xn===1?'option':'options');
@@ -375,15 +388,15 @@
   });
   function howDraw(){
     var W=weights(), tot=0, k; for(k in W)tot+=W[k];
-    var nm={comf:'Comfort and tech features',safe:'Safety kit',perf:'Performance (PS, and PS per tonne where the brochure gives kerb weight)',eff:'Mileage or EV range, against cars on the same fuel',boot:'Boot space (cars with up to 5 seats)',gc:'Ground clearance',war:'Standard warranty',run:'5-year service cost',drive:'Driver feel (paddles, gearbox, rear discs)',fam:'Family comfort (rear AC vents and boot space)',own:'Size and class: how much car you own'};
+    var nm={comf:'Comfort and tech features',safe:'Safety kit',perf:'Performance (PS, torque, and PS per tonne where the brochure gives kerb weight)',tough:'Go-anywhere ability (four-wheel drive and torque)',eff:'Mileage or EV range, against cars on the same fuel',boot:'Boot space (cars with up to 5 seats)',gc:'Ground clearance',war:'Standard warranty',run:'5-year service cost',drive:'Driver feel (paddles, gearbox, rear discs)',fam:'Family comfort (rear AC vents and boot space)',own:'Size and class: how much car you own'};
     var rows=Object.keys(W).filter(function(k){return W[k]>0;}).sort(function(a,b){return W[b]-W[a];}).map(function(k){return '<li><span>'+nm[k]+'</span><b>'+Math.round(W[k]/tot*100)+'%</b></li>';}).join('');
     $('vHowBody').innerHTML='<p>Each version gets a score out of 100. We rank each fact against every other priced version in our showroom, then weight it by how you drive, where you drive, who rides with you and your #1 priority if you pick one. Right now, for '+STY[style].n.toLowerCase()+', '+cityR.value+'% city driving'+($('vPri').value!=='any'?' and '+PRI[$('vPri').value].n.toLowerCase()+' first':'')+':</p><ul class="vw">'+rows+'</ul>'+
       '<p><b>Size and class</b> counts because owning a bigger, more grown-up car matters to most buyers. It is the car\'s length (3.4 m counts nothing, 5 m counts full) and its class, from hatchback up to large SUV. So at ₹6 lakh a base WagonR or Swift ranks above a top Alto K10, and the Alto shows under Spend less.</p>'+
-      '<p><b>Our pick for you</b> comes from cars priced from 80% of the most you would spend on what you picked: your budget, or the dearest car that fits your filters if nothing costs that much. A ₹2 crore hatchback search starts with the Golf GTI. Within that band, a cheaper car wins only when it is nearly as good. If a cheaper car scores 5 points or more above the best in that band, it joins the podium too. <b>Spend less</b> shows cheaper cars that still fit, judged harder on price. <b>Stretch a little</b> shows cars up to 15% over your budget, only when they score clearly higher. <b>Bigger car, simpler trim</b> shows a longer car, or one a class up, that fits your budget and scores close to our pick.</p>'+
+      '<p><b>Our pick for you</b> comes from cars priced from 80% of the most you would spend on what you picked: your budget, or the dearest car that fits your filters if nothing costs that much. A ₹2 crore hatchback search starts with the Golf GTI. Within that band, a cheaper car wins only when it is nearly as good. If a cheaper car (from 60% of that price) scores 5 points or more above the best in that band, it joins the podium too. The three podium cars are always three different models; a second car from the same brand has to be clearly better to get in, and unless you pick Electric as your fuel, only one EV makes the podium, because an EV suits you best when you can charge at home. <b>Spend less</b> shows cheaper cars that still fit, judged harder on price. <b>Stretch a little</b> shows cars up to 15% over your budget, only when they score clearly higher. <b>Bigger car, simpler trim</b> shows a longer car, or one a class up, that fits your budget and scores close to our pick.</p>'+
       '<p>The notes on each card compare it with the other cars that fit your search, not the whole showroom, and use brochure facts only.</p>'+
       '<p>Features are read from each trim\'s brochure feature list: 6 or more airbags, ESC, ADAS, disc brakes all round, tyre pressure monitor and hill hold count as safety; sunroof, wireless phone mirroring, auto climate, rear AC vents, cruise, ventilated seats, LED headlamps, alloys, connected car tech, push start, an 8-inch or bigger touchscreen, rear camera and sensors, 360° camera and paddles count as comfort. An item fitted only on some versions of a trim counts as part. Some brochures, mostly for costly cars, leave everyday kit out. When no trim of a car lists an everyday item (auto climate, LED headlamps, alloys, push start, rear camera and the like) and 75% or more of cars at a similar price list it, we count it at that share and the card says so. Sunroof, ventilated seats, 360° camera, rear AC, paddles and every safety item are never filled in this way.</p>'+
       '<p>When a brochure leaves any other fact out, it is skipped for that car rather than guessed. The weights are our judgement, not a maker or reviewer rating. Mileage comes from the brochure; where the brochure gives none, we use the ARAI figure listed by Autocar India, and where nobody publishes one we count it a little below average, so a missing figure never helps a car. Service cost counts only where Spinny or V3Cars publish a 5-year figure for that car and engine.</p>'+
-      '<p>Boot space is compared only between cars with up to 5 seats, because 6 and 7-seat brochures measure it in different ways (some with the third row up, some with it folded or removed). Ground clearance is not scored, because most brochures do not give it; it still shows on car pages and comparisons.</p>';
+      '<p><b>Go-anywhere ability</b> counts only when you look for an SUV or pickup: four-wheel drive from the version name or brochure, plus torque from the brochure. It weighs most for large SUVs and pickups, so a Fortuner or Scorpio N 4WD is judged on what its buyers want, not only on gadgets.</p><p>Boot space is compared only between cars with up to 5 seats, because 6 and 7-seat brochures measure it in different ways (some with the third row up, some with it folded or removed). Ground clearance is not scored, because most brochures do not give it; it still shows on car pages and comparisons.</p>';
   }
   /* Guided start: six tap answers fill the same filters; the full form stays under "More filters" */
   var GUIDE=[

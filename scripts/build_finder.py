@@ -265,6 +265,8 @@ def main():
                 kwR = find_row(fam, r'kerb weight|curb weight|unladen weight')
                 gbR = find_row(fam, r'gearbox|transmission')
                 rbR = find_row(fam, r'rear brake')
+                drvR = find_row(fam, r'^drive$|^drive type$|^driveline$|^drivetrain$|four.wheel drive|^4x4 system$|^4wd')
+                tqR = find_row(fam, r'max(imum)? torque|^torque|peak torque|system torque|combined torque', avoid=r'motor torque|front motor|rear motor')
                 segBody = ex.get('body') or m['body']
                 seg = seg_of(segBody, m.get('length'))
                 for r in j['rows']:
@@ -298,6 +300,8 @@ def main():
                             if ps2: ps = ps2
                     e, eu = eff_of(val_at(effR, ci), gear, fuel)
                     seats = range_first(val_at(seatR, ci), 2, 9)
+                    for n_, names_ in re.findall(r'\b([2-9])\s*\(([^)]+)\)', val_at(seatR, ci) or ''):  # "5 (Lounge); 7 (Sportline, Selection L&K)"
+                        if any(low(x.strip()) and low(x.strip()) in low(v) for x in re.split(r',|\band\b', names_)): seats = int(n_); break
                     seatsSrc = 'brochure' if seats else None
                     msv = re.search(r'\b([2-9])\s?(s|str|seater|cc)\b', low(v))
                     if msv: seats, seatsSrc = int(msv.group(1)), 'name'
@@ -309,6 +313,19 @@ def main():
                     gc = range_first(val_at(gcR, ci), 100, 400)
                     kw = range_first(val_at(kwR, ci), 600, 4000)
                     rb = low(val_at(rbR, ci) or '')
+                    tq_s = val_at(tqR, ci)
+                    nm = first_num_before(pick_for_gear(tq_s, gear, fuel) if tq_s else None, 'Nm') or first_num_before(tq_s, 'Nm')
+                    if nm is not None and not (40 <= nm <= 1500): nm = None
+                    # four-wheel drive: the version name decides when it says; then a brochure drive row that names only 4WD/AWD;
+                    # then, if sibling versions name their drive, an unnamed one is the 2WD base
+                    DRV_ON = r'4x4|\b4wd\b|\bawd\b|\bqwd\b|4motion|all.wheel|four.wheel|\bdual motor\b|allgrip pro'
+                    if re.search(r'4x2|\b2wd\b|\brwd\b|\bfwd\b', low(v)): awd = 0
+                    elif re.search(DRV_ON, low(v)): awd = 1
+                    else:
+                        dci = ti if ti is not None and (fam.get('specCols') or []) == trims else ci  # the priced trim's own column when trims and spec columns match
+                        dv = low(val_at(drvR, dci) or '')
+                        if dv and re.search(DRV_ON, dv) and not re.search(r'2wd|rwd|fwd|rear.wheel|front.wheel|\bor\b|\bon\b|/', dv): awd = 1
+                        else: awd = 0
                     feats, known = trim_features(fam, ti) if ti is not None else ({}, 0)
                     if rb: feats['discs4'] = 1 if 'disc' in rb and 'drum' not in rb else (0.5 if 'disc' in rb else 0)
                     if fuel == 'Electric' and 'paddles' not in feats: pass
@@ -328,7 +345,7 @@ def main():
                         'len': m.get('length'), 'ch': m.get('channel'),
                         'pd': (fam.get('price') or {}).get('checked'), 'nc': bool((fam.get('price') or {}).get('noCity')),
                         'pso': re.split(r' \(|, which', (fam.get('price') or {}).get('source') or '')[0] or None,
-                        'ps2': None
+                        'ps2': None, 'nm': nm, 'awd': awd
                     }
                     if ex.get('eff') and not e:
                         k2 = ex['eff'].get(v) or ex['eff'].get(fuel + '/' + str(gear)) or ex['eff'].get(fuel)
@@ -346,7 +363,7 @@ def main():
     keys = [k for k, _, _ in KEY] + ['discs4']
     fams = []; fidx = {}; rows = []; esrc = []
     FAMF = ['b', 'm', 'mn', 'f', 'fn', 'seg', 'len', 'ch', 'pd', 'nc', 'wy', 'wkm', 'pso']
-    ROWF = ['fi', 'v', 't', 'p', 'fuel', 'gear', 'ps', 'eff', 'effU', 'seats', 'seatsSrc', 'boot', 'gc', 'kerb', 'feat', 'featKnown', 'effX']
+    ROWF = ['fi', 'v', 't', 'p', 'fuel', 'gear', 'ps', 'eff', 'effU', 'seats', 'seatsSrc', 'boot', 'gc', 'kerb', 'feat', 'featKnown', 'effX', 'nm', 'awd']
     for r in out:
         fk = tuple(r[k] for k in FAMF)
         if fk not in fidx: fidx[fk] = len(fams); fams.append(list(fk))
@@ -357,7 +374,7 @@ def main():
             if es not in esrc: esrc.append(es)
             rr['effX'] = esrc.index(es)
         else: rr['effX'] = -1
-        for k in ('ps', 'eff', 'boot', 'gc', 'kerb'):
+        for k in ('ps', 'eff', 'boot', 'gc', 'kerb', 'nm'):
             if isinstance(rr[k], float) and rr[k].is_integer(): rr[k] = int(rr[k])
         rows.append([rr[k] for k in ROWF])
     json.dump({'schema': 2, 'built': datetime.date.today().isoformat(),
