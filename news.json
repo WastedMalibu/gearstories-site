@@ -2,28 +2,84 @@
   "updated": "2 Jan 2027",
   "items": [
     {
-      "tag": "EV",
-      "title": "4 New Renaults With 4 New Powertrains Launching This Year: Triber Turbo CNG To Bridger EV",
+      "tag": "Sales",
+      "title": "Tata and Mahindra power EV sales to 3.7 lakh units in CY2026",
+      "summary": "",
+      "publisher": "Autocar India",
+      "date": "2 Jan 2027",
+      "url": "https://www.autocarindia.com/industry/tata-and-mahindra-power-ev-sales-to-37-lakh-units-in-cy2026-441734"
+    },
+    {
+      "tag": "News",
+      "title": "Best automatic cars under Rs 10 lakh",
+      "summary": "",
+      "publisher": "Autocar India",
+      "date": "2 Jan 2027",
+      "url": "https://www.autocarindia.com/auto-features/best-automatic-cars-under-rs-10-lakh-441444"
+    },
+    {
+      "tag": "News",
+      "title": "Into Mahindra And Renault's Plan To Outsmart Maruti Brezza And Tata Nexon",
       "summary": "",
       "publisher": "CarTOQ",
       "date": "2 Jan 2027",
-      "url": "https://www.cartoq.com/car-news/upcoming-renault-cars-2027-powertrains/"
+      "url": "https://www.cartoq.com/car-news/mahindra-vision-s-renault-bridger-sub-4m-suv/"
+    },
+    {
+      "tag": "Spy shots",
+      "title": "Maruti WagonR Facelift Spied With Bigger Touchscreen: Launching This Year [Video]",
+      "summary": "",
+      "publisher": "CarTOQ",
+      "date": "2 Jan 2027",
+      "url": "https://www.cartoq.com/car-news/maruti-wagonr-facelift-spied-bigger-touchscreen/"
+    },
+    {
+      "tag": "Sales",
+      "title": "JSW-MG Motor Has Best Ever Month: 10,000 Cars Sold In December 2026, Windsor Sales Cross 90,000 Units",
+      "summary": "",
+      "publisher": "CarTOQ",
+      "date": "2 Jan 2027",
+      "url": "https://www.cartoq.com/car-news/jsw-mg-motor-best-month-december-2026-sales/"
+    },
+    {
+      "tag": "Sales",
+      "title": "Nissan Dec 2026 India Sales, Exports Nears 17k – Annual Sales Crosses 1.1 Lakh",
+      "summary": "Nissan India Records Highest Monthly Sales In 10 Years - 10th Consecutive Month Of Growth, Exports At 12-Year High",
+      "publisher": "Rushlane",
+      "date": "2 Jan 2027",
+      "url": "https://www.rushlane.com/nissan-india-dec-2026-domestic-sales-exports-nears-17k-12564325.html"
+    },
+    {
+      "tag": "Spy shots",
+      "title": "2027 Maruti WagonR Facelift Spied – Bigger Touchscreen, Improved Crashworthiness Expected",
+      "summary": "Maruti Suzuki is also working on improving the WagonR’s crashworthiness and could keep the current generation on sale for another four to five years",
+      "publisher": "Rushlane",
+      "date": "2 Jan 2027",
+      "url": "https://www.rushlane.com/2027-maruti-wagonr-facelift-spied-improved-crashworthiness-12564313.html"
     },
     {
       "tag": "News",
-      "title": "BMW Sells More Than Mercedes But Merc Makes 17 Times More Money",
+      "title": "Range Rover And Audi Q7 Get Stuck On Goa Beach [Video]",
       "summary": "",
       "publisher": "CarTOQ",
-      "date": "1 Jan 2027",
-      "url": "https://www.cartoq.com/car-news/bmw-mercedes-benz-india-sales-profit-comparison/"
+      "date": "2 Jan 2027",
+      "url": "https://www.cartoq.com/car-life/range-rover-audi-q7-stuck-goa-beach-loose-sand/"
     },
     {
       "tag": "News",
-      "title": "Donald Trump Signs Law To Keep Chinese Cars Out Of The US For 15 Years",
+      "title": "3 reasons to buy the Force Gurkha and 3 to skip it",
+      "summary": "",
+      "publisher": "Autocar India",
+      "date": "2 Jan 2027",
+      "url": "https://www.autocarindia.com/auto-features/3-reasons-to-buy-the-force-gurkha-and-3-to-skip-it-441472"
+    },
+    {
+      "tag": "Launch",
+      "title": "6 New 7 Seat SUVs Confirmed For Launch/Unveil In The Next 3 Months: Mahindra Beacon To Renault Boreal",
       "summary": "",
       "publisher": "CarTOQ",
-      "date": "1 Jan 2027",
-      "url": "https://www.cartoq.com/car-news/trump-law-chinese-cars-us-ban-india-impact/"
+      "date": "2 Jan 2027",
+      "url": "https://www.cartoq.com/car-news/upcoming-seven-seater-suvs-india-2027-3-months/"
     },
     {
       "tag": "Spy shots",
@@ -34,14 +90,6 @@
       "url": "https://www.rushlane.com/mahindra-beacon-digital-orvms-spied-up-close-19-inch-alloys-12564284.html"
     },
     {
-      "tag": "Price change",
-      "title": "CNG Now Cheaper Than Private DC Charging As EV Fast Charging Sees BIG New Year Price Hike",
-      "summary": "",
-      "publisher": "CarTOQ",
-      "date": "1 Jan 2027",
-      "url": "https://www.cartoq.com/car-news/ev-charging-price-hike-cng-cheaper/"
-    },
-    {
       "tag": "Sales",
       "title": "Toyota India Sales Dec 2026 Nears 35k – Annual Sales 3.59 Lakh",
       "summary": "Toyota Kirloskar Motor closed 2026 with total sales of 3.91 lakh units. A 14.25% drop in exports offset nearly two-thirds of the company’s domestic sales gains…",
@@ -50,44 +98,12 @@
       "url": "https://www.rushlane.com/toyota-india-sales-dec-2026-nears-35k-annual-sales-3-59-lakh-12564279.html"
     },
     {
-      "tag": "Sales",
-      "title": "Honda Car Sales Dec 2026 Up 8.42% – Alpha Electric SUV Gets Encouraging Initial Response",
-      "summary": "Honda exported 6,267 cars in December, just 29 units short of its domestic tally. Overseas shipments accounted for nearly 89% of the company’s year-on-year…",
-      "publisher": "Rushlane",
-      "date": "1 Jan 2027",
-      "url": "https://www.rushlane.com/honda-car-sales-dec-2026-up-8-42-alpha-electric-suv-gets-encouraging-initial-response-12564271.html"
-    },
-    {
-      "tag": "Sales",
-      "title": "Tata Car Sales Dec 2026 Up 17% – Nexon, Punch Cross 2.3 Lakh Each In 2026",
-      "summary": "Tata Motors recorded its sixth consecutive year of record passenger vehicle sales, closing 2026 at 7.84 lakh units including exports. EVs accounted for nearly…",
-      "publisher": "Rushlane",
-      "date": "1 Jan 2027",
-      "url": "https://www.rushlane.com/tata-car-sales-dec-2026-up-17-nexon-punch-cross-2-3-lakh-each-in-2026-12564258.html"
-    },
-    {
       "tag": "News",
       "title": "10 most fuel efficient petrol cars under Rs 10 lakh",
       "summary": "",
       "publisher": "Autocar India",
       "date": "1 Jan 2027",
       "url": "https://www.autocarindia.com/auto-features/10-most-fuel-efficient-petrol-cars-under-rs-10-lakh-441452"
-    },
-    {
-      "tag": "Sales",
-      "title": "Maruti Sales Dec 2026 Down 27% After Supplier Fire – Annual Domestic Sales Cross 20 Lakh For First Time",
-      "summary": "Maruti Suzuki closed 2026 with record total sales of 27.43 lakh units. Exports rose 24.50% to an all-time high of 4.93 lakh units.",
-      "publisher": "Rushlane",
-      "date": "1 Jan 2027",
-      "url": "https://www.rushlane.com/maruti-sales-dec-2026-down-27-after-supplier-fire-12564251.html"
-    },
-    {
-      "tag": "Launch",
-      "title": "Mercedes Benz To Show 7 Cars At Bharat Mobility Global Expo 2027: 5 Launches Expected",
-      "summary": "",
-      "publisher": "CarTOQ",
-      "date": "1 Jan 2027",
-      "url": "https://www.cartoq.com/car-news/mercedes-benz-auto-expo-2027-glb-electric-amg/"
     },
     {
       "tag": "Comparison",
@@ -104,22 +120,6 @@
       "publisher": "Autocar India",
       "date": "1 Jan 2027",
       "url": "https://www.autocarindia.com/auto-features/4-reasons-to-buy-kia-ev6-and-2-reasons-not-to-441480"
-    },
-    {
-      "tag": "News",
-      "title": "BMW Alpina, Genesis and Avinya: New brands entering India in 2027",
-      "summary": "",
-      "publisher": "Autocar India",
-      "date": "1 Jan 2027",
-      "url": "https://www.autocarindia.com/car-news/bmw-alpina-genesis-and-avinya-new-brands-entering-india-in-2027-441728"
-    },
-    {
-      "tag": "Review",
-      "title": "Mercedes-Benz S450e PHEV review: Classier and Techier",
-      "summary": "",
-      "publisher": "Autocar India",
-      "date": "1 Jan 2027",
-      "url": "https://www.autocarindia.com/car-reviews/mercedes-benz-s450e-phev-review-classier-and-techier-440688"
     }
   ]
 }
