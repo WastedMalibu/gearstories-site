@@ -3049,211 +3049,211 @@
     ],
     "noCity": false,
     "status": "checked",
-    "checked": "31 Dec 2026",
+    "checked": "2 Jan 2027",
     "source": "CarDekho Jaipur price page (www.cardekho.com/kia/seltos/price-in-jaipur)",
     "brochure": null,
     "byTrim": {
      "HTE": {
-      "Jaipur": 1124900
+      "Jaipur": 1134900
      },
      "HTE (O)": {
-      "Jaipur": 1241900
+      "Jaipur": 1251900
      },
      "HTK": {
-      "Jaipur": 1341900
+      "Jaipur": 1351900
      },
      "HTK (O)": {
-      "Jaipur": 1451901
+      "Jaipur": 1461900
      },
      "HTX": {
-      "Jaipur": 1591901
+      "Jaipur": 1601900
      },
      "HTX (A)": {
-      "Jaipur": 1701900
+      "Jaipur": 1711900
      },
      "GTX": {
-      "Jaipur": 1871901
+      "Jaipur": 1881900
      },
      "GTX (A)": {
-      "Jaipur": 1981901
+      "Jaipur": 1991900
      },
      "X-Line (A)": {
-      "Jaipur": 1981901
+      "Jaipur": 1991900
      },
      "GTX (O)": {
-      "Jaipur": 2156900
+      "Jaipur": 2166900
      },
      "X-Line (O)": {
-      "Jaipur": 2156900
+      "Jaipur": 2166900
      }
     },
     "jaipur": {
      "rows": [
       {
        "variant": "HTE 1.5 petrol MT",
-       "price": 1124900,
+       "price": 1134900,
        "trim": "HTE",
        "dualTone": false
       },
       {
        "variant": "HTE (O) 1.5 petrol MT",
-       "price": 1241900,
+       "price": 1251900,
        "trim": "HTE (O)",
        "dualTone": false
       },
       {
        "variant": "HTE 1.5 diesel MT",
-       "price": 1293901,
+       "price": 1308900,
        "trim": "HTE",
        "dualTone": false
       },
       {
        "variant": "HTK 1.5 petrol MT",
-       "price": 1341900,
+       "price": 1351900,
        "trim": "HTK",
        "dualTone": false
       },
       {
        "variant": "HTE (O) 1.5 petrol IVT",
-       "price": 1371901,
+       "price": 1381900,
        "trim": "HTE (O)",
        "dualTone": false
       },
       {
        "variant": "HTE (O) 1.5 diesel MT",
-       "price": 1403900,
+       "price": 1418900,
        "trim": "HTE (O)",
        "dualTone": false
       },
       {
        "variant": "HTK (O) 1.5 petrol MT",
-       "price": 1451901,
+       "price": 1461900,
        "trim": "HTK (O)",
        "dualTone": false
       },
       {
        "variant": "HTK 1.5 petrol IVT",
-       "price": 1471901,
+       "price": 1481900,
        "trim": "HTK",
        "dualTone": false
       },
       {
        "variant": "HTK 1.5 diesel MT",
-       "price": 1503901,
+       "price": 1518900,
        "trim": "HTK",
        "dualTone": false
       },
       {
        "variant": "HTE (O) 1.5 diesel AT",
-       "price": 1532401,
+       "price": 1547400,
        "trim": "HTE (O)",
        "dualTone": false
       },
       {
        "variant": "HTK (O) 1.5 petrol IVT",
-       "price": 1581901,
+       "price": 1591900,
        "trim": "HTK (O)",
        "dualTone": false
       },
       {
        "variant": "HTX 1.5 petrol MT",
-       "price": 1591901,
+       "price": 1601900,
        "trim": "HTX",
        "dualTone": false
       },
       {
        "variant": "HTK (O) 1.5 diesel MT",
-       "price": 1613900,
+       "price": 1628900,
        "trim": "HTK (O)",
        "dualTone": false
       },
       {
        "variant": "HTK 1.5 diesel AT",
-       "price": 1633901,
+       "price": 1648900,
        "trim": "HTK",
        "dualTone": false
       },
       {
        "variant": "HTK (O) 1.5 turbo petrol DCT",
-       "price": 1661901,
+       "price": 1671900,
        "trim": "HTK (O)",
        "dualTone": false
       },
       {
        "variant": "HTX (A) 1.5 petrol MT",
-       "price": 1701900,
+       "price": 1711900,
        "trim": "HTX (A)",
        "dualTone": false
       },
       {
        "variant": "HTX 1.5 petrol IVT",
-       "price": 1721901,
+       "price": 1731900,
        "trim": "HTX",
        "dualTone": false
       },
       {
        "variant": "HTK (O) 1.5 diesel AT",
-       "price": 1743901,
+       "price": 1758900,
        "trim": "HTK (O)",
        "dualTone": false
       },
       {
        "variant": "HTX 1.5 diesel MT",
-       "price": 1753900,
+       "price": 1768900,
        "trim": "HTX",
        "dualTone": false
       },
       {
        "variant": "HTX 1.5 turbo petrol DCT",
-       "price": 1801901,
+       "price": 1811900,
        "trim": "HTX",
        "dualTone": false
       },
       {
        "variant": "HTX (A) 1.5 petrol IVT",
-       "price": 1831901,
+       "price": 1841900,
        "trim": "HTX (A)",
        "dualTone": false
       },
       {
        "variant": "HTX (A) 1.5 diesel MT",
-       "price": 1863901,
+       "price": 1878900,
        "trim": "HTX (A)",
        "dualTone": false
       },
       {
        "variant": "GTX 1.5 petrol IVT",
-       "price": 1871901,
+       "price": 1881900,
        "trim": "GTX",
        "dualTone": false
       },
       {
        "variant": "HTX 1.5 diesel AT",
-       "price": 1883901,
+       "price": 1898900,
        "trim": "HTX",
        "dualTone": false
       },
       {
        "variant": "HTX (A) 1.5 turbo petrol DCT",
-       "price": 1911901,
+       "price": 1921900,
        "trim": "HTX (A)",
        "dualTone": false
       },
       {
        "variant": "GTX 1.5 turbo petrol DCT",
-       "price": 1951901,
+       "price": 1961900,
        "trim": "GTX",
        "dualTone": false
       },
       {
        "variant": "GTX (A) 1.5 petrol IVT",
-       "price": 1981901,
+       "price": 1991900,
        "trim": "GTX (A)",
        "dualTone": false
       },
       {
        "variant": "X-Line (A) 1.5 petrol IVT",
-       "price": 1981901,
+       "price": 1991900,
        "trim": "X-Line (A)",
        "dualTone": false
       },
@@ -3283,42 +3283,42 @@
       },
       {
        "variant": "X-Line (A) 1.5 diesel AT",
-       "price": 2032400,
+       "price": 2047400,
        "trim": "X-Line (A)",
        "dualTone": false
       },
       {
        "variant": "GTX (A) 1.5 diesel AT",
-       "price": 2032401,
+       "price": 2047400,
        "trim": "GTX (A)",
        "dualTone": false
       },
       {
        "variant": "GTX (O) 1.5 turbo petrol DCT",
-       "price": 2156900,
+       "price": 2166900,
        "trim": "GTX (O)",
        "dualTone": false
       },
       {
        "variant": "X-Line (O) 1.5 turbo petrol DCT",
-       "price": 2156900,
+       "price": 2166900,
        "trim": "X-Line (O)",
        "dualTone": false
       },
       {
        "variant": "X-Line (O) 1.5 diesel AT",
-       "price": 2181900,
+       "price": 2196900,
        "trim": "X-Line (O)",
        "dualTone": false
       },
       {
        "variant": "GTX (O) 1.5 diesel AT",
-       "price": 2181901,
+       "price": 2196900,
        "trim": "GTX (O)",
        "dualTone": false
       }
      ],
-     "from": 1124900,
+     "from": 1134900,
      "note": "CarDekho served a stored copy of its Jaipur price table (17 Oct 2026); the HTE ex-showroom price shown live today matches it, and so do its live Jaipur on-road prices. Odd last digits (for example Rs 12,93,901) are as CarDekho prints them."
     }
    }

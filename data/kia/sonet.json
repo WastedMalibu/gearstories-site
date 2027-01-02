@@ -2781,76 +2781,76 @@
     ],
     "noCity": false,
     "status": "checked",
-    "checked": "1 Jan 2027",
+    "checked": "2 Jan 2027",
     "source": "CarDekho Jaipur price page (www.cardekho.com/kia/sonet/price-in-jaipur)",
     "brochure": null,
     "byTrim": {
      "HTE": {
-      "Jaipur": 744900
+      "Jaipur": 749900
      },
      "HTE (O)": {
-      "Jaipur": 787900
+      "Jaipur": 792900
      },
      "HTK (O)": {
-      "Jaipur": 888900
+      "Jaipur": 893900
      },
      "HTK+": {
-      "Jaipur": 927900
+      "Jaipur": 932900
      },
      "HTK+ (O)": {
-      "Jaipur": 975900
+      "Jaipur": 980900
      },
      "HTX": {
-      "Jaipur": 1159900
+      "Jaipur": 1167900
      },
      "GTX+": {
-      "Jaipur": 1374900
+      "Jaipur": 1379900
      },
      "X-Line": {
-      "Jaipur": 1388900
+      "Jaipur": 1393900
      }
     },
     "jaipur": {
      "rows": [
       {
        "variant": "HTE 1.2 petrol MT",
-       "price": 744900,
+       "price": 749900,
        "trim": "HTE",
        "dualTone": false
       },
       {
        "variant": "HTE (O) 1.2 petrol MT",
-       "price": 787900,
+       "price": 792900,
        "trim": "HTE (O)",
        "dualTone": false
       },
       {
        "variant": "HTK (O) 1.2 petrol MT",
-       "price": 888900,
+       "price": 893900,
        "trim": "HTK (O)",
        "dualTone": false
       },
       {
        "variant": "HTK+ 1.2 petrol MT",
-       "price": 927900,
+       "price": 932900,
        "trim": "HTK+",
        "dualTone": false
       },
       {
        "variant": "HTE (O) 1.5 diesel MT",
-       "price": 928900,
+       "price": 936900,
        "trim": "HTE (O)",
        "dualTone": false
       },
       {
        "variant": "HTK (O) 1.0 turbo petrol iMT",
-       "price": 933900,
+       "price": 938900,
        "trim": "HTK (O)",
        "dualTone": false
       },
       {
        "variant": "HTK+ (O) 1.2 petrol MT",
-       "price": 975900,
+       "price": 980900,
        "trim": "HTK+ (O)",
        "dualTone": false
       },
@@ -2874,84 +2874,84 @@
       },
       {
        "variant": "HTK+ (O) 1.0 turbo petrol iMT",
-       "price": 1028900,
+       "price": 1033900,
        "trim": "HTK+ (O)",
        "dualTone": false
       },
       {
        "variant": "HTK+ 1.5 diesel MT",
-       "price": 1064900,
+       "price": 1072900,
        "trim": "HTK+",
        "dualTone": false
       },
       {
        "variant": "HTK+ (O) 1.0 turbo petrol DCT",
-       "price": 1108900,
+       "price": 1113900,
        "trim": "HTK+ (O)",
        "dualTone": false
       },
       {
        "variant": "HTK (O) 1.5 diesel AT",
-       "price": 1108900,
+       "price": 1116900,
        "trim": "HTK (O)",
        "dualTone": false
       },
       {
        "variant": "HTK+ (O) 1.5 diesel MT",
-       "price": 1114900,
+       "price": 1122900,
        "trim": "HTK+ (O)",
        "dualTone": false
       },
       {
        "variant": "HTK+ 1.5 diesel AT",
-       "price": 1144900,
+       "price": 1152900,
        "trim": "HTK+",
        "dualTone": false
       },
       {
        "variant": "HTX 1.5 diesel MT",
-       "price": 1159900,
+       "price": 1167900,
        "trim": "HTX",
        "dualTone": false
       },
       {
        "variant": "HTX 1.0 turbo petrol DCT",
-       "price": 1183900,
+       "price": 1188900,
        "trim": "HTX",
        "dualTone": false
       },
       {
        "variant": "HTK+ (O) 1.5 diesel AT",
-       "price": 1194900,
+       "price": 1202900,
        "trim": "HTK+ (O)",
        "dualTone": false
       },
       {
        "variant": "HTX 1.5 diesel AT",
-       "price": 1238900,
+       "price": 1246900,
        "trim": "HTX",
        "dualTone": false
       },
       {
        "variant": "GTX+ 1.0 turbo petrol DCT",
-       "price": 1374900,
+       "price": 1379900,
        "trim": "GTX+",
        "dualTone": false
       },
       {
        "variant": "X-Line 1.0 turbo petrol DCT",
-       "price": 1388900,
+       "price": 1393900,
        "trim": "X-Line",
        "dualTone": false
       },
       {
        "variant": "GTX+ 1.5 diesel AT",
-       "price": 1435900,
+       "price": 1443900,
        "trim": "GTX+",
        "dualTone": false
       }
      ],
-     "from": 744900,
+     "from": 749900,
      "note": "CarDekho shows these ex-showroom prices live. It calls HTK+ \"HTK Plus\" and GTX+ \"GTX Plus\"."
     }
    }

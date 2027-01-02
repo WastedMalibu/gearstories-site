@@ -1,6 +1,6 @@
 {
  "about": "Reviewer points shown on finder cards as 'Reviewers say'. Written in GearStories' own words, never copied. Each point: t (one short sentence), src (publisher), u (https link to the review), d (YYYY-MM-DD the review was published). Keys are brand|family ids from data/finder.json, e.g. maruti-suzuki|swift. Keep at most 3 points per car. Never used for scores, specs or prices.",
- "updated": "2026-12-31",
+ "updated": "2027-01-02",
  "cars": {
   "mahindra|xev-9e": [
    {
@@ -48,6 +48,12 @@
     "src": "CarWale",
     "u": "https://www.carwale.com/tata-cars/punch-ev/expert-reviews/tata-punch-ev-long-term-review-introduction/",
     "d": "2026-12-21"
+   },
+   {
+    "t": "V3Cars' range estimate for the 40 kWh Punch.ev was about 305 km in the city and 290 km on the highway. It went from Gurgaon to Jaipur on one charge, with the best highway efficiency of the eight EVs they tested.",
+    "src": "V3Cars",
+    "u": "https://www.v3cars.com/reviews/what-we-learnt-about-electric-cars-in-2026",
+    "d": "2026-12-31"
    }
   ],
   "toyota|innova-hycross": [
@@ -130,6 +136,12 @@
     "src": "Autocar India",
     "u": "https://www.autocarindia.com/auto-features/renault-duster-hybrid-vs-toyota-hyryder-hybrid-performance-compared-441453",
     "d": "2026-12-22"
+   },
+   {
+    "t": "V3Cars found it very quick to respond at low speeds, but at higher speeds, once the petrol engine drives the wheels, there's a noticeable pause before it picks up.",
+    "src": "V3Cars",
+    "u": "https://www.v3cars.com/reviews/what-we-learnt-about-hybrid-cars-in-2026",
+    "d": "2026-12-31"
    }
   ],
   "toyota|hyryder": [
@@ -186,6 +198,12 @@
     "src": "V3Cars",
     "u": "https://www.v3cars.com/reviews/do-downsized-turbo-petrol-engines-deliver-better-mileage-2026",
     "d": "2026-12-30"
+   },
+   {
+    "t": "In V3Cars' real-world test, the 1.5 diesel automatic did only about 12.3 kmpl in the city but 25.4 kmpl on the highway, around 16.6 kmpl overall.",
+    "src": "V3Cars",
+    "u": "https://www.v3cars.com/reviews/what-we-learnt-about-hybrid-cars-in-2026",
+    "d": "2026-12-31"
    }
   ],
   "maruti-suzuki|dzire": [
@@ -210,6 +228,68 @@
     "src": "V3Cars",
     "u": "https://www.v3cars.com/reviews/do-downsized-turbo-petrol-engines-deliver-better-mileage-2026",
     "d": "2026-12-30"
+   }
+  ],
+  "toyota|camry": [
+   {
+    "t": "In V3Cars' real-world test, the 2.5 hybrid did about 21.8 kmpl in the city and 22.8 kmpl on the highway, around 22.3 kmpl overall, the best of the regular petrol, diesel and hybrid cars they tested in 2026.",
+    "src": "V3Cars",
+    "u": "https://www.v3cars.com/reviews/what-we-learnt-about-hybrid-cars-in-2026",
+    "d": "2026-12-31"
+   }
+  ],
+  "kia|carens-clavis": [
+   {
+    "t": "In V3Cars' real-world test, the 1.5 diesel manual did about 19.4 kmpl in the city and 20.5 kmpl on the highway, around 20.0 kmpl overall.",
+    "src": "V3Cars",
+    "u": "https://www.v3cars.com/reviews/what-we-learnt-about-hybrid-cars-in-2026",
+    "d": "2026-12-31"
+   }
+  ],
+  "mg|hector-tomahawk-phev": [
+   {
+    "t": "Over nearly 500 km, V3Cars found the petrol engine quiet even when pushed and hard to notice, with barely felt gear changes.",
+    "src": "V3Cars",
+    "u": "https://www.v3cars.com/reviews/what-we-learnt-about-hybrid-cars-in-2026",
+    "d": "2026-12-31"
+   }
+  ],
+  "mg|hector-tomahawk-ev": [
+   {
+    "t": "V3Cars found the brakes weak at first and then sudden, and higher regen only partly helped. The PHEV's brakes felt clearly better.",
+    "src": "V3Cars",
+    "u": "https://www.v3cars.com/reviews/what-we-learnt-about-electric-cars-in-2026",
+    "d": "2026-12-31"
+   }
+  ],
+  "mahindra|be-6": [
+   {
+    "t": "V3Cars' range estimate for the 79 kWh BE 6 from its test was about 425 km in the city and 404 km on the highway, around 414 km overall. Its display showed about 16% better highway efficiency than it really got.",
+    "src": "V3Cars",
+    "u": "https://www.v3cars.com/reviews/what-we-learnt-about-electric-cars-in-2026",
+    "d": "2026-12-31"
+   }
+  ],
+  "mahindra|xev-9s": [
+   {
+    "t": "V3Cars' range estimate for the 79 kWh XEV 9S from its test was about 401 km in the city and 424 km on the highway, around 412 km overall.",
+    "src": "V3Cars",
+    "u": "https://www.v3cars.com/reviews/what-we-learnt-about-electric-cars-in-2026",
+    "d": "2026-12-31"
+   },
+   {
+    "t": "V3Cars found the second row natural with good thigh support, but the third row knees-up.",
+    "src": "V3Cars",
+    "u": "https://www.v3cars.com/reviews/what-we-learnt-about-electric-cars-in-2026",
+    "d": "2026-12-31"
+   }
+  ],
+  "hyundai|creta-ev": [
+   {
+    "t": "V3Cars' range estimate for the 51.4 kWh Creta Electric from its test was about 470 km in the city and 364 km on the highway, around 410 km overall, close to the 79 kWh Mahindras.",
+    "src": "V3Cars",
+    "u": "https://www.v3cars.com/reviews/what-we-learnt-about-electric-cars-in-2026",
+    "d": "2026-12-31"
    }
   ]
  }

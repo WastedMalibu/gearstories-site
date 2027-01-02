@@ -2076,27 +2076,27 @@
     ],
     "noCity": false,
     "status": "checked",
-    "checked": "1 Jan 2027",
+    "checked": "2 Jan 2027",
     "source": "CarDekho Jaipur price page (www.cardekho.com/kia/syros/price-in-jaipur)",
     "brochure": null,
     "byTrim": {
      "HTE": {
-      "Jaipur": 841900
+      "Jaipur": 846900
      },
      "HTE (O)": {
-      "Jaipur": 921900
+      "Jaipur": 926900
      },
      "HTK (EX)": {
-      "Jaipur": 981900
+      "Jaipur": 986900
      },
      "HTK+": {
-      "Jaipur": 1075900
+      "Jaipur": 1080900
      },
      "HTK+ (O)": {
-      "Jaipur": 1201900
+      "Jaipur": 1206900
      },
      "HTX": {
-      "Jaipur": 1401900
+      "Jaipur": 1406900
      },
      "HTX (O)": {
       "Jaipur": 1499900
@@ -2106,19 +2106,19 @@
      "rows": [
       {
        "variant": "HTE 1.0 turbo petrol MT",
-       "price": 841900,
+       "price": 846900,
        "trim": "HTE",
        "dualTone": false
       },
       {
        "variant": "HTE (O) 1.0 turbo petrol MT",
-       "price": 921900,
+       "price": 926900,
        "trim": "HTE (O)",
        "dualTone": false
       },
       {
        "variant": "HTK (EX) 1.0 turbo petrol MT",
-       "price": 981900,
+       "price": 986900,
        "trim": "HTK (EX)",
        "dualTone": false
       },
@@ -2130,67 +2130,67 @@
       },
       {
        "variant": "HTK (EX) 1.5 diesel MT",
-       "price": 1061900,
+       "price": 1069900,
        "trim": "HTK (EX)",
        "dualTone": false
       },
       {
        "variant": "HTK+ 1.0 turbo petrol MT",
-       "price": 1075900,
+       "price": 1080900,
        "trim": "HTK+",
        "dualTone": false
       },
       {
        "variant": "HTK+ 1.5 diesel MT",
-       "price": 1155900,
+       "price": 1163900,
        "trim": "HTK+",
        "dualTone": false
       },
       {
        "variant": "HTK+ 1.0 turbo petrol DCT",
-       "price": 1195900,
+       "price": 1200900,
        "trim": "HTK+",
        "dualTone": false
       },
       {
        "variant": "HTK+ (O) 1.0 turbo petrol MT",
-       "price": 1201900,
+       "price": 1206900,
        "trim": "HTK+ (O)",
        "dualTone": false
       },
       {
        "variant": "HTK+ 1.5 diesel AT",
-       "price": 1275900,
+       "price": 1283900,
        "trim": "HTK+",
        "dualTone": false
       },
       {
        "variant": "HTK+ (O) 1.5 diesel MT",
-       "price": 1281900,
+       "price": 1289900,
        "trim": "HTK+ (O)",
        "dualTone": false
       },
       {
        "variant": "HTK+ (O) 1.0 turbo petrol DCT",
-       "price": 1321900,
+       "price": 1326900,
        "trim": "HTK+ (O)",
        "dualTone": false
       },
       {
        "variant": "HTX 1.0 turbo petrol DCT",
-       "price": 1401900,
+       "price": 1406900,
        "trim": "HTX",
        "dualTone": false
       },
       {
        "variant": "HTK+ (O) 1.5 diesel AT",
-       "price": 1401900,
+       "price": 1409900,
        "trim": "HTK+ (O)",
        "dualTone": false
       },
       {
        "variant": "HTX 1.5 diesel AT",
-       "price": 1481900,
+       "price": 1489900,
        "trim": "HTX",
        "dualTone": false
       },
@@ -2202,12 +2202,12 @@
       },
       {
        "variant": "HTX (O) 1.5 diesel AT",
-       "price": 1581900,
+       "price": 1589900,
        "trim": "HTX (O)",
        "dualTone": false
       }
      ],
-     "from": 841900,
+     "from": 846900,
      "note": "CarDekho served a stored copy of its Jaipur price table (3 Oct 2026); the HTE ex-showroom price shown live today matches it. CarDekho calls the trims \"Opt\", \"EX\" and \"Plus\"."
     }
    }
@@ -4328,78 +4328,78 @@
     ],
     "noCity": false,
     "status": "checked",
-    "checked": "1 Jan 2027",
+    "checked": "2 Jan 2027",
     "source": "CarDekho Jaipur price page (www.cardekho.com/kia/syros-ev/price-in-jaipur)",
     "brochure": null,
     "byTrim": {
      "HTK": {
-      "Jaipur": 1349900
+      "Jaipur": 1359900
      },
      "HTK+": {
-      "Jaipur": 1499900
+      "Jaipur": 1509900
      },
      "HTX": {
-      "Jaipur": 1599900
+      "Jaipur": 1609900
      },
      "HTK+ ER": {
-      "Jaipur": 1699900
+      "Jaipur": 1709900
      },
      "HTX ER": {
-      "Jaipur": 1799900
+      "Jaipur": 1809900
      },
      "HTX+ ER": {
-      "Jaipur": 1949900
+      "Jaipur": 1959900
      },
      "X-Line ER": {
-      "Jaipur": 1999900
+      "Jaipur": 2009900
      }
     },
     "jaipur": {
      "rows": [
       {
        "variant": "HTK (42 kWh)",
-       "price": 1349900,
+       "price": 1359900,
        "trim": "HTK",
        "dualTone": false
       },
       {
        "variant": "HTK+ (42 kWh)",
-       "price": 1499900,
+       "price": 1509900,
        "trim": "HTK+",
        "dualTone": false
       },
       {
        "variant": "HTX (42 kWh)",
-       "price": 1599900,
+       "price": 1609900,
        "trim": "HTX",
        "dualTone": false
       },
       {
        "variant": "HTK+ ER (51.4 kWh)",
-       "price": 1699900,
+       "price": 1709900,
        "trim": "HTK+ ER",
        "dualTone": false
       },
       {
        "variant": "HTX ER (51.4 kWh)",
-       "price": 1799900,
+       "price": 1809900,
        "trim": "HTX ER",
        "dualTone": false
       },
       {
        "variant": "HTX+ ER (51.4 kWh)",
-       "price": 1949900,
+       "price": 1959900,
        "trim": "HTX+ ER",
        "dualTone": false
       },
       {
        "variant": "X-Line ER (51.4 kWh)",
-       "price": 1999900,
+       "price": 2009900,
        "trim": "X-Line ER",
        "dualTone": false
       }
      ],
-     "from": 1349900,
+     "from": 1359900,
      "note": "CarDekho served a stored copy of its Jaipur price table (27 Sep 2026); the HTK ex-showroom price shown live today matches it. Full prices with the battery."
     }
    }

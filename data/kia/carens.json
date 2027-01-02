@@ -3299,7 +3299,7 @@
     ],
     "noCity": false,
     "status": "checked",
-    "checked": "1 Jan 2027",
+    "checked": "2 Jan 2027",
     "source": "CarDekho Jaipur price page (www.cardekho.com/kia/carens-clavis 7 Seater/price-in-jaipur)",
     "brochure": null,
     "byTrim": {
@@ -5954,144 +5954,144 @@
     ],
     "noCity": false,
     "status": "checked",
-    "checked": "1 Jan 2027",
+    "checked": "2 Jan 2027",
     "source": "CarDekho Jaipur price page (www.cardekho.com/kia/carens-clavis-ev/price-in-jaipur)",
     "brochure": null,
     "byTrim": {
      "HTK+": {
-      "Jaipur": 1803900
+      "Jaipur": 1808900
      },
      "HTX E": {
-      "Jaipur": 1999900
+      "Jaipur": 2004900
      },
      "HTX": {
-      "Jaipur": 2053900
+      "Jaipur": 2058900
      },
      "HTX E ER": {
-      "Jaipur": 2203900
+      "Jaipur": 2208900
      },
      "HTX ER": {
-      "Jaipur": 2253900
+      "Jaipur": 2258900
      },
      "GTX ER": {
-      "Jaipur": 2303900
+      "Jaipur": 2308900
      },
      "HTX+ ER": {
-      "Jaipur": 2453900
+      "Jaipur": 2458900
      },
      "GTX+ ER": {
-      "Jaipur": 2499900
+      "Jaipur": 2504900
      },
      "X-Line ER": {
-      "Jaipur": 2499900
+      "Jaipur": 2504900
      }
     },
     "jaipur": {
      "rows": [
       {
        "variant": "HTK+ 7 Seater (42 kWh)",
-       "price": 1803900,
+       "price": 1808900,
        "trim": "HTK+",
        "dualTone": false
       },
       {
        "variant": "HTX E 7 Seater (42 kWh)",
-       "price": 1999900,
+       "price": 2004900,
        "trim": "HTX E",
        "dualTone": false
       },
       {
        "variant": "HTX E 6 Seater (42 kWh)",
-       "price": 1999900,
+       "price": 2004900,
        "trim": "HTX E",
        "dualTone": false
       },
       {
        "variant": "HTX 7 Seater (42 kWh)",
-       "price": 2053900,
+       "price": 2058900,
        "trim": "HTX",
        "dualTone": false
       },
       {
        "variant": "HTX 6 Seater (42 kWh)",
-       "price": 2053900,
+       "price": 2058900,
        "trim": "HTX",
        "dualTone": false
       },
       {
        "variant": "HTX E ER 7 Seater (51.4 kWh)",
-       "price": 2203900,
+       "price": 2208900,
        "trim": "HTX E ER",
        "dualTone": false
       },
       {
        "variant": "HTX E ER 6 Seater (51.4 kWh)",
-       "price": 2203900,
+       "price": 2208900,
        "trim": "HTX E ER",
        "dualTone": false
       },
       {
        "variant": "HTX ER 7 Seater (51.4 kWh)",
-       "price": 2253900,
+       "price": 2258900,
        "trim": "HTX ER",
        "dualTone": false
       },
       {
        "variant": "HTX ER 6 Seater (51.4 kWh)",
-       "price": 2253900,
+       "price": 2258900,
        "trim": "HTX ER",
        "dualTone": false
       },
       {
        "variant": "GTX ER 7 Seater (51.4 kWh)",
-       "price": 2303900,
+       "price": 2308900,
        "trim": "GTX ER",
        "dualTone": false
       },
       {
        "variant": "GTX ER 6 Seater (51.4 kWh)",
-       "price": 2303900,
+       "price": 2308900,
        "trim": "GTX ER",
        "dualTone": false
       },
       {
        "variant": "HTX+ ER 7 Seater (51.4 kWh)",
-       "price": 2453900,
+       "price": 2458900,
        "trim": "HTX+ ER",
        "dualTone": false
       },
       {
        "variant": "HTX+ ER 6 Seater (51.4 kWh)",
-       "price": 2453900,
+       "price": 2458900,
        "trim": "HTX+ ER",
        "dualTone": false
       },
       {
        "variant": "GTX+ ER 7 Seater (51.4 kWh)",
-       "price": 2499900,
+       "price": 2504900,
        "trim": "GTX+ ER",
        "dualTone": false
       },
       {
        "variant": "GTX+ ER 6 Seater (51.4 kWh)",
-       "price": 2499900,
+       "price": 2504900,
        "trim": "GTX+ ER",
        "dualTone": false
       },
       {
        "variant": "X-Line ER 7 Seater (51.4 kWh)",
-       "price": 2499900,
+       "price": 2504900,
        "trim": "X-Line ER",
        "dualTone": false
       },
       {
        "variant": "X-Line ER 6 Seater (51.4 kWh)",
-       "price": 2499900,
+       "price": 2504900,
        "trim": "X-Line ER",
        "dualTone": false
       }
      ],
-     "from": 1803900,
+     "from": 1808900,
      "note": "CarDekho served a stored copy of its Jaipur price table (3 Oct 2026); the HTK+ ex-showroom price shown live today matches it. Full prices with the battery."
     }
    }
@@ -6740,7 +6740,7 @@
     ],
     "noCity": false,
     "status": "checked",
-    "checked": "1 Jan 2027",
+    "checked": "2 Jan 2027",
     "source": "CarDekho Jaipur price page (www.cardekho.com/kia/carens/price-in-jaipur)",
     "brochure": null,
     "byTrim": {
