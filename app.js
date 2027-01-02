@@ -530,7 +530,7 @@
     if(lo.indexOf(sweet)>=0){lo=lo.filter(function(r){return r!==sweet;}); hi=[sweet].concat(inB.slice(Math.max(0,inB.length-SHOW+1)).filter(function(r){return r!==sweet;})); lo=inB.filter(function(r){return hi.indexOf(r)<0;});}
     var over=rungs.filter(function(r){return r.p>bud&&r.p<=bud*1.1;})[0];
     var html='<p class="eme">'+esc(inB[0].mn)+': '+inB.length+' version'+(inB.length>1?'s':'')+' up to '+(bud===Infinity||inB.length===rungs.length?'the top one':lakhTxt(bud/1e5))+'. The sweet spot is '+esc(ladName(sweet))+' at '+priceTxt(sweet.p)+'.</p>'+(note?'<p class="note lr-f">'+esc(note)+'</p>':'');
-    html+=moreWrap('<ol class="lad">'+lo.map(function(r){return rung(r);}).join('')+'</ol>',lo.length,lo.length===1?'other version':'other versions');
+    html+=moreWrap('<ol class="lad">'+lo.map(function(r){return rung(r);}).join('')+'</ol>',lo.length,lo.length===1?'version':'versions');
     html+='<ol class="lad">'+hi.map(function(r){return rung(r);}).join('')+'</ol>';
     if(over){var d=diffs(inB[inB.length-1],over); html+='<h5>Just over your budget</h5><ol class="lad"><li class="lr"><div class="lr-h"><b>'+esc(ladName(over))+'</b><span class="lr-p">'+priceTxt(over.p)+'</span></div><div class="v">'+esc(over.fuel||'')+(over.gear?' '+esc(over.gear):'')+(over.ps?' · '+over.ps+' PS':'')+' · Score '+Math.round(over.lu)+'</div><p class="lr-d">'+esc(moneyTxt(over.p-inB[inB.length-1].p)+' more'+(d.plus.length?': '+said(d.plus.slice(0,3)).join('; '):'')+'.')+'</p></li></ol>';}
     el.innerHTML=html; sh.hidden=false;
