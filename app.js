@@ -151,7 +151,7 @@
   }
   /* How "grown-up" a car feels to own: its length (3.4 m counts 0, 5 m counts full) and its class. A bigger, better-equipped car you can afford ranks above a fully loaded smaller one. */
   var OWNSEG={'Hatchback':0,'Sedan':.3,'Compact SUV':.4,'Pickup':.6,'Mid-size SUV':.65,'MPV / van':.75,'Large SUV':1};
-  var PICKBAND=.8, STRETCH=1.15;
+  var PICKBAND=.8, STRETCH=1.15, CLEAR=5;
   /* Everyday kit that almost every car at a given price has; only these can count as "typical for its price" */
   var BASICKIT={wireless:1,autoac:1,cruise:1,ledhead:1,alloys:1,connected:1,push:1,touch:1,rearcam:1,rearsens:1};
   function pool(r){return r.fuel==='Electric'?'ev':(r.fuel==='CNG'?'cng':'liq');}
@@ -207,9 +207,12 @@
     if(!list.length)return {list:list,ok:ok};
     var top=Math.max.apply(null,list.map(function(r){return r.p;})), band=PICKBAND*top;
     list.forEach(function(r){r.val=r.u*(1-.15*r.p/top); r.cheap=r.u*(1-.4*r.p/top);});
-    var picks=uniq(list.filter(function(r){return r.p>=band;}).sort(function(a,b){return b.val-a.val||a.p-b.p;})).slice(0,3);
+    var inBand=uniq(list.filter(function(r){return r.p>=band;}).sort(function(a,b){return b.val-a.val||a.p-b.p;})), bl=inBand[0];
+    /* Up to two cheaper cars that score clearly higher (CLEAR points or more) than the best in the band join the podium, so Spend less never hides a better car */
+    var clear=uniq(list.filter(function(r){return r.p<band&&r.u>=bl.u+CLEAR;}).sort(function(a,b){return b.u-a.u||a.p-b.p;}));
+    var picks=uniq(clear.slice(0,2).concat(inBand)).slice(0,3); /* at most two: the best car in the band keeps a place */
     var lead=picks[0], used={}; picks.forEach(function(r){used[fkey(r)]=1;});
-    var less=uniq(list.filter(function(r){return r.p<band&&r.u>=lead.u*.75&&!used[fkey(r)];}).sort(function(a,b){return b.cheap-a.cheap||a.p-b.p;})).slice(0,3);
+    var less=uniq(list.filter(function(r){return r.p<band&&r.p<lead.p&&r.u>=lead.u*.75&&r.u<lead.u+CLEAR&&!used[fkey(r)];}).sort(function(a,b){return b.cheap-a.cheap||a.p-b.p;})).slice(0,3);
     less.forEach(function(r){used[fkey(r)]=1;});
     var cap=bud*STRETCH, str=uniq(ok.filter(function(r){return r.p>bud&&r.p<=cap&&r.u>=lead.u+3;}).sort(function(a,b){return b.u*(1-.15*b.p/cap)-a.u*(1-.15*a.p/cap)||a.p-b.p;})).slice(0,2);
     var big=list.filter(function(r){return !used[fkey(r)]&&r.c.own!=null&&lead.c.own!=null&&(r.len&&lead.len?(r.len>=lead.len+150||(OWNSEG[r.seg]>OWNSEG[lead.seg]&&r.len>=lead.len)):OWNSEG[r.seg]>OWNSEG[lead.seg])&&r.u>=lead.u-8;})
@@ -376,7 +379,7 @@
     var rows=Object.keys(W).filter(function(k){return W[k]>0;}).sort(function(a,b){return W[b]-W[a];}).map(function(k){return '<li><span>'+nm[k]+'</span><b>'+Math.round(W[k]/tot*100)+'%</b></li>';}).join('');
     $('vHowBody').innerHTML='<p>Each version gets a score out of 100. We rank each fact against every other priced version in our showroom, then weight it by how you drive, where you drive, who rides with you and your #1 priority if you pick one. Right now, for '+STY[style].n.toLowerCase()+', '+cityR.value+'% city driving'+($('vPri').value!=='any'?' and '+PRI[$('vPri').value].n.toLowerCase()+' first':'')+':</p><ul class="vw">'+rows+'</ul>'+
       '<p><b>Size and class</b> counts because owning a bigger, more grown-up car matters to most buyers. It is the car\'s length (3.4 m counts nothing, 5 m counts full) and its class, from hatchback up to large SUV. So at ₹6 lakh a base WagonR or Swift ranks above a top Alto K10, and the Alto shows under Spend less.</p>'+
-      '<p><b>Our pick for you</b> comes from cars priced from 80% of the most you would spend on what you picked: your budget, or the dearest car that fits your filters if nothing costs that much. A ₹2 crore hatchback search starts with the Golf GTI. Within that band, a cheaper car wins only when it is nearly as good. <b>Spend less</b> shows cheaper cars that still fit, judged harder on price. <b>Stretch a little</b> shows cars up to 15% over your budget, only when they score clearly higher. <b>Bigger car, simpler trim</b> shows a longer car, or one a class up, that fits your budget and scores close to our pick.</p>'+
+      '<p><b>Our pick for you</b> comes from cars priced from 80% of the most you would spend on what you picked: your budget, or the dearest car that fits your filters if nothing costs that much. A ₹2 crore hatchback search starts with the Golf GTI. Within that band, a cheaper car wins only when it is nearly as good. If a cheaper car scores 5 points or more above the best in that band, it joins the podium too. <b>Spend less</b> shows cheaper cars that still fit, judged harder on price. <b>Stretch a little</b> shows cars up to 15% over your budget, only when they score clearly higher. <b>Bigger car, simpler trim</b> shows a longer car, or one a class up, that fits your budget and scores close to our pick.</p>'+
       '<p>The notes on each card compare it with the other cars that fit your search, not the whole showroom, and use brochure facts only.</p>'+
       '<p>Features are read from each trim\'s brochure feature list: 6 or more airbags, ESC, ADAS, disc brakes all round, tyre pressure monitor and hill hold count as safety; sunroof, wireless phone mirroring, auto climate, rear AC vents, cruise, ventilated seats, LED headlamps, alloys, connected car tech, push start, an 8-inch or bigger touchscreen, rear camera and sensors, 360° camera and paddles count as comfort. An item fitted only on some versions of a trim counts as part. Some brochures, mostly for costly cars, leave everyday kit out. When no trim of a car lists an everyday item (auto climate, LED headlamps, alloys, push start, rear camera and the like) and 75% or more of cars at a similar price list it, we count it at that share and the card says so. Sunroof, ventilated seats, 360° camera, rear AC, paddles and every safety item are never filled in this way.</p>'+
       '<p>When a brochure leaves any other fact out, it is skipped for that car rather than guessed. The weights are our judgement, not a maker or reviewer rating. Mileage comes from the brochure; where the brochure gives none, we use the ARAI figure listed by Autocar India, and where nobody publishes one we count it a little below average, so a missing figure never helps a car. Service cost counts only where Spinny or V3Cars publish a 5-year figure for that car and engine.</p>'+
@@ -420,10 +423,11 @@
   $('vRedo').addEventListener('click',function(){F.ready=false; F.ans=[]; guideShow(true); pick(); $('vMore').open=false; var h=$('vGuide').querySelector('button'); if(h)h.focus();});
   /* Start over: every finder choice back to its default, saved choices forgotten, guided questions from the top */
   $('vReset').addEventListener('click',function(){
-    ['budgetL','city','style','guided','eye','eyeV'].concat(fields).forEach(function(k){store.del(k);});
+    ['budgetL','city','style','guided','eye','eyeV','lad'].concat(fields).forEach(function(k){store.del(k);});
     ['vBody','vFuel','vTrans','vPri'].forEach(function(id){$(id).value='any';}); $('vPeople').value='5';
     cityR.value=70; style='mixed'; pressGroup('vStyle','data-s',style); F.want=null; if(F.steps.length)setBudget(12); F.ready=false; F.ans=[]; $('vOut').innerHTML='';
     $('eModel').value=''; $('eVer').innerHTML='<option value="">Choose a car first</option>'; $('eVer').disabled=true; $('eOut').innerHTML='';
+    $('lModel').value=''; $('lBud').innerHTML='<option value="">Choose a car first</option>'; $('lBud').disabled=true; $('lOut').innerHTML=''; $('lShare').hidden=true;
     if(/^#variant\?/.test(location.hash)){try{history.replaceState(null,'','#variant');}catch(e){}}
     $('vMore').open=false; $('vHow').open=false;
     howDraw(); pick(); guideShow(true);
@@ -463,6 +467,7 @@
   }
   function drawEye(){
     var i=$('eVer').value, a=F.rows[+i], el=$('eOut');
+    drawLad();
     if(i===''||!a){el.innerHTML='';return;}
     var ppl=+$('vPeople').value;
     function best(list){var seen={},o=[]; list.sort(function(x,y){return y.u-x.u||x.p-y.p;}).forEach(function(r){var k=r.m+'|'+r.f; if(!seen[k]){seen[k]=1;o.push(r);}}); return o;}
@@ -475,10 +480,78 @@
       (across.length?'<h5>Same money or less, more car</h5>'+altCard(a,across[0],across[0].seg):'<h5>Same money or less, more car</h5><p class="note">Nothing in our showroom beats it clearly at this price for the way you drive. Good pick.</p>')+
       moreWrap(rest,rn,rn===1?'car':'cars');
   }
+  /* Know the car already: one car's versions as a ladder up to your budget, with what each step adds, a sweet spot and soft "could skip" notes. Scores use the same weights as the finder. */
+  function ladKey(r){return r.b+'|'+r.m;}
+  function drawLadModels(){
+    var opts={}, order=[];
+    F.rows.forEach(function(r){if(!opts[r.b]){opts[r.b]={n:r.bn,l:{}};order.push(r.b);} if(!opts[r.b].l[ladKey(r)])opts[r.b].l[ladKey(r)]=r.mn;});
+    $('lModel').innerHTML='<option value="">Choose a car</option>'+order.map(function(b){var l=opts[b].l; return '<optgroup label="'+esc(opts[b].n)+'">'+Object.keys(l).sort(function(x,y){return l[x].localeCompare(l[y]);}).map(function(k){return '<option value="'+esc(k)+'">'+esc(l[k])+'</option>';}).join('')+'</optgroup>';}).join('');
+  }
+  function ladRows(k){return F.rows.filter(function(r){return ladKey(r)===k;}).sort(function(a,b){return a.p-b.p;});}
+  function ladBudOpts(k,keep){
+    var vs=ladRows(k), seen={}, o=[];
+    vs.forEach(function(r){var l=Math.ceil(r.p/5e4)/2; if(!seen[l]){seen[l]=1;o.push(l);}});
+    var el=$('lBud'); el.disabled=!vs.length;
+    el.innerHTML=vs.length?o.map(function(l,i){return '<option value="'+l+'">'+(i===o.length-1?'Any, up to the top version':'Up to '+lakhTxt(l))+'</option>';}).join(''):'<option value="">Choose a car first</option>';
+    if(vs.length){var pickV=o[o.length-1]; if(keep){o.forEach(function(l){if(l<=keep)pickV=l;});} el.value=pickV;}
+  }
+  function ladName(r){if(!r.fn||r.fn.toLowerCase()===r.mn.toLowerCase())return r.v; var f=r.fn.toLowerCase().indexOf(r.mn.toLowerCase()+' ')===0?r.fn.slice(r.mn.length+1):r.fn; return f+' '+r.v;}
+  function drawLad(){
+    var k=$('lModel').value, el=$('lOut'), sh=$('lShare');
+    if(!k){el.innerHTML=''; sh.hidden=true; return;}
+    var all=ladRows(k); if(!all.length){el.innerHTML=''; sh.hidden=true; return;}
+    var W=weights(), fuel=$('vFuel').value, tr=$('vTrans').value, note='';
+    all.forEach(function(r){r.lu=score(r,W);});
+    var vs=all.filter(function(r){return (fuel==='any'||r.fuel===fuel)&&(tr==='any'||r.tr===tr);});
+    if(!vs.length){vs=all; note='No version matches your fuel and gearbox filters, so all versions are shown.';}
+    else if(vs.length<all.length)note='Showing '+[fuel!=='any'?fuel.toLowerCase():'',tr!=='any'?tr.toLowerCase():''].filter(Boolean).join(' ')+' versions, as set in your filters.';
+    /* fold paint-only options (dual tone with the same kit) into the version below them */
+    var rungs=[];
+    vs.forEach(function(r){var prev=rungs[rungs.length-1];
+      if(prev&&/dual.?tone|\bdt\b|two.?tone/i.test(r.v)&&prev.fi===r.fi&&prev.fuel===r.fuel&&prev.gear===r.gear&&prev.feat===r.feat&&r.p-prev.p<=prev.p*.03){prev.dual=r; return;}
+      rungs.push(r);});
+    var bud=parseFloat($('lBud').value)*1e5||Infinity, inB=rungs.filter(function(r){return r.p<=bud;});
+    if(!inB.length){inB=rungs.slice(0,1);}
+    var topP=inB[inB.length-1].p, sweet=inB.slice().sort(function(a,b){return b.lu*(1-.15*b.p/topP)-a.lu*(1-.15*a.p/topP)||a.p-b.p;})[0];
+    function pt(r){return (r.fuel||'')+' '+(r.tr||'');}
+    function rung(r,i,list){
+      /* each step is measured against the last cheaper version with the same fuel and gearbox, so a petrol manual is never judged against a diesel automatic */
+      var prev=null, h='', step='', tag='', j; for(j=rungs.indexOf(r)-1;j>=0;j--){if(pt(rungs[j])===pt(r)){prev=rungs[j];break;}}
+      if(prev){var d=diffs(prev,r), extra=r.p-prev.p, du=r.lu-prev.lu;
+        step=(extra>0?moneyTxt(extra)+' more':(extra<0?moneyTxt(-extra)+' less':'Same price'))+(d.plus.length?': '+said(d.plus.slice(0,3)).join('; '):'')+(d.minus.length?'. But '+said(d.minus.slice(0,1)).join(''):'')+'.';
+        if(extra>=3e4&&du<1&&!d.plus.length)tag='<p class="lr-n">Could skip: adds little for the money.</p>';
+        else if(extra>0&&extra<=Math.max(25000,prev.p*.03)&&d.plus.length)tag='<p class="lr-n lr-ok">Small step for what it adds.</p>';}
+      return '<li class="lr'+(r===sweet?' sweet':'')+'">'+(r===sweet?'<span class="best">Sweet spot</span>':'')+
+        '<div class="lr-h"><b>'+esc(ladName(r))+'</b><span class="lr-p">'+priceTxt(r.p)+'</span></div>'+
+        '<div class="v">'+esc(r.fuel||'')+(r.gear?' '+esc(r.gear):'')+(r.ps?' · '+r.ps+' PS':'')+' · Score '+Math.round(r.lu)+(r.dual?' · dual tone '+moneyTxt(r.dual.p-r.p)+' more':'')+'</div>'+
+        (step?'<p class="lr-d">'+esc(step)+'</p>':'<p class="lr-d">'+(rungs[0]===r?'Where this car starts.':'The cheapest '+esc(((r.fuel||'')+' '+(r.tr||'')).trim().toLowerCase())+' version.')+'</p>')+tag+'</li>';
+    }
+    var SHOW=5, cut=Math.max(0,inB.length-SHOW), lo=inB.slice(0,cut), hi=inB.slice(cut);
+    if(lo.indexOf(sweet)>=0){lo=lo.filter(function(r){return r!==sweet;}); hi=[sweet].concat(inB.slice(Math.max(0,inB.length-SHOW+1)).filter(function(r){return r!==sweet;})); lo=inB.filter(function(r){return hi.indexOf(r)<0;});}
+    var over=rungs.filter(function(r){return r.p>bud&&r.p<=bud*1.1;})[0];
+    var html='<p class="eme">'+esc(inB[0].mn)+': '+inB.length+' version'+(inB.length>1?'s':'')+' up to '+(bud===Infinity||inB.length===rungs.length?'the top one':lakhTxt(bud/1e5))+'. The sweet spot is '+esc(ladName(sweet))+' at '+priceTxt(sweet.p)+'.</p>'+(note?'<p class="note lr-f">'+esc(note)+'</p>':'');
+    html+=moreWrap('<ol class="lad">'+lo.map(function(r){return rung(r);}).join('')+'</ol>',lo.length,lo.length===1?'other version':'other versions');
+    html+='<ol class="lad">'+hi.map(function(r){return rung(r);}).join('')+'</ol>';
+    if(over){var d=diffs(inB[inB.length-1],over); html+='<h5>Just over your budget</h5><ol class="lad"><li class="lr"><div class="lr-h"><b>'+esc(ladName(over))+'</b><span class="lr-p">'+priceTxt(over.p)+'</span></div><div class="v">'+esc(over.fuel||'')+(over.gear?' '+esc(over.gear):'')+(over.ps?' · '+over.ps+' PS':'')+' · Score '+Math.round(over.lu)+'</div><p class="lr-d">'+esc(moneyTxt(over.p-inB[inB.length-1].p)+' more'+(d.plus.length?': '+said(d.plus.slice(0,3)).join('; '):'')+'.')+'</p></li></ol>';}
+    el.innerHTML=html; sh.hidden=false;
+  }
+  $('lModel').addEventListener('change',function(){ladBudOpts(this.value); store.set('lad',this.value); drawLad();});
+  $('lBud').addEventListener('change',drawLad);
+  $('lShare').addEventListener('click',function(){
+    var q='car='+encodeURIComponent($('lModel').value)+'&b='+$('lBud').value+($('vFuel').value!=='any'?'&fuel='+encodeURIComponent($('vFuel').value):'')+($('vTrans').value!=='any'?'&tr='+encodeURIComponent($('vTrans').value):'')+'&st='+style;
+    shareLink('#versions?'+q,'GearStories version ladder');
+  });
   /* Share-link routes: #service/<car> and #variant?b=&body=&fuel=&tr=&ppl=&city=&st=&pr= (the showroom keeps #car/ and #compare) */
   function openShared(){
     var h=location.hash||'', m;
     if((m=h.match(/^#service\/([\w-]+)$/))){var k=m[1]; svcReady.then(function(){if(svc[k]){sSel.value=k; est(); go('service');}});}
+    else if(/^#versions\?/.test(h)){
+      var lp={}; h.slice(10).split('&').forEach(function(kv){var p=kv.split('=');if(p[0])lp[p[0]]=decodeURIComponent(p[1]||'');});
+      [['vFuel',lp.fuel],['vTrans',lp.tr]].forEach(function(x){var el=$(x[0]); if(x[1]&&[].some.call(el.options,function(o){return o.value===x[1];}))el.value=x[1];});
+      if(STY[lp.st]){style=lp.st; pressGroup('vStyle','data-s',style);}
+      var run=function(){if(!F.rows.length)return setTimeout(run,200); if(lp.car&&[].some.call($('lModel').options,function(o){return o.value===lp.car;})){$('lModel').value=lp.car; ladBudOpts(lp.car,parseFloat(lp.b)); drawLad(); go('vLad');}};
+      run();
+    }
     else if(/^#variant\?/.test(h)){
       var ps={}; h.slice(9).split('&').forEach(function(kv){var p=kv.split('=');if(p[0])ps[p[0]]=decodeURIComponent(p[1]||'');});
       var b=parseFloat(ps.b); if(!isNaN(b)){F.want=b; if(F.steps.length)setBudget(b);}
@@ -559,7 +632,8 @@
     var dn=uniq.map(function(d){return new Date(d.replace(/(\d+) (\w+) (\d+)/,'$2 $1, $3'));}).sort(function(a,b){return a-b;});
     if(dn.length){var f=function(d){return d.getDate()+' '+d.toLocaleString('en-GB',{month:'short'});}; $('pUpd').textContent='Prices checked '+(f(dn[0])===f(dn[dn.length-1])?f(dn[0]):f(dn[0])+' to '+f(dn[dn.length-1]))+' '+dn[dn.length-1].getFullYear();}
     if($('statVar'))$('statVar').textContent=F.rows.length.toLocaleString('en-IN');
-    prep(); drawEyeModels();
+    prep(); drawEyeModels(); drawLadModels();
+    var lk=store.get('lad'); if(lk&&!/^#versions\?/.test(location.hash)&&[].some.call($('lModel').options,function(o){return o.value===lk;})){$('lModel').value=lk; ladBudOpts(lk);}
     var ek=store.get('eye'); if(ek&&[].some.call($('eModel').options,function(o){return o.value===ek;})){$('eModel').value=ek; $('eModel').dispatchEvent(new Event('change')); var ev=store.get('eyeV'); if(ev&&[].some.call($('eVer').options,function(o){return o.value===ev;}))$('eVer').value=ev;}
     showBudget(); pick();
     rdInit();

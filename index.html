@@ -26,7 +26,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,600&family=Exo+2:ital,wght@1,800&text=Content%2C%20without%20the%20confusion.GearStories%20The%20Daily&display=swap">
 <link rel="preload" as="image" href="img/cover-g-1672.webp?v=g1" media="(min-width:721px)" fetchpriority="high">
 <link rel="preload" as="image" href="img/cover-v-941.webp?v=g2" media="(max-width:720px)" fetchpriority="high">
-<link rel="stylesheet" href="style.css?v=f32">
+<link rel="stylesheet" href="style.css?v=f33">
 <link rel="stylesheet" href="showroom.css?v=hd5">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"WebSite","name":"GearStories","url":"https://gearstories.in/","description":"Honest, buyer-first car advice for India: daily auto news, 5-year service costs, variant finder and brochure-based spec sheets.","sameAs":["https://www.instagram.com/gearstories.in/"]}
@@ -194,6 +194,16 @@
             <div><label for="eVer">Version</label><select id="eVer" disabled><option value="">Choose a car first</option></select></div>
           </div>
           <div id="eOut" aria-live="polite"></div>
+        </div>
+        <div class="card veye vlad" id="vLad">
+          <h3>Know the car? Pick the version</h3>
+          <p class="note">Choose a car and your budget. We line up its versions and show what each step up adds.</p>
+          <div class="form two">
+            <div><label for="lModel">Car</label><select id="lModel"><option value="">Choose a car</option></select></div>
+            <div><label for="lBud">Budget</label><select id="lBud" disabled><option value="">Choose a car first</option></select></div>
+          </div>
+          <div id="lOut" aria-live="polite"></div>
+          <button class="btn ghost sm share" type="button" id="lShare" hidden>Share this car</button>
         </div>
       </div>
     </div>
@@ -370,7 +380,7 @@
   </div>
 </footer>
 
-<script src="app.js?v=f27"></script>
+<script src="app.js?v=f28"></script>
 <script src="showroom.js?v=hz6"></script>
 </body>
 </html>

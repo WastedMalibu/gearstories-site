@@ -8,6 +8,7 @@
  "families": [
   {
    "id": "fortuner",
+   "specByTrim": true,
    "name": "Fortuner",
    "kind": "base",
    "source": {
